@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-11-28T18:00:47.439Z",
+  "updatedAt": "2026-11-29T00:35:48.014Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "334.521 enlaces analizados",
-  "dayScanLabel": "4.247 enlaces escaneados en 24h",
+  "ambientPulseLabel": "334.959 enlaces analizados",
+  "dayScanLabel": "4.265 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,25 +19,71 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-españa-copa + davis",
-      "title": "Jódar se desata ante Norrie y acerca a España a la final de la Copa Davis",
-      "brief": "Jódar se desata ante Norrie y acerca a España a la final de la Copa Davis.",
+      "id": "now-cluster-españa-blanca + romero",
+      "title": "Blanca Romero, sin piedad con Quique Sánchez Flores: celos, «amiguitas» y ruptura en solo un año",
+      "brief": "Blanca Romero, sin piedad con Quique Sánchez Flores: celos, «amiguitas» y ruptura en solo un año.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 6,
-      "freshness": "2h fresca",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC",
+        "El Correo"
+      ],
+      "images": [
+        "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/11/28/tana-gorro-victoria-blanca-Rwm63hKqmXMksGLIyncrHPM-1200x840@diario_abc.jpg",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/11/28/blanca-romero-de-viernes-quique-kYXF-U40593607207djB-1200x840@El%20Correo.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "Un otoño caliente en rupturas y corazones rotos: Tana Rivera, Tamara Gorro, Victoria Federica, Blanca Romero...",
+          "source": "ABC",
+          "publishedAt": "2026-11-29T00:13:36.000Z",
+          "sourceUrl": "https://www.abc.es/gente/otono-caliente-rupturas-corazones-rotos-tana-rivera-20261128190000-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/11/28/tana-gorro-victoria-blanca-Rwm63hKqmXMksGLIyncrHPM-1200x840@diario_abc.jpg"
+        },
+        {
+          "title": "Blanca Romero, sin piedad con Quique Sánchez Flores: celos, «amiguitas» y ruptura en solo un año",
+          "source": "El Correo",
+          "publishedAt": "2026-11-28T09:23:55.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/blanca-romero-piedad-quique-sanchez-flores-celos-20261128102354-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/11/28/blanca-romero-de-viernes-quique-kYXF-U40593607207djB-1200x840@El%20Correo.JPG"
+        }
+      ],
+      "path": "/es/entity/blanca-romero-sin-piedad-con-quique-sanchez-flores-celos-amiguitas-y-ruptura-en/"
+    },
+    {
+      "id": "now-cluster-españa-alcaraz + jodar",
+      "title": "España intimida ante Gran Bretaña con Alcaraz y Jódar y luchará por su séptima Ensaladera",
+      "brief": "España intimida ante Gran Bretaña con Alcaraz y Jódar y luchará por su séptima Ensaladera.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 14,
+      "sourceCount": 3,
+      "itemCount": 5,
+      "freshness": "9h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido"
       ],
       "isHotNews": false,
       "sources": [
@@ -48,8 +94,7 @@
       "images": [
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958766132246.jpg",
         "https://s2.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/alcaraz-victoria-fery-RrJSedRj2P70nJmm6nLrcoI-1200x840@RC.jpg",
-        "https://imagenes.elpais.com/resizer/v2/M6SHHE6QZ5L75FYIJTAWOBHT7Y.jpg?auth=fd67d102b4050e4513c920d5c2ddff6f9318438df743560f00cc4d9c93765446",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958688217364.jpg"
+        "https://imagenes.elpais.com/resizer/v2/M6SHHE6QZ5L75FYIJTAWOBHT7Y.jpg?auth=fd67d102b4050e4513c920d5c2ddff6f9318438df743560f00cc4d9c93765446"
       ],
       "evidence": [
         {
@@ -81,14 +126,60 @@
           "image": ""
         },
         {
-          "title": "Jódar se desata ante Norrie y acerca a España a la final de la Copa Davis",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T12:50:16.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/tenis/copa-davis/2026/11/28/6b0ac861e85ece933a8b45aa.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958688217364.jpg"
+          "title": "Jódar se adelanta tras un gran primer set",
+          "source": "El Correo",
+          "publishedAt": "2026-11-28T11:50:56.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/tenis/copa-davis/directo-norrie-jodar-20261128115704-dirc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/jodar-se-desata-ante-norrie-y-acerca-a-espana-a-la-final-de-la-copa-davis/"
+      "path": "/es/entity/espana-intimida-ante-gran-bretana-con-alcaraz-y-jodar-y-luchara-por-su-septima-e/"
+    },
+    {
+      "id": "now-cluster-españa-athletic + rosaleda",
+      "title": "El Athletic denuncia insultos racistas en La Rosaleda hacia Iñaki y Nico Williams",
+      "brief": "El Athletic denuncia insultos racistas en La Rosaleda hacia Iñaki y Nico Williams.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/T74SCXB4GRPA7EKGAICUFKXLTU.jpg?auth=6dbef8a73ae26b1f6fff375138667da977f017964ffb1d54fd0b29961a452d47"
+      ],
+      "evidence": [
+        {
+          "title": "El Athletic denuncia insultos racistas en La Rosaleda hacia Iñaki y Nico Williams",
+          "source": "El País",
+          "publishedAt": "2026-11-28T21:41:21.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-11-28/el-athletic-denuncia-canticos-racistas-en-la-rosaleda-hacia-inaki-y-nico-williams.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/T74SCXB4GRPA7EKGAICUFKXLTU.jpg?auth=6dbef8a73ae26b1f6fff375138667da977f017964ffb1d54fd0b29961a452d47"
+        },
+        {
+          "title": "La Rosaleda se rinde a los campeones del mundo del Athletic",
+          "source": "El Correo",
+          "publishedAt": "2026-11-28T17:23:52.000Z",
+          "sourceUrl": "https://www.elcorreo.com/athletic/rosaleda-rinde-campeones-mundo-athletic-20261128162939-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/el-athletic-denuncia-insultos-racistas-en-la-rosaleda-hacia-inaki-y-nico-william/"
     },
     {
       "id": "now-cluster-españa-marc + marquez",
@@ -97,19 +188,18 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 23,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 66,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
+        "Gana volumen rápido"
       ],
       "isHotNews": false,
       "sources": [
@@ -154,243 +244,21 @@
       "path": "/es/entity/marc-marquez-es-unico-hasta-la-ultima-curva-se-le-quema-la-moto-en-parrilla-y-pi/"
     },
     {
-      "id": "moving-cluster-españa-jornada + reflexion",
-      "title": "Elecciones generales del 29-N, la jornada de reflexión en directo | La visita de Feijóo a Ceuta, en el límite legal en jornada de reflexión",
-      "brief": "Elecciones generales del 29-N, la jornada de reflexión en directo | La visita de Feijóo a Ceuta, en el límite legal en jornada de reflexión.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 18,
-      "sourceCount": 3,
-      "itemCount": 5,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 94,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958655427599.jpg",
-        "https://imagenes.elpais.com/resizer/v2/3DSFM3ZLYVHEBAQDE7WIZ2YBV4.jpg?auth=e7c3db10a68737ccba1502b6914c88b34b676757bb3916bba70385c0173b12a6",
-        "https://imagenes.elpais.com/resizer/v2/LNSUR3W4GVFAPJF6FSDD4UCM6I.jpg?auth=04ef440911cb831676c043cbfce6fccc2753eced8e8fb13268a625e7fe9d804a",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/11/28/combo-politicos-kBGB-Rw4ywpTSiDNIedTtJDfkbpM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Pedro Sánchez apuesta por la bicicleta y Ada Colau viaja en tren a Barcelona en la jornada de reflexión del 29-N",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T14:11:12.000Z",
-          "sourceUrl": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0adf2521efa0525f8b4589.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Del mercado al museo: los planes de los candidatos vascos en la jornada de reflexión",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T12:27:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/elecciones/generales/mercado-museo-planes-candidatos-vascos-jornada-reflexion-20261128132726-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/11/28/combo-politicos-kBGB-Rw4ywpTSiDNIedTtJDfkbpM-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Alberto Núñez Feijóo visita Ceuta en la jornada de reflexión del 29-N como muestra de \"apoyo y solidaridad\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T11:33:27.000Z",
-          "sourceUrl": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0abb9921efa09a3f8b459a.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958655427599.jpg"
-        },
-        {
-          "title": "Feijóo viaja a Ceuta en la jornada de reflexión para pelear los últimos votos",
-          "source": "El País",
-          "publishedAt": "2026-11-28T11:33:15.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-28/feijoo-viaja-a-ceuta-en-la-jornada-de-reflexion-para-pelear-los-ultimos-votos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/3DSFM3ZLYVHEBAQDE7WIZ2YBV4.jpg?auth=e7c3db10a68737ccba1502b6914c88b34b676757bb3916bba70385c0173b12a6"
-        },
-        {
-          "title": "Elecciones generales del 29-N, la jornada de reflexión en directo | La visita de Feijóo a Ceuta, en el límite legal en jornada de reflexión",
-          "source": "El País",
-          "publishedAt": "2026-11-28T09:50:39.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LNSUR3W4GVFAPJF6FSDD4UCM6I.jpg?auth=04ef440911cb831676c043cbfce6fccc2753eced8e8fb13268a625e7fe9d804a"
-        }
-      ],
-      "path": "/es/entity/elecciones-generales-del-29-n-la-jornada-de-reflexion-en-directo-la-visita-de-fe/"
-    },
-    {
-      "id": "now-cluster-españa-medicos + fronteras",
-      "title": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza",
-      "brief": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/11/28/1520927824-R9zHvGYWSCzGed0PcDtgttJ-1200x840@RC.jpg",
-        "https://imagenes.elpais.com/resizer/v2/UIDY4RGITZPXBJIUWIHLF6UMRQ.jpg?auth=c41e41f5384dd95a672c1b0bf02e4ac0193d14ad35d0d7aecc8f5b3109240eec",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958588765376.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Israel incumple de nuevo la tregua en Gaza y mata a dos vigilantes de Médicos Sin Fronteras",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T16:32:00.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/israel-incumple-nuevo-tregua-gaza-mata-dos-20261128173158-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/11/28/1520927824-R9zHvGYWSCzGed0PcDtgttJ-1200x840@RC.jpg"
-        },
-        {
-          "title": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza",
-          "source": "El País",
-          "publishedAt": "2026-11-28T14:06:51.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/UIDY4RGITZPXBJIUWIHLF6UMRQ.jpg?auth=c41e41f5384dd95a672c1b0bf02e4ac0193d14ad35d0d7aecc8f5b3109240eec"
-        },
-        {
-          "title": "Un ataque israelí mata a dos empleados de Médicos Sin Fronteras en Gaza",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T09:42:21.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/11/28/6b0aa1fce85ece86398b4574.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958588765376.jpg"
-        }
-      ],
-      "path": "/es/entity/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-d/"
-    },
-    {
-      "id": "now-cluster-españa-cayuco + hierro",
-      "title": "Torres lamenta los 14 fallecidos del cayuco de El Hierro: \"No suben a una patera por diversión, sino por desesperación\"",
-      "brief": "Torres lamenta los 14 fallecidos del cayuco de El Hierro: \"No suben a una patera por diversión, sino por desesperación\".",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958609592270.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Elevan a 30 las víctimas mortales del último cayuco en El Hierro",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T17:06:24.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/sucesos/elevan-victimas-mortales-ultimo-cayuco-hierro-20261128180624-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Torres lamenta los 14 fallecidos del cayuco de El Hierro: \"No suben a una patera por diversión, sino por desesperación\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T12:12:47.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/11/28/6b0aaa23e9cf4a32068b45ad.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958609592270.jpg"
-        }
-      ],
-      "path": "/es/entity/torres-lamenta-los-14-fallecidos-del-cayuco-de-el-hierro-no-suben-a-una-patera-p/"
-    },
-    {
-      "id": "now-cluster-españa-contra + tribunal",
-      "title": "El Tribunal del Derecho del Mar rechaza las medidas cautelares pedidas por Argentina contra las perforaciones petroleras al norte de las Malvinas",
-      "brief": "El Tribunal del Derecho del Mar rechaza las medidas cautelares pedidas por Argentina contra las perforaciones petroleras al norte de las Malvinas.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/RXULYBBVFRL47ECY3ALT6WCVE4.jpg?auth=ea1bd2f6b15e444e41a04a1de7ba4d1f4c1949e7439619d22368fc217dbcc58c",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958680834837.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Tribunal del Mar rechaza el pedido de Argentina para frenar la explotación petrolera británica en Malvinas",
-          "source": "El País",
-          "publishedAt": "2026-11-28T16:00:36.000Z",
-          "sourceUrl": "https://elpais.com/argentina/2026-11-28/el-tribunal-del-mar-rechaza-el-pedido-de-argentina-para-frenar-la-explotacion-petrolera-britanica-en-malvinas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/RXULYBBVFRL47ECY3ALT6WCVE4.jpg?auth=ea1bd2f6b15e444e41a04a1de7ba4d1f4c1949e7439619d22368fc217dbcc58c"
-        },
-        {
-          "title": "El Tribunal del Derecho del Mar rechaza las medidas cautelares pedidas por Argentina contra las perforaciones petroleras al norte de las Malvinas",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T12:36:29.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/11/28/6b0ac4c021efa09a3f8b45a2.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958680834837.jpg"
-        }
-      ],
-      "path": "/es/entity/el-tribunal-del-derecho-del-mar-rechaza-las-medidas-cautelares-pedidas-por-argen/"
-    },
-    {
-      "id": "moving-cluster-españa-contra + ante",
+      "id": "moving-cluster-españa-alcaraz + victoria",
       "title": "Así te hemos contado la victoria de España ante Reino Unido en las semifinales de la Copa Davis",
       "brief": "Así te hemos contado la victoria de España ante Reino Unido en las semifinales de la Copa Davis.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 64,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -423,159 +291,24 @@
       "path": "/es/entity/asi-te-hemos-contado-la-victoria-de-espana-ante-reino-unido-en-las-semifinales-d/"
     },
     {
-      "id": "moving-cluster-españa-detenida + punetazo",
-      "title": "Detenida una mujer de 22 años por propinarle un puñetazo en el ojo a una concejala de Vox en Jaca",
-      "brief": "Detenida una mujer de 22 años por propinarle un puñetazo en el ojo a una concejala de Vox en Jaca.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/politica/2026/11/28/marta-moreno-keuB-U405962726918yD-1200x840@El%20Correo.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958714792352.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Detenida una mujer de 22 años por propinarle un puñetazo en el ojo a una concejala de Vox en Jaca",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T14:01:32.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/detenida-mujer-anos-propinarle-punetazo-ojo-concejala-20261128150132-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/politica/2026/11/28/marta-moreno-keuB-U405962726918yD-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Detenida una joven de 22 años en Jaca (Huesca) por dar un puñetazo a una concejala de Vox",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T13:12:51.000Z",
-          "sourceUrl": "https://www.elmundo.es/aragon/2026/11/28/6b0ad255e9cf4ac4118b4570.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958714792352.jpg"
-        }
-      ],
-      "path": "/es/entity/detenida-una-mujer-de-22-anos-por-propinarle-un-punetazo-en-el-ojo-a-una-conceja/"
-    },
-    {
-      "id": "fading-cluster-españa-tribunal + murcia",
-      "title": "Murcia reclamará al Tribunal Superior de Justicia de Madrid que suspenda el traslado del Med Emre a Cartagena",
-      "brief": "Murcia reclamará al Tribunal Superior de Justicia de Madrid que suspenda el traslado del Med Emre a Cartagena.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "El Gobierno de Murcia tratará de frenar el traslado del petrolero hundido en Ibiza en los tribunales",
-          "source": "El País",
-          "publishedAt": "2026-11-28T11:58:54.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-11-28/el-gobierno-murciano-pedira-a-la-justicia-impedir-que-el-buque-naufragado-llegue-a-cartagena.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Murcia reclamará al Tribunal Superior de Justicia de Madrid que suspenda el traslado del Med Emre a Cartagena",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T11:57:22.000Z",
-          "sourceUrl": "https://www.elmundo.es/murcia/2026/11/28/6b0ac0bbe4d4d89e768b45a0.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/murcia-reclamara-al-tribunal-superior-de-justicia-de-madrid-que-suspenda-el-tras/"
-    },
-    {
-      "id": "fading-cluster-españa-quique + sanchez",
-      "title": "Blanca Romero detalla en televisión los motivos de su ruptura con Quique Sánchez Flores: “Descubrí que tenía contacto con otras mujeres”",
-      "brief": "Blanca Romero detalla en televisión los motivos de su ruptura con Quique Sánchez Flores: “Descubrí que tenía contacto con otras mujeres”.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZCLBUBMWOBDGHC36QK372OOSTM.jpg?auth=66fbaf01a81bdfda58857d0e52e533a76344462e5c522e7f4c0eb2d00f121eb9",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/11/28/blanca-romero-de-viernes-quique-kYXF-U40593607207djB-1200x840@El%20Correo.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "Blanca Romero detalla en televisión los motivos de su ruptura con Quique Sánchez Flores: “Descubrí que tenía contacto con otras mujeres”",
-          "source": "El País",
-          "publishedAt": "2026-11-28T10:42:02.000Z",
-          "sourceUrl": "https://elpais.com/gente/2026-11-28/blanca-romero-detalla-en-television-los-motivos-de-su-ruptura-con-quique-sanchez-flores-descubri-que-tenia-contacto-con-otras-mujeres.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZCLBUBMWOBDGHC36QK372OOSTM.jpg?auth=66fbaf01a81bdfda58857d0e52e533a76344462e5c522e7f4c0eb2d00f121eb9"
-        },
-        {
-          "title": "Blanca Romero, sin piedad con Quique Sánchez Flores: celos, «amiguitas» y ruptura en solo un año",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T09:23:55.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/blanca-romero-piedad-quique-sanchez-flores-celos-20261128102354-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/11/28/blanca-romero-de-viernes-quique-kYXF-U40593607207djB-1200x840@El%20Correo.JPG"
-        }
-      ],
-      "path": "/es/entity/blanca-romero-detalla-en-television-los-motivos-de-su-ruptura-con-quique-sanchez/"
-    },
-    {
-      "id": "fading-cluster-españa-antigua + cegasa",
+      "id": "moving-cluster-españa-euros + antigua",
       "title": "La antigua fábrica de Cegasa en Vitoria volverá a abrir en 2028 con una inversión de más de 100 millones de euros",
       "brief": "La antigua fábrica de Cegasa en Vitoria volverá a abrir en 2028 con una inversión de más de 100 millones de euros.",
       "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 7,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "13h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 46,
+      "alertScore": 59,
       "alertTriggers": [
-        "Cruza varias fuentes"
+        "Cruza varias fuentes",
+        "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
