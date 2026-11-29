@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-11-29T08:00:47.635Z",
+  "updatedAt": "2026-11-29T09:00:47.464Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "338.362 enlaces analizados",
-  "dayScanLabel": "4.269 enlaces escaneados en 24h",
+  "ambientPulseLabel": "338.784 enlaces analizados",
+  "dayScanLabel": "4.263 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,23 +16,96 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-españa-elecciones + hora",
+    "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
+    "brief": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena.",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Subiendo",
+    "strength": 34,
+    "sourceCount": 7,
+    "itemCount": 7,
+    "freshness": "fresca ahora",
+    "alertLevel": "watch",
+    "alertLabel": "Vigilar",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "La Razón",
+      "Cadena SER",
+      "El Diario Vasco",
+      "El Mundo",
+      "OK Diario"
+    ],
+    "images": [
+      "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/AB42C765-EEA7-402A-B3FB-269F686375BB/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply",
+      "https://cadenaser.com/resizer/v2/AU6O4S4MANKA5OPA7LR7MESHZU.jpg?auth=21dc9f1380723311dfdaf5abd1a4e0c6f4b38c69c3f79c952ee10028ef604cae&quality=70&width=1200&height=675&smart=true",
+      "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg",
+      "https://okdiario.com/img/2026/11/28/gemini_generated_image_nidm5tnidm5tnidm.jpeg"
+    ],
+    "evidence": [
+      {
+        "title": "Elecciones generales 29N en España, en directo: votaciones, participación, resultados y última hora",
+        "source": "La Razón",
+        "publishedAt": "2026-11-29T09:00:26.000Z",
+        "sourceUrl": "https://www.larazon.es/espana/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_202611296b0b681ff6da642efefd6ee8.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/AB42C765-EEA7-402A-B3FB-269F686375BB/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply"
+      },
+      {
+        "title": "Diferencia entre interventor y apoderado en las elecciones del 29-N: qué puede hacer cada uno y cuáles son sus límites",
+        "source": "OK Diario",
+        "publishedAt": "2026-11-29T09:00:11.000Z",
+        "sourceUrl": "https://okdiario.com/espana/diferencia-interventor-apoderado-elecciones-del-29-n-que-puede-hacer-cada-uno-cuales-son-sus-limites-21296605?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://okdiario.com/img/2026/11/28/gemini_generated_image_nidm5tnidm5tnidm.jpeg"
+      },
+      {
+        "title": "Sánchez augura una participación \"épica\" en las elecciones generales: \"Hay muchos poderes en democracia, pero el mayor es el voto\"",
+        "source": "Cadena SER",
+        "publishedAt": "2026-11-29T09:00:05.033Z",
+        "sourceUrl": "https://cadenaser.com/nacional/2026/11/29/sanchez-augura-una-participacion-epica-en-las-elecciones-generales-hay-muchos-poderes-en-democracia-pero-el-mayor-es-el-voto-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://cadenaser.com/resizer/v2/AU6O4S4MANKA5OPA7LR7MESHZU.jpg?auth=21dc9f1380723311dfdaf5abd1a4e0c6f4b38c69c3f79c952ee10028ef604cae&quality=70&width=1200&height=675&smart=true"
+      },
+      {
+        "title": "Elecciones generales 29-N: sigue en directo la jornada electoral",
+        "source": "El Diario Vasco",
+        "publishedAt": "2026-11-29T08:03:08.000Z",
+        "sourceUrl": "https://www.diariovasco.com/politica/directo-elecciones-generales-jornada-electoral-20261129125416-di.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg"
+      },
+      {
+        "title": "En directo, la última hora de las elecciones",
+        "source": "El Correo",
+        "publishedAt": "2026-11-29T07:32:55.000Z",
+        "sourceUrl": "https://www.elcorreo.com/elecciones/generales/directo-ultima-hora-elecciones-generales-29n-resultados-oficiales-reparto-escanos-20261129124245-di.html?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      }
+    ],
+    "path": "/es/entity/programacion-especial-del-29-n-a-que-hora-seguir-los-resultados-de-las-eleccione/"
+  },
   "signals": [
     {
-      "id": "now-cluster-españa-black + friday",
-      "title": "El día de los mínimos históricos en el Black Friday de Amazon: esto es lo que está más barato que nunca",
-      "brief": "El día de los mínimos históricos en el Black Friday de Amazon: esto es lo que está más barato que nunca.",
+      "id": "now-cluster-españa-elecciones + hora",
+      "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
+      "brief": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 26,
-      "sourceCount": 3,
-      "itemCount": 6,
+      "strength": 34,
+      "sourceCount": 7,
+      "itemCount": 7,
       "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
+      "alertLevel": "watch",
+      "alertLabel": "Vigilar",
       "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
@@ -42,54 +115,55 @@
       "isHotNews": false,
       "sources": [
         "La Razón",
-        "El País",
-        "El Mundo"
+        "Cadena SER",
+        "El Diario Vasco",
+        "El Mundo",
+        "OK Diario"
       ],
       "images": [
-        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/E50F6B83-F97B-41BA-8F5A-6CB4986BCBE7/muneca-conectada-sale-mas-barata-que-parece-huawei-watch-fit-5-pro-rebajado-36_96.jpg?crop=660,371,x0,y0&width=1200&height=675&optimize=low&format=webply",
-        "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/27/6D8C7D7B-FCF4-4891-966C-CACE948E5C69/dejaria-pasar-este-black-friday-cazadora-tommy-hilfiger-mitad-precio-todo-invierno-delante_96.jpg?crop=1240,698,x0,y0&width=1200&height=675&optimize=low&format=webply",
-        "https://imagenes.elpais.com/resizer/v2/TREHXUUPF5AYPHHVDS5MSLNQNE.png?auth=9dcd64cc059aa3749604f812a158ed5c27f68f79496047002b01ecdb0576ca6b",
-        "https://imagenes.elpais.com/resizer/v2/VS4YYAYOF5HATGHIK2GJX2S4AI.png?auth=8cbc9f30c272f60643ef32662484246526e374e2d37ae539340a57c3042424ad",
-        "https://imagenes.elpais.com/resizer/v2/24GPGK7GHZFWLLWD3YT33LV4YA.png?auth=4bce872f1dfb19107eefc5e7be3672ea085c3591293e2ba6278d3990e4629992"
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/AB42C765-EEA7-402A-B3FB-269F686375BB/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply",
+        "https://cadenaser.com/resizer/v2/AU6O4S4MANKA5OPA7LR7MESHZU.jpg?auth=21dc9f1380723311dfdaf5abd1a4e0c6f4b38c69c3f79c952ee10028ef604cae&quality=70&width=1200&height=675&smart=true",
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg",
+        "https://okdiario.com/img/2026/11/28/gemini_generated_image_nidm5tnidm5tnidm.jpeg"
       ],
       "evidence": [
         {
-          "title": "La muñeca conectada sale más barata de lo que parece con el Huawei Watch Fit 5 Pro: rebajado un 36% en Black Friday",
+          "title": "Elecciones generales 29N en España, en directo: votaciones, participación, resultados y última hora",
           "source": "La Razón",
-          "publishedAt": "2026-11-29T08:00:20.000Z",
-          "sourceUrl": "https://www.larazon.es/compras/muneca-conectada-sale-mas-barata-que-parece-huawei-watch-fit-5-pro-rebajado-36-black-friday-3v3r_202611296b0935fbf6da642efefc2e9b.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/E50F6B83-F97B-41BA-8F5A-6CB4986BCBE7/muneca-conectada-sale-mas-barata-que-parece-huawei-watch-fit-5-pro-rebajado-36_96.jpg?crop=660,371,x0,y0&width=1200&height=675&optimize=low&format=webply"
+          "publishedAt": "2026-11-29T09:00:26.000Z",
+          "sourceUrl": "https://www.larazon.es/espana/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_202611296b0b681ff6da642efefd6ee8.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/AB42C765-EEA7-402A-B3FB-269F686375BB/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply"
         },
         {
-          "title": "Yo no dejaría pasar este Black Friday sin la cazadora de Tommy Hilfiger, a mitad de precio con todo el invierno por delante",
-          "source": "La Razón",
-          "publishedAt": "2026-11-29T08:00:14.000Z",
-          "sourceUrl": "https://www.larazon.es/compras/dejaria-pasar-este-black-friday-cazadora-tommy-hilfiger-mitad-precio-todo-invierno-delante-3v3r_202611296b0bdb8e50b7057c6d192be0.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/27/6D8C7D7B-FCF4-4891-966C-CACE948E5C69/dejaria-pasar-este-black-friday-cazadora-tommy-hilfiger-mitad-precio-todo-invierno-delante_96.jpg?crop=1240,698,x0,y0&width=1200&height=675&optimize=low&format=webply"
+          "title": "Diferencia entre interventor y apoderado en las elecciones del 29-N: qué puede hacer cada uno y cuáles son sus límites",
+          "source": "OK Diario",
+          "publishedAt": "2026-11-29T09:00:11.000Z",
+          "sourceUrl": "https://okdiario.com/espana/diferencia-interventor-apoderado-elecciones-del-29-n-que-puede-hacer-cada-uno-cuales-son-sus-limites-21296605?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://okdiario.com/img/2026/11/28/gemini_generated_image_nidm5tnidm5tnidm.jpeg"
         },
         {
-          "title": "La cartera superventas de Tommy Hilfiger cae a su precio más bajo de 2026 en Black Friday",
-          "source": "El País",
-          "publishedAt": "2026-11-29T06:00:00.000Z",
-          "sourceUrl": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-cartera-tommy-hilfiger.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/TREHXUUPF5AYPHHVDS5MSLNQNE.png?auth=9dcd64cc059aa3749604f812a158ed5c27f68f79496047002b01ecdb0576ca6b"
+          "title": "Sánchez augura una participación \"épica\" en las elecciones generales: \"Hay muchos poderes en democracia, pero el mayor es el voto\"",
+          "source": "Cadena SER",
+          "publishedAt": "2026-11-29T09:00:05.033Z",
+          "sourceUrl": "https://cadenaser.com/nacional/2026/11/29/sanchez-augura-una-participacion-epica-en-las-elecciones-generales-hay-muchos-poderes-en-democracia-pero-el-mayor-es-el-voto-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/AU6O4S4MANKA5OPA7LR7MESHZU.jpg?auth=21dc9f1380723311dfdaf5abd1a4e0c6f4b38c69c3f79c952ee10028ef604cae&quality=70&width=1200&height=675&smart=true"
         },
         {
-          "title": "Hemos cubierto todo Black Friday y estas son las 15 ofertas que compraríamos con nuestro dinero",
-          "source": "El País",
-          "publishedAt": "2026-11-29T05:45:00.000Z",
-          "sourceUrl": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-29-noviembre.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/VS4YYAYOF5HATGHIK2GJX2S4AI.png?auth=8cbc9f30c272f60643ef32662484246526e374e2d37ae539340a57c3042424ad"
+          "title": "Elecciones generales 29-N: sigue en directo la jornada electoral",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-11-29T08:03:08.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/directo-elecciones-generales-jornada-electoral-20261129125416-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg"
         },
         {
-          "title": "Evita multas: la baliza V16 obligatoria y homologada por la DGT baja de precio por Black Friday",
-          "source": "El País",
-          "publishedAt": "2026-11-29T05:30:00.000Z",
-          "sourceUrl": "https://elpais.com/escaparate/ofertas-y-descuentos/mejores-ofertas-black-friday-2026-baliza-coche.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/24GPGK7GHZFWLLWD3YT33LV4YA.png?auth=4bce872f1dfb19107eefc5e7be3672ea085c3591293e2ba6278d3990e4629992"
+          "title": "En directo, la última hora de las elecciones",
+          "source": "El Correo",
+          "publishedAt": "2026-11-29T07:32:55.000Z",
+          "sourceUrl": "https://www.elcorreo.com/elecciones/generales/directo-ultima-hora-elecciones-generales-29n-resultados-oficiales-reparto-escanos-20261129124245-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/el-dia-de-los-minimos-historicos-en-el-black-friday-de-amazon-esto-es-lo-que-est/"
+      "path": "/es/entity/programacion-especial-del-29-n-a-que-hora-seguir-los-resultados-de-las-eleccione/"
     },
     {
       "id": "now-cluster-españa-beach + boys",
@@ -100,13 +174,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresca ahora",
+      "strength": 25,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -114,14 +188,23 @@
       ],
       "isHotNews": false,
       "sources": [
+        "El País",
         "El Correo",
         "El Diario Vasco",
         "El Mundo"
       ],
       "images": [
+        "https://imagenes.elpais.com/resizer/v2/NAUFIO6TQRC5HPVQVGWNBGYQNI.jpg?auth=dc3fe0505dddee0b15cf33a8e5af53af302904bae7417be3793d30df8e4dd51b",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959326716316.jpg"
       ],
       "evidence": [
+        {
+          "title": "Muere el cantante de los Beach Boys Mike Love a los 85 años",
+          "source": "El País",
+          "publishedAt": "2026-11-29T07:47:11.000Z",
+          "sourceUrl": "https://elpais.com/cultura/2026-11-29/muere-el-cantante-de-the-beach-boys-mike-love-a-los-85-anos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/NAUFIO6TQRC5HPVQVGWNBGYQNI.jpg?auth=dc3fe0505dddee0b15cf33a8e5af53af302904bae7417be3793d30df8e4dd51b"
+        },
         {
           "title": "Fallece el controvertido Mike Love, cofundador de los Beach Boys, a los 85 años",
           "source": "El Correo",
@@ -145,154 +228,6 @@
         }
       ],
       "path": "/es/entity/muere-mike-love-cofundador-de-beach-boys-y-voz-de-california-girls-a-los-85-anos/"
-    },
-    {
-      "id": "now-cluster-españa-resultados + elecciones",
-      "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
-      "brief": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "La Razón",
-        "El País"
-      ],
-      "images": [
-        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/AB42C765-EEA7-402A-B3FB-269F686375BB/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply",
-        "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
-      ],
-      "evidence": [
-        {
-          "title": "Elecciones generales 29N en España, en directo: votaciones, participación, resultados y última hora",
-          "source": "La Razón",
-          "publishedAt": "2026-11-29T08:00:38.000Z",
-          "sourceUrl": "https://www.larazon.es/espana/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_202611296b0b681ff6da642efefd6ee8.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/AB42C765-EEA7-402A-B3FB-269F686375BB/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply"
-        },
-        {
-          "title": "Programación especial del 29-N: a qué hora seguir los resultados de las elecciones en cada cadena",
-          "source": "El País",
-          "publishedAt": "2026-11-29T04:45:00.000Z",
-          "sourceUrl": "https://elpais.com/television/2026-11-29/como-seguir-los-resultados-de-las-elecciones-en-television-horario-y-programacion-especial-por-cadenas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LGE4IVVSZ5ICTJVV6XWHXCE4W4.jpg?auth=5acbb7ff958f5acff92adddcbddb2ec31e04a5b822d748823a25660be5fcfcd2"
-        }
-      ],
-      "path": "/es/entity/programacion-especial-del-29-n-a-que-hora-seguir-los-resultados-de-las-eleccione/"
-    },
-    {
-      "id": "moving-cluster-españa-alaves + real",
-      "title": "El Alavés caza a un Real Madrid sin fútbol ni gracia",
-      "brief": "El Alavés caza a un Real Madrid sin fútbol ni gracia.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/744FTZRJGNBOTC5JC6PZJGTHQI.jpg?auth=2745652207a0014f70968e1be2d070777a8ce865bf22f5d149549e888db1b4ef",
-        "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/realmadrid-derrota-alaves-RJYPdvYnz69ecRRtLRiVm7O-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Alavés caza a un Real Madrid sin fútbol ni gracia",
-          "source": "El País",
-          "publishedAt": "2026-11-28T22:29:50.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-11-28/el-alaves-caza-a-un-real-madrid-sin-gracia.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/744FTZRJGNBOTC5JC6PZJGTHQI.jpg?auth=2745652207a0014f70968e1be2d070777a8ce865bf22f5d149549e888db1b4ef"
-        },
-        {
-          "title": "El Alavés apaga al Real Madrid",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T22:23:12.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/liga-primera/alaves-apaga-real-madrid-20261128232312-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/realmadrid-derrota-alaves-RJYPdvYnz69ecRRtLRiVm7O-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/el-alaves-caza-a-un-real-madrid-sin-futbol-ni-gracia/"
-    },
-    {
-      "id": "now-cluster-españa-final + copa",
-      "title": "Palmeiras se corona campeón de la Copa Libertadores tras ganar la final a Estudiantes",
-      "brief": "Palmeiras se corona campeón de la Copa Libertadores tras ganar la final a Estudiantes.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 49,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/PKCTRUVG2RO6ZL7FJ5YHRBU4OE.jpg?auth=8ee3302b556219585d1c8759ed9282022adc6d8811e2326140b94fe16dcb9f49",
-        "https://s2.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/alcaraz-victoria-fery-RrJSedRj2P70nJmm6nLrcoI-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Palmeiras se corona campeón de la Copa Libertadores tras ganar la final a Estudiantes",
-          "source": "El País",
-          "publishedAt": "2026-11-28T23:48:07.000Z",
-          "sourceUrl": "https://elpais.com/america/2026-11-28/palmeiras-se-corona-campeon-de-la-copa-libertadores-tras-ganar-la-final-a-estudiantes.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/PKCTRUVG2RO6ZL7FJ5YHRBU4OE.jpg?auth=8ee3302b556219585d1c8759ed9282022adc6d8811e2326140b94fe16dcb9f49"
-        },
-        {
-          "title": "Alcaraz y Jódar valen una final de Copa Davis",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T14:36:48.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/tenis/copa-davis/alcaraz-jodar-valen-final-copa-davis-20261128153449-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/alcaraz-victoria-fery-RrJSedRj2P70nJmm6nLrcoI-1200x840@RC.jpg"
-        },
-        {
-          "title": "Jódar aplasta a Norrie y deja a España a un paso de la final",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T13:07:25.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/tenis/copa-davis/jodar-aplasta-norrie-deja-espana-paso-final-20261128140724-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/palmeiras-se-corona-campeon-de-la-copa-libertadores-tras-ganar-la-final-a-estudi/"
     }
   ]
 }
