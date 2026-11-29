@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-11-29T17:00:47.487Z",
+  "updatedAt": "2026-11-29T18:00:47.495Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "342.134 enlaces analizados",
-  "dayScanLabel": "4.196 enlaces escaneados en 24h",
+  "ambientPulseLabel": "342.555 enlaces analizados",
+  "dayScanLabel": "4.193 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,85 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-españa-feijoo + electoral",
-      "title": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
-      "brief": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral.",
+      "id": "now-cluster-españa-elecciones + participacion",
+      "title": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
+      "brief": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/H63AVCX3XZELVHGKBRG356GKGM.jpg?auth=03a7fdfcc8713acd3e3e7595adfaf422b733b1aa89915d578e0dedcd2b0dba55",
+        "https://e01-phantom-elmundo.uecdn.es/ce57ae5c813f2a683eb25e33e1e18ac9/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959568990601.jpg",
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
+          "source": "El País",
+          "publishedAt": "2026-11-29T17:56:07.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/H63AVCX3XZELVHGKBRG356GKGM.jpg?auth=03a7fdfcc8713acd3e3e7595adfaf422b733b1aa89915d578e0dedcd2b0dba55"
+        },
+        {
+          "title": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+          "source": "El País",
+          "publishedAt": "2026-11-29T13:46:42.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
+          "source": "El Mundo",
+          "publishedAt": "2026-11-29T13:13:15.000Z",
+          "sourceUrl": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/ce57ae5c813f2a683eb25e33e1e18ac9/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959568990601.jpg"
+        },
+        {
+          "title": "Elecciones generales 29-N: sigue en directo la jornada electoral",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-11-29T08:03:08.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/directo-elecciones-generales-jornada-electoral-20261129125416-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg"
+        }
+      ],
+      "path": "/es/entity/record-historico-de-participacion-en-unas-elecciones-generales-a-las-18-00-el-68/"
+    },
+    {
+      "id": "moving-cluster-españa-electoral + jornada",
+      "title": "Anécdotas de las jornada electoral: de la chaqueta de ante de Andueza al olvido de DNI de Oskar Matute",
+      "brief": "Anécdotas de las jornada electoral: de la chaqueta de ante de Andueza al olvido de DNI de Oskar Matute.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -80,78 +144,21 @@
           "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/11/29/andueza-chaqueta-kWYB-U40607068748YAE-1200x840@El%20Correo.jpg"
         }
       ],
-      "path": "/es/entity/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electo/"
+      "path": "/es/entity/anecdotas-de-las-jornada-electoral-de-la-chaqueta-de-ante-de-andueza-al-olvido-d/"
     },
     {
-      "id": "moving-cluster-españa-mike + love",
-      "title": "Adiós al único chico original de la playa: fallece Mike Love, vocalista de los Beach Boys",
-      "brief": "Adiós al único chico original de la playa: fallece Mike Love, vocalista de los Beach Boys.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 13,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 80,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/NAUFIO6TQRC5HPVQVGWNBGYQNI.jpg?auth=dc3fe0505dddee0b15cf33a8e5af53af302904bae7417be3793d30df8e4dd51b",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/11/29/love2-kCQB-U40603819858alB-1200x840@El%20Correo.JPG",
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/11/29/MIKE-kuSB-U40603630946akE-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Muere el cantante de los Beach Boys Mike Love a los 85 años",
-          "source": "El País",
-          "publishedAt": "2026-11-29T07:47:11.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-11-29/muere-el-cantante-de-the-beach-boys-mike-love-a-los-85-anos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/NAUFIO6TQRC5HPVQVGWNBGYQNI.jpg?auth=dc3fe0505dddee0b15cf33a8e5af53af302904bae7417be3793d30df8e4dd51b"
-        },
-        {
-          "title": "Fallece el controvertido Mike Love, cofundador de los Beach Boys, a los 85 años",
-          "source": "El Correo",
-          "publishedAt": "2026-11-29T06:48:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/culturas/fallece-mike-love-cofundador-beach-boys-anos-20261129074856-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/11/29/love2-kCQB-U40603819858alB-1200x840@El%20Correo.JPG"
-        },
-        {
-          "title": "Adiós al único chico original de la playa: fallece Mike Love, vocalista de los Beach Boys",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-11-29T06:16:36.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/musica/muere-mike-love-cofundador-beach-boys-20261129071457-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/11/29/MIKE-kuSB-U40603630946akE-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/adios-al-unico-chico-original-de-la-playa-fallece-mike-love-vocalista-de-los-bea/"
-    },
-    {
-      "id": "now-cluster-españa-elecciones + jornada",
-      "title": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
-      "brief": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio.",
+      "id": "now-cluster-españa-final + segundo",
+      "title": "Italia - España en directo, la final de la Copa Davis en vivo | Comienza el partido entre Alcaraz y Cobolli",
+      "brief": "Italia - España en directo, la final de la Copa Davis en vivo | Comienza el partido entre Alcaraz y Cobolli.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 17,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -163,35 +170,129 @@
       "isHotNews": false,
       "sources": [
         "El País",
-        "El Diario Vasco"
+        "El Correo"
       ],
       "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg"
+        "https://imagenes.elpais.com/resizer/v2/J5YSNRNN6ZOK3H7QOLZVLWOSWQ.jpg?auth=4c86f96ef5c59499ec727add5af136eba2234da4441542e93d7363f48ac0f510",
+        "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/29/musetti-jodar-davis-RUMUhD8elYuyDvalGKCJ2AK-1200x840@RC.jpg"
       ],
       "evidence": [
         {
-          "title": "Las elecciones generales del 29N, en directo | Programa Especial de Vídeo",
+          "title": "Italia - España en directo, la final de la Copa Davis en vivo | Comienza el partido entre Alcaraz y Cobolli",
           "source": "El País",
-          "publishedAt": "2026-11-29T16:00:11.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-11-29T17:56:11.000Z",
+          "sourceUrl": "https://elpais.com/deportes/tenis/2026-11-29/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/J5YSNRNN6ZOK3H7QOLZVLWOSWQ.jpg?auth=4c86f96ef5c59499ec727add5af136eba2234da4441542e93d7363f48ac0f510"
+        },
+        {
+          "title": "Directo | Alcaraz - Cobolli, el segundo punto de la final de la Davis",
+          "source": "El Correo",
+          "publishedAt": "2026-11-29T17:49:27.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/tenis/copa-davis/directo-alcaraz-cobolli-segundo-punto-final-davis-20261129173727-dirc.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
-          "source": "El País",
-          "publishedAt": "2026-11-29T13:46:42.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Elecciones generales 29-N: sigue en directo la jornada electoral",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-11-29T08:03:08.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/directo-elecciones-generales-jornada-electoral-20261129125416-di.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/11/29/1520972354.jpg"
+          "title": "Directo | Jódar y Musetti abren la final de la Davis",
+          "source": "El Correo",
+          "publishedAt": "2026-11-29T13:59:15.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/tenis/copa-davis/directo-musetti-jodar-abren-final-davis-20261129124859-dirc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/29/musetti-jodar-davis-RUMUhD8elYuyDvalGKCJ2AK-1200x840@RC.jpg"
         }
       ],
-      "path": "/es/entity/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-mun/"
+      "path": "/es/entity/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo-comienza-el-partido-e/"
+    },
+    {
+      "id": "now-cluster-españa-entre + reunion",
+      "title": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo para un Gobierno de unidad en Israel",
+      "brief": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo para un Gobierno de unidad en Israel.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/JYSMO73J5REC3J5GDSBLW5MI54.JPG?auth=75e2868860fd96a000f70474b6030c248cc31b471156506e31a30bf27825db2d",
+        "https://e01-phantom-elmundo.uecdn.es/4253d5aedb0a8629956949a1bf95bafd/f/webp/assets/multimedia/imagenes/2026/11/29/17959581655064.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo para un Gobierno de unidad en Israel",
+          "source": "El País",
+          "publishedAt": "2026-11-29T17:10:50.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/JYSMO73J5REC3J5GDSBLW5MI54.JPG?auth=75e2868860fd96a000f70474b6030c248cc31b471156506e31a30bf27825db2d"
+        },
+        {
+          "title": "Fracasa la reunión entre Netanyahu y Eisenkot sobre la formación de un Gobierno de unidad",
+          "source": "El Mundo",
+          "publishedAt": "2026-11-29T13:22:13.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/11/29/6b0c256021efa0525f8b459f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/4253d5aedb0a8629956949a1bf95bafd/f/webp/assets/multimedia/imagenes/2026/11/29/17959581655064.jpg"
+        }
+      ],
+      "path": "/es/entity/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-u/"
+    },
+    {
+      "id": "now-cluster-españa-marc + marquez",
+      "title": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia",
+      "brief": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/GFK7KGRFIROCJCP6FHPIONGCOY.jpg?auth=989677f5c585cc1927952ca01c39ad42c7d9233db924f2f290fd19b18e25ae6d"
+      ],
+      "evidence": [
+        {
+          "title": "El último baile de Marc Márquez acaba en el podio",
+          "source": "El Correo",
+          "publishedAt": "2026-11-29T15:38:22.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/motor/directos/motogp/2026/valencia.22-sd.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia",
+          "source": "El País",
+          "publishedAt": "2026-11-29T14:15:02.000Z",
+          "sourceUrl": "https://elpais.com/deportes/motociclismo/2026-11-29/marc-marquez-pone-el-broche-de-oro-a-su-leyenda-desde-el-podio-del-gp-de-valencia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GFK7KGRFIROCJCP6FHPIONGCOY.jpg?auth=989677f5c585cc1927952ca01c39ad42c7d9233db924f2f290fd19b18e25ae6d"
+        }
+      ],
+      "path": "/es/entity/marc-marquez-pone-el-broche-de-oro-a-su-leyenda-desde-el-podio-del-gp-de-valenci/"
     },
     {
       "id": "moving-cluster-españa-elecciones + hora",
@@ -202,13 +303,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -249,114 +350,21 @@
       "path": "/es/entity/programacion-especial-del-29-n-a-que-hora-seguir-los-resultados-de-las-eleccione/"
     },
     {
-      "id": "now-cluster-españa-partido + final",
-      "title": "Italia - España en directo, la final de la Copa Davis en vivo | Musetti arrolla a Jódar en el segundo set y el partido se decide en el tercero",
-      "brief": "Italia - España en directo, la final de la Copa Davis en vivo | Musetti arrolla a Jódar en el segundo set y el partido se decide en el tercero.",
+      "id": "moving-cluster-españa-final + marquez",
+      "title": "Lágrimas, oro y emoción hasta el final: Márquez, segundo en su última carrera",
+      "brief": "Lágrimas, oro y emoción hasta el final: Márquez, segundo en su última carrera.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZGCFWDQZFVM27EOPPJA3LM2I3M.jpg?auth=b471f7539089277f0f0cbd146163a7390e2744e0f0242d72875e2f1f3fea6c2d",
-        "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/29/musetti-jodar-davis-RUMUhD8elYuyDvalGKCJ2AK-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Italia - España en directo, la final de la Copa Davis en vivo | Musetti arrolla a Jódar en el segundo set y el partido se decide en el tercero",
-          "source": "El País",
-          "publishedAt": "2026-11-29T16:52:46.000Z",
-          "sourceUrl": "https://elpais.com/deportes/tenis/2026-11-29/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZGCFWDQZFVM27EOPPJA3LM2I3M.jpg?auth=b471f7539089277f0f0cbd146163a7390e2744e0f0242d72875e2f1f3fea6c2d"
-        },
-        {
-          "title": "Directo | Jódar y Musetti abren la final de la Davis",
-          "source": "El Correo",
-          "publishedAt": "2026-11-29T13:59:15.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/tenis/copa-davis/directo-musetti-jodar-abren-final-davis-20261129124859-dirc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/29/musetti-jodar-davis-RUMUhD8elYuyDvalGKCJ2AK-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo-musetti-arrolla-a-jod/"
-    },
-    {
-      "id": "now-cluster-españa-marc + marquez",
-      "title": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia",
-      "brief": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/GFK7KGRFIROCJCP6FHPIONGCOY.jpg?auth=989677f5c585cc1927952ca01c39ad42c7d9233db924f2f290fd19b18e25ae6d"
-      ],
-      "evidence": [
-        {
-          "title": "El último baile de Marc Márquez acaba en el podio",
-          "source": "El Correo",
-          "publishedAt": "2026-11-29T15:38:22.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/motor/directos/motogp/2026/valencia.22-sd.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Marc Márquez pone el broche de oro a su leyenda desde el podio del GP de Valencia",
-          "source": "El País",
-          "publishedAt": "2026-11-29T14:15:02.000Z",
-          "sourceUrl": "https://elpais.com/deportes/motociclismo/2026-11-29/marc-marquez-pone-el-broche-de-oro-a-su-leyenda-desde-el-podio-del-gp-de-valencia.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GFK7KGRFIROCJCP6FHPIONGCOY.jpg?auth=989677f5c585cc1927952ca01c39ad42c7d9233db924f2f290fd19b18e25ae6d"
-        }
-      ],
-      "path": "/es/entity/marc-marquez-pone-el-broche-de-oro-a-su-leyenda-desde-el-podio-del-gp-de-valenci/"
-    },
-    {
-      "id": "now-cluster-españa-carrera + marquez",
-      "title": "Álex Márquez es hospitalizado y no participará en la última carrera de su hermano Marc",
-      "brief": "Álex Márquez es hospitalizado y no participará en la última carrera de su hermano Marc.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -386,73 +394,27 @@
           "image": "https://s2.ppllstatics.com/rc/www/multimedia/deportes/2026/11/29/alex-marquez-kXaD-U406049061279ID-1200x840@RC.jpg"
         }
       ],
-      "path": "/es/entity/alex-marquez-es-hospitalizado-y-no-participara-en-la-ultima-carrera-de-su-herman/"
+      "path": "/es/entity/lagrimas-oro-y-emocion-hasta-el-final-marquez-segundo-en-su-ultima-carrera/"
     },
     {
-      "id": "moving-cluster-españa-elecciones + participacion",
-      "title": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
-      "brief": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/VMFF3SUOUJDDDKTAQFKQOQFJXI.JPG?auth=fe42d489763b2dac03d615336c69485008e78470fa946d0f230d425ffdc37daf",
-        "https://e01-phantom-elmundo.uecdn.es/ce57ae5c813f2a683eb25e33e1e18ac9/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959568990601.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
-          "source": "El País",
-          "publishedAt": "2026-11-29T14:45:00.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/VMFF3SUOUJDDDKTAQFKQOQFJXI.JPG?auth=fe42d489763b2dac03d615336c69485008e78470fa946d0f230d425ffdc37daf"
-        },
-        {
-          "title": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-29T13:13:15.000Z",
-          "sourceUrl": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/ce57ae5c813f2a683eb25e33e1e18ac9/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959568990601.jpg"
-        }
-      ],
-      "path": "/es/entity/record-historico-de-participacion-en-unas-elecciones-generales-a-las-14-00-el-45/"
-    },
-    {
-      "id": "fading-cluster-españa-manu + gonzalez",
+      "id": "moving-cluster-españa-manu + gonzalez",
       "title": "Manu González se proclama campeón de Moto2 sobre la bocina",
       "brief": "Manu González se proclama campeón de Moto2 sobre la bocina.",
       "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 9,
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 70,
       "alertTriggers": [
-        "Cruza varias fuentes"
+        "Cruza varias fuentes",
+        "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
@@ -489,10 +451,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -538,10 +500,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -563,6 +525,52 @@
         }
       ],
       "path": "/es/entity/asi-estan-votando-los-politicos-vascos/"
+    },
+    {
+      "id": "fading-cluster-españa-mike + love",
+      "title": "Adiós al único chico original de la playa: fallece Mike Love, vocalista de los Beach Boys",
+      "brief": "Adiós al único chico original de la playa: fallece Mike Love, vocalista de los Beach Boys.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "11h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/11/29/love2-kCQB-U40603819858alB-1200x840@El%20Correo.JPG",
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/11/29/MIKE-kuSB-U40603630946akE-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Fallece el controvertido Mike Love, cofundador de los Beach Boys, a los 85 años",
+          "source": "El Correo",
+          "publishedAt": "2026-11-29T06:48:56.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/fallece-mike-love-cofundador-beach-boys-anos-20261129074856-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/11/29/love2-kCQB-U40603819858alB-1200x840@El%20Correo.JPG"
+        },
+        {
+          "title": "Adiós al único chico original de la playa: fallece Mike Love, vocalista de los Beach Boys",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-11-29T06:16:36.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/musica/muere-mike-love-cofundador-beach-boys-20261129071457-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/11/29/MIKE-kuSB-U40603630946akE-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/adios-al-unico-chico-original-de-la-playa-fallece-mike-love-vocalista-de-los-bea/"
     }
   ]
 }
