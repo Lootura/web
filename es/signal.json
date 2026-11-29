@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-11-29T03:00:47.517Z",
+  "updatedAt": "2026-11-29T04:00:47.402Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "336.235 enlaces analizados",
-  "dayScanLabel": "4.273 enlaces escaneados en 24h",
+  "ambientPulseLabel": "336.660 enlaces analizados",
+  "dayScanLabel": "4.269 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,47 +19,48 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-alaves + real",
+      "id": "now-cluster-españa-real + alaves",
       "title": "El Alavés caza a un Real Madrid sin fútbol ni gracia",
       "brief": "El Alavés caza a un Real Madrid sin fútbol ni gracia.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 60,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El País"
+        "El País",
+        "El Correo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/744FTZRJGNBOTC5JC6PZJGTHQI.jpg?auth=2745652207a0014f70968e1be2d070777a8ce865bf22f5d149549e888db1b4ef"
+        "https://imagenes.elpais.com/resizer/v2/744FTZRJGNBOTC5JC6PZJGTHQI.jpg?auth=2745652207a0014f70968e1be2d070777a8ce865bf22f5d149549e888db1b4ef",
+        "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/realmadrid-derrota-alaves-RJYPdvYnz69ecRRtLRiVm7O-1200x840@RC.jpg"
       ],
       "evidence": [
-        {
-          "title": "El Alavés apaga al Real Madrid",
-          "source": "El Correo",
-          "publishedAt": "2026-11-29T00:40:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/liga-primera/alaves-apaga-real-madrid-20261128232312-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
         {
           "title": "El Alavés caza a un Real Madrid sin fútbol ni gracia",
           "source": "El País",
           "publishedAt": "2026-11-28T22:29:50.000Z",
           "sourceUrl": "https://elpais.com/deportes/futbol/2026-11-28/el-alaves-caza-a-un-real-madrid-sin-gracia.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://imagenes.elpais.com/resizer/v2/744FTZRJGNBOTC5JC6PZJGTHQI.jpg?auth=2745652207a0014f70968e1be2d070777a8ce865bf22f5d149549e888db1b4ef"
+        },
+        {
+          "title": "El Alavés apaga al Real Madrid",
+          "source": "El Correo",
+          "publishedAt": "2026-11-28T22:23:12.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/liga-primera/alaves-apaga-real-madrid-20261128232312-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/deportes/2026/11/28/realmadrid-derrota-alaves-RJYPdvYnz69ecRRtLRiVm7O-1200x840@RC.jpg"
         }
       ],
       "path": "/es/entity/el-alaves-caza-a-un-real-madrid-sin-futbol-ni-gracia/"
@@ -73,10 +74,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -111,60 +112,7 @@
       "path": "/es/entity/el-athletic-denuncia-insultos-racistas-en-la-rosaleda-hacia-inaki-y-nico-william/"
     },
     {
-      "id": "now-cluster-españa-marc + marquez",
-      "title": "Bezzecchi gana en la última 'sprint race' de Marc Márquez, cuya moto acaba en llamas",
-      "brief": "Bezzecchi gana en la última 'sprint race' de Marc Márquez, cuya moto acaba en llamas.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "11h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 49,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El Correo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958813978590.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Bezzecchi gana en la última 'sprint race' de Marc Márquez, cuya moto acaba en llamas",
-          "source": "El Mundo",
-          "publishedAt": "2026-11-28T16:01:54.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/motociclismo/2026/11/28/6b0af93ae85ecebe148b4571.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958813978590.jpg"
-        },
-        {
-          "title": "Una rigurosa sanción arruina el último sprint de Marc Márquez",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T15:41:50.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/motor/motociclismo/rigurosa-sancion-arruina-ultimo-sprint-marc-marquez-20261128163038-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Marco Bezzecchi arrebata a Marc Márquez su última pole",
-          "source": "El Correo",
-          "publishedAt": "2026-11-28T11:19:00.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/motor/motociclismo/marco-bezzecchi-arrebata-marc-marquez-ultima-pole-20261128121445-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/bezzecchi-gana-en-la-ultima-sprint-race-de-marc-marquez-cuya-moto-acaba-en-llama/"
-    },
-    {
-      "id": "now-cluster-españa-antigua + cegasa",
+      "id": "now-cluster-españa-euros + antigua",
       "title": "La antigua fábrica de Cegasa en Vitoria volverá a abrir en 2028 con una inversión de más de 100 millones de euros",
       "brief": "La antigua fábrica de Cegasa en Vitoria volverá a abrir en 2028 con una inversión de más de 100 millones de euros.",
       "whyItMatters": "",
@@ -175,7 +123,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "16h fresca",
+      "freshness": "17h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 41,
