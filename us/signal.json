@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-01T07:00:47.704Z",
+  "updatedAt": "2026-12-01T08:00:47.751Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "486,347 links analyzed",
-  "dayScanLabel": "8,202 links scanned in 24h",
+  "ambientPulseLabel": "487,163 links analyzed",
+  "dayScanLabel": "8,181 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,6 +19,63 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-united states-state + visit",
+      "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+      "brief": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "NBC News",
+        "NPR World"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/5c1087289d3fccaa1104e492a8b50216a8973aa5/75_0_4186_3353/master/4186.jpg?width=140&quality=85&auto=format&fit=max&s=fd0563689217ff5dc48f2ef4b8cf7cb9",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261130-xi-kim-mb-1401-057931.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-01T06:46:14.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/5c1087289d3fccaa1104e492a8b50216a8973aa5/75_0_4186_3353/master/4186.jpg?width=140&quality=85&auto=format&fit=max&s=fd0563689217ff5dc48f2ef4b8cf7cb9"
+        },
+        {
+          "title": "North Korea’s Kim arrives in China on his first state visit",
+          "source": "NBC News",
+          "publishedAt": "2026-12-01T06:38:31.442Z",
+          "sourceUrl": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261130-xi-kim-mb-1401-057931.jpg"
+        },
+        {
+          "title": "North Korea's Kim Jong Un heads to China for first state visit",
+          "source": "NPR World",
+          "publishedAt": "2026-12-01T01:47:24.000Z",
+          "sourceUrl": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
+        }
+      ],
+      "path": "/us/entity/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china/"
+    },
+    {
       "id": "moving-cluster-united states-fort + hood",
       "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
       "brief": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter.",
@@ -27,10 +84,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 90,
@@ -90,12 +147,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
+      "state": "cooling",
+      "stateLabel": "Cooling",
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -141,53 +198,6 @@
       "path": "/us/entity/what-the-senate-rumble-between-schumer-and-van-hollen-means-for-democrats/"
     },
     {
-      "id": "now-cluster-united states-state + north",
-      "title": "North Korea’s Kim arrives in China on his first state visit",
-      "brief": "North Korea’s Kim arrives in China on his first state visit.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "NPR World"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261130-xi-kim-mb-1401-057931.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "North Korea’s Kim arrives in China on his first state visit",
-          "source": "NBC News",
-          "publishedAt": "2026-12-01T06:38:31.442Z",
-          "sourceUrl": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261130-xi-kim-mb-1401-057931.jpg"
-        },
-        {
-          "title": "North Korea's Kim Jong Un heads to China for first state visit",
-          "source": "NPR World",
-          "publishedAt": "2026-12-01T01:47:24.000Z",
-          "sourceUrl": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
-        }
-      ],
-      "path": "/us/entity/north-korea-s-kim-arrives-in-china-on-his-first-state-visit/"
-    },
-    {
       "id": "now-cluster-united states-haloti + ngata",
       "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
       "brief": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42.",
@@ -196,10 +206,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -243,10 +253,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -282,101 +292,7 @@
       "path": "/us/entity/canadian-government-says-its-networks-were-hit-by-malicious-actor-using-ai-tools/"
     },
     {
-      "id": "now-cluster-united states-vance + sayed",
-      "title": "Vance and El-Sayed meet on Capitol Hill after months of campaign jabs",
-      "brief": "Vance and El-Sayed meet on Capitol Hill after months of campaign jabs.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "NBC News Politics"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/Politics/GettyImages-2301790139_1796089396304_hpMain_4x3t_384.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261130-vance-el-sayed-vsb-1922-copy-f1e5aa.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Vance and El-Sayed meet on Capitol Hill after months of campaign jabs",
-          "source": "ABC News",
-          "publishedAt": "2026-12-01T04:13:37.000Z",
-          "sourceUrl": "https://abcnews.com/Politics/vance-el-sayed-meet-capitol-hill-after-months/story?id=138550086&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/Politics/GettyImages-2301790139_1796089396304_hpMain_4x3t_384.jpg"
-        },
-        {
-          "title": "Vance and El-Sayed meet after clashing on the midterm campaign trail",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-01T01:07:54.058Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261130-vance-el-sayed-vsb-1922-copy-f1e5aa.jpg"
-        }
-      ],
-      "path": "/us/entity/vance-and-el-sayed-meet-on-capitol-hill-after-months-of-campaign-jabs/"
-    },
-    {
-      "id": "moving-cluster-united states-sara + brenner",
-      "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
-      "brief": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/f7efb7b5-7845-45b8-b2e2-dfdc0d35c01f/thumbnail/1200x630/5879c7ac5a1ca40f60bb126600111f4f/gettyimages-2254848399.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2025-11-10T164254Z_1318187582_RC2STHANUEJQ_RTRMADP_3_HEALTH-USA-HORMONE-REPLACEMENT-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump administration names Dr. Sara Brenner, an RFK Jr. ally, as temporary FDA head",
-          "source": "CBS News",
-          "publishedAt": "2026-12-01T02:01:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/f7efb7b5-7845-45b8-b2e2-dfdc0d35c01f/thumbnail/1200x630/5879c7ac5a1ca40f60bb126600111f4f/gettyimages-2254848399.jpg"
-        },
-        {
-          "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-01T00:31:49.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2025-11-10T164254Z_1318187582_RC2STHANUEJQ_RTRMADP_3_HEALTH-USA-HORMONE-REPLACEMENT-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda/"
-    },
-    {
-      "id": "moving-cluster-united states-found + anthropic",
+      "id": "moving-cluster-united states-anthropic + found",
       "title": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption",
       "brief": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption.",
       "whyItMatters": "",
@@ -384,10 +300,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -423,23 +339,24 @@
       "path": "/us/entity/anthropic-says-unreleased-claude-models-found-theoretical-way-to-crack-internet/"
     },
     {
-      "id": "fading-cluster-united states-state + democrats",
+      "id": "moving-cluster-united states-state + democrats",
       "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
       "brief": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 46,
+      "alertScore": 64,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
@@ -467,6 +384,53 @@
         }
       ],
       "path": "/us/entity/democrats-won-big-in-texas-could-they-loosen-the-state-s-strict-bans-on-abortion/"
+    },
+    {
+      "id": "now-cluster-united states-sara + brenner",
+      "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+      "brief": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "6h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 60,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/f7efb7b5-7845-45b8-b2e2-dfdc0d35c01f/thumbnail/1200x630/5879c7ac5a1ca40f60bb126600111f4f/gettyimages-2254848399.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2025-11-10T164254Z_1318187582_RC2STHANUEJQ_RTRMADP_3_HEALTH-USA-HORMONE-REPLACEMENT-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump administration names Dr. Sara Brenner, an RFK Jr. ally, as temporary FDA head",
+          "source": "CBS News",
+          "publishedAt": "2026-12-01T02:01:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/f7efb7b5-7845-45b8-b2e2-dfdc0d35c01f/thumbnail/1200x630/5879c7ac5a1ca40f60bb126600111f4f/gettyimages-2254848399.jpg"
+        },
+        {
+          "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-01T00:31:49.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2025-11-10T164254Z_1318187582_RC2STHANUEJQ_RTRMADP_3_HEALTH-USA-HORMONE-REPLACEMENT-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda/"
     }
   ]
 }
