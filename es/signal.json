@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-02T13:25:49.435Z",
+  "updatedAt": "2026-12-02T13:59:33.788Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "351.369 enlaces analizados",
-  "dayScanLabel": "2.514 enlaces escaneados en 24h",
+  "ambientPulseLabel": "351.787 enlaces analizados",
+  "dayScanLabel": "2.932 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,78 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-jose + felix",
-      "title": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después del fracaso electoral de Pedro Sánchez",
-      "brief": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después del fracaso electoral de Pedro Sánchez.",
+      "id": "now-cluster-españa-roger + espanol",
+      "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
+      "brief": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
+      "strength": 23,
       "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "fresca ahora",
+      "itemCount": 3,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/UVG6B7CHRRPD7GSUGCXT5YWK54.jpg?auth=dc5ac71cc8ee00d9be61940e480a18cf84c571b253098d02f25e4b1b7e439a9e",
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/roger-espanol-khsG-U40674977021feF-1200x840@RC.jpg",
+        "https://e01-phantom-elmundo.uecdn.es/e18b9cd992748c9d45d274e88aef55c3/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961581222283.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Absueltos los cuatro policías acusados de reventar un ojo a Roger Español el 1-O",
+          "source": "El País",
+          "publishedAt": "2026-12-02T12:47:24.000Z",
+          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-02/absueltos-los-cuatro-policias-acusados-de-reventar-un-ojo-a-roger-espanol-el-1-0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/UVG6B7CHRRPD7GSUGCXT5YWK54.jpg?auth=dc5ac71cc8ee00d9be61940e480a18cf84c571b253098d02f25e4b1b7e439a9e"
+        },
+        {
+          "title": "Absueltos los cuatro policías nacionales acusados de agresión a un activista que perdió un ojo el 1-O",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T12:44:11.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/absueltos-cuatro-policias-nacionales-acusados-agresion-activista-20261202134410-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/roger-espanol-khsG-U40674977021feF-1200x840@RC.jpg"
+        },
+        {
+          "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-02T12:23:08.000Z",
+          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/02/6b0f2da121efa0f06b8b4591.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/e18b9cd992748c9d45d274e88aef55c3/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961581222283.jpg"
+        }
+      ],
+      "path": "/es/entity/la-audiencia-de-barcelona-absuelve-a-los-cuatro-policias-acusados-de-lesionar-a/"
+    },
+    {
+      "id": "now-cluster-españa-despues + sanchez",
+      "title": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
+      "brief": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -47,7 +104,6 @@
       ],
       "images": [
         "https://imagenes.elpais.com/resizer/v2/OEQOOHBQZNFBBJRLV7JGZCKFO4.jpg?auth=14067dcccec9e678fed24defc650a9c30fd7e8bc0a9d77358a5265000d4c0c1e",
-        "https://imagenes.elpais.com/resizer/v2/MBWLSU5GQZDWBEIAQSKO4M5QMQ.jpg?auth=ada027bf56cacfd3b679421f7069cf4f8d17c81de72e41516b70c5125ddcfac8",
         "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/1521060505-RV0qpaPWWlQSy7D3zkuUGZL-1200x840@RC.jpg",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/13/17919186646420.jpg"
       ],
@@ -58,13 +114,6 @@
           "publishedAt": "2026-12-02T12:30:06.000Z",
           "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://imagenes.elpais.com/resizer/v2/OEQOOHBQZNFBBJRLV7JGZCKFO4.jpg?auth=14067dcccec9e678fed24defc650a9c30fd7e8bc0a9d77358a5265000d4c0c1e"
-        },
-        {
-          "title": "Reacciones tras las elecciones generales 29N, en directo | José Félix Tezanos dimite como presidente del CIS",
-          "source": "El País",
-          "publishedAt": "2026-12-02T12:08:22.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-02/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/MBWLSU5GQZDWBEIAQSKO4M5QMQ.jpg?auth=ada027bf56cacfd3b679421f7069cf4f8d17c81de72e41516b70c5125ddcfac8"
         },
         {
           "title": "Tezanos dimite como presidente del CIS apenas 48 horas después de la salida de Sánchez",
@@ -81,7 +130,7 @@
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/13/17919186646420.jpg"
         }
       ],
-      "path": "/es/entity/el-socialista-jose-felix-tezanos-anuncia-su-dimision-como-presidente-del-cis-48/"
+      "path": "/es/entity/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-po/"
     },
     {
       "id": "now-cluster-españa-cita + declarar",
@@ -95,7 +144,7 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -197,96 +246,59 @@
     },
     {
       "id": "now-cluster-españa-pedro + sanchez",
-      "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-      "brief": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’.",
+      "title": "Reacciones tras las elecciones generales 29N, en directo | Tellado, sobre el informe de la UCO: “No habrá amnistía para Pedro Sánchez”",
+      "brief": "Reacciones tras las elecciones generales 29N, en directo | Tellado, sobre el informe de la UCO: “No habrá amnistía para Pedro Sánchez”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 17,
       "sourceCount": 2,
-      "itemCount": 2,
+      "itemCount": 3,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 79,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/UWQ5Q45S6RGOVAPB6VEUILSHSU.jpg?auth=421e1b59e445f280ff696a14f2f11bdb22549893e565fef76627d63ddfdc3f41"
-      ],
-      "evidence": [
-        {
-          "title": "La UCO pide investigar a Pedro Sánchez por su «papel relevante en la organización criminal» de las cloacas de Ferraz",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T13:15:05.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/uco-pide-investigar-pedro-sanchez-relacion-directa-20261202135206-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-          "source": "El País",
-          "publishedAt": "2026-12-02T13:06:16.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/UWQ5Q45S6RGOVAPB6VEUILSHSU.jpg?auth=421e1b59e445f280ff696a14f2f11bdb22549893e565fef76627d63ddfdc3f41"
-        }
-      ],
-      "path": "/es/entity/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-cas/"
-    },
-    {
-      "id": "now-cluster-españa-roger + espanol",
-      "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
-      "brief": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
+        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
         "El País",
-        "El Mundo"
+        "El Correo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/UVG6B7CHRRPD7GSUGCXT5YWK54.jpg?auth=dc5ac71cc8ee00d9be61940e480a18cf84c571b253098d02f25e4b1b7e439a9e",
-        "https://e01-phantom-elmundo.uecdn.es/e18b9cd992748c9d45d274e88aef55c3/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961581222283.jpg"
+        "https://imagenes.elpais.com/resizer/v2/UWQ5Q45S6RGOVAPB6VEUILSHSU.jpg?auth=421e1b59e445f280ff696a14f2f11bdb22549893e565fef76627d63ddfdc3f41",
+        "https://imagenes.elpais.com/resizer/v2/HO5AUOVMBZGEBGMEPNGJCAV6VE.jpg?auth=6d68bd7f8ff7ee16c35ada7beff0bc7ffb477dd737add9c5f7e09c52653cd084",
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/sanchez-Rkx0h6pncRPXe81pmncaO2O-1200x840@RC.jpeg"
       ],
       "evidence": [
         {
-          "title": "Absueltos los cuatro policías acusados de reventar un ojo a Roger Español el 1-O",
+          "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
           "source": "El País",
-          "publishedAt": "2026-12-02T12:47:24.000Z",
-          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-02/absueltos-los-cuatro-policias-acusados-de-reventar-un-ojo-a-roger-espanol-el-1-0.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/UVG6B7CHRRPD7GSUGCXT5YWK54.jpg?auth=dc5ac71cc8ee00d9be61940e480a18cf84c571b253098d02f25e4b1b7e439a9e"
+          "publishedAt": "2026-12-02T13:55:03.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/UWQ5Q45S6RGOVAPB6VEUILSHSU.jpg?auth=421e1b59e445f280ff696a14f2f11bdb22549893e565fef76627d63ddfdc3f41"
         },
         {
-          "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T12:23:08.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/02/6b0f2da121efa0f06b8b4591.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/e18b9cd992748c9d45d274e88aef55c3/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961581222283.jpg"
+          "title": "Reacciones tras las elecciones generales 29N, en directo | Tellado, sobre el informe de la UCO: “No habrá amnistía para Pedro Sánchez”",
+          "source": "El País",
+          "publishedAt": "2026-12-02T13:53:28.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-02/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/HO5AUOVMBZGEBGMEPNGJCAV6VE.jpg?auth=6d68bd7f8ff7ee16c35ada7beff0bc7ffb477dd737add9c5f7e09c52653cd084"
+        },
+        {
+          "title": "La UCO pide investigar a Sánchez por su «papel relevante en la organización criminal» de las cloacas de Ferraz",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T12:52:06.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/uco-pide-investigar-pedro-sanchez-relacion-directa-20261202135206-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/sanchez-Rkx0h6pncRPXe81pmncaO2O-1200x840@RC.jpeg"
         }
       ],
-      "path": "/es/entity/la-audiencia-de-barcelona-absuelve-a-los-cuatro-policias-acusados-de-lesionar-a/"
+      "path": "/es/entity/reacciones-tras-las-elecciones-generales-29n-en-directo-tellado-sobre-el-informe/"
     },
     {
       "id": "moving-cluster-españa-tres + gobierno",
@@ -300,7 +312,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -346,7 +358,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -423,49 +435,6 @@
         }
       ],
       "path": "/es/entity/avistan-una-gigantesca-tortuga-de-dos-metros-en-la-costa-vasca-es-el-terror-de-l/"
-    },
-    {
-      "id": "fading-cluster-españa-cuatro + muertos",
-      "title": "Cuatro jóvenes mueren en un incendio de un piso en Sant Boi en el que vivían 12 personas",
-      "brief": "Cuatro jóvenes mueren en un incendio de un piso en Sant Boi en el que vivían 12 personas.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "Cuatro muertos y 17 heridos en el incendio en una vivienda de Barcelona",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T10:15:16.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/cuatro-muertos-once-heridos-incendio-vivienda-sant-20261202072751-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Cuatro jóvenes mueren en un incendio de un piso en Sant Boi en el que vivían 12 personas",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T06:05:10.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/02/6b0fb51521efa0c9318b45a4.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/cuatro-jovenes-mueren-en-un-incendio-de-un-piso-en-sant-boi-en-el-que-vivian-12/"
     }
   ]
 }
