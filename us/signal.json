@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-02T16:00:47.775Z",
+  "updatedAt": "2026-12-02T17:00:47.814Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "496,159 links analyzed",
-  "dayScanLabel": "8,178 links scanned in 24h",
+  "ambientPulseLabel": "496,975 links analyzed",
+  "dayScanLabel": "8,179 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,18 +19,18 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-warren + buffett",
+      "id": "moving-cluster-united states-warren + buffett",
       "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
       "brief": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 29,
       "sourceCount": 4,
       "itemCount": 9,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -93,15 +93,15 @@
       "path": "/us/entity/warren-buffett-billionaire-investor-of-berkshire-hathaway-dies-at-96/"
     },
     {
-      "id": "now-cluster-united states-california + storm",
-      "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
-      "brief": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know.",
+      "id": "now-cluster-united states-jensen + huang",
+      "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
+      "brief": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
+      "strength": 27,
       "sourceCount": 4,
       "itemCount": 5,
       "freshness": "fresh now",
@@ -115,31 +115,176 @@
       ],
       "isHotNews": false,
       "sources": [
-        "PBS NewsHour",
         "CBS News",
-        "The New York Times",
-        "NBC News"
+        "PBS NewsHour",
+        "NBC News",
+        "NPR Politics"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T075231Z_535386020_RC27ZOA1URIK_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02wea-californiarain-zghc/02wea-californiarain-zghc-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796214630529_tdy_news_7a_chesky_al_wx_rain_261202_S3_1920x1080-qjk0ug.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T135815Z_960046620_RC2PZOAJRL4W_RTRMADP_3_NVIDIA-CEO-LAWYER-1024x679.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/40d68558-8dcd-4ed4-b10e-2b913b72d758/thumbnail/1200x630/425e8e05fa18d3acc54e72c2c119d5e0/cbsn-fusion-house-lawmakers-push-back-on-jensen-huang-testimony-say-theyd-prefer-more-transparency-thumbnail.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-09/260918-warren-buffett-16x9-mn-0925-deb3c6.jpg",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060363"
       ],
       "evidence": [
+        {
+          "title": "Nvidia's Huang meets with top Democrat on House Intel panel",
+          "source": "CBS News",
+          "publishedAt": "2026-12-02T16:54:18.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/jensen-huang-meeting-jim-himes-intelligence-committee/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-02T16:08:45.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T135815Z_960046620_RC2PZOAJRL4W_RTRMADP_3_NVIDIA-CEO-LAWYER-1024x679.jpg"
+        },
+        {
+          "title": "House lawmakers push back on Jensen Huang testimony, say they'd prefer more transparency",
+          "source": "CBS News",
+          "publishedAt": "2026-12-02T13:59:32.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/house-lawmakers-push-back-on-jensen-huang-testimony-say-theyd-prefer-more-transparency/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/40d68558-8dcd-4ed4-b10e-2b913b72d758/thumbnail/1200x630/425e8e05fa18d3acc54e72c2c119d5e0/cbsn-fusion-house-lawmakers-push-back-on-jensen-huang-testimony-say-theyd-prefer-more-transparency-thumbnail.jpg"
+        },
+        {
+          "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
+          "source": "NBC News",
+          "publishedAt": "2026-12-02T12:01:43.016Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-09/260918-warren-buffett-16x9-mn-0925-deb3c6.jpg"
+        },
+        {
+          "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-02T09:43:02.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060363"
+        }
+      ],
+      "path": "/us/entity/lawmakers-frustrated-after-jensen-huang-s-testimony-and-business-titans-pay-trib/"
+    },
+    {
+      "id": "now-cluster-united states-trump + house",
+      "title": "WATCH: Survivors and House lawmakers urge Senate to pass 2nd Epstein Files Transparency Act",
+      "brief": "WATCH: Survivors and House lawmakers urge Senate to pass 2nd Epstein Files Transparency Act.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour",
+        "NBC News Politics",
+        "The New York Times"
+      ],
+      "images": [
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/05/30/c11f55c2-304d-4291-bc70-688fbdeaa2a1/thumbnail/1200x630g4/36142aa23f957cf9c8a4deff66b3a766/epstein.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-09T205935Z_1665586071_RC2KKOAVZODB_RTRMADP_3_USA-TRUMP-HEGSETH-IMPEACHMENT-1024x683.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-05/260515-Thomas-Massie-rs-d3cc9c.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Senate approves new Epstein files bill to compel DOJ to release more records",
+          "source": "CBS News",
+          "publishedAt": "2026-12-02T17:00:02.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/05/30/c11f55c2-304d-4291-bc70-688fbdeaa2a1/thumbnail/1200x630g4/36142aa23f957cf9c8a4deff66b3a766/epstein.jpg"
+        },
+        {
+          "title": "WATCH: Survivors and House lawmakers urge Senate to pass 2nd Epstein Files Transparency Act",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-02T16:56:24.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-survivors-and-house-lawmakers-urge-senate-to-pass-2nd-epstein-files-transparency-act?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-09T205935Z_1665586071_RC2KKOAVZODB_RTRMADP_3_USA-TRUMP-HEGSETH-IMPEACHMENT-1024x683.jpg"
+        },
+        {
+          "title": "Senate unanimously passes bill on Epstein files, sending it to Trump’s desk",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-02T16:49:37.734Z",
+          "sourceUrl": "https://www.nbcnews.com/politics/congress/senate-passes-bill-epstein-files-trump-rcna612390?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-05/260515-Thomas-Massie-rs-d3cc9c.jpg"
+        },
+        {
+          "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-01T23:51:35.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/watch-survivors-and-house-lawmakers-urge-senate-to-pass-2nd-epstein-files-transp/"
+    },
+    {
+      "id": "now-cluster-united states-southern + california",
+      "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+      "brief": "Photos: A deluge of rain triggers flooding and mudslides in Southern California.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 25,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NPR",
+        "PBS NewsHour",
+        "CBS News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2F2a%2F387c145e4596a462079ff63ac669%2Fap26335729731163.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T075231Z_535386020_RC27ZOA1URIK_RTRMADP_3_USA-WEATHER-CALIFORNIA-1200x800.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/6fefd325-3afd-46c1-93b6-8ee3730041d7/thumbnail/1200x630/c182e48c1d4e7336ebe58494ac76ab5a/cbsn-fusion-huge-storm-pounds-southern-california-with-rain-causing-widespread-flooding-thumbnail.jpg",
+        "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+          "source": "NPR",
+          "publishedAt": "2026-12-02T16:07:21.000Z",
+          "sourceUrl": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2F2a%2F387c145e4596a462079ff63ac669%2Fap26335729731163.jpg"
+        },
         {
           "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-02T15:39:03.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/nation/massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T075231Z_535386020_RC27ZOA1URIK_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T075231Z_535386020_RC27ZOA1URIK_RTRMADP_3_USA-WEATHER-CALIFORNIA-1200x800.jpg"
         },
         {
           "title": "Huge storm pounds Southern California, causing widespread flooding",
           "source": "CBS News",
           "publishedAt": "2026-12-02T14:40:52.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/huge-storm-pounds-southern-california-causing-widespread-flooding/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/6fefd325-3afd-46c1-93b6-8ee3730041d7/thumbnail/1200x630/c182e48c1d4e7336ebe58494ac76ab5a/cbsn-fusion-huge-storm-pounds-southern-california-with-rain-causing-widespread-flooding-thumbnail.jpg"
         },
         {
           "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
@@ -147,35 +292,21 @@
           "publishedAt": "2026-12-02T14:32:22.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-ca-storm-wtk-ptql/02xp-ca-storm-wtk-ptql-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "California Storm’s Rain Totals Set Records in Los Angeles and Beyond",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-02T14:30:40.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02wea-californiarain-zghc/02wea-californiarain-zghc-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "California Storm Prompts Emergency Rescues as Floods Escalate",
-          "source": "NBC News",
-          "publishedAt": "2026-12-02T12:30:36.000Z",
-          "sourceUrl": "https://www.today.com/video/relentless-rain-pummels-southern-california-more-on-the-way-274489925677?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796214630529_tdy_news_7a_chesky_al_wx_rain_261202_S3_1920x1080-qjk0ug.jpg"
         }
       ],
-      "path": "/us/entity/storm-pummels-southern-california-with-heavy-rain-flooding-and-mudflows-what-to/"
+      "path": "/us/entity/photos-a-deluge-of-rain-triggers-flooding-and-mudslides-in-southern-california/"
     },
     {
       "id": "moving-cluster-united states-supreme + court",
-      "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"",
-      "brief": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\".",
+      "title": "Mom who lost child in Sandy Hook shooting on massive AR-15 Supreme Court case, son's legacy",
+      "brief": "Mom who lost child in Sandy Hook shooting on massive AR-15 Supreme Court case, son's legacy.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
-      "sourceCount": 4,
+      "strength": 24,
+      "sourceCount": 3,
       "itemCount": 5,
       "freshness": "1h fresh",
       "alertLevel": "contained",
@@ -189,18 +320,23 @@
       "isHotNews": false,
       "sources": [
         "The New York Times Politics",
-        "NBC News Politics",
         "CBS News",
         "NPR Politics"
       ],
       "images": [
+        "https://static01.nyt.com/images/2026/12/02/multimedia/02scotus-weapons-historical-weapons-zwlf/02scotus-weapons-historical-weapons-zwlf-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/12/02/multimedia/02scotus-weapons-whats-next-ltmh/02scotus-weapons-whats-next-ltmh-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796221080892_now_mnn_cevallos_ar_scotus_261202_S3_1920x1080-qeul90.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/02/abf05b15-d2ce-4887-814b-1e81d740a53c/thumbnail/1200x630g8/7217a8d57996debf373db0dd115be427/cbsn-fusion-supreme-court-weighs-alaska-plane-seizure-pilots-beer-purchase-thumbnail.jpg",
         "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg",
         "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2530+0+0/resize/4500x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F9a%2F227552314435bf134f11f4131507%2F2026-1117-gun-range-exports-5.jpg"
       ],
       "evidence": [
+        {
+          "title": "Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-02T15:49:42.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02scotus-weapons-historical-weapons-zwlf/02scotus-weapons-historical-weapons-zwlf-mediumSquareAt3X.jpg"
+        },
         {
           "title": "If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?",
           "source": "The New York Times Politics",
@@ -209,18 +345,11 @@
           "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02scotus-weapons-whats-next-ltmh/02scotus-weapons-whats-next-ltmh-mediumSquareAt3X.jpg"
         },
         {
-          "title": "Supreme Court to weigh whether AR-15 bans violate the Constitution",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-02T14:18:07.000Z",
-          "sourceUrl": "https://www.nbcnews.com/now/video/supreme-court-to-weigh-whether-ar-15-bans-violate-the-constitution-274495557822?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796221080892_now_mnn_cevallos_ar_scotus_261202_S3_1920x1080-qeul90.jpg"
-        },
-        {
-          "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"",
+          "title": "Mom who lost child in Sandy Hook shooting on massive AR-15 Supreme Court case, son's legacy",
           "source": "CBS News",
-          "publishedAt": "2026-12-02T11:41:56.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/02/abf05b15-d2ce-4887-814b-1e81d740a53c/thumbnail/1200x630g8/7217a8d57996debf373db0dd115be427/cbsn-fusion-supreme-court-weighs-alaska-plane-seizure-pilots-beer-purchase-thumbnail.jpg"
+          "publishedAt": "2026-12-02T14:39:09.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/mom-who-lost-child-in-sandy-hook-shooting-on-massive-ar-15-supreme-court-case-sons-legacy/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
           "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
@@ -237,10 +366,10 @@
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2530+0+0/resize/4500x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F9a%2F227552314435bf134f11f4131507%2F2026-1117-gun-range-exports-5.jpg"
         }
       ],
-      "path": "/us/entity/supreme-court-weighs-seizure-of-alaska-pilot-s-plane-over-beer-on-board-most-dan/"
+      "path": "/us/entity/mom-who-lost-child-in-sandy-hook-shooting-on-massive-ar-15-supreme-court-case-so/"
     },
     {
-      "id": "now-cluster-united states-jensen + huang",
+      "id": "now-cluster-united states-nvidia + huang",
       "title": "Trump stands by Jensen Huang as AI giant tussles with lawmakers; Lutnick agrees to testify on Nvidia",
       "brief": "Trump stands by Jensen Huang as AI giant tussles with lawmakers; Lutnick agrees to testify on Nvidia.",
       "whyItMatters": "",
@@ -262,30 +391,36 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The Guardian US",
-        "CBS News",
-        "NBC News"
+        "The New York Times",
+        "NBC News Politics",
+        "CBS News"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/93849188fc829a38a2fda6a4347205a9c2af8d68/437_0_2007_1606/master/2007.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9e52f67ca67bd6a7a063c870ac95aa1",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/40d68558-8dcd-4ed4-b10e-2b913b72d758/thumbnail/1200x630/425e8e05fa18d3acc54e72c2c119d5e0/cbsn-fusion-house-lawmakers-push-back-on-jensen-huang-testimony-say-theyd-prefer-more-transparency-thumbnail.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/02/b408f7cc-7af9-474e-87a6-cc6901b60e8c/thumbnail/1200x630/cedc982b8a308fa8672f1a8477e399d4/cbsn-fusion-questions-linger-after-jensen-huangs-lengthy-testimony-on-nvidia-national-security-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-09/260918-warren-buffett-16x9-mn-0925-deb3c6.jpg"
+        "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796229887761_now_current_lutnick_nobles_261202_S3_1920x1080-m3473s.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/02/b408f7cc-7af9-474e-87a6-cc6901b60e8c/thumbnail/1200x630/cedc982b8a308fa8672f1a8477e399d4/cbsn-fusion-questions-linger-after-jensen-huangs-lengthy-testimony-on-nvidia-national-security-thumbnail.jpg"
       ],
       "evidence": [
         {
-          "title": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-02T15:52:42.000Z",
-          "sourceUrl": "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/93849188fc829a38a2fda6a4347205a9c2af8d68/437_0_2007_1606/master/2007.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9e52f67ca67bd6a7a063c870ac95aa1"
+          "title": "Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-02T16:43:17.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
         },
         {
-          "title": "House lawmakers push back on Jensen Huang testimony, say they'd prefer more transparency",
+          "title": "Commerce Secretary Howard Lutnick will testify about Nvidia",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-02T15:51:59.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-will-testify-about-nvidia-274501189969?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796229887761_now_current_lutnick_nobles_261202_S3_1920x1080-m3473s.jpg"
+        },
+        {
+          "title": "Lutnick to testify about Nvidia before Senate panel, official says",
           "source": "CBS News",
-          "publishedAt": "2026-12-02T13:59:32.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/house-lawmakers-push-back-on-jensen-huang-testimony-say-theyd-prefer-more-transparency/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/40d68558-8dcd-4ed4-b10e-2b913b72d758/thumbnail/1200x630/425e8e05fa18d3acc54e72c2c119d5e0/cbsn-fusion-house-lawmakers-push-back-on-jensen-huang-testimony-say-theyd-prefer-more-transparency-thumbnail.jpg"
+          "publishedAt": "2026-12-02T15:15:21.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
           "title": "Trump stands by Jensen Huang as AI giant tussles with lawmakers; Lutnick agrees to testify on Nvidia",
@@ -293,27 +428,20 @@
           "publishedAt": "2026-12-02T13:54:05.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/jensen-huang-trump-lutnick-interview-nvidia-national-security/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/02/b408f7cc-7af9-474e-87a6-cc6901b60e8c/thumbnail/1200x630/cedc982b8a308fa8672f1a8477e399d4/cbsn-fusion-questions-linger-after-jensen-huangs-lengthy-testimony-on-nvidia-national-security-thumbnail.jpg"
-        },
-        {
-          "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
-          "source": "NBC News",
-          "publishedAt": "2026-12-02T12:01:43.016Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-09/260918-warren-buffett-16x9-mn-0925-deb3c6.jpg"
         }
       ],
       "path": "/us/entity/trump-stands-by-jensen-huang-as-ai-giant-tussles-with-lawmakers-lutnick-agrees-t/"
     },
     {
-      "id": "now-cluster-united states-nvidia + testify",
-      "title": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
-      "brief": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors.",
+      "id": "moving-cluster-united states-testimony + national",
+      "title": "Duffy repeats $50B air traffic control overhaul ask in testimony on national ground stop",
+      "brief": "Duffy repeats $50B air traffic control overhaul ask in testimony on national ground stop.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresh now",
@@ -326,29 +454,29 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times",
-        "CBS News"
+        "CBS News",
+        "NPR"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2F93%2Fd31a29294475aa386c813d81bd48%2Fgettyimages-2307202028.jpg"
       ],
       "evidence": [
         {
-          "title": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-02T15:32:59.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
+          "title": "Duffy repeats $50B air traffic control overhaul ask in testimony on national ground stop",
+          "source": "CBS News",
+          "publishedAt": "2026-12-02T16:02:41.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/duffy-repeats-50b-air-traffic-control-overhaul-ask-in-testimony-on-national-ground-stop/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Lutnick to testify about Nvidia before Senate panel, official says",
-          "source": "CBS News",
-          "publishedAt": "2026-12-02T15:15:21.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "FAA head details causes behind November national ground stop",
+          "source": "NPR",
+          "publishedAt": "2026-12-02T00:05:37.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2F93%2Fd31a29294475aa386c813d81bd48%2Fgettyimages-2307202028.jpg"
         }
       ],
-      "path": "/us/entity/nvidia-s-top-lawyer-to-testify-before-congress-behind-closed-doors/"
+      "path": "/us/entity/duffy-repeats-50b-air-traffic-control-overhaul-ask-in-testimony-on-national-grou/"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-02T16:00:47.775Z",
+  "updatedAt": "2026-12-02T17:00:47.814Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "353.051 enlaces analizados",
-  "dayScanLabel": "4.196 enlaces escaneados en 24h",
+  "ambientPulseLabel": "353.476 enlaces analizados",
+  "dayScanLabel": "4.198 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,18 +19,18 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-fiscalia + crisis",
+      "id": "moving-cluster-españa-fiscalia + crisis",
       "title": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta",
       "brief": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -76,179 +76,141 @@
       "path": "/es/entity/la-fiscalia-pide-imputar-a-la-numero-dos-de-marlaska-por-no-actuar-pese-a-su-con/"
     },
     {
-      "id": "moving-cluster-españa-roger + espanol",
-      "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
-      "brief": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/UVG6B7CHRRPD7GSUGCXT5YWK54.jpg?auth=dc5ac71cc8ee00d9be61940e480a18cf84c571b253098d02f25e4b1b7e439a9e",
-        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/roger-espanol-khsG-U40674977021feF-1200x840@RC.jpg",
-        "https://e01-phantom-elmundo.uecdn.es/e18b9cd992748c9d45d274e88aef55c3/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961581222283.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Absueltos los cuatro policías acusados de reventar un ojo a Roger Español el 1-O",
-          "source": "El País",
-          "publishedAt": "2026-12-02T12:47:24.000Z",
-          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-02/absueltos-los-cuatro-policias-acusados-de-reventar-un-ojo-a-roger-espanol-el-1-0.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/UVG6B7CHRRPD7GSUGCXT5YWK54.jpg?auth=dc5ac71cc8ee00d9be61940e480a18cf84c571b253098d02f25e4b1b7e439a9e"
-        },
-        {
-          "title": "Absueltos los cuatro policías nacionales acusados de agresión a un activista que perdió un ojo el 1-O",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T12:44:11.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/absueltos-cuatro-policias-nacionales-acusados-agresion-activista-20261202134410-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/roger-espanol-khsG-U40674977021feF-1200x840@RC.jpg"
-        },
-        {
-          "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T12:23:08.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/02/6b0f2da121efa0f06b8b4591.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/e18b9cd992748c9d45d274e88aef55c3/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/01/17961581222283.jpg"
-        }
-      ],
-      "path": "/es/entity/la-audiencia-de-barcelona-absuelve-a-los-cuatro-policias-acusados-de-lesionar-a/"
-    },
-    {
-      "id": "moving-cluster-españa-despues + sanchez",
-      "title": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
-      "brief": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/OEQOOHBQZNFBBJRLV7JGZCKFO4.jpg?auth=14067dcccec9e678fed24defc650a9c30fd7e8bc0a9d77358a5265000d4c0c1e",
-        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/1521060505-RV0qpaPWWlQSy7D3zkuUGZL-1200x840@RC.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/13/17919186646420.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
-          "source": "El País",
-          "publishedAt": "2026-12-02T12:30:06.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/OEQOOHBQZNFBBJRLV7JGZCKFO4.jpg?auth=14067dcccec9e678fed24defc650a9c30fd7e8bc0a9d77358a5265000d4c0c1e"
-        },
-        {
-          "title": "Tezanos dimite como presidente del CIS apenas 48 horas después de la salida de Sánchez",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T11:37:06.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/tezanos-dimite-presidente-cis-apenas-horas-despues-20261202123706-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/1521060505-RV0qpaPWWlQSy7D3zkuUGZL-1200x840@RC.jpg"
-        },
-        {
-          "title": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después del fracaso electoral de Pedro Sánchez",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T11:28:50.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/13/17919186646420.jpg"
-        }
-      ],
-      "path": "/es/entity/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-po/"
-    },
-    {
-      "id": "now-cluster-españa-estrella + michelin",
-      "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
-      "brief": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior».",
+      "id": "now-cluster-españa-alerta + otros",
+      "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
+      "brief": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 17,
+      "strength": 16,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 2,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 83,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Diario Vasco",
+        "El País",
         "El Correo"
       ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
-      ],
+      "images": [],
       "evidence": [
         {
-          "title": "La vuelta a casa de Bruno Oteiza: «Las reservas se han disparado tras la estrella Michelin»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T15:35:55.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/bruno-oteiza-reservas-gatxupa-estrella-michelin-20261202163446-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
-        },
-        {
-          "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T15:10:03.000Z",
-          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/benat-ormaetxea-carne-caza-grasa-saludable-cuerpo-20261202141440-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
+          "source": "El País",
+          "publishedAt": "2026-12-02T16:51:19.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "Vitalie Nofit, chef del Boroa: «Es triste perder la estrella, pero nuestro compromiso es con el cliente»",
+          "title": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países",
           "source": "El Correo",
-          "publishedAt": "2026-12-02T13:51:49.000Z",
-          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/vitalie-nofit-chef-boroa-triste-perder-estrella-20261202143927-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La Guía Michelin premia «los deliciosos platos» de Jauregibarria y quita la estrella a Boroa",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T12:54:43.000Z",
-          "sourceUrl": "https://www.elcorreo.com/jantour/restaurantes/jauregibarria-amorebieta-nueva-nueva-estrella-michelin-bizkaia-20261201203124-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-02T11:34:27.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/europa/alerta-amenaza-guerra-ucrania-extienda-paises-20261202123427-ntrc.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         }
       ],
-      "path": "/es/entity/benat-ormaetxea-la-nueva-estrella-michelin-a-diario-desayuno-una-tortilla-france/"
+      "path": "/es/entity/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-o/"
+    },
+    {
+      "id": "now-cluster-españa-james + brown",
+      "title": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown",
+      "brief": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/LQO2WZLLKFH67JEVAPEXQOESFY.jpg?auth=e6e92286fa52775fcfea1656b246e4a5ec451eaca288bdcedb5ffa89bdba8a66",
+        "https://e01-phantom-elmundo.uecdn.es/fdd448f0b1e37726d70cf65c7a77924e/f/webp/assets/multimedia/imagenes/2026/12/02/17962266957222.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Muere a los 83 años Maceo Parker, ícono del funk y saxofonista de James Brown",
+          "source": "El País",
+          "publishedAt": "2026-12-02T16:48:48.000Z",
+          "sourceUrl": "https://elpais.com/cultura/2026-12-02/muere-a-los-83-anos-maceo-parker-icono-del-funk-y-saxofonista-de-james-brown.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/LQO2WZLLKFH67JEVAPEXQOESFY.jpg?auth=e6e92286fa52775fcfea1656b246e4a5ec451eaca288bdcedb5ffa89bdba8a66"
+        },
+        {
+          "title": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-02T15:52:51.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/teatro/2026/12/02/6b103e6de9cf4aeb3a8b459d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/fdd448f0b1e37726d70cf65c7a77924e/f/webp/assets/multimedia/imagenes/2026/12/02/17962266957222.jpg"
+        }
+      ],
+      "path": "/es/entity/muere-maceo-parker-a-los-83-anos-el-icono-del-funk-que-se-hizo-gigante-con-su-sa/"
+    },
+    {
+      "id": "now-cluster-españa-contra + papa",
+      "title": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania",
+      "brief": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/4F7KHC2AQJIR5M2D2KEAYKVZRI.jpg?auth=5f44870a2c9ed5e7da8a1b3cd7f1745d1279160648746b0b2bfeb12dd6271629"
+      ],
+      "evidence": [
+        {
+          "title": "El Papa denuncia los ataques «racistas y anticristianos» contra iglesias en Cisjordania",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T16:40:21.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/papa-denuncia-ataques-racistas-anticristianos-iglesias-cisjordania-20261202173933-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania",
+          "source": "El País",
+          "publishedAt": "2026-12-02T13:30:47.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/4F7KHC2AQJIR5M2D2KEAYKVZRI.jpg?auth=5f44870a2c9ed5e7da8a1b3cd7f1745d1279160648746b0b2bfeb12dd6271629"
+        }
+      ],
+      "path": "/es/entity/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa/"
     },
     {
       "id": "now-cluster-españa-sanchez + juez",
@@ -283,7 +245,7 @@
         {
           "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
           "source": "El País",
-          "publishedAt": "2026-12-02T15:30:54.000Z",
+          "publishedAt": "2026-12-02T16:40:18.000Z",
           "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e"
         },
@@ -298,12 +260,59 @@
       "path": "/es/entity/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-cas/"
     },
     {
-      "id": "now-cluster-españa-izquierda + replica",
-      "title": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
-      "brief": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo».",
+      "id": "moving-cluster-españa-contra + junto",
+      "title": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
+      "brief": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/I6WMSP7QJNO5FD7D64GZUSPSGA.jpg?auth=4331432d9e1d629fa0f0276547cc7891e84a3fdb3cd08a04cb6eced3ad63b4e4",
+        "https://e01-phantom-elmundo.uecdn.es/7438aed8d5f721ae569e8a79faff2155/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Rusia causa 14 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
+          "source": "El País",
+          "publishedAt": "2026-12-02T16:28:58.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/I6WMSP7QJNO5FD7D64GZUSPSGA.jpg?auth=4331432d9e1d629fa0f0276547cc7891e84a3fdb3cd08a04cb6eced3ad63b4e4"
+        },
+        {
+          "title": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-02T15:57:36.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/7438aed8d5f721ae569e8a79faff2155/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg"
+        }
+      ],
+      "path": "/es/entity/rusia-lanza-un-dron-junto-al-edificio-de-la-opera-de-kiev-y-provoca-una-matanza/"
+    },
+    {
+      "id": "moving-cluster-españa-leticia + sabater",
+      "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
+      "brief": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 16,
@@ -322,29 +331,32 @@
         "El Correo",
         "El Diario Vasco"
       ],
-      "images": [],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
+      ],
       "evidence": [
         {
-          "title": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+          "title": "Leticia Sabater impartirá una clase en esta universidad española",
           "source": "El Correo",
-          "publishedAt": "2026-12-02T15:19:20.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/nuevo-partido-ele-replica-otegi-terminado-tiempos-20261202161919-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-02T16:20:30.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/leticia-sabater-impartira-clase-universidad-espanola-20261202172030-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg"
         },
         {
-          "title": "ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+          "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T10:58:03.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/ele-replica-otegi-terminado-tiempos-repartir-carnets-izquierda-abertzale-20261202115714-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-02T14:41:26.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gente-estilo/leticia-sabater-impartira-masterclass-sobre-comunicacion-reinvencion-universidad-20261202153935-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
         }
       ],
-      "path": "/es/entity/el-nuevo-partido-ele-replica-a-otegi-se-han-terminado-los-tiempos-de-repartir-ca/"
+      "path": "/es/entity/leticia-sabater-impartira-una-masterclass-en-la-universidad-para-mi-es-mucho-mas/"
     },
     {
-      "id": "moving-cluster-españa-sanchez + habra",
-      "title": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
-      "brief": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez.",
+      "id": "moving-cluster-españa-mejor + estrella",
+      "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
+      "brief": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -353,13 +365,58 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La vuelta a casa de Bruno Oteiza: «Las reservas se han disparado tras la estrella Michelin»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T15:35:55.000Z",
+          "sourceUrl": "https://www.diariovasco.com/san-sebastian/bruno-oteiza-reservas-gatxupa-estrella-michelin-20261202163446-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T15:10:03.000Z",
+          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/benat-ormaetxea-carne-caza-grasa-saludable-cuerpo-20261202141440-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/benat-ormaetxea-la-nueva-estrella-michelin-a-diario-desayuno-una-tortilla-france/"
+    },
+    {
+      "id": "fading-cluster-españa-sanchez + habra",
+      "title": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
+      "brief": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -389,54 +446,7 @@
       "path": "/es/entity/el-pp-cree-que-el-informe-de-la-uco-explica-el-adelanto-electoral-y-advierte-de/"
     },
     {
-      "id": "moving-cluster-españa-trafico + juez",
-      "title": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero",
-      "brief": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZB54FRRA4RCMPKKKYWBQHARWGI.jpg?auth=d56d68407f80186796be89fcc9c474b7bfa39575bdd4832991d4e76bd0b8fa64",
-        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/images%20(2)-k0YE-U40672480508JYF-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El juez del ‘caso Plus Ultra’ cita de nuevo a declarar a Zapatero",
-          "source": "El País",
-          "publishedAt": "2026-12-02T12:27:19.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-02/el-juez-del-caso-plus-ultra-cita-de-nuevo-a-declarar-a-zapatero.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZB54FRRA4RCMPKKKYWBQHARWGI.jpg?auth=d56d68407f80186796be89fcc9c474b7bfa39575bdd4832991d4e76bd0b8fa64"
-        },
-        {
-          "title": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T11:21:33.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-imputa-zapatero-presunto-trafico-influencias-20261202122133-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/images%20(2)-k0YE-U40672480508JYF-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/la-audiencia-nacional-imputa-a-zapatero-por-presunto-trafico-de-influencias-en-b/"
-    },
-    {
-      "id": "fading-cluster-españa-vasca + tortuga",
+      "id": "fading-cluster-españa-tortuga + metros",
       "title": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta»",
       "brief": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta».",
       "whyItMatters": "",
@@ -447,7 +457,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -490,7 +500,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
