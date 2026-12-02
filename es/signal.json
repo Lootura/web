@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-02T15:00:47.806Z",
+  "updatedAt": "2026-12-02T16:00:47.775Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "352.629 enlaces analizados",
-  "dayScanLabel": "3.774 enlaces escaneados en 24h",
+  "ambientPulseLabel": "353.051 enlaces analizados",
+  "dayScanLabel": "4.196 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,78 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-roger + espanol",
-      "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
-      "brief": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O.",
+      "id": "now-cluster-españa-fiscalia + crisis",
+      "title": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta",
+      "brief": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/WBVQF6NNGJISJH53CILP36FTSM.jpg?auth=cd9758c89230f2bc1b724fbed41bd4e35905c6780fa124de3f3f4d5e0d59c130",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962217916313.jpg",
+        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/ainamarlaska%20(2)-R4TJDB4wxa4YKxOtmMifZwN-1200x840@RC.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
+          "source": "El País",
+          "publishedAt": "2026-12-02T15:42:52.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/WBVQF6NNGJISJH53CILP36FTSM.jpg?auth=cd9758c89230f2bc1b724fbed41bd4e35905c6780fa124de3f3f4d5e0d59c130"
+        },
+        {
+          "title": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la gestión del asalto a Ceuta",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-02T14:02:38.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/02/6b1023efe9cf4acf358b4584.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962217916313.jpg"
+        },
+        {
+          "title": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T14:01:09.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/fiscalia-pide-imputar-numero-dos-marlaska-haber-20261202150108-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/ainamarlaska%20(2)-R4TJDB4wxa4YKxOtmMifZwN-1200x840@RC.jpeg"
+        }
+      ],
+      "path": "/es/entity/la-fiscalia-pide-imputar-a-la-numero-dos-de-marlaska-por-no-actuar-pese-a-su-con/"
+    },
+    {
+      "id": "moving-cluster-españa-roger + espanol",
+      "title": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O",
+      "brief": "La Audiencia de Barcelona absuelve a los cuatro policías acusados de lesionar a Roger Español durante el 1-O.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 17,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -84,10 +141,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 86,
@@ -133,21 +190,21 @@
       "path": "/es/entity/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-po/"
     },
     {
-      "id": "moving-cluster-españa-cita + declarar",
-      "title": "El juez Calama cita a declarar a Zapatero el 26 de febrero por sus negocios en Bolivia y las joyas",
-      "brief": "El juez Calama cita a declarar a Zapatero el 26 de febrero por sus negocios en Bolivia y las joyas.",
+      "id": "now-cluster-españa-estrella + michelin",
+      "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
+      "brief": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresca",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 83,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -155,85 +212,43 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
-        "El Mundo",
+        "El Diario Vasco",
         "El Correo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZB54FRRA4RCMPKKKYWBQHARWGI.jpg?auth=d56d68407f80186796be89fcc9c474b7bfa39575bdd4832991d4e76bd0b8fa64",
-        "https://e01-phantom-elmundo.uecdn.es/b7c0e1fbbdd154820d44e0433f7adffa/crop/3x16/1006x685/f/webp/assets/multimedia/imagenes/2026/10/07/17913631288154.jpg",
-        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/images%20(2)-k0YE-U40672480508JYF-1200x840@RC.jpg"
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
         {
-          "title": "El juez del ‘caso Plus Ultra’ cita de nuevo a declarar a Zapatero",
-          "source": "El País",
-          "publishedAt": "2026-12-02T12:27:19.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-02/el-juez-del-caso-plus-ultra-cita-de-nuevo-a-declarar-a-zapatero.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZB54FRRA4RCMPKKKYWBQHARWGI.jpg?auth=d56d68407f80186796be89fcc9c474b7bfa39575bdd4832991d4e76bd0b8fa64"
+          "title": "La vuelta a casa de Bruno Oteiza: «Las reservas se han disparado tras la estrella Michelin»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T15:35:55.000Z",
+          "sourceUrl": "https://www.diariovasco.com/san-sebastian/bruno-oteiza-reservas-gatxupa-estrella-michelin-20261202163446-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
         },
         {
-          "title": "El juez Calama cita a declarar a Zapatero el 26 de febrero por sus negocios en Bolivia y las joyas",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T11:22:59.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/02/6b0ffe9be9cf4af2608b457c.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/b7c0e1fbbdd154820d44e0433f7adffa/crop/3x16/1006x685/f/webp/assets/multimedia/imagenes/2026/10/07/17913631288154.jpg"
-        },
-        {
-          "title": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero",
+          "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
           "source": "El Correo",
-          "publishedAt": "2026-12-02T11:21:33.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-imputa-zapatero-presunto-trafico-influencias-20261202122133-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/images%20(2)-k0YE-U40672480508JYF-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/el-juez-calama-cita-a-declarar-a-zapatero-el-26-de-febrero-por-sus-negocios-en-b/"
-    },
-    {
-      "id": "now-cluster-españa-fiscalia + numero",
-      "title": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta",
-      "brief": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/WBVQF6NNGJISJH53CILP36FTSM.jpg?auth=cd9758c89230f2bc1b724fbed41bd4e35905c6780fa124de3f3f4d5e0d59c130"
-      ],
-      "evidence": [
-        {
-          "title": "La Fiscalía pide imputar a la número dos de Marlaska por no actuar pese a su «conocimiento anticipado» de la crisis de Ceuta",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T14:31:11.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/fiscalia-pide-imputar-numero-dos-marlaska-haber-20261202150108-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-02T15:10:03.000Z",
+          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/benat-ormaetxea-carne-caza-grasa-saludable-cuerpo-20261202141440-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
-          "source": "El País",
-          "publishedAt": "2026-12-02T13:54:06.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WBVQF6NNGJISJH53CILP36FTSM.jpg?auth=cd9758c89230f2bc1b724fbed41bd4e35905c6780fa124de3f3f4d5e0d59c130"
+          "title": "Vitalie Nofit, chef del Boroa: «Es triste perder la estrella, pero nuestro compromiso es con el cliente»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T13:51:49.000Z",
+          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/vitalie-nofit-chef-boroa-triste-perder-estrella-20261202143927-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La Guía Michelin premia «los deliciosos platos» de Jauregibarria y quita la estrella a Boroa",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T12:54:43.000Z",
+          "sourceUrl": "https://www.elcorreo.com/jantour/restaurantes/jauregibarria-amorebieta-nueva-nueva-estrella-michelin-bizkaia-20261201203124-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/la-fiscalia-pide-imputar-a-la-numero-dos-de-marlaska-por-no-actuar-pese-a-su-con/"
+      "path": "/es/entity/benat-ormaetxea-la-nueva-estrella-michelin-a-diario-desayuno-una-tortilla-france/"
     },
     {
       "id": "now-cluster-españa-sanchez + juez",
@@ -268,7 +283,7 @@
         {
           "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
           "source": "El País",
-          "publishedAt": "2026-12-02T14:22:39.000Z",
+          "publishedAt": "2026-12-02T15:30:54.000Z",
           "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e"
         },
@@ -283,18 +298,62 @@
       "path": "/es/entity/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-cas/"
     },
     {
-      "id": "now-cluster-españa-sanchez + habra",
-      "title": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
-      "brief": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez.",
+      "id": "now-cluster-españa-izquierda + replica",
+      "title": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+      "brief": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T15:19:20.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/nuevo-partido-ele-replica-otegi-terminado-tiempos-20261202161919-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T10:58:03.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/ele-replica-otegi-terminado-tiempos-repartir-carnets-izquierda-abertzale-20261202115714-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/el-nuevo-partido-ele-replica-a-otegi-se-han-terminado-los-tiempos-de-repartir-ca/"
+    },
+    {
+      "id": "moving-cluster-españa-sanchez + habra",
+      "title": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
+      "brief": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -308,7 +367,7 @@
         "El País"
       ],
       "images": [
-        "https://e01-phantom-elmundo.uecdn.es/c9836b8617e32d8d6d4c534a72a6759f/crop/1x7/1013x682/f/webp/assets/multimedia/imagenes/2026/12/02/17962197764995.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962197764995.jpg",
         "https://imagenes.elpais.com/resizer/v2/HO5AUOVMBZGEBGMEPNGJCAV6VE.jpg?auth=6d68bd7f8ff7ee16c35ada7beff0bc7ffb477dd737add9c5f7e09c52653cd084"
       ],
       "evidence": [
@@ -317,7 +376,7 @@
           "source": "El Mundo",
           "publishedAt": "2026-12-02T13:58:53.000Z",
           "sourceUrl": "https://www.elmundo.es/espana/2026/12/02/6b1023f0fdddff2d188b45b5.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/c9836b8617e32d8d6d4c534a72a6759f/crop/1x7/1013x682/f/webp/assets/multimedia/imagenes/2026/12/02/17962197764995.jpg"
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962197764995.jpg"
         },
         {
           "title": "Reacciones tras las elecciones generales 29N, en directo | Tellado, sobre el informe de la UCO: “No habrá amnistía para Pedro Sánchez”",
@@ -330,9 +389,9 @@
       "path": "/es/entity/el-pp-cree-que-el-informe-de-la-uco-explica-el-adelanto-electoral-y-advierte-de/"
     },
     {
-      "id": "moving-cluster-españa-tres + gobierno",
-      "title": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones",
-      "brief": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones.",
+      "id": "moving-cluster-españa-trafico + juez",
+      "title": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero",
+      "brief": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -341,13 +400,102 @@
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/ZB54FRRA4RCMPKKKYWBQHARWGI.jpg?auth=d56d68407f80186796be89fcc9c474b7bfa39575bdd4832991d4e76bd0b8fa64",
+        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/images%20(2)-k0YE-U40672480508JYF-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El juez del ‘caso Plus Ultra’ cita de nuevo a declarar a Zapatero",
+          "source": "El País",
+          "publishedAt": "2026-12-02T12:27:19.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-02/el-juez-del-caso-plus-ultra-cita-de-nuevo-a-declarar-a-zapatero.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/ZB54FRRA4RCMPKKKYWBQHARWGI.jpg?auth=d56d68407f80186796be89fcc9c474b7bfa39575bdd4832991d4e76bd0b8fa64"
+        },
+        {
+          "title": "La Audiencia Nacional imputa a Zapatero por presunto tráfico de influencias en Bolivia y le cita a declarar el 26 de febrero",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T11:21:33.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-imputa-zapatero-presunto-trafico-influencias-20261202122133-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/images%20(2)-k0YE-U40672480508JYF-1200x840@RC.jpg"
+        }
+      ],
+      "path": "/es/entity/la-audiencia-nacional-imputa-a-zapatero-por-presunto-trafico-de-influencias-en-b/"
+    },
+    {
+      "id": "fading-cluster-españa-vasca + tortuga",
+      "title": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta»",
+      "brief": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta».",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "4h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T11:42:24.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/avistan-gigantesca-tortuga-dos-metros-costa-vasca-carabelas-portuguesas-20261202111501-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Una impresionante tortuga de dos metros se deja ver en la costa vizcaína: «Es el terror de las carabelas portuguesas»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T11:28:38.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/impresionante-tortuga-dos-metros-deja-ver-costa-20261202122226-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/avistan-una-gigantesca-tortuga-de-dos-metros-en-la-costa-vasca-es-el-terror-de-l/"
+    },
+    {
+      "id": "fading-cluster-españa-tres + gobierno",
+      "title": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones",
+      "brief": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "4h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -375,93 +523,6 @@
         }
       ],
       "path": "/es/entity/bildu-se-abstendra-gratis-en-los-presupuestos-de-pnv-y-pse-para-el-gobierno-vasc/"
-    },
-    {
-      "id": "moving-cluster-españa-vasca + tortuga",
-      "title": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta»",
-      "brief": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T11:42:24.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/avistan-gigantesca-tortuga-dos-metros-costa-vasca-carabelas-portuguesas-20261202111501-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Una impresionante tortuga de dos metros se deja ver en la costa vizcaína: «Es el terror de las carabelas portuguesas»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T11:28:38.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/impresionante-tortuga-dos-metros-deja-ver-costa-20261202122226-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/avistan-una-gigantesca-tortuga-de-dos-metros-en-la-costa-vasca-es-el-terror-de-l/"
-    },
-    {
-      "id": "fading-cluster-españa-alerta + otros",
-      "title": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países",
-      "brief": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T11:34:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/alerta-amenaza-guerra-ucrania-extienda-paises-20261202123427-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
-          "source": "El País",
-          "publishedAt": "2026-12-02T11:21:13.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/ee-uu-alerta-de-la-amenaza-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paise/"
     }
   ]
 }
