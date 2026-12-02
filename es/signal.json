@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-02T17:00:47.814Z",
+  "updatedAt": "2026-12-02T18:20:50.661Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "353.476 enlaces analizados",
-  "dayScanLabel": "4.198 enlaces escaneados en 24h",
+  "ambientPulseLabel": "353.903 enlaces analizados",
+  "dayScanLabel": "4.197 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -27,13 +27,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -76,9 +76,65 @@
       "path": "/es/entity/la-fiscalia-pide-imputar-a-la-numero-dos-de-marlaska-por-no-actuar-pese-a-su-con/"
     },
     {
+      "id": "now-cluster-españa-real + sociedad",
+      "title": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo|Comienza el choque",
+      "brief": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo|Comienza el choque.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/BWLPID2YOBJ3HNN4DNGDEVLAIQ.jpg?auth=0a5f7cf15ecd0bc6827cc20ec335ff1f397ab764587961280acbf32b79321844",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/once-k3LC-U40659477936m1C-1200x840@Diario%20Vasco.jpg",
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/realmadrid-006-k7wF-U406765389042Q-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo|Comienza el choque",
+          "source": "El País",
+          "publishedAt": "2026-12-02T18:10:15.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-02/real-sociedad-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/BWLPID2YOBJ3HNN4DNGDEVLAIQ.jpg?auth=0a5f7cf15ecd0bc6827cc20ec335ff1f397ab764587961280acbf32b79321844"
+        },
+        {
+          "title": "Sigue en directo el Real Sociedad",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T16:54:23.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/sigue-directo-real-sociedad-real-madrid-20261202175422-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/once-k3LC-U40659477936m1C-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "Bellingham no jugará esta tarde ante la Real Sociedad",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T13:27:05.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/bellingham-jugara-tarde-ante-real-sociedad-20261202142705-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/realmadrid-006-k7wF-U406765389042Q-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/real-sociedad-real-madrid-en-directo-el-partido-de-laliga-en-vivo-comienza-el-ch/"
+    },
+    {
       "id": "now-cluster-españa-alerta + otros",
-      "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
-      "brief": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países.",
+      "title": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países",
+      "brief": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -97,41 +153,178 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
-        "El Correo"
+        "El Correo",
+        "El País"
       ],
       "images": [],
       "evidence": [
         {
-          "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
+          "title": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T17:46:50.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/europa/alerta-amenaza-guerra-ucrania-extienda-paises-20261202123427-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Marco Rubio alerta del riesgo de que la guerra en Ucrania se extienda a otros países",
           "source": "El País",
           "publishedAt": "2026-12-02T16:51:19.000Z",
           "sourceUrl": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "EE UU alerta de la amenaza de que la guerra en Ucrania se extienda a otros países",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T11:34:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/alerta-amenaza-guerra-ucrania-extienda-paises-20261202123427-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
-      "path": "/es/entity/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-o/"
+      "path": "/es/entity/ee-uu-alerta-de-la-amenaza-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paise/"
     },
     {
-      "id": "now-cluster-españa-james + brown",
-      "title": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown",
-      "brief": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown.",
+      "id": "now-cluster-españa-arantxa + echevarria",
+      "title": "Una joven expulsada de los Testigos de Jehová protagoniza la nueva película de Arantxa Echevarría",
+      "brief": "Una joven expulsada de los Testigos de Jehová protagoniza la nueva película de Arantxa Echevarría.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Arantxa Echevarría cuenta «la verdad» sobre los Testigos de Jehová",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T17:26:54.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/cine/arantxa-echevarria-cuenta-verdad-sobre-testigos-jehova-20261202182319-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Una joven expulsada de los Testigos de Jehová protagoniza la nueva película de Arantxa Echevarría",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T16:48:37.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/cine/joven-expulsada-testigos-jehova-protagoniza-nueva-pelicula-20261202174836-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/una-joven-expulsada-de-los-testigos-de-jehova-protagoniza-la-nueva-pelicula-de-a/"
+    },
+    {
+      "id": "now-cluster-españa-mundo + vuelve",
+      "title": "Spotify Wrapped 2026: Bad Bunny vuelve a coronarse como el artista más escuchado en España y en el mundo",
+      "brief": "Spotify Wrapped 2026: Bad Bunny vuelve a coronarse como el artista más escuchado en España y en el mundo.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/06/12/17812586336720.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Bad Bunny vuelve a coronarse como el artista más escuchado en España y en el mundo",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T17:23:21.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/musica/bad-bunny-vuelve-coronarse-artista-escuchado-espana-20261202182320-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Spotify Wrapped 2026: Bad Bunny vuelve a coronarse como el artista más escuchado en España y en el mundo",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-02T14:26:11.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/musica/2026/12/02/6b102a69fdddfff5538b4588.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/06/12/17812586336720.jpg"
+        }
+      ],
+      "path": "/es/entity/spotify-wrapped-2026-bad-bunny-vuelve-a-coronarse-como-el-artista-mas-escuchado/"
+    },
+    {
+      "id": "moving-cluster-españa-sanchez + investigar",
+      "title": "La UCO pide investigar a Sánchez por su «papel relevante en la organización criminal» de las cloacas de Ferraz",
+      "brief": "La UCO pide investigar a Sánchez por su «papel relevante en la organización criminal» de las cloacas de Ferraz.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e",
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/sanchez-Rkx0h6pncRPXe81pmncaO2O-1200x840@RC.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
+          "source": "El País",
+          "publishedAt": "2026-12-02T17:07:31.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e"
+        },
+        {
+          "title": "La UCO pide investigar a Sánchez por su «papel relevante en la organización criminal» de las cloacas de Ferraz",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T12:52:06.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/uco-pide-investigar-pedro-sanchez-relacion-directa-20261202135206-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/sanchez-Rkx0h6pncRPXe81pmncaO2O-1200x840@RC.jpeg"
+        }
+      ],
+      "path": "/es/entity/la-uco-pide-investigar-a-sanchez-por-su-papel-relevante-en-la-organizacion-crimi/"
+    },
+    {
+      "id": "moving-cluster-españa-james + brown",
+      "title": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown",
+      "brief": "Muere Maceo Parker a los 83 años, el icono del funk que se hizo gigante con su saxofón junto a James Brown.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -150,7 +343,7 @@
       ],
       "evidence": [
         {
-          "title": "Muere a los 83 años Maceo Parker, ícono del funk y saxofonista de James Brown",
+          "title": "Muere a los 83 años Maceo Parker, saxofonista fundamental del funk y músico de James Brown",
           "source": "El País",
           "publishedAt": "2026-12-02T16:48:48.000Z",
           "sourceUrl": "https://elpais.com/cultura/2026-12-02/muere-a-los-83-anos-maceo-parker-icono-del-funk-y-saxofonista-de-james-brown.html?utm_source=lootura.com&ref=lootura.com",
@@ -167,18 +360,18 @@
       "path": "/es/entity/muere-maceo-parker-a-los-83-anos-el-icono-del-funk-que-se-hizo-gigante-con-su-sa/"
     },
     {
-      "id": "now-cluster-españa-contra + papa",
+      "id": "moving-cluster-españa-contra + papa",
       "title": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania",
       "brief": "Israel desmantela varios asentamientos de colonos en medio de críticas del Papa por el ataque a iglesias en Cisjordania.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -213,191 +406,47 @@
       "path": "/es/entity/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa/"
     },
     {
-      "id": "now-cluster-españa-sanchez + juez",
-      "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-      "brief": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’.",
+      "id": "fading-cluster-españa-partido + replica",
+      "title": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
+      "brief": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo».",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e",
-        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/sanchez-Rkx0h6pncRPXe81pmncaO2O-1200x840@RC.jpeg"
-      ],
-      "evidence": [
-        {
-          "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-          "source": "El País",
-          "publishedAt": "2026-12-02T16:40:18.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e"
-        },
-        {
-          "title": "La UCO pide investigar a Sánchez por su «papel relevante en la organización criminal» de las cloacas de Ferraz",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T12:52:06.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/uco-pide-investigar-pedro-sanchez-relacion-directa-20261202135206-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/sanchez-Rkx0h6pncRPXe81pmncaO2O-1200x840@RC.jpeg"
-        }
-      ],
-      "path": "/es/entity/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-cas/"
-    },
-    {
-      "id": "moving-cluster-españa-contra + junto",
-      "title": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
-      "brief": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/I6WMSP7QJNO5FD7D64GZUSPSGA.jpg?auth=4331432d9e1d629fa0f0276547cc7891e84a3fdb3cd08a04cb6eced3ad63b4e4",
-        "https://e01-phantom-elmundo.uecdn.es/7438aed8d5f721ae569e8a79faff2155/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Rusia causa 14 muertos en bombardeos contra Kiev y la estación de autobuses de Járkov",
-          "source": "El País",
-          "publishedAt": "2026-12-02T16:28:58.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-02/rusia-causa-14-muertos-en-bombardeos-contra-kiev-y-la-estacion-de-autobuses-de-jarkov.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/I6WMSP7QJNO5FD7D64GZUSPSGA.jpg?auth=4331432d9e1d629fa0f0276547cc7891e84a3fdb3cd08a04cb6eced3ad63b4e4"
-        },
-        {
-          "title": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T15:57:36.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/7438aed8d5f721ae569e8a79faff2155/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg"
-        }
-      ],
-      "path": "/es/entity/rusia-lanza-un-dron-junto-al-edificio-de-la-opera-de-kiev-y-provoca-una-matanza/"
-    },
-    {
-      "id": "moving-cluster-españa-leticia + sabater",
-      "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
-      "brief": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
         "El Correo",
         "El Diario Vasco"
       ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg",
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
-      ],
+      "images": [],
       "evidence": [
         {
-          "title": "Leticia Sabater impartirá una clase en esta universidad española",
+          "title": "El nuevo partido ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
           "source": "El Correo",
-          "publishedAt": "2026-12-02T16:20:30.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/leticia-sabater-impartira-clase-universidad-espanola-20261202172030-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg"
+          "publishedAt": "2026-12-02T15:19:20.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/nuevo-partido-ele-replica-otegi-terminado-tiempos-20261202161919-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
+          "title": "ELE replica a Otegi: «Se han terminado los tiempos de repartir carnets de izquierda y abertzalismo»",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T14:41:26.000Z",
-          "sourceUrl": "https://www.diariovasco.com/gente-estilo/leticia-sabater-impartira-masterclass-sobre-comunicacion-reinvencion-universidad-20261202153935-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/leticia-sabater-impartira-una-masterclass-en-la-universidad-para-mi-es-mucho-mas/"
-    },
-    {
-      "id": "moving-cluster-españa-mejor + estrella",
-      "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
-      "brief": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "La vuelta a casa de Bruno Oteiza: «Las reservas se han disparado tras la estrella Michelin»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T15:35:55.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/bruno-oteiza-reservas-gatxupa-estrella-michelin-20261202163446-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
-        },
-        {
-          "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T15:10:03.000Z",
-          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/benat-ormaetxea-carne-caza-grasa-saludable-cuerpo-20261202141440-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-02T10:58:03.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/ele-replica-otegi-terminado-tiempos-repartir-carnets-izquierda-abertzale-20261202115714-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         }
       ],
-      "path": "/es/entity/benat-ormaetxea-la-nueva-estrella-michelin-a-diario-desayuno-una-tortilla-france/"
+      "path": "/es/entity/el-nuevo-partido-ele-replica-a-otegi-se-han-terminado-los-tiempos-de-repartir-ca/"
     },
     {
       "id": "fading-cluster-españa-sanchez + habra",
@@ -408,10 +457,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -446,21 +495,21 @@
       "path": "/es/entity/el-pp-cree-que-el-informe-de-la-uco-explica-el-adelanto-electoral-y-advierte-de/"
     },
     {
-      "id": "fading-cluster-españa-tortuga + metros",
-      "title": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta»",
-      "brief": "Avistan una gigantesca tortuga de dos metros en la costa vasca: «Es el terror de las carabelas portuguesas, de las que se alimenta».",
+      "id": "fading-cluster-españa-deja + tortuga",
+      "title": "Una impresionante tortuga de dos metros se deja ver en la costa vizcaína: «Es el terror de las carabelas portuguesas»",
+      "brief": "Una impresionante tortuga de dos metros se deja ver en la costa vizcaína: «Es el terror de las carabelas portuguesas».",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -486,7 +535,7 @@
           "image": ""
         }
       ],
-      "path": "/es/entity/avistan-una-gigantesca-tortuga-de-dos-metros-en-la-costa-vasca-es-el-terror-de-l/"
+      "path": "/es/entity/una-impresionante-tortuga-de-dos-metros-se-deja-ver-en-la-costa-vizcaina-es-el-t/"
     },
     {
       "id": "fading-cluster-españa-tres + gobierno",
@@ -497,13 +546,13 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
