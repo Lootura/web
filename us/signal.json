@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-03T12:00:47.701Z",
+  "updatedAt": "2026-12-03T13:00:47.829Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "510,158 links analyzed",
-  "dayScanLabel": "8,256 links scanned in 24h",
+  "ambientPulseLabel": "510,980 links analyzed",
+  "dayScanLabel": "8,249 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,23 +16,96 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "moving-cluster-united states-jensen + huang",
+    "title": "Alleged Chinese asset Alice Huang asked Jensen Huang for a job, lawmaker says",
+    "brief": "Alleged Chinese asset Alice Huang asked Jensen Huang for a job, lawmaker says.",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "moving",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 31,
+    "sourceCount": 5,
+    "itemCount": 9,
+    "freshness": "fresh now",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "The New York Times",
+      "NBC News Politics",
+      "CBS News",
+      "NBC News",
+      "NPR Politics"
+    ],
+    "images": [
+      "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg",
+      "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261202-jensen-huang-vsb-2329-461d31.jpg",
+      "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/4ea4c50a-3334-4e6d-981f-19a2e4c2e5c8/thumbnail/1200x630/67602eb37b1aa1efbd309f7d49a6a009/cbsn-fusion-huang-meets-with-democrat-from-house-intelligence-committee-angers-gop-chairman-thumbnail.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-03T12:02:31.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-03T11:51:26.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "Jensen Huang is set to testify again as the Nvidia saga snowballs",
+        "source": "NBC News Politics",
+        "publishedAt": "2026-12-03T10:00:00.000Z",
+        "sourceUrl": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261202-jensen-huang-vsb-2329-461d31.jpg"
+      },
+      {
+        "title": "Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-03T06:47:17.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
+      {
+        "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday",
+        "source": "CBS News",
+        "publishedAt": "2026-12-03T02:15:00.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/4ea4c50a-3334-4e6d-981f-19a2e4c2e5c8/thumbnail/1200x630/67602eb37b1aa1efbd309f7d49a6a009/cbsn-fusion-huang-meets-with-democrat-from-house-intelligence-committee-angers-gop-chairman-thumbnail.jpg"
+      }
+    ],
+    "path": "/us/entity/alleged-chinese-asset-alice-huang-asked-jensen-huang-for-a-job-lawmaker-says/"
+  },
   "signals": [
     {
-      "id": "now-cluster-united states-jensen + huang",
-      "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday",
-      "brief": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday.",
+      "id": "moving-cluster-united states-jensen + huang",
+      "title": "Alleged Chinese asset Alice Huang asked Jensen Huang for a job, lawmaker says",
+      "brief": "Alleged Chinese asset Alice Huang asked Jensen Huang for a job, lawmaker says.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 30,
-      "sourceCount": 4,
+      "strength": 31,
+      "sourceCount": 5,
       "itemCount": 9,
       "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -44,13 +117,14 @@
         "The New York Times",
         "NBC News Politics",
         "CBS News",
+        "NBC News",
         "NPR Politics"
       ],
       "images": [
         "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261202-jensen-huang-vsb-2329-461d31.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/NvidiaMast-2307380525-Getty-i856f7.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/4ea4c50a-3334-4e6d-981f-19a2e4c2e5c8/thumbnail/1200x630/67602eb37b1aa1efbd309f7d49a6a009/cbsn-fusion-huang-meets-with-democrat-from-house-intelligence-committee-angers-gop-chairman-thumbnail.jpg"
       ],
       "evidence": [
         {
@@ -82,17 +156,90 @@
           "image": ""
         },
         {
-          "title": "Lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted CEO Jensen Huang’s testimony",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-03T05:35:36.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/lawmakers-say-nvidia-s-top-lawyer-absolutely-contradicted-ceo-jensen-huang-s-testimony-274563653584?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/NvidiaMast-2307380525-Getty-i856f7.jpg"
+          "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T02:15:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/4ea4c50a-3334-4e6d-981f-19a2e4c2e5c8/thumbnail/1200x630/67602eb37b1aa1efbd309f7d49a6a009/cbsn-fusion-huang-meets-with-democrat-from-house-intelligence-committee-angers-gop-chairman-thumbnail.jpg"
         }
       ],
-      "path": "/us/entity/read-nvidia-ceo-jensen-huang-s-opening-statement-to-the-senate-banking-committee/"
+      "path": "/us/entity/alleged-chinese-asset-alice-huang-asked-jensen-huang-for-a-job-lawmaker-says/"
     },
     {
-      "id": "moving-cluster-united states-trump + immigration",
+      "id": "now-cluster-united states-style + rifles",
+      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+      "brief": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 5,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "The New York Times Politics",
+        "CBS News",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/fe07aa79-58c6-4aed-84d5-85ccbd07eb41/thumbnail/1200x630/e9e733322e692161f7ef442278495ba4/cbsn-fusion-supreme-court-appears-split-on-ar-15-bans-thumbnail.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Supreme Court Weighs Constitutionality of AR-15 Bans",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-03T12:27:27.000Z",
+          "sourceUrl": "https://www.today.com/video/supreme-court-weighs-constitutionality-of-ar-15-bans-274568773711?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-03T09:00:07.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-03T05:37:47.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Supreme Court appears split on AR-15 bans",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T01:50:02.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/fe07aa79-58c6-4aed-84d5-85ccbd07eb41/thumbnail/1200x630/e9e733322e692161f7ef442278495ba4/cbsn-fusion-supreme-court-appears-split-on-ar-15-bans-thumbnail.jpg"
+        },
+        {
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-02T23:53:57.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg"
+        }
+      ],
+      "path": "/us/entity/7-takeaways-from-the-supreme-court-arguments-over-ar-15-style-rifles/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + first",
       "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
       "brief": "Immigration advocates are turning to an obscure law to try to sue the Trump administration.",
       "whyItMatters": "",
@@ -100,13 +247,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -157,123 +304,9 @@
       "path": "/us/entity/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-admi/"
     },
     {
-      "id": "now-cluster-united states-court + supreme",
-      "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
-      "brief": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 22,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "NPR Politics",
-        "The New York Times"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-ar15-politics-hlzb/03pol-ar15-politics-hlzb-mediumSquareAt3X.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg",
-        "https://static01.nyt.com/images/2026/12/03/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-03T10:04:25.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-ar15-politics-hlzb/03pol-ar15-politics-hlzb-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-02T23:53:57.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg"
-        },
-        {
-          "title": "How The New York Times Covers Supreme Court Arguments",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-02T14:41:49.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/could-a-supreme-court-case-revive-gun-control-as-a-political-issue/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + finds",
-      "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
-      "brief": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 22,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-10/261002-ice-officers-sjr-1212-025ceb.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/4abebce5-9fae-4611-9dd6-9b42b5f272ab/thumbnail/1200x630/fdd4fa0552759f626547c6d34f7bbf10/gettyimages-2305849527.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-08-26T220951Z_1953015370_RC24FGA7RGQO_RTRMADP_3_MIGRATION-USA-JOBS-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
-          "source": "NBC News",
-          "publishedAt": "2026-12-03T09:08:31.524Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/trump-ice-hiring-surge-came-steep-cuts-officer-training-watchdog-rcna612558?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-10/261002-ice-officers-sjr-1212-025ceb.jpg"
-        },
-        {
-          "title": "ICE weakened training requirements for new recruits as it ramped up hiring, federal watchdog finds",
-          "source": "CBS News",
-          "publishedAt": "2026-12-03T03:41:43.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/4abebce5-9fae-4611-9dd6-9b42b5f272ab/thumbnail/1200x630/fdd4fa0552759f626547c6d34f7bbf10/gettyimages-2305849527.jpg"
-        },
-        {
-          "title": "ICE ‘weakened officer readiness’ by sharply cutting training for hiring spree, watchdog finds",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-03T00:54:45.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-08-26T220951Z_1953015370_RC24FGA7RGQO_RTRMADP_3_MIGRATION-USA-JOBS-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-s-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds/"
-    },
-    {
-      "id": "now-cluster-united states-huang + jensen",
-      "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
-      "brief": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker.",
+      "id": "now-cluster-united states-strikes + russian",
+      "title": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’",
+      "brief": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -281,11 +314,151 @@
       "stateLabel": "Rising",
       "strength": 16,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresh",
+      "itemCount": 2,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "The New York Times World"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261203-russia-ukraine-mb-1026-82da96.jpg",
+        "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’",
+          "source": "NBC News",
+          "publishedAt": "2026-12-03T12:39:17.981Z",
+          "sourceUrl": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261203-russia-ukraine-mb-1026-82da96.jpg"
+        },
+        {
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-03T08:18:49.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/russia-hammers-kyiv-with-a-wave-of-deadly-daylight-strikes-every-blast-is-a-lott/"
+    },
+    {
+      "id": "now-cluster-united states-nolan + wells",
+      "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+      "brief": "'No parent should have to fight this hard' says Nolan Wells' mother.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NPR World",
+        "NPR"
+      ],
+      "images": [
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4152x2530+0+0/resize/4152x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F93%2F48311ba34604b90242c7cf3bebcb%2F2026-1202-wells-family-2.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+          "source": "NPR World",
+          "publishedAt": "2026-12-03T12:24:02.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+          "source": "NPR",
+          "publishedAt": "2026-12-02T22:32:14.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4152x2530+0+0/resize/4152x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F93%2F48311ba34604b90242c7cf3bebcb%2F2026-1202-wells-family-2.jpg"
+        }
+      ],
+      "path": "/us/entity/no-parent-should-have-to-fight-this-hard-says-nolan-wells-mother/"
+    },
+    {
+      "id": "now-cluster-united states-encryption + anthropic",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "brief": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times",
+        "The Verge"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg",
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+      ],
+      "evidence": [
+        {
+          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-03T12:23:38.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "source": "The Verge",
+          "publishedAt": "2026-12-03T10:28:30.000Z",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ],
+      "path": "/us/entity/anthropic-openai-and-others-push-for-urgent-upgrade-to-advanced-encryption/"
+    },
+    {
+      "id": "moving-cluster-united states-huang + jensen",
+      "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+      "brief": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 73,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -327,52 +500,6 @@
       "path": "/us/entity/how-jensen-huang-operates-as-silicon-valley-s-most-powerful-deal-maker/"
     },
     {
-      "id": "now-cluster-united states-james + brown",
-      "title": "James Brown, Prince and the joy of Groove Is in the Heart: 10 tracks that made Maceo Parker a titan of funk",
-      "brief": "James Brown, Prince and the joy of Groove Is in the Heart: 10 tracks that made Maceo Parker a titan of funk.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "The New York Times"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/977a55981d2d77f1136dacc2e1ba6977e0b3a1d2/0_269_2730_2184/master/2730.jpg?width=140&quality=85&auto=format&fit=max&s=05a546817c5de1bd448e60f19305d0fe"
-      ],
-      "evidence": [
-        {
-          "title": "James Brown, Prince and the joy of Groove Is in the Heart: 10 tracks that made Maceo Parker a titan of funk",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-03T10:42:34.000Z",
-          "sourceUrl": "https://www.theguardian.com/music/2026/dec/03/maceo-parker-james-brown-prince-groove-is-in-the-heart-funk?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/977a55981d2d77f1136dacc2e1ba6977e0b3a1d2/0_269_2730_2184/master/2730.jpg?width=140&quality=85&auto=format&fit=max&s=05a546817c5de1bd448e60f19305d0fe"
-        },
-        {
-          "title": "Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-02T18:00:35.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/james-brown-prince-and-the-joy-of-groove-is-in-the-heart-10-tracks-that-made-mac/"
-    },
-    {
       "id": "moving-cluster-united states-crazy + november",
       "title": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s",
       "brief": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s.",
@@ -381,13 +508,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -420,77 +547,67 @@
       "path": "/us/entity/crazy-november-record-heat-was-so-far-above-normal-that-it-hit-levels-not-expect/"
     },
     {
-      "id": "moving-cluster-united states-style + rifles",
-      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-      "brief": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 10,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/fe07aa79-58c6-4aed-84d5-85ccbd07eb41/thumbnail/1200x630/e9e733322e692161f7ef442278495ba4/cbsn-fusion-supreme-court-appears-split-on-ar-15-bans-thumbnail.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-03T09:00:07.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-takeaways-jzwh/02dc-scotus-takeaways-jzwh-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-03T05:37:47.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-scotus-khqf/02dc-scotus-khqf-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Supreme Court appears split on AR-15 bans",
-          "source": "CBS News",
-          "publishedAt": "2026-12-03T01:50:02.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/fe07aa79-58c6-4aed-84d5-85ccbd07eb41/thumbnail/1200x630/e9e733322e692161f7ef442278495ba4/cbsn-fusion-supreme-court-appears-split-on-ar-15-bans-thumbnail.jpg"
-        }
-      ],
-      "path": "/us/entity/7-takeaways-from-the-supreme-court-arguments-over-ar-15-style-rifles/"
-    },
-    {
-      "id": "fading-cluster-united states-court + rules",
-      "title": "Fort Hood shooter's execution by firing squad can move forward, court rules",
-      "brief": "Fort Hood shooter's execution by firing squad can move forward, court rules.",
+      "id": "fading-cluster-united states-trump + finds",
+      "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+      "brief": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 8,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
+      "alertTriggers": [
+        "Crosses several sources"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-10/261002-ice-officers-sjr-1212-025ceb.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/4abebce5-9fae-4611-9dd6-9b42b5f272ab/thumbnail/1200x630/fdd4fa0552759f626547c6d34f7bbf10/gettyimages-2305849527.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
+          "source": "NBC News",
+          "publishedAt": "2026-12-03T09:08:31.524Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/trump-ice-hiring-surge-came-steep-cuts-officer-training-watchdog-rcna612558?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-10/261002-ice-officers-sjr-1212-025ceb.jpg"
+        },
+        {
+          "title": "ICE weakened training requirements for new recruits as it ramped up hiring, federal watchdog finds",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T03:41:43.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/4abebce5-9fae-4611-9dd6-9b42b5f272ab/thumbnail/1200x630/fdd4fa0552759f626547c6d34f7bbf10/gettyimages-2305849527.jpg"
+        }
+      ],
+      "path": "/us/entity/trump-s-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds/"
+    },
+    {
+      "id": "fading-cluster-united states-court + decision",
+      "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+      "brief": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "7h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 46,
       "alertTriggers": [
         "Crosses several sources"
       ],
@@ -519,53 +636,7 @@
           "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/4ac85b0c-5d54-4365-a6f1-d30a53698c28/thumbnail/1200x630/8b7c619c03a774b01b493c0fed731af6/cbsn-fusion-fort-hood-shooters-execution-firing-squad-can-move-forward-court-rules-thumbnail.jpg"
         }
       ],
-      "path": "/us/entity/fort-hood-shooter-s-execution-by-firing-squad-can-move-forward-court-rules/"
-    },
-    {
-      "id": "fading-cluster-united states-trump + senate",
-      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-      "brief": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "15h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 41,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "NPR Politics"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-cong-epstein-pklq/02dc-cong-epstein-pklq-mediumSquareAt3X.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5731x3821+0+0/resize/5731x3821!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4b%2F43%2F39d3db674b2a97cc7db4e4eed3cd%2Fgettyimages-2307880171.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-02T20:31:16.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-cong-epstein-pklq/02dc-cong-epstein-pklq-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-02T19:11:42.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5731x3821+0+0/resize/5731x3821!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4b%2F43%2F39d3db674b2a97cc7db4e4eed3cd%2Fgettyimages-2307880171.jpg"
-        }
-      ],
-      "path": "/us/entity/second-epstein-transparency-bill-heads-to-trump-after-a-unanimous-senate-vote/"
+      "path": "/us/entity/court-overturns-decision-to-delay-execution-of-nidal-hasan-fort-hood-shooter/"
     }
   ]
 }
