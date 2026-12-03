@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-03T16:00:47.903Z",
+  "updatedAt": "2026-12-03T17:00:47.832Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "513,430 links analyzed",
-  "dayScanLabel": "8,218 links scanned in 24h",
+  "ambientPulseLabel": "514,246 links analyzed",
+  "dayScanLabel": "8,207 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,23 +16,95 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-united states-jensen + huang",
+    "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+    "brief": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\".",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 39,
+    "sourceCount": 6,
+    "itemCount": 17,
+    "freshness": "fresh now",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "The New York Times",
+      "CBS News",
+      "The New York Times Politics",
+      "NBC News Politics",
+      "NBC News"
+    ],
+    "images": [
+      "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
+      "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-jcbl/03jensen-huang-live-timeline-jcbl-mediumSquareAt3X.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796313960778_nbc_spec_warner_huang_trump_261203_S3_1920x1080-f48f7k.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-03T16:41:51.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+        "source": "CBS News",
+        "publishedAt": "2026-12-03T16:36:32.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/senator-lambasts-jensen-huang-at-nvidia-hearing-it-seems-you-believe-you-are-above-the-law/?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
+      {
+        "title": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China",
+        "source": "CBS News",
+        "publishedAt": "2026-12-03T16:17:42.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/watch-warren-grills-huang-about-nvidia-chips-possibly-being-diverted-to-china/?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
+      {
+        "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+        "source": "The New York Times Politics",
+        "publishedAt": "2026-12-03T16:15:04.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-jcbl/03jensen-huang-live-timeline-jcbl-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "Jensen Huang says Nvidia visits to Megaspeed data centers showed no evidence of chip smuggling",
+        "source": "CBS News",
+        "publishedAt": "2026-12-03T16:13:54.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/jensen-huang-says-nvidia-visits-to-megaspeed-data-centers-showed-no-evidence-of-chip-smuggling/?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      }
+    ],
+    "path": "/us/entity/senator-lambasts-jensen-huang-at-nvidia-hearing-it-seems-you-believe-you-are-abo/"
+  },
   "signals": [
     {
       "id": "now-cluster-united states-jensen + huang",
-      "title": "Jensen Huang says he believes computers with Nvidia chips are being smuggled to China",
-      "brief": "Jensen Huang says he believes computers with Nvidia chips are being smuggled to China.",
+      "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+      "brief": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\".",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 29,
-      "sourceCount": 4,
-      "itemCount": 9,
+      "strength": 39,
+      "sourceCount": 6,
+      "itemCount": 17,
       "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -41,54 +113,55 @@
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "NBC News Politics",
         "The New York Times",
-        "NPR Politics"
+        "CBS News",
+        "The New York Times Politics",
+        "NBC News Politics",
+        "NBC News"
       ],
       "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/ab0a47ba-775e-40f9-833e-bbbc324b9039/thumbnail/1200x630/4bdf79bb094938d2be0fb8604b25b94f/cbsn-fusion-jensen-huang-says-he-believes-computers-with-nvidia-chips-are-being-smuggled-to-china-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-jcbl/03jensen-huang-live-timeline-jcbl-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796313960778_nbc_spec_warner_huang_trump_261203_S3_1920x1080-f48f7k.jpg"
       ],
       "evidence": [
         {
-          "title": "Jensen Huang says he believes computers with Nvidia chips are being smuggled to China",
-          "source": "CBS News",
-          "publishedAt": "2026-12-03T15:45:20.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/jensen-huang-says-he-believes-computers-with-nvidia-chips-are-being-smuggled-to-china/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/ab0a47ba-775e-40f9-833e-bbbc324b9039/thumbnail/1200x630/4bdf79bb094938d2be0fb8604b25b94f/cbsn-fusion-jensen-huang-says-he-believes-computers-with-nvidia-chips-are-being-smuggled-to-china-thumbnail.jpg"
-        },
-        {
-          "title": "Watch: Jensen Huang's opening statement at hearing on Nvidia, alleged China ties",
-          "source": "CBS News",
-          "publishedAt": "2026-12-03T15:40:29.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/watch-jensen-huangs-opening-statement-at-hearing-on-nvidia-chinese/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Huang does not believe Megaspeed diverted chips to China",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-03T15:34:41.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/huang-does-not-believe-megaspeed-diverted-chips-to-china-274581573751?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Jensen Huang \"needs to stay in his lane\" in Senate hearing, tech writer says",
-          "source": "CBS News",
-          "publishedAt": "2026-12-03T15:30:56.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/jensen-huang-needs-to-stay-in-his-lane-in-senate-hearing-tech-writer-says/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him",
+          "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
           "source": "The New York Times",
-          "publishedAt": "2026-12-03T12:02:31.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg"
+          "publishedAt": "2026-12-03T16:41:51.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T16:36:32.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/senator-lambasts-jensen-huang-at-nvidia-hearing-it-seems-you-believe-you-are-above-the-law/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T16:17:42.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/watch-warren-grills-huang-about-nvidia-chips-possibly-being-diverted-to-china/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-03T16:15:04.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-jcbl/03jensen-huang-live-timeline-jcbl-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Jensen Huang says Nvidia visits to Megaspeed data centers showed no evidence of chip smuggling",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T16:13:54.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/jensen-huang-says-nvidia-visits-to-megaspeed-data-centers-showed-no-evidence-of-chip-smuggling/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/us/entity/jensen-huang-says-he-believes-computers-with-nvidia-chips-are-being-smuggled-to/"
+      "path": "/us/entity/senator-lambasts-jensen-huang-at-nvidia-hearing-it-seems-you-believe-you-are-abo/"
     },
     {
       "id": "now-cluster-united states-trump + administration",
@@ -99,10 +172,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 27,
+      "strength": 26,
       "sourceCount": 4,
-      "itemCount": 6,
-      "freshness": "fresh now",
+      "itemCount": 5,
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -122,7 +195,6 @@
         "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-osha-quartz-wgvc/03biz-osha-quartz-wgvc-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/09/04/well/00HFOWELL-SCHOOL-MEALS1/00HFOWELL-SCHOOL-MEALS1-mediumSquareAt3X.jpg",
         "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fde%2F2f8f327a49f48646c36fe10ebafb%2Fgettyimages-2259264060.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/7716x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg",
         "https://static01.nyt.com/images/2026/07/30/multimedia/HFOWELL-UPF-EO1-pktj/HFOWELL-UPF-EO1-pktj-mediumSquareAt3X.jpg"
       ],
       "evidence": [
@@ -148,26 +220,26 @@
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fde%2F2f8f327a49f48646c36fe10ebafb%2Fgettyimages-2259264060.jpg"
         },
         {
-          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-03T04:32:36.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/7716x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg"
-        },
-        {
           "title": "Trump Administration Proposes First Definition for Ultraprocessed Foods",
           "source": "The New York Times",
           "publishedAt": "2026-12-02T23:27:07.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/07/30/multimedia/HFOWELL-UPF-EO1-pktj/HFOWELL-UPF-EO1-pktj-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-02T22:31:47.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/09/04/well/00HFOWELL-SCHOOL-MEALS1/00HFOWELL-SCHOOL-MEALS1-mediumSquareAt3X.jpg"
         }
       ],
       "path": "/us/entity/the-trump-administration-is-calling-for-changes-to-school-lunches-here-s-what-th/"
     },
     {
       "id": "now-cluster-united states-prices + plunge",
-      "title": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems",
-      "brief": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems.",
+      "title": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption",
+      "brief": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -187,15 +259,23 @@
       ],
       "isHotNews": false,
       "sources": [
+        "The New York Times",
         "NBC News",
-        "The Verge",
-        "The New York Times"
+        "The Verge"
       ],
       "images": [
+        "https://static01.nyt.com/images/2026/12/03/multimedia/crypto-markets-promo-vqgl/crypto-markets-promo-vqgl-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261203-bitcoin-hong-kong-mn-0920-b0b0b4.jpg",
         "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
       ],
       "evidence": [
+        {
+          "title": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-03T16:43:44.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/crypto-markets-promo-vqgl/crypto-markets-promo-vqgl-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Crypto prices plunge on concerns that AI could undermine digital security",
           "source": "NBC News",
@@ -209,16 +289,9 @@
           "publishedAt": "2026-12-03T15:16:24.000Z",
           "sourceUrl": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security?utm_source=lootura.com&ref=lootura.com",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-03T14:16:14.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
-      "path": "/us/entity/crypto-prices-plunge-on-fears-of-a-i-attacking-encryption-systems/"
+      "path": "/us/entity/crypto-prices-plunge-on-fears-of-a-i-attacks-on-foundations-of-encryption/"
     },
     {
       "id": "moving-cluster-united states-court + fort",
@@ -229,10 +302,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -278,6 +351,61 @@
       "path": "/us/entity/fort-hood-shooter-asks-supreme-court-to-pause-execution-by-firing-squad/"
     },
     {
+      "id": "now-cluster-united states-alice + huang",
+      "title": "Huang admits he did not share with Nvidia press team that he had sex with Alice Huang",
+      "brief": "Huang admits he did not share with Nvidia press team that he had sex with Alice Huang.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "NBC News Politics"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796315662504_nbc_spec_kennedy_huang_redflags_261203_S3_1920x1080-z0fcey.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796313584794_nbc_spec_huang_spokesperson_sex_261203_S3_1920x1080-bovvju.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Watch: Van Hollen questions Huang about relationship with Alice Huang, Megaspeed",
+          "source": "CBS News",
+          "publishedAt": "2026-12-03T16:50:36.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/watch-van-hollen-questions-huang-about-relationship-with-alice-huang-megaspeed/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Kennedy asks Jensen Huang about 'red flags' he missed with Alice Huang",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-03T16:34:29.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/kennedy-asks-jensen-huang-about-red-flags-he-missed-with-alice-huang-274587717551?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796315662504_nbc_spec_kennedy_huang_redflags_261203_S3_1920x1080-z0fcey.jpg"
+        },
+        {
+          "title": "Huang admits he did not share with Nvidia press team that he had sex with Alice Huang",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-03T15:59:49.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/huang-admits-he-did-not-share-with-nvidia-press-team-that-he-had-sex-with-alice-huang-274582597915?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796313584794_nbc_spec_huang_spokesperson_sex_261203_S3_1920x1080-bovvju.jpg"
+        }
+      ],
+      "path": "/us/entity/huang-admits-he-did-not-share-with-nvidia-press-team-that-he-had-sex-with-alice/"
+    },
+    {
       "id": "moving-cluster-united states-style + rifles",
       "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
       "brief": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles.",
@@ -286,13 +414,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -333,100 +461,7 @@
       "path": "/us/entity/7-takeaways-from-the-supreme-court-arguments-over-ar-15-style-rifles/"
     },
     {
-      "id": "now-cluster-united states-more + harry",
-      "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-      "brief": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times World"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/03/multimedia/03int-uk-royals-01-hlmt/03int-uk-royals-01-hlmt-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Harry and Meghan's request for publicly funded protection denied again",
-          "source": "CBS News",
-          "publishedAt": "2026-12-03T15:43:18.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-03T15:05:50.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-uk-royals-01-hlmt/03int-uk-royals-01-hlmt-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/harry-and-meghan-are-denied-taxpayer-funded-security-once-more/"
-    },
-    {
-      "id": "moving-cluster-united states-russian + strikes",
-      "title": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’",
-      "brief": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "NBC News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261203-russia-ukraine-mb-1026-82da96.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-03T14:43:54.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’",
-          "source": "NBC News",
-          "publishedAt": "2026-12-03T12:39:17.981Z",
-          "sourceUrl": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261203-russia-ukraine-mb-1026-82da96.jpg"
-        }
-      ],
-      "path": "/us/entity/russia-hammers-kyiv-with-a-wave-of-deadly-daylight-strikes-every-blast-is-a-lott/"
-    },
-    {
-      "id": "moving-cluster-united states-california + here",
+      "id": "moving-cluster-united states-here + california",
       "title": "The El Niño storms battering California's coast are a window into its climate future",
       "brief": "The El Niño storms battering California's coast are a window into its climate future.",
       "whyItMatters": "",
@@ -434,13 +469,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
