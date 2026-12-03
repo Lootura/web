@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-03T04:00:47.669Z",
+  "updatedAt": "2026-12-03T05:00:47.656Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "356.859 enlaces analizados",
-  "dayScanLabel": "4.230 enlaces escaneados en 24h",
+  "ambientPulseLabel": "357.277 enlaces analizados",
+  "dayScanLabel": "4.226 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,78 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-real + sociedad",
-      "title": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo|Comienza el choque",
-      "brief": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo|Comienza el choque.",
+      "id": "now-cluster-españa-sanchez + contra",
+      "title": "La UCO apunta contra el ministro de Justicia: «El presidente le dijo a Bolaños: 'haz lo que te diga Leire'»",
+      "brief": "La UCO apunta contra el ministro de Justicia: «El presidente le dijo a Bolaños: 'haz lo que te diga Leire'».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 20,
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
       "sourceCount": 3,
-      "itemCount": 9,
-      "freshness": "5h fresca",
+      "itemCount": 3,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "Cadena SER",
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://cadenaser.com/resizer/v2/JZKENAE5QBMXDPDD6UAZHNUXBM.jpg?auth=c3ea10a38ed6dac2edcfd27cc27ea1822ba70b31873932e4e6d43562a7a698e5&quality=70&width=1200&height=675&smart=true",
+        "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e",
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/bolanosanchez-RfuvCaJDM2v6E2sv2gqqiHO-1200x840@RC.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "La UCO apunta a Sánchez en la trama Leire | Sigue en directo 'El Pulso'",
+          "source": "Cadena SER",
+          "publishedAt": "2026-12-03T04:51:06.735Z",
+          "sourceUrl": "https://cadenaser.com/nacional/2026/12/03/la-uco-apunta-a-sanchez-en-la-trama-leire-sigue-en-directo-el-pulso-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/JZKENAE5QBMXDPDD6UAZHNUXBM.jpg?auth=c3ea10a38ed6dac2edcfd27cc27ea1822ba70b31873932e4e6d43562a7a698e5&quality=70&width=1200&height=675&smart=true"
+        },
+        {
+          "title": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
+          "source": "El País",
+          "publishedAt": "2026-12-02T19:43:12.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/76MJAXGZ6JEJJI4RMJ6RE4OLPY.jpg?auth=b95b14a301a7e8fac19aa3a9bf36a51acc2f57e1f9363cc350893600b57dbb6e"
+        },
+        {
+          "title": "La UCO apunta contra el ministro de Justicia: «El presidente le dijo a Bolaños: 'haz lo que te diga Leire'»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T14:46:42.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/uco-apunta-ministro-justicia-presidente-dijo-bolanos-20261202154642-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/02/bolanosanchez-RfuvCaJDM2v6E2sv2gqqiHO-1200x840@RC.jpeg"
+        }
+      ],
+      "path": "/es/entity/la-uco-apunta-contra-el-ministro-de-justicia-el-presidente-le-dijo-a-bolanos-haz/"
+    },
+    {
+      "id": "moving-cluster-españa-real + sociedad",
+      "title": "Así te hemos contado el Real Sociedad - Real Madrid: «Qué dolor de partido...»",
+      "brief": "Así te hemos contado el Real Sociedad - Real Madrid: «Qué dolor de partido...».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 15,
+      "sourceCount": 3,
+      "itemCount": 5,
+      "freshness": "9h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 88,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -46,34 +103,13 @@
         "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/LRDRHFMFJJBS5J5AYNHQNR3CAE.jpg?auth=c1f6d9f1f57588d3a7ce61309de427627986e62438dc7a41765465faa08928c9",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962505842966.jpg",
-        "https://imagenes.elpais.com/resizer/v2/4NLIIFACYNNSVFHVLNV7L6QUZE.jpg?auth=b9233864e71c12b1848e6613d7b19bac71e4adc2c9ea43b0af643d18aad30f29",
         "https://imagenes.elpais.com/resizer/v2/BCMICA2CEJOEDA7YKTJAY5HYJM.jpg?auth=7c85b295ee29148aee3dc2d68f37bb6573731ddfddde3ba88d7fc50759a0a982",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962417821903.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962417821903.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/1521130864-k49-U40685480342HUG-1200x840@Diario%20Vasco.JPG",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/once-k3LC-U40659477936m1C-1200x840@Diario%20Vasco.jpg",
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/realmadrid-006-k7wF-U406765389042Q-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
-        {
-          "title": "Lamine hace buena a la defensa del Barça",
-          "source": "El País",
-          "publishedAt": "2026-12-02T23:04:15.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-02/lamine-hace-buena-a-la-defensa-del-barca.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LRDRHFMFJJBS5J5AYNHQNR3CAE.jpg?auth=c1f6d9f1f57588d3a7ce61309de427627986e62438dc7a41765465faa08928c9"
-        },
-        {
-          "title": "Lamine lanza al Barça ante un Atlético que murió en la orilla",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-02T22:33:01.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/02/6b1088d5e4d4d8e46f8b458c.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962505842966.jpg"
-        },
-        {
-          "title": "Barcelona - Atlético de Madrid, en vivo, el partido de LaLiga en directo| Lamine amplía la ventaja para el Barça en el inicio del segundo tiempo",
-          "source": "El País",
-          "publishedAt": "2026-12-02T21:53:23.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-02/barcelona-atletico-de-madrid-en-vivo-el-partido-de-laliga-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/4NLIIFACYNNSVFHVLNV7L6QUZE.jpg?auth=b9233864e71c12b1848e6613d7b19bac71e4adc2c9ea43b0af643d18aad30f29"
-        },
         {
           "title": "El Madrid de Güler derrite a la Real Sociedad",
           "source": "El País",
@@ -87,26 +123,47 @@
           "publishedAt": "2026-12-02T20:12:39.000Z",
           "sourceUrl": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/02/6b10798be9cf4a1d7a8b459e.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962417821903.jpg"
+        },
+        {
+          "title": "Paseo ante una Real Sociedad sin sangre",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T19:54:00.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/real-sociedad-queda-argumentos-ante-madrid-20261202205359-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/1521130864-k49-U40685480342HUG-1200x840@Diario%20Vasco.JPG"
+        },
+        {
+          "title": "Así te hemos contado el Real Sociedad - Real Madrid: «Qué dolor de partido...»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T16:54:23.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/sigue-directo-real-sociedad-real-madrid-20261202175422-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/once-k3LC-U40659477936m1C-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "Bellingham no jugará esta tarde ante la Real Sociedad",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T13:27:05.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/bellingham-jugara-tarde-ante-real-sociedad-20261202142705-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/02/realmadrid-006-k7wF-U406765389042Q-1200x840@Diario%20Vasco.jpg"
         }
       ],
-      "path": "/es/entity/real-sociedad-real-madrid-en-directo-el-partido-de-laliga-en-vivo-comienza-el-ch/"
+      "path": "/es/entity/asi-te-hemos-contado-el-real-sociedad-real-madrid-que-dolor-de-partido/"
     },
     {
-      "id": "now-cluster-españa-francina + armengol",
+      "id": "moving-cluster-españa-francina + armengol",
       "title": "Francina Armengol presidirá la Gestora que dirigirá la sucesión de Sánchez tras recibir el apoyo de las federaciones del PSOE",
       "brief": "Francina Armengol presidirá la Gestora que dirigirá la sucesión de Sánchez tras recibir el apoyo de las federaciones del PSOE.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
       "strength": 15,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 80,
+      "alertScore": 84,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -165,10 +222,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -201,97 +258,60 @@
       "path": "/es/entity/una-joven-expulsada-de-los-testigos-de-jehova-protagoniza-la-nueva-pelicula-de-a/"
     },
     {
-      "id": "moving-cluster-españa-leticia + sabater",
-      "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
-      "brief": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio».",
+      "id": "now-cluster-españa-barca + partido",
+      "title": "Barcelona - Atlético de Madrid, en vivo, el partido de LaLiga en directo| Lamine amplía la ventaja para el Barça en el inicio del segundo tiempo",
+      "brief": "Barcelona - Atlético de Madrid, en vivo, el partido de LaLiga en directo| Lamine amplía la ventaja para el Barça en el inicio del segundo tiempo.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "12h fresca",
+      "itemCount": 3,
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 64,
+      "alertScore": 63,
       "alertTriggers": [
         "Cruza varias fuentes",
+        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El Diario Vasco"
+        "El País",
+        "El Mundo"
       ],
       "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg",
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
+        "https://imagenes.elpais.com/resizer/v2/LRDRHFMFJJBS5J5AYNHQNR3CAE.jpg?auth=c1f6d9f1f57588d3a7ce61309de427627986e62438dc7a41765465faa08928c9",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962505842966.jpg",
+        "https://imagenes.elpais.com/resizer/v2/4NLIIFACYNNSVFHVLNV7L6QUZE.jpg?auth=b9233864e71c12b1848e6613d7b19bac71e4adc2c9ea43b0af643d18aad30f29"
       ],
       "evidence": [
         {
-          "title": "Leticia Sabater impartirá una clase en esta universidad española",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T16:20:30.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/leticia-sabater-impartira-clase-universidad-espanola-20261202172030-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg"
+          "title": "Lamine hace buena a la defensa del Barça",
+          "source": "El País",
+          "publishedAt": "2026-12-02T23:04:15.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-02/lamine-hace-buena-a-la-defensa-del-barca.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/LRDRHFMFJJBS5J5AYNHQNR3CAE.jpg?auth=c1f6d9f1f57588d3a7ce61309de427627986e62438dc7a41765465faa08928c9"
         },
         {
-          "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T14:41:26.000Z",
-          "sourceUrl": "https://www.diariovasco.com/gente-estilo/leticia-sabater-impartira-masterclass-sobre-comunicacion-reinvencion-universidad-20261202153935-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/leticia-sabater-impartira-una-masterclass-en-la-universidad-para-mi-es-mucho-mas/"
-    },
-    {
-      "id": "moving-cluster-españa-michelin + diario",
-      "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
-      "brief": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "12h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "La vuelta a casa de Bruno Oteiza: «Las reservas se han disparado tras la estrella Michelin»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T15:35:55.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/bruno-oteiza-reservas-gatxupa-estrella-michelin-20261202163446-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
+          "title": "Lamine lanza al Barça ante un Atlético que murió en la orilla",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-02T22:33:01.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/02/6b1088d5e4d4d8e46f8b458c.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962505842966.jpg"
         },
         {
-          "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-02T15:10:03.000Z",
-          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/benat-ormaetxea-carne-caza-grasa-saludable-cuerpo-20261202141440-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Barcelona - Atlético de Madrid, en vivo, el partido de LaLiga en directo| Lamine amplía la ventaja para el Barça en el inicio del segundo tiempo",
+          "source": "El País",
+          "publishedAt": "2026-12-02T21:53:23.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-02/barcelona-atletico-de-madrid-en-vivo-el-partido-de-laliga-en-directo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/4NLIIFACYNNSVFHVLNV7L6QUZE.jpg?auth=b9233864e71c12b1848e6613d7b19bac71e4adc2c9ea43b0af643d18aad30f29"
         }
       ],
-      "path": "/es/entity/benat-ormaetxea-la-nueva-estrella-michelin-a-diario-desayuno-una-tortilla-france/"
+      "path": "/es/entity/barcelona-atletico-de-madrid-en-vivo-el-partido-de-laliga-en-directo-lamine-ampl/"
     },
     {
       "id": "now-cluster-españa-guia + michelin",
@@ -305,7 +325,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -340,6 +360,53 @@
       "path": "/es/entity/el-restaurante-de-bilbao-premiado-por-su-excelente-relacion-calidad-precio-por-l/"
     },
     {
+      "id": "moving-cluster-españa-leticia + sabater",
+      "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
+      "brief": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "13h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 59,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Leticia Sabater impartirá una clase en esta universidad española",
+          "source": "El Correo",
+          "publishedAt": "2026-12-02T16:20:30.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/leticia-sabater-impartira-clase-universidad-espanola-20261202172030-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/02/leticia-sabater-profesora-universidad-2-kGAF-U40680120532x1H-1200x840@El%20Correo.jpg"
+        },
+        {
+          "title": "Leticia Sabater impartirá una masterclass en la universidad: «Para mí es mucho más importante que un premio»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-02T14:41:26.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gente-estilo/leticia-sabater-impartira-masterclass-sobre-comunicacion-reinvencion-universidad-20261202153935-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/gente-estilo/2026/12/02/Leticia-kdSD-U40677931481ilB-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/leticia-sabater-impartira-una-masterclass-en-la-universidad-para-mi-es-mucho-mas/"
+    },
+    {
       "id": "now-cluster-españa-real + contra",
       "title": "Mourinho agita la teoría de una mano negra arbitral contra el Real Madrid: “Se han asustado con tantas victorias seguidas”",
       "brief": "Mourinho agita la teoría de una mano negra arbitral contra el Real Madrid: “Se han asustado con tantas victorias seguidas”.",
@@ -348,13 +415,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 60,
+      "alertScore": 54,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -387,24 +454,23 @@
       "path": "/es/entity/mourinho-agita-la-teoria-de-una-mano-negra-arbitral-contra-el-real-madrid-se-han/"
     },
     {
-      "id": "moving-cluster-españa-gobierno + vasco",
-      "title": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones",
-      "brief": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones.",
+      "id": "fading-cluster-españa-michelin + mejor",
+      "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
+      "brief": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior».",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "16h fresca",
+      "freshness": "13h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 59,
+      "alertScore": 41,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -412,26 +478,25 @@
         "El Correo"
       ],
       "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/02/otxandiano-U201481546715ANB-R8YPDOehcRLVl4o7E4PoAuJ-1200x838@Diario%20Vasco.JPG",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/02/otxandiano-pradales-Rat9d9L4mD01s4bzQog7xMM-1200x840@El%20Correo.jpg"
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
         {
-          "title": "EH Bildu se abstendrá gratis en los presupuestos del Gobierno Vasco y de las tres diputaciones",
+          "title": "La vuelta a casa de Bruno Oteiza: «Las reservas se han disparado tras la estrella Michelin»",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-02T11:45:57.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/bildu-abstendra-presupuestos-gobierno-vasco-diputaciones-tres-territorios-20261202124538-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/02/otxandiano-U201481546715ANB-R8YPDOehcRLVl4o7E4PoAuJ-1200x838@Diario%20Vasco.JPG"
+          "publishedAt": "2026-12-02T15:35:55.000Z",
+          "sourceUrl": "https://www.diariovasco.com/san-sebastian/bruno-oteiza-reservas-gatxupa-estrella-michelin-20261202163446-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/02/1521118219-kATC-U40679272526H2H-1200x840@Diario%20Vasco.jpg"
         },
         {
-          "title": "Bildu se abstendrá gratis en los Presupuestos de PNV y PSE para el Gobierno vasco y las tres diputaciones",
+          "title": "Beñat Ormaetxea, la nueva estrella Michelin: «A diario desayuno una tortilla francesa y procuro que sea mejor que la del día anterior»",
           "source": "El Correo",
-          "publishedAt": "2026-12-02T11:35:51.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/bildu-abstendra-gratis-presupuestos-pnv-pse-gobierno-20261202123550-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/02/otxandiano-pradales-Rat9d9L4mD01s4bzQog7xMM-1200x840@El%20Correo.jpg"
+          "publishedAt": "2026-12-02T15:10:03.000Z",
+          "sourceUrl": "https://www.elcorreo.com/jantour/cocineros/benat-ormaetxea-carne-caza-grasa-saludable-cuerpo-20261202141440-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/bildu-se-abstendra-gratis-en-los-presupuestos-de-pnv-y-pse-para-el-gobierno-vasc/"
+      "path": "/es/entity/benat-ormaetxea-la-nueva-estrella-michelin-a-diario-desayuno-una-tortilla-france/"
     }
   ]
 }
