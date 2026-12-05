@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-05T19:00:47.887Z",
+  "updatedAt": "2026-12-05T20:00:48.309Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "378.493 enlaces analizados",
-  "dayScanLabel": "4.207 enlaces escaneados en 24h",
+  "ambientPulseLabel": "378.921 enlaces analizados",
+  "dayScanLabel": "4.218 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,62 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-psoe + partido",
+      "title": "El PSOE pone en marcha la gestora que pilotará su etapa sin Sánchez: «Este partido tiene esperanza»",
+      "brief": "El PSOE pone en marcha la gestora que pilotará su etapa sin Sánchez: «Este partido tiene esperanza».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964904733800.jpg",
+        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/05/armengol-psoe-kd9B-REMzqsqGREMJYh3ffCAaGVI-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Los barones quieren más peso en el nuevo PSOE post Sánchez tras sus años de concentración de poder",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T18:56:54.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/05/6b13d6b1fc6c83ce628b4596.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964904733800.jpg"
+        },
+        {
+          "title": "El PSOE pone en marcha la gestora que pilotará su etapa sin Sánchez: «Este partido tiene esperanza»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-05T11:03:50.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/psoe-pone-marcha-gestora-pilotara-etapa-sanchez-20261205120257-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/05/armengol-psoe-kd9B-REMzqsqGREMJYh3ffCAaGVI-1200x840@RC.jpg"
+        },
+        {
+          "title": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-05T10:11:24.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/eneko-andueza-pide-comite-psoe-dialogo-territorios-nuevo-proyecto-ilusion-20261205111051-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/el-psoe-pone-en-marcha-la-gestora-que-pilotara-su-etapa-sin-sanchez-este-partido/"
+    },
+    {
       "id": "moving-cluster-españa-detenido + catalan",
       "title": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña",
       "brief": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña.",
@@ -27,13 +83,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -83,75 +139,50 @@
       "path": "/es/entity/el-estudiante-catalan-detenido-por-el-ice-en-estados-unidos-ya-ha-regresado-a-ca/"
     },
     {
-      "id": "moving-cluster-españa-psoe + gestora",
-      "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
-      "brief": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”.",
+      "id": "now-cluster-españa-nidal + hasan",
+      "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+      "brief": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 5,
-      "freshness": "5h fresca",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 94,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
         "El Mundo",
-        "El Correo"
+        "El País"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg",
-        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/05/armengol-psoe-kd9B-REMzqsqGREMJYh3ffCAaGVI-1200x840@RC.jpg"
+        "https://e01-phantom-elmundo.uecdn.es/cac78b4fc84830a3d31bf3a37fc05e90/crop/0x0/998x665/f/webp/assets/multimedia/imagenes/2026/12/05/17964998032788.jpg"
       ],
       "evidence": [
         {
-          "title": "El primer discurso de Francina Armengol como presidenta de la comisión gestora del PSOE, en siete titulares",
-          "source": "El País",
-          "publishedAt": "2026-12-05T14:22:29.000Z",
-          "sourceUrl": "https://elpais.com/videos/2026-12-05/el-primer-discurso-de-francina-armengol-como-presidenta-de-la-comision-gestora-del-psoe-en-siete-titulares.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+          "title": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
           "source": "El Mundo",
-          "publishedAt": "2026-12-05T12:55:39.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg"
+          "publishedAt": "2026-12-05T19:48:11.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/05/6b1468adfdddffc3248b459b.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/cac78b4fc84830a3d31bf3a37fc05e90/crop/0x0/998x665/f/webp/assets/multimedia/imagenes/2026/12/05/17964998032788.jpg"
         },
         {
-          "title": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-05T12:40:54.000Z",
-          "sourceUrl": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg"
-        },
-        {
-          "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+          "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
           "source": "El País",
-          "publishedAt": "2026-12-05T12:20:53.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-05T19:23:00.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "El PSOE pone en marcha la gestora que pilotará su etapa sin Sánchez: «Este partido tiene esperanza»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-05T11:03:50.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/psoe-pone-marcha-gestora-pilotara-etapa-sanchez-20261205120257-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/05/armengol-psoe-kd9B-REMzqsqGREMJYh3ffCAaGVI-1200x840@RC.jpg"
         }
       ],
-      "path": "/es/entity/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nu/"
+      "path": "/es/entity/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-h/"
     },
     {
       "id": "now-cluster-españa-hombre + mossos",
@@ -162,10 +193,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -209,10 +240,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -226,6 +257,7 @@
         "El País"
       ],
       "images": [
+        "https://s1.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/05/san-lorenzo-kja-U40737249003lgE-1200x840@RC.jpg",
         "https://imagenes.elpais.com/resizer/v2/WHAULYYJQRARRJEVZFGIUEV24U.webp?auth=2a815aa32494588a46c3653e4a2415324a2943116a180665f1ee696ae07bfed3"
       ],
       "evidence": [
@@ -234,7 +266,7 @@
           "source": "El Correo",
           "publishedAt": "2026-12-05T18:11:54.000Z",
           "sourceUrl": "https://www.elcorreo.com/sociedad/hombre-muere-embestido-toro-finca-ciudad-real-20261205191154-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/05/san-lorenzo-kja-U40737249003lgE-1200x840@RC.jpg"
         },
         {
           "title": "Muere un cazador de 86 años tras ser embestido por un toro en San Lorenzo de Calatrava (Ciudad Real)",
@@ -247,18 +279,18 @@
       "path": "/es/entity/muere-un-cazador-de-86-anos-tras-ser-embestido-por-un-toro-en-san-lorenzo-de-cal/"
     },
     {
-      "id": "now-cluster-españa-detenido + lider",
+      "id": "moving-cluster-españa-detenido + lider",
       "title": "Detenido en el aeropuerto de Madrid el líder de Revuelta, la antigua rama juvenil de Vox",
       "brief": "Detenido en el aeropuerto de Madrid el líder de Revuelta, la antigua rama juvenil de Vox.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -294,64 +326,18 @@
       "path": "/es/entity/detenido-en-el-aeropuerto-de-madrid-el-lider-de-revuelta-la-antigua-rama-juvenil/"
     },
     {
-      "id": "now-cluster-españa-psoe + sanchez",
-      "title": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez",
-      "brief": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/05/andueza-pse-R664RppPZniLdqYjywLUhSM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Andueza pide más voz para los territorios para así poder «reconocernos todos en los acuerdos»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-05T17:50:19.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/andueza-pide-voz-territorios-poder-reconocernos-acuerdos-20261205185019-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/05/andueza-pse-R664RppPZniLdqYjywLUhSM-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-05T10:11:24.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/eneko-andueza-pide-comite-psoe-dialogo-territorios-nuevo-proyecto-ilusion-20261205111051-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/andueza-pide-en-el-comite-del-psoe-mas-dialogo-entre-territorios-para-un-nuevo-p/"
-    },
-    {
       "id": "moving-cluster-españa-maria + corina",
       "title": "La caravana de María Corina Machado, atacada por grupos chavistas cuando se dirigía a la peregrinación convocada por la Iglesia",
       "brief": "La caravana de María Corina Machado, atacada por grupos chavistas cuando se dirigía a la peregrinación convocada por la Iglesia.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -397,7 +383,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -433,51 +419,6 @@
       "path": "/es/entity/el-espanol-luca-hoek-de-18-anos-explota-y-marca-un-nuevo-record-del-mundo-junior/"
     },
     {
-      "id": "fading-cluster-españa-ante + blanca",
-      "title": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
-      "brief": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/WPHXY5I4ANIAZIPZ4JHLZGPJ6Q.jpg?auth=5bf12d9da3f3e9c52f1863d1037d81ab6ab651970087a70b92bc7d03ae0997aa"
-      ],
-      "evidence": [
-        {
-          "title": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
-          "source": "El País",
-          "publishedAt": "2026-12-05T12:07:04.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WPHXY5I4ANIAZIPZ4JHLZGPJ6Q.jpg?auth=5bf12d9da3f3e9c52f1863d1037d81ab6ab651970087a70b92bc7d03ae0997aa"
-        },
-        {
-          "title": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE UU ante la ONU",
-          "source": "El Correo",
-          "publishedAt": "2026-12-05T11:11:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205121155-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-an/"
-    },
-    {
       "id": "fading-cluster-españa-blanca + romero",
       "title": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa»",
       "brief": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa».",
@@ -486,10 +427,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
