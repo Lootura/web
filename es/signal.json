@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-05T02:00:47.994Z",
+  "updatedAt": "2026-12-05T03:00:48.214Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "371.321 enlaces analizados",
-  "dayScanLabel": "4.255 enlaces escaneados en 24h",
+  "ambientPulseLabel": "371.749 enlaces analizados",
+  "dayScanLabel": "4.264 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,77 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-psoe + gestora",
-      "title": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
-      "brief": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares.",
+      "id": "now-cluster-españa-guardia + civil",
+      "title": "Un comandante imputado en el ‘caso Koldo’ intenta justificar pagos de Aldama: “Estaba enamorado de la Guardia Civil, su oficina era un santuario”",
+      "brief": "Un comandante imputado en el ‘caso Koldo’ intenta justificar pagos de Aldama: “Estaba enamorado de la Guardia Civil, su oficina era un santuario”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 24,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "OK Diario",
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://okdiario.com/img/2026/12/04/imagen_recortada-12.jpg",
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/04/1520352097-RhkwP0HzbSPw1gdQL1Ifo0I-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Los vecinos de Llucmajor estallan tras el incendio de cuatro vehículos: «Si la Guardia Civil no hace nada, lo arreglaremos nosotros»",
+          "source": "OK Diario",
+          "publishedAt": "2026-12-05T03:00:44.000Z",
+          "sourceUrl": "https://okdiario.com/baleares/vecinos-llucmajor-estallan-incendio-cuatro-vehiculos-si-guardia-civil-no-hace-nada-lo-arreglaremos-nosotros-21347975?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://okdiario.com/img/2026/12/04/imagen_recortada-12.jpg"
+        },
+        {
+          "title": "Un comandante imputado en el ‘caso Koldo’ intenta justificar pagos de Aldama: “Estaba enamorado de la Guardia Civil, su oficina era un santuario”",
+          "source": "El País",
+          "publishedAt": "2026-12-04T20:42:21.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-04/un-comandante-imputado-en-el-caso-koldo-intenta-justificar-pagos-de-aldama-estaba-enamorado-de-la-guardia-civil-su-oficina-era-un-santuario.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La Fiscalía abre una investigación al PP y a OKDiario por los supuestos pagos de la defensa de Koldo",
+          "source": "El Correo",
+          "publishedAt": "2026-12-04T12:29:40.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/fiscalia-abre-investigacion-pp-okdiario-supuestos-pagos-20261204132940-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/04/1520352097-RhkwP0HzbSPw1gdQL1Ifo0I-1200x840@RC.jpg"
+        }
+      ],
+      "path": "/es/entity/un-comandante-imputado-en-el-caso-koldo-intenta-justificar-pagos-de-aldama-estab/"
+    },
+    {
+      "id": "moving-cluster-españa-psoe + gestora",
+      "title": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
+      "brief": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -75,9 +131,9 @@
       "path": "/es/entity/armengol-nueva-referencia-del-psoe-gestora-de-derrotas-experta-en-pactos-y-sin-r/"
     },
     {
-      "id": "now-cluster-españa-estrella + estrecho",
-      "title": "Un F-16 de EEUU se estrella cerca del estrecho de Ormuz: el Pentágono sospecha que Irán lo derribó con un misil",
-      "brief": "Un F-16 de EEUU se estrella cerca del estrecho de Ormuz: el Pentágono sospecha que Irán lo derribó con un misil.",
+      "id": "now-cluster-españa-psoe + sanchismo",
+      "title": "Adriana Lastra, sin opciones de liderar el PSOE aunque tuviera alguna aspiración: \"Es sanchismo\"",
+      "brief": "Adriana Lastra, sin opciones de liderar el PSOE aunque tuviera alguna aspiración: \"Es sanchismo\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -96,30 +152,77 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The Objective",
-        "OK Diario"
+        "La Razón",
+        "El Mundo"
       ],
       "images": [
-        "https://theobjective.com/wp-content/uploads/2026/03/f16-turquia-chipre-leegratis.jpg",
-        "https://okdiario.com/img/2026/12/05/un-caza-f-16-en-oriente-medio-centcom.jpg"
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/04/53CFAD40-874F-4F9C-A787-0FA1DE6472F6/96.jpg?crop=5199,2924,x0,y274&width=1200&height=675&optimize=low&format=webply",
+        "https://e01-phantom-elmundo.uecdn.es/4195820983f1096eed282652eab8bc5d/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17964071740595.jpg"
       ],
       "evidence": [
         {
-          "title": "Un avión militar estadounidense se estrella en el estrecho de Ormuz",
-          "source": "The Objective",
-          "publishedAt": "2026-12-05T01:39:03.000Z",
-          "sourceUrl": "https://theobjective.com/internacional/2026-12-05/avion-estadounidense-estrecho-ormuz/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://theobjective.com/wp-content/uploads/2026/03/f16-turquia-chipre-leegratis.jpg"
+          "title": "El acuerdo imposible del PSOE obliga a posponer el debate sucesorio del sanchismo",
+          "source": "La Razón",
+          "publishedAt": "2026-12-05T02:43:33.000Z",
+          "sourceUrl": "https://www.larazon.es/espana/acuerdo-imposible-psoe-obliga-posponer-debate-sucesorio-sanchismo_202612056b137a557de908406e5233f6.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/04/53CFAD40-874F-4F9C-A787-0FA1DE6472F6/96.jpg?crop=5199,2924,x0,y274&width=1200&height=675&optimize=low&format=webply"
         },
         {
-          "title": "Un F-16 de EEUU se estrella cerca del estrecho de Ormuz: el Pentágono sospecha que Irán lo derribó con un misil",
-          "source": "OK Diario",
-          "publishedAt": "2026-12-05T01:20:57.000Z",
-          "sourceUrl": "https://okdiario.com/internacional/f-16-eeuu-estrella-cerca-del-estrecho-ormuz-pentagono-sospecha-que-iran-lo-derribo-misil-21348355?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://okdiario.com/img/2026/12/05/un-caza-f-16-en-oriente-medio-centcom.jpg"
+          "title": "Adriana Lastra, sin opciones de liderar el PSOE aunque tuviera alguna aspiración: \"Es sanchismo\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T00:25:40.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/05/6b12f547e4d4d89c2b8b45e6.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/4195820983f1096eed282652eab8bc5d/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17964071740595.jpg"
         }
       ],
-      "path": "/es/entity/un-f-16-de-eeuu-se-estrella-cerca-del-estrecho-de-ormuz-el-pentagono-sospecha-qu/"
+      "path": "/es/entity/adriana-lastra-sin-opciones-de-liderar-el-psoe-aunque-tuviera-alguna-aspiracion/"
+    },
+    {
+      "id": "now-cluster-españa-gobierno + defensa",
+      "title": "Una avioneta entra en el espacio aéreo cubano, lanza panfletos contra el Gobierno sobre La Habana y aterriza en Florida",
+      "brief": "Una avioneta entra en el espacio aéreo cubano, lanza panfletos contra el Gobierno sobre La Habana y aterriza en Florida.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "elDiario.es",
+        "El Mundo"
+      ],
+      "images": [
+        "https://static.eldiario.es/clip/9c5817c9-6c5f-4bc6-a437-45c173d9a148_facebook-aspect-ratio-1200-675_default_0.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964129623174.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Una avioneta entra en el espacio aéreo cubano, lanza panfletos contra el Gobierno sobre La Habana y aterriza en Florida",
+          "source": "elDiario.es",
+          "publishedAt": "2026-12-05T01:43:38.000Z",
+          "sourceUrl": "https://www.eldiario.es/internacional/avioneta-entra-espacio-aereo-cubano-lanza-panfletos-gobierno-habana-aterriza-florida_1_13718648.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.eldiario.es/clip/9c5817c9-6c5f-4bc6-a437-45c173d9a148_facebook-aspect-ratio-1200-675_default_0.jpg"
+        },
+        {
+          "title": "Operación Palito de Carne: una avioneta se burla de la defensa antiaérea cubana y lanza octavillas sobre La Habana",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-04T20:36:50.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/04/6b12e9bce4d4d863268b4570.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964129623174.jpg"
+        }
+      ],
+      "path": "/es/entity/una-avioneta-entra-en-el-espacio-aereo-cubano-lanza-panfletos-contra-el-gobierno/"
     },
     {
       "id": "now-cluster-españa-nidal + hasan",
@@ -130,10 +233,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -180,10 +283,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 64,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -216,7 +319,7 @@
       "path": "/es/entity/herido-de-gravedad-un-menor-apunalado-en-una-pelea-en-el-parque-de-sant-marti-ba/"
     },
     {
-      "id": "moving-cluster-españa-estaba + mundial",
+      "id": "moving-cluster-españa-estaba + pero",
       "title": "Aitor Esteban, sobre el desplante del alcalde de San Sebastián a Bilbao por el Mundial: «Estaba hablado pero no estuvo fino»",
       "brief": "Aitor Esteban, sobre el desplante del alcalde de San Sebastián a Bilbao por el Mundial: «Estaba hablado pero no estuvo fino».",
       "whyItMatters": "",
@@ -227,10 +330,10 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "12h fresca",
+      "freshness": "13h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 67,
+      "alertScore": 62,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -270,7 +373,7 @@
       "path": "/es/entity/aitor-esteban-sobre-el-desplante-del-alcalde-de-san-sebastian-a-bilbao-por-el-mu/"
     },
     {
-      "id": "moving-cluster-españa-copa + real",
+      "id": "moving-cluster-españa-copa + contra",
       "title": "La Copa depara al Athletic una exigente eliminatoria contra el Granada en Los Cármenes",
       "brief": "La Copa depara al Athletic una exigente eliminatoria contra el Granada en Los Cármenes.",
       "whyItMatters": "",
@@ -281,7 +384,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "13h fresca",
+      "freshness": "14h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 62,
@@ -323,98 +426,6 @@
         }
       ],
       "path": "/es/entity/la-copa-depara-al-athletic-una-exigente-eliminatoria-contra-el-granada-en-los-ca/"
-    },
-    {
-      "id": "now-cluster-españa-estaba + defensa",
-      "title": "Un comandante imputado en el ‘caso Koldo’ intenta justificar pagos de Aldama: “Estaba enamorado de la Guardia Civil, su oficina era un santuario”",
-      "brief": "Un comandante imputado en el ‘caso Koldo’ intenta justificar pagos de Aldama: “Estaba enamorado de la Guardia Civil, su oficina era un santuario”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 60,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/04/1520352097-RhkwP0HzbSPw1gdQL1Ifo0I-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Un comandante imputado en el ‘caso Koldo’ intenta justificar pagos de Aldama: “Estaba enamorado de la Guardia Civil, su oficina era un santuario”",
-          "source": "El País",
-          "publishedAt": "2026-12-04T20:42:21.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-04/un-comandante-imputado-en-el-caso-koldo-intenta-justificar-pagos-de-aldama-estaba-enamorado-de-la-guardia-civil-su-oficina-era-un-santuario.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La Fiscalía abre una investigación al PP y a OKDiario por los supuestos pagos de la defensa de Koldo",
-          "source": "El Correo",
-          "publishedAt": "2026-12-04T12:29:40.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/fiscalia-abre-investigacion-pp-okdiario-supuestos-pagos-20261204132940-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/04/1520352097-RhkwP0HzbSPw1gdQL1Ifo0I-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/un-comandante-imputado-en-el-caso-koldo-intenta-justificar-pagos-de-aldama-estab/"
-    },
-    {
-      "id": "moving-cluster-españa-esteban + seis",
-      "title": "Esteban asegura que no se ha planteado dimitir tras el fiasco del 29-N: «No tendría sentido a seis meses de otras elecciones»",
-      "brief": "Esteban asegura que no se ha planteado dimitir tras el fiasco del 29-N: «No tendría sentido a seis meses de otras elecciones».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "14h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 59,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/04/1521001024-RdhnhPBo0JNRM6aMC3dxiUK-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Esteban asegura que no se ha planteado dimitir tras el fiasco del 29-N: «No tendría sentido a seis meses de otras elecciones»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-04T12:30:14.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/esteban-asegura-planteado-dimitir-tras-fiasco-29n-20261204105602-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Esteban: «No he pensado dimitir y nadie me lo ha pedido»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-04T09:26:07.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/esteban-dimision-elecciones-20261204101859-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/04/1521001024-RdhnhPBo0JNRM6aMC3dxiUK-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/esteban-asegura-que-no-se-ha-planteado-dimitir-tras-el-fiasco-del-29-n-no-tendri/"
     }
   ]
 }
