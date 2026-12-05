@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-05T17:00:48.264Z",
+  "updatedAt": "2026-12-05T18:00:47.914Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "377.646 enlaces analizados",
-  "dayScanLabel": "4.208 enlaces escaneados en 24h",
+  "ambientPulseLabel": "378.064 enlaces analizados",
+  "dayScanLabel": "4.202 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-psoe + gestora",
+      "id": "moving-cluster-españa-psoe + gestora",
       "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
       "brief": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 27,
-      "sourceCount": 4,
-      "itemCount": 7,
-      "freshness": "3h fresca",
+      "strength": 18,
+      "sourceCount": 3,
+      "itemCount": 6,
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 97,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -43,8 +43,7 @@
       "sources": [
         "El País",
         "El Mundo",
-        "El Correo",
-        "El Diario Vasco"
+        "El Correo"
       ],
       "images": [
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg",
@@ -92,18 +91,82 @@
       "path": "/es/entity/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nu/"
     },
     {
-      "id": "now-cluster-españa-luca + hoek",
-      "title": "El español Luca Hoek, de 18 años, explota y marca un nuevo récord del mundo júnior en los 50 metros libre",
-      "brief": "El español Luca Hoek, de 18 años, explota y marca un nuevo récord del mundo júnior en los 50 metros libre.",
+      "id": "now-cluster-españa-detenido + catalan",
+      "title": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña",
+      "brief": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e",
+        "https://e01-phantom-elmundo.uecdn.es/ab4e7c31239d8c99a6c3b5e1bd13b826/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964788335593.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964784667835.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El estudiante catalán detenido por agentes del ICE ya está en España",
+          "source": "El Correo",
+          "publishedAt": "2026-12-05T17:05:48.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/estudiante-catalan-detenido-agentes-ice-espana-20261205180547-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
+          "source": "El País",
+          "publishedAt": "2026-12-05T15:19:39.000Z",
+          "sourceUrl": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e"
+        },
+        {
+          "title": "Regresa a España el estudiante catalán retenido por el ICE en Estados Unidos",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T13:56:47.000Z",
+          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/05/6b141492e85eced9458b4598.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/ab4e7c31239d8c99a6c3b5e1bd13b826/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964788335593.jpg"
+        },
+        {
+          "title": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T13:48:52.000Z",
+          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/05/6b141642e9cf4af6688b458e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964784667835.jpg"
+        }
+      ],
+      "path": "/es/entity/el-estudiante-catalan-detenido-por-el-ice-en-estados-unidos-ya-ha-regresado-a-ca/"
+    },
+    {
+      "id": "moving-cluster-españa-luca + hoek",
+      "title": "El español Luca Hoek, de 18 años, explota y marca un nuevo récord del mundo júnior en los 50 metros libre",
+      "brief": "El español Luca Hoek, de 18 años, explota y marca un nuevo récord del mundo júnior en los 50 metros libre.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 86,
@@ -149,21 +212,21 @@
       "path": "/es/entity/el-espanol-luca-hoek-de-18-anos-explota-y-marca-un-nuevo-record-del-mundo-junior/"
     },
     {
-      "id": "moving-cluster-españa-casa + blanca",
-      "title": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero",
-      "brief": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero.",
+      "id": "now-cluster-españa-psoe + voto",
+      "title": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+      "brief": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "5h fresca",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 83,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -171,43 +234,51 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
-        "El Correo",
-        "El Mundo"
+        "El Mundo",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/WPHXY5I4ANIAZIPZ4JHLZGPJ6Q.jpg?auth=5bf12d9da3f3e9c52f1863d1037d81ab6ab651970087a70b92bc7d03ae0997aa",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964548717097.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964907854856.jpg",
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/05/1521209519-k8aG-U40734209968gOH-1200x840@Diario%20Vasco.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964753365917.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964733887154.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
-          "source": "El País",
-          "publishedAt": "2026-12-05T12:07:04.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WPHXY5I4ANIAZIPZ4JHLZGPJ6Q.jpg?auth=5bf12d9da3f3e9c52f1863d1037d81ab6ab651970087a70b92bc7d03ae0997aa"
-        },
-        {
-          "title": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE UU ante la ONU",
-          "source": "El Correo",
-          "publishedAt": "2026-12-05T11:11:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205121155-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero",
+          "title": "El PSOE da la vuelta al 29-N en varios feudos del PP con el voto CERA",
           "source": "El Mundo",
-          "publishedAt": "2026-12-05T07:21:39.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964548717097.jpg"
+          "publishedAt": "2026-12-05T17:28:33.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/05/6b144645fdddff140b8b4578.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964907854856.jpg"
+        },
+        {
+          "title": "El PSE supera a EH Bildu en el voto CERA en Gipuzkoa, con el PP muy por delante del PNV",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-05T13:50:43.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/pse-supera-bildu-voto-cera-gipuzkoa-pp-mejor-pnv-20261205145021-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/05/1521209519-k8aG-U40734209968gOH-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T12:57:14.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/05/6b140a1fe4d4d88c348b45ad.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964753365917.jpg"
+        },
+        {
+          "title": "Ana Pontón minimiza la pérdida de un escaño del BNG en favor del PSOE tras el voto exterior: \"Nuestras opciones son las mismas\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T12:30:50.000Z",
+          "sourceUrl": "https://www.elmundo.es/galicia/2026/12/05/6b1403c8fc6c830a0c8b459f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964733887154.jpg"
         }
       ],
-      "path": "/es/entity/trump-nombra-a-su-embajador-ante-la-onu-mike-waltz-como-nuevo-portavoz-de-la-cas/"
+      "path": "/es/entity/el-voto-de-mas-de-14-000-emigrantes-confirma-el-giro-a-la-derecha-en-asturias-y/"
     },
     {
-      "id": "now-cluster-españa-detenido + catalan",
-      "title": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña",
-      "brief": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña.",
+      "id": "now-cluster-españa-psoe + entre",
+      "title": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez",
+      "brief": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -215,50 +286,40 @@
       "stateLabel": "Subiendo",
       "strength": 16,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresca",
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
-        "El Mundo"
+        "El Correo",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e",
-        "https://e01-phantom-elmundo.uecdn.es/ab4e7c31239d8c99a6c3b5e1bd13b826/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964788335593.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964784667835.jpg"
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/05/andueza-pse-R664RppPZniLdqYjywLUhSM-1200x840@El%20Correo.jpg"
       ],
       "evidence": [
         {
-          "title": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
-          "source": "El País",
-          "publishedAt": "2026-12-05T15:19:39.000Z",
-          "sourceUrl": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WDYKOXJKIJBZVFGV6FVIBDGFAI.jpg?auth=cd82060b792d5cf6db50f3718460bdd4cb8f64533e10b2b33ea5fcc4e359a11e"
+          "title": "Andueza pide más voz para los territorios para así poder «reconocernos todos en los acuerdos»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-05T17:50:19.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/andueza-pide-voz-territorios-poder-reconocernos-acuerdos-20261205185019-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/05/andueza-pse-R664RppPZniLdqYjywLUhSM-1200x840@El%20Correo.jpg"
         },
         {
-          "title": "Regresa a España el estudiante catalán retenido por el ICE en Estados Unidos",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-05T13:56:47.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/05/6b141492e85eced9458b4598.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/ab4e7c31239d8c99a6c3b5e1bd13b826/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964788335593.jpg"
-        },
-        {
-          "title": "El estudiante catalán detenido por el ICE en Estados Unidos ya ha regresado a Cataluña",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-05T13:48:52.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/05/6b141642e9cf4af6688b458e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964784667835.jpg"
+          "title": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-05T10:11:24.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/eneko-andueza-pide-comite-psoe-dialogo-territorios-nuevo-proyecto-ilusion-20261205111051-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/el-estudiante-catalan-detenido-por-el-ice-en-estados-unidos-ya-ha-regresado-a-ca/"
+      "path": "/es/entity/andueza-pide-en-el-comite-del-psoe-mas-dialogo-entre-territorios-para-un-nuevo-p/"
     },
     {
       "id": "now-cluster-españa-maria + corina",
@@ -272,7 +333,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -307,9 +368,9 @@
       "path": "/es/entity/la-caravana-de-maria-corina-machado-atacada-por-grupos-chavistas-cuando-se-dirig/"
     },
     {
-      "id": "moving-cluster-españa-blanca + romero",
-      "title": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa»",
-      "brief": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa».",
+      "id": "moving-cluster-españa-ante + blanca",
+      "title": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+      "brief": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -318,7 +379,53 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "6h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/WPHXY5I4ANIAZIPZ4JHLZGPJ6Q.jpg?auth=5bf12d9da3f3e9c52f1863d1037d81ab6ab651970087a70b92bc7d03ae0997aa"
+      ],
+      "evidence": [
+        {
+          "title": "Trump nombra secretario de prensa de la Casa Blanca a Michael Waltz, embajador ante Naciones Unidas",
+          "source": "El País",
+          "publishedAt": "2026-12-05T12:07:04.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/WPHXY5I4ANIAZIPZ4JHLZGPJ6Q.jpg?auth=5bf12d9da3f3e9c52f1863d1037d81ab6ab651970087a70b92bc7d03ae0997aa"
+        },
+        {
+          "title": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE UU ante la ONU",
+          "source": "El Correo",
+          "publishedAt": "2026-12-05T11:11:56.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205121155-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-an/"
+    },
+    {
+      "id": "moving-cluster-españa-blanca + romero",
+      "title": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa»",
+      "brief": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
