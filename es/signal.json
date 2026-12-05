@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-05T13:00:47.843Z",
+  "updatedAt": "2026-12-05T14:00:47.927Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "375.964 enlaces analizados",
-  "dayScanLabel": "4.215 enlaces escaneados en 24h",
+  "ambientPulseLabel": "376.386 enlaces analizados",
+  "dayScanLabel": "4.212 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,43 +16,140 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-españa-psoe + sanchez",
+    "title": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+    "brief": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio.",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Caliente",
+    "strength": 31,
+    "sourceCount": 5,
+    "itemCount": 9,
+    "freshness": "fresca ahora",
+    "alertLevel": "hot",
+    "alertLabel": "Alerta caliente",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": true,
+    "sources": [
+      "La Razón",
+      "El Mundo",
+      "El País",
+      "El Correo",
+      "El Diario Vasco"
+    ],
+    "images": [
+      "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/761DFB1D-DCCE-40A6-9303-4010BA3241D1/96.jpg?crop=5046,2838,x0,y263&width=1200&height=675&optimize=low&format=webply",
+      "https://e01-phantom-elmundo.uecdn.es/882eb7afd32d4608bdbafd30761366ec/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964753365917.jpg",
+      "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg",
+      "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg",
+      "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964733887154.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Armengol reivindica el legado de Sánchez y llama al PSOE a levantar un «muro de contención» frente al Gobierno de PP y Vox",
+        "source": "La Razón",
+        "publishedAt": "2026-12-05T14:00:40.000Z",
+        "sourceUrl": "https://www.larazon.es/espana/armengol-reivindica-legado-sanchez-llama-psoe-levantar-muro-contencion-frente-gobierno-vox_202612056b141908d5ef9f61f4baa22f.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/761DFB1D-DCCE-40A6-9303-4010BA3241D1/96.jpg?crop=5046,2838,x0,y263&width=1200&height=675&optimize=low&format=webply"
+      },
+      {
+        "title": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+        "source": "El Mundo",
+        "publishedAt": "2026-12-05T12:57:14.000Z",
+        "sourceUrl": "https://www.elmundo.es/espana/2026/12/05/6b140a1fe4d4d88c348b45ad.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://e01-phantom-elmundo.uecdn.es/882eb7afd32d4608bdbafd30761366ec/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964753365917.jpg"
+      },
+      {
+        "title": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+        "source": "El Mundo",
+        "publishedAt": "2026-12-05T12:55:39.000Z",
+        "sourceUrl": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg"
+      },
+      {
+        "title": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
+        "source": "El Mundo",
+        "publishedAt": "2026-12-05T12:40:54.000Z",
+        "sourceUrl": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg"
+      },
+      {
+        "title": "Ana Pontón minimiza la pérdida de un escaño del BNG en favor del PSOE tras el voto exterior: \"Nuestras opciones son las mismas\"",
+        "source": "El Mundo",
+        "publishedAt": "2026-12-05T12:40:21.000Z",
+        "sourceUrl": "https://www.elmundo.es/galicia/2026/12/05/6b1403c8fc6c830a0c8b459f.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964733887154.jpg"
+      }
+    ],
+    "path": "/es/entity/el-voto-de-mas-de-14-000-emigrantes-confirma-el-giro-a-la-derecha-en-asturias-y/"
+  },
   "signals": [
     {
-      "id": "now-cluster-españa-psoe + armengol",
-      "title": "Reacciones tras las elecciones generales 29N, en directo | El Comité Federal del PSOE respalda por unanimidad a Armengol para pilotar el PSOE",
-      "brief": "Reacciones tras las elecciones generales 29N, en directo | El Comité Federal del PSOE respalda por unanimidad a Armengol para pilotar el PSOE.",
+      "id": "now-cluster-españa-psoe + sanchez",
+      "title": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+      "brief": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 27,
-      "sourceCount": 4,
-      "itemCount": 5,
+      "stateLabel": "Caliente",
+      "strength": 31,
+      "sourceCount": 5,
+      "itemCount": 9,
       "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
+      "alertLevel": "hot",
+      "alertLabel": "Alerta caliente",
       "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
         "Sigue activo"
       ],
-      "isHotNews": false,
+      "isHotNews": true,
       "sources": [
+        "La Razón",
         "El Mundo",
         "El País",
         "El Correo",
         "El Diario Vasco"
       ],
       "images": [
+        "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/761DFB1D-DCCE-40A6-9303-4010BA3241D1/96.jpg?crop=5046,2838,x0,y263&width=1200&height=675&optimize=low&format=webply",
+        "https://e01-phantom-elmundo.uecdn.es/882eb7afd32d4608bdbafd30761366ec/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964753365917.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg",
-        "https://imagenes.elpais.com/resizer/v2/PWU2UUKZDBHYDMAKPA66H7GM2M.jpg?auth=a8313fdc44a57cd29a69a7b8f4e1e8f2fb720b5b9a3c17db51a7fd7ea5a07add",
-        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/05/armengol-psoe-kd9B-REMzqsqGREMJYh3ffCAaGVI-1200x840@RC.jpg",
-        "https://imagenes.elpais.com/resizer/v2/AV5O6DGCBBEUFKV2VVFWOCDC5I.jpg?auth=524ff13ee37086efdd05a278605a0a747c04b3f4ee73a8c5b4f5d45b5d58b59d"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964733887154.jpg"
       ],
       "evidence": [
+        {
+          "title": "Armengol reivindica el legado de Sánchez y llama al PSOE a levantar un «muro de contención» frente al Gobierno de PP y Vox",
+          "source": "La Razón",
+          "publishedAt": "2026-12-05T14:00:40.000Z",
+          "sourceUrl": "https://www.larazon.es/espana/armengol-reivindica-legado-sanchez-llama-psoe-levantar-muro-contencion-frente-gobierno-vox_202612056b141908d5ef9f61f4baa22f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/05/761DFB1D-DCCE-40A6-9303-4010BA3241D1/96.jpg?crop=5046,2838,x0,y263&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T12:57:14.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/05/6b140a1fe4d4d88c348b45ad.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/882eb7afd32d4608bdbafd30761366ec/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964753365917.jpg"
+        },
+        {
+          "title": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T12:55:39.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964026779830.jpg"
+        },
         {
           "title": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
           "source": "El Mundo",
@@ -61,35 +158,14 @@
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964705674219.jpg"
         },
         {
-          "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
-          "source": "El País",
-          "publishedAt": "2026-12-05T12:20:53.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/PWU2UUKZDBHYDMAKPA66H7GM2M.jpg?auth=a8313fdc44a57cd29a69a7b8f4e1e8f2fb720b5b9a3c17db51a7fd7ea5a07add"
-        },
-        {
-          "title": "El PSOE pone en marcha la gestora que pilotará su etapa sin Sánchez: «Este partido tiene esperanza»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-05T11:03:50.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/psoe-pone-marcha-gestora-pilotara-etapa-sanchez-20261205120257-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/05/armengol-psoe-kd9B-REMzqsqGREMJYh3ffCAaGVI-1200x840@RC.jpg"
-        },
-        {
-          "title": "Reacciones tras las elecciones generales 29N, en directo | El Comité Federal del PSOE respalda por unanimidad a Armengol para pilotar el PSOE",
-          "source": "El País",
-          "publishedAt": "2026-12-05T10:54:43.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/AV5O6DGCBBEUFKV2VVFWOCDC5I.jpg?auth=524ff13ee37086efdd05a278605a0a747c04b3f4ee73a8c5b4f5d45b5d58b59d"
-        },
-        {
-          "title": "Andueza pide en el Comité del PSOE «más diálogo entre territorios» para un nuevo proyecto que «devuelva la ilusión» tras Sánchez",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-05T10:11:24.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/eneko-andueza-pide-comite-psoe-dialogo-territorios-nuevo-proyecto-ilusion-20261205111051-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Ana Pontón minimiza la pérdida de un escaño del BNG en favor del PSOE tras el voto exterior: \"Nuestras opciones son las mismas\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-05T12:40:21.000Z",
+          "sourceUrl": "https://www.elmundo.es/galicia/2026/12/05/6b1403c8fc6c830a0c8b459f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964733887154.jpg"
         }
       ],
-      "path": "/es/entity/reacciones-tras-las-elecciones-generales-29n-en-directo-el-comite-federal-del-ps/"
+      "path": "/es/entity/el-voto-de-mas-de-14-000-emigrantes-confirma-el-giro-a-la-derecha-en-asturias-y/"
     },
     {
       "id": "now-cluster-españa-casa + blanca",
@@ -100,10 +176,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -148,54 +224,7 @@
       "path": "/es/entity/trump-nombra-a-su-embajador-ante-la-onu-mike-waltz-como-nuevo-portavoz-de-la-cas/"
     },
     {
-      "id": "now-cluster-españa-bravo + murillo",
-      "title": "Incendio sin víctimas en un bloque de pisos de la calle Bravo Murillo de Madrid",
-      "brief": "Incendio sin víctimas en un bloque de pisos de la calle Bravo Murillo de Madrid.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Debate",
-        "El País"
-      ],
-      "images": [
-        "https://www.eldebate.com/files/article_social/uploads/2026/12/05/6b14085d98628.jpeg",
-        "https://imagenes.elpais.com/resizer/v2/MXRQQP7AJRF6DJD5ETJ5K37QJ4.png?auth=a5554bfae723dfe86677b1e82f40253481635229bb97a8fd2d5fa40758cf8e0b"
-      ],
-      "evidence": [
-        {
-          "title": "El incendio de un edificio en Bravo Murillo obliga a cortar varios carriles",
-          "source": "El Debate",
-          "publishedAt": "2026-12-05T12:50:02.000Z",
-          "sourceUrl": "https://www.eldebate.com/espana/madrid/20261205/incendio-edificio-bravo-murillo-obliga-cortar-varios-carriles_489004.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://www.eldebate.com/files/article_social/uploads/2026/12/05/6b14085d98628.jpeg"
-        },
-        {
-          "title": "Incendio sin víctimas en un bloque de pisos de la calle Bravo Murillo de Madrid",
-          "source": "El País",
-          "publishedAt": "2026-12-05T12:41:22.000Z",
-          "sourceUrl": "https://elpais.com/espana/madrid/2026-12-05/incendio-sin-victimas-en-un-bloque-de-pisos-de-la-calle-bravo-murillo-de-madrid.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/MXRQQP7AJRF6DJD5ETJ5K37QJ4.png?auth=a5554bfae723dfe86677b1e82f40253481635229bb97a8fd2d5fa40758cf8e0b"
-        }
-      ],
-      "path": "/es/entity/incendio-sin-victimas-en-un-bloque-de-pisos-de-la-calle-bravo-murillo-de-madrid/"
-    },
-    {
-      "id": "moving-cluster-españa-navidad + tiene",
+      "id": "moving-cluster-españa-navidad + ideas",
       "title": "¿Qué regalar a alguien que tiene de todo? La guía definitiva con 30 ideas para Navidad",
       "brief": "¿Qué regalar a alguien que tiene de todo? La guía definitiva con 30 ideas para Navidad.",
       "whyItMatters": "",
@@ -206,7 +235,7 @@
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -250,7 +279,7 @@
       "path": "/es/entity/que-regalar-a-alguien-que-tiene-de-todo-la-guia-definitiva-con-30-ideas-para-nav/"
     },
     {
-      "id": "now-cluster-españa-record + mundo",
+      "id": "now-cluster-españa-mundo + record",
       "title": "Luca Hoek se mete en la final de los 50 libre tras pulverizar el récord del mundo júnior",
       "brief": "Luca Hoek se mete en la final de los 50 libre tras pulverizar el récord del mundo júnior.",
       "whyItMatters": "",
@@ -258,10 +287,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -297,18 +326,18 @@
       "path": "/es/entity/luca-hoek-se-mete-en-la-final-de-los-50-libre-tras-pulverizar-el-record-del-mund/"
     },
     {
-      "id": "moving-cluster-españa-blanca + romero",
+      "id": "now-cluster-españa-blanca + romero",
       "title": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa»",
       "brief": "Los momentazos de Blanca Romero en su segunda entrevista: «¡Brujas! Rabiad en el sofá de casa».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
