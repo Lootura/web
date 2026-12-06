@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-06T13:00:47.852Z",
+  "updatedAt": "2026-12-06T14:00:47.945Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "386.134 enlaces analizados",
-  "dayScanLabel": "4.233 enlaces escaneados en 24h",
+  "ambientPulseLabel": "386.549 enlaces analizados",
+  "dayScanLabel": "4.223 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,7 +19,64 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-constitucion + sanchez",
+      "id": "now-cluster-españa-gobierno + feijoo",
+      "title": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”",
+      "brief": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://e01-phantom-elmundo.uecdn.es/087e73ce4f3c337d15b036ca03c316a6/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965637924338.jpg",
+        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/06/saludo-sanchez-feijoo-RWipEmu4t3cMRbHqJh6AUYK-1200x840@RC.jpg",
+        "https://imagenes.elpais.com/resizer/v2/TKHHYUVT7FECPA7KIP76QOFCTE.jpg?auth=a509953a8ae280d7c7a5d7b8015fcf3732f64ed792fa677e980bee064a1c4e21"
+      ],
+      "evidence": [
+        {
+          "title": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-06T13:31:15.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/087e73ce4f3c337d15b036ca03c316a6/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965637924338.jpg"
+        },
+        {
+          "title": "Feijóo apuesta por gobernar en coalición con Vox con un acuerdo programático antes del 23",
+          "source": "El Correo",
+          "publishedAt": "2026-12-06T12:53:35.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/feijoo-apuesta-gobernar-coalicion-vox-acuerdo-programatico-20261206135335-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/06/saludo-sanchez-feijoo-RWipEmu4t3cMRbHqJh6AUYK-1200x840@RC.jpg"
+        },
+        {
+          "title": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”",
+          "source": "El País",
+          "publishedAt": "2026-12-06T12:48:49.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-06/ultima-hora-de-la-actualidad-politica-en-directo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/TKHHYUVT7FECPA7KIP76QOFCTE.jpg?auth=a509953a8ae280d7c7a5d7b8015fcf3732f64ed792fa677e980bee064a1c4e21"
+        }
+      ],
+      "path": "/es/entity/ultima-hora-de-la-actualidad-politica-en-directo-feijoo-sobre-un-gobierno-con-vo/"
+    },
+    {
+      "id": "now-cluster-españa-sanchez + entre",
       "title": "Sánchez celebra la Constitución exhibiendo el país que deja a su sucesor y los líderes del PP se congratulan del \"fin del muro\"",
       "brief": "Sánchez celebra la Constitución exhibiendo el país que deja a su sucesor y los líderes del PP se congratulan del \"fin del muro\".",
       "whyItMatters": "",
@@ -30,7 +87,7 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -74,9 +131,56 @@
       "path": "/es/entity/sanchez-celebra-la-constitucion-exhibiendo-el-pais-que-deja-a-su-sucesor-y-los-l/"
     },
     {
-      "id": "now-cluster-españa-ante + gobierno",
-      "title": "El PNV asegura ante la llegada del PP y Vox al Gobierno que «no permitirá ni un paso atrás en derechos y libertades»",
-      "brief": "El PNV asegura ante la llegada del PP y Vox al Gobierno que «no permitirá ni un paso atrás en derechos y libertades».",
+      "id": "now-cluster-españa-valencia + maraton",
+      "title": "Juan Roig mantiene el premio de un millón de euros para el atleta que bata el récord en el maratón de Valencia: \"Está en el banco\"",
+      "brief": "Juan Roig mantiene el premio de un millón de euros para el atleta que bata el récord en el maratón de Valencia: \"Está en el banco\".",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965634476207.jpg",
+        "https://imagenes.elpais.com/resizer/v2/EV6KNTLWMNLG3DJMWS7KJ4EDEA.jpg?auth=a10419f33dd0a58b88cb908e4b1cec0f55933221000d0b94238339382e3ce542"
+      ],
+      "evidence": [
+        {
+          "title": "Juan Roig mantiene el premio de un millón de euros para el atleta que bata el récord en el maratón de Valencia: \"Está en el banco\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-06T13:24:24.000Z",
+          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/06/6b15619fe9cf4a2d7a8b4581.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965634476207.jpg"
+        },
+        {
+          "title": "La lluvia, el frío y el viento roban de grandes marcas al maratón de Valencia",
+          "source": "El País",
+          "publishedAt": "2026-12-06T11:09:05.000Z",
+          "sourceUrl": "https://elpais.com/deportes/2026-12-06/la-lluvia-el-frio-y-el-viento-roban-de-grandes-marcas-al-maraton-de-valencia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/EV6KNTLWMNLG3DJMWS7KJ4EDEA.jpg?auth=a10419f33dd0a58b88cb908e4b1cec0f55933221000d0b94238339382e3ce542"
+        }
+      ],
+      "path": "/es/entity/juan-roig-mantiene-el-premio-de-un-millon-de-euros-para-el-atleta-que-bata-el-re/"
+    },
+    {
+      "id": "now-cluster-españa-sanchez + largo",
+      "title": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+      "brief": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -89,6 +193,50 @@
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Sánchez promete un traspaso de poderes «absolutamente ejemplar»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-06T12:19:41.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/sanchez-promete-traspaso-poderes-absolutamente-ejemplar-20261206131940-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+          "source": "El País",
+          "publishedAt": "2026-12-06T11:48:54.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-06/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-estos-anos-espana-ha-mejorado.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-esto/"
+    },
+    {
+      "id": "moving-cluster-españa-ante + gobierno",
+      "title": "El PNV asegura ante la llegada del PP y Vox al Gobierno que «no permitirá ni un paso atrás en derechos y libertades»",
+      "brief": "El PNV asegura ante la llegada del PP y Vox al Gobierno que «no permitirá ni un paso atrás en derechos y libertades».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -120,21 +268,21 @@
       "path": "/es/entity/el-pnv-asegura-ante-la-llegada-del-pp-y-vox-al-gobierno-que-no-permitira-ni-un-p/"
     },
     {
-      "id": "now-cluster-españa-mundial + donostia",
+      "id": "moving-cluster-españa-mundial + donostia",
       "title": "El PSE eleva su crítica a Insausti con un vídeo de 2025 en el que defiende «atrapar» el Mundial para Donostia",
       "brief": "El PSE eleva su crítica a Insausti con un vídeo de 2025 en el que defiende «atrapar» el Mundial para Donostia.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
