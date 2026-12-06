@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-06T16:00:48.004Z",
+  "updatedAt": "2026-12-06T17:00:48.316Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "387.387 enlaces analizados",
-  "dayScanLabel": "4.204 enlaces escaneados en 24h",
+  "ambientPulseLabel": "387.811 enlaces analizados",
+  "dayScanLabel": "4.199 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,9 +19,66 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-sanchez + feijoo",
-      "title": "El Día de la Constitución, entre bambalinas: del saludo de Sánchez a Feijóo al avión del líder del PP que llegó tarde",
-      "brief": "El Día de la Constitución, entre bambalinas: del saludo de Sánchez a Feijóo al avión del líder del PP que llegó tarde.",
+      "id": "now-cluster-españa-real + athletic",
+      "title": "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Los blancos dominan el encuentro",
+      "brief": "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Los blancos dominan el encuentro.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "La Razón",
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/28/6EED482F-032F-426E-9F8F-82A6E78D1561/98.jpg?crop=4145,2332,x0,y215&width=1900&height=1069&optimize=low&format=webply",
+        "https://imagenes.elpais.com/resizer/v2/Y25ZOUHGPJJIZEL66S2PBZETKU.jpg?auth=3055e32b797e4b9f68d8a12eef7f66520f2d2d1e32909d665c3bb959c0c9442d",
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/08/22/simon-hoy-U201395178667BsC-U301333818019YQH-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Athletic - Real Madrid, en directo hoy: jornada 15 de LaLiga EA Sports",
+          "source": "La Razón",
+          "publishedAt": "2026-12-06T16:59:12.000Z",
+          "sourceUrl": "https://www.larazon.es/deportes/futbol/athletic-real-madrid-directo-hoy-jornada-15-laliga-sports_202612066b1000fef6da642efe0021b7.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/28/6EED482F-032F-426E-9F8F-82A6E78D1561/98.jpg?crop=4145,2332,x0,y215&width=1900&height=1069&optimize=low&format=webply"
+        },
+        {
+          "title": "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Los blancos dominan el encuentro",
+          "source": "El País",
+          "publishedAt": "2026-12-06T16:57:01.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-06/athletic-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/Y25ZOUHGPJJIZEL66S2PBZETKU.jpg?auth=3055e32b797e4b9f68d8a12eef7f66520f2d2d1e32909d665c3bb959c0c9442d"
+        },
+        {
+          "title": "En directo, Athletic-Real Madrid",
+          "source": "El Correo",
+          "publishedAt": "2026-12-06T13:41:48.000Z",
+          "sourceUrl": "https://www.elcorreo.com/athletic/directo-athletic-real-madrid-jornada-15-liga-ea-sports-26-27-20261206114902-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/08/22/simon-hoy-U201395178667BsC-U301333818019YQH-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/athletic-real-madrid-en-directo-el-partido-de-laliga-en-vivo-los-blancos-dominan/"
+    },
+    {
+      "id": "now-cluster-españa-constitucion + sanchez",
+      "title": "Sánchez celebra la Constitución exhibiendo el país que deja a su sucesor y los líderes del PP se congratulan del \"fin del muro\"",
+      "brief": "Sánchez celebra la Constitución exhibiendo el país que deja a su sucesor y los líderes del PP se congratulan del \"fin del muro\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -30,10 +87,10 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -78,175 +135,71 @@
           "image": ""
         }
       ],
-      "path": "/es/entity/el-dia-de-la-constitucion-entre-bambalinas-del-saludo-de-sanchez-a-feijoo-al-avi/"
+      "path": "/es/entity/sanchez-celebra-la-constitucion-exhibiendo-el-pais-que-deja-a-su-sucesor-y-los-l/"
     },
     {
-      "id": "now-cluster-españa-real + athletic",
-      "title": "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Partido ríspido con pocas oportunidades",
-      "brief": "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Partido ríspido con pocas oportunidades.",
+      "id": "now-cluster-españa-mundial + 2026",
+      "title": "Verstappen pone fin a un cuento de hadas: victoria en Abu Dabi para cerrar el Mundial",
+      "brief": "Verstappen pone fin a un cuento de hadas: victoria en Abu Dabi para cerrar el Mundial.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "La Razón",
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/28/6EED482F-032F-426E-9F8F-82A6E78D1561/96.jpg?crop=4145,2332,x0,y215&width=1200&height=675&optimize=low&format=webply",
-        "https://imagenes.elpais.com/resizer/v2/IXMEYOIESBLDBNV7SLJYFS2OYQ.jpg?auth=bbbf765bab90fc113751188ace6b0827ba1ea706ffbecaa25177f0d1db01bce4",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/08/22/simon-hoy-U201395178667BsC-U301333818019YQH-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Athletic - Real Madrid, en directo hoy: jornada 15 de LaLiga EA Sports",
-          "source": "La Razón",
-          "publishedAt": "2026-12-06T15:59:27.000Z",
-          "sourceUrl": "https://www.larazon.es/deportes/futbol/athletic-real-madrid-directo-hoy-jornada-15-laliga-sports_202612066b1000fef6da642efe0021b7.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/28/6EED482F-032F-426E-9F8F-82A6E78D1561/96.jpg?crop=4145,2332,x0,y215&width=1200&height=675&optimize=low&format=webply"
-        },
-        {
-          "title": "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Partido ríspido con pocas oportunidades",
-          "source": "El País",
-          "publishedAt": "2026-12-06T15:46:59.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-06/athletic-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/IXMEYOIESBLDBNV7SLJYFS2OYQ.jpg?auth=bbbf765bab90fc113751188ace6b0827ba1ea706ffbecaa25177f0d1db01bce4"
-        },
-        {
-          "title": "En directo, Athletic-Real Madrid",
-          "source": "El Correo",
-          "publishedAt": "2026-12-06T13:41:48.000Z",
-          "sourceUrl": "https://www.elcorreo.com/athletic/directo-athletic-real-madrid-jornada-15-liga-ea-sports-26-27-20261206114902-di.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/08/22/simon-hoy-U201395178667BsC-U301333818019YQH-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/athletic-real-madrid-en-directo-el-partido-de-laliga-en-vivo-partido-rispido-con/"
-    },
-    {
-      "id": "now-cluster-españa-serie + netflix",
-      "title": "Una serie de ciencia ficción que no suele ser muy apreciada: Netflix la rescató para que tuviera el final que merecía",
-      "brief": "Una serie de ciencia ficción que no suele ser muy apreciada: Netflix la rescató para que tuviera el final que merecía.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "OK Diario",
-        "La Razón"
-      ],
-      "images": [
-        "https://okdiario.com/img/2026/12/06/critica-el-cuerpo-serie-netflix.jpg",
-        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/03/CC40AD06-A2C7-45FE-875F-C6711A8300AB/manifest-comienza-misteriosa-desaparicion-vuelo-828_96.jpg?crop=1280,720,x0,y0&width=1200&height=675&optimize=low&format=webply"
-      ],
-      "evidence": [
-        {
-          "title": "Netflix renueva oficialmente la serie de suspense (para mayores de 18 años) tras alcanzar los quinientos millones de visualizaciones",
-          "source": "OK Diario",
-          "publishedAt": "2026-12-06T16:00:45.000Z",
-          "sourceUrl": "https://okdiario.com/cool/television/netflix-renueva-oficialmente-serie-suspense-mayores-18-anos-alcanzar-quinientos-millones-visualizaciones-21352261?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://okdiario.com/img/2026/12/06/critica-el-cuerpo-serie-netflix.jpg"
-        },
-        {
-          "title": "Una serie de ciencia ficción que no suele ser muy apreciada: Netflix la rescató para que tuviera el final que merecía",
-          "source": "La Razón",
-          "publishedAt": "2026-12-06T16:00:00.000Z",
-          "sourceUrl": "https://www.larazon.es/videojuegos/netflix/serie-ciencia-ficcion-no-suele-ser-muy-apreciada-netflix-rescato-tuviera-final-merecia_202612066b1149951a01822aa0b4d66c.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/03/CC40AD06-A2C7-45FE-875F-C6711A8300AB/manifest-comienza-misteriosa-desaparicion-vuelo-828_96.jpg?crop=1280,720,x0,y0&width=1200&height=675&optimize=low&format=webply"
-        }
-      ],
-      "path": "/es/entity/una-serie-de-ciencia-ficcion-que-no-suele-ser-muy-apreciada-netflix-la-rescato-p/"
-    },
-    {
-      "id": "now-cluster-españa-manchester + city",
-      "title": "No para la sangría de lesiones en el Barcelona: Pedri se pierde el partido contra el Manchester City",
-      "brief": "No para la sangría de lesiones en el Barcelona: Pedri se pierde el partido contra el Manchester City.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "OK Diario",
-        "El País"
-      ],
-      "images": [
-        "https://okdiario.com/img/2026/12/06/erling-haaland-en-un-partido-con-el-manchester-city.-getty.jpg",
-        "https://imagenes.elpais.com/resizer/v2/Z2XHQZXOG5NDVKEWBGNY5SFIFA.jpg?auth=fbbdec6fc0812932d5e3a178e5a23e25b73af5ab77cb8d4205b24c4c6c40d350"
-      ],
-      "evidence": [
-        {
-          "title": "La Premier League revela las trampas del Manchester City: ¡1.000 millones de euros de dopaje financiero!",
-          "source": "OK Diario",
-          "publishedAt": "2026-12-06T15:51:34.000Z",
-          "sourceUrl": "https://okdiario.com/deportes/premier-league-revela-trampas-del-manchester-city-1-000-millones-euros-dopaje-financiero-21353755?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://okdiario.com/img/2026/12/06/erling-haaland-en-un-partido-con-el-manchester-city.-getty.jpg"
-        },
-        {
-          "title": "No para la sangría de lesiones en el Barcelona: Pedri se pierde el partido contra el Manchester City",
-          "source": "El País",
-          "publishedAt": "2026-12-06T14:35:09.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-06/no-para-la-sangria-de-lesiones-en-el-barcelona-pedri-se-pierde-el-partido-contra-el-manchester-city.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/Z2XHQZXOG5NDVKEWBGNY5SFIFA.jpg?auth=fbbdec6fc0812932d5e3a178e5a23e25b73af5ab77cb8d4205b24c4c6c40d350"
-        }
-      ],
-      "path": "/es/entity/no-para-la-sangria-de-lesiones-en-el-barcelona-pedri-se-pierde-el-partido-contra/"
-    },
-    {
-      "id": "moving-cluster-españa-cadaveres + siete",
-      "title": "Recuperados dos cadáveres de los siete migrantes desaparecidos tras lanzarse desde su embarcación al mar para llegar a la costa",
-      "brief": "Recuperados dos cadáveres de los siete migrantes desaparecidos tras lanzarse desde su embarcación al mar para llegar a la costa.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/VLR7PFZDMBK7NHYJW7VSUEYWH4.jpg?auth=4a0fdd13cfe942e9ccd2b48932a9e452b0449e3dcf5329f4e064e9391e772272",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965687519344.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Verstappen pone fin a un cuento de hadas: victoria en Abu Dabi para cerrar el Mundial",
+          "source": "El País",
+          "publishedAt": "2026-12-06T15:43:17.000Z",
+          "sourceUrl": "https://elpais.com/deportes/formula-1/2026-12-06/verstappen-pone-fin-a-un-cuento-de-hadas-victoria-en-abu-dabi-para-cerrar-el-mundial.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/VLR7PFZDMBK7NHYJW7VSUEYWH4.jpg?auth=4a0fdd13cfe942e9ccd2b48932a9e452b0449e3dcf5329f4e064e9391e772272"
+        },
+        {
+          "title": "Verstappen echa el cierre al Mundial 2026 con una exhibición en Yas Marina",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-06T14:56:51.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/formula-1/2026/12/06/6b156f85fdddff8b688b4573.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965687519344.jpg"
+        }
+      ],
+      "path": "/es/entity/verstappen-pone-fin-a-un-cuento-de-hadas-victoria-en-abu-dabi-para-cerrar-el-mun/"
+    },
+    {
+      "id": "now-cluster-españa-cadaveres + siete",
+      "title": "Recuperados dos cadáveres de los siete migrantes desaparecidos tras lanzarse desde su embarcación al mar para llegar a la costa",
+      "brief": "Recuperados dos cadáveres de los siete migrantes desaparecidos tras lanzarse desde su embarcación al mar para llegar a la costa.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -286,13 +239,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -325,7 +278,7 @@
       "path": "/es/entity/feijoo-apuesta-por-gobernar-en-coalicion-con-vox-con-un-acuerdo-programatico-ant/"
     },
     {
-      "id": "moving-cluster-españa-euros + valencia",
+      "id": "moving-cluster-españa-valencia + maraton",
       "title": "Juan Roig mantiene el premio de un millón de euros para el atleta que bata el récord en el Maratón de Valencia: \"Está en el banco\"",
       "brief": "Juan Roig mantiene el premio de un millón de euros para el atleta que bata el récord en el Maratón de Valencia: \"Está en el banco\".",
       "whyItMatters": "",
@@ -333,10 +286,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -372,70 +325,24 @@
       "path": "/es/entity/juan-roig-mantiene-el-premio-de-un-millon-de-euros-para-el-atleta-que-bata-el-re/"
     },
     {
-      "id": "moving-cluster-españa-bombardeo + jefe",
-      "title": "Israel anuncia la muerte del jefe militar de Hamas en un bombardeo en Gaza",
-      "brief": "Israel anuncia la muerte del jefe militar de Hamas en un bombardeo en Gaza.",
+      "id": "moving-cluster-españa-sanchez + traspaso",
+      "title": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+      "brief": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 14,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/06/Gaza-RhDj7TKEkV7ZtDtZzSAKLlN-1200x840@RC.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965395911611.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Israel mata en un bombardeo al quinto jefe militar de Hamás en Gaza desde 2023",
-          "source": "El Correo",
-          "publishedAt": "2026-12-06T13:22:03.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/israel-mata-bombardeo-quinto-jefe-militar-hamas-20261206142203-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/06/Gaza-RhDj7TKEkV7ZtDtZzSAKLlN-1200x840@RC.jpg"
-        },
-        {
-          "title": "Israel anuncia la muerte del jefe militar de Hamas en un bombardeo en Gaza",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-06T06:48:54.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/06/6b150339fdddffb03a8b456d.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965395911611.jpg"
-        }
-      ],
-      "path": "/es/entity/israel-anuncia-la-muerte-del-jefe-militar-de-hamas-en-un-bombardeo-en-gaza/"
-    },
-    {
-      "id": "fading-cluster-españa-sanchez + traspaso",
-      "title": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
-      "brief": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -462,23 +369,24 @@
       "path": "/es/entity/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-esto/"
     },
     {
-      "id": "fading-cluster-españa-mundial + donostia",
+      "id": "moving-cluster-españa-mundial + donostia",
       "title": "El PSE eleva su crítica a Insausti con un vídeo de 2025 en el que defiende «atrapar» el Mundial para Donostia",
       "brief": "El PSE eleva su crítica a Insausti con un vídeo de 2025 en el que defiende «atrapar» el Mundial para Donostia.",
       "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 70,
       "alertTriggers": [
-        "Cruza varias fuentes"
+        "Cruza varias fuentes",
+        "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
