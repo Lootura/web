@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-07T07:00:47.798Z",
+  "updatedAt": "2026-12-07T08:00:48.083Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "392.087 enlaces analizados",
+  "ambientPulseLabel": "392.506 enlaces analizados",
   "dayScanLabel": "4.276 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
@@ -19,24 +19,69 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-frente + final",
+      "id": "now-cluster-españa-fagor + ederlan",
+      "title": "Controlado un incendio de grandes dimensiones en la fundición de Fagor Ederlan en Arrasate",
+      "brief": "Controlado un incendio de grandes dimensiones en la fundición de Fagor Ederlan en Arrasate.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/06/fundicion.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Un incendio causa graves daños en la fundición de Fagor Ederlan en Arrasate",
+          "source": "El Correo",
+          "publishedAt": "2026-12-07T07:09:43.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/sucesos/incendio-causa-graves-danos-fundicion-fagor-ederlan-20261207080943-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Controlado un incendio de grandes dimensiones en la fundición de Fagor Ederlan en Arrasate",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-06T21:59:10.000Z",
+          "sourceUrl": "https://www.diariovasco.com/alto-deba/arrasate/declarado-incendio-grandes-dimensiones-fundicion-fagor-ederlan-20261206225910-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/06/fundicion.jpg"
+        }
+      ],
+      "path": "/es/entity/controlado-un-incendio-de-grandes-dimensiones-en-la-fundicion-de-fagor-ederlan-e/"
+    },
+    {
+      "id": "now-cluster-españa-betis + atletico",
       "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
       "brief": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 6,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -66,60 +111,6 @@
       "path": "/es/entity/el-betis-se-lleva-una-oda-al-futbol-de-once-goles-frente-a-un-atletico-que-se-de/"
     },
     {
-      "id": "now-cluster-españa-gobierno + netanyahu",
-      "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
-      "brief": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 49,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819",
-        "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97"
-      ],
-      "evidence": [
-        {
-          "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
-          "source": "El País",
-          "publishedAt": "2026-12-06T22:07:39.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
-        },
-        {
-          "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
-          "source": "El Correo",
-          "publishedAt": "2026-12-06T21:19:13.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/eisenkot-anuncia-nuevo-gobierno-israel-aparta-poder-20261206203543-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-          "source": "El País",
-          "publishedAt": "2026-12-06T21:06:12.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97"
-        }
-      ],
-      "path": "/es/entity/eisenkot-anuncia-la-formacion-de-un-nuevo-gobierno-para-desbancar-a-netanyahu/"
-    },
-    {
       "id": "now-cluster-españa-cerca + ormuz",
       "title": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo",
       "brief": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo.",
@@ -128,10 +119,10 @@
       "mode": "now",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -164,6 +155,51 @@
         }
       ],
       "path": "/es/entity/el-caza-de-ee-uu-caido-el-viernes-cerca-de-ormuz-fue-derribado-por-fuego-amigo/"
+    },
+    {
+      "id": "now-cluster-españa-netanyahu + historia",
+      "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
+      "brief": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "10h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
+      ],
+      "evidence": [
+        {
+          "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
+          "source": "El País",
+          "publishedAt": "2026-12-06T22:07:39.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
+        },
+        {
+          "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
+          "source": "El Correo",
+          "publishedAt": "2026-12-06T21:19:13.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/eisenkot-anuncia-nuevo-gobierno-israel-aparta-poder-20261206203543-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gober/"
     }
   ]
 }
