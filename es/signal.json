@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-07T06:00:47.834Z",
+  "updatedAt": "2026-12-07T07:00:47.798Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "391.666 enlaces analizados",
-  "dayScanLabel": "4.279 enlaces escaneados en 24h",
+  "ambientPulseLabel": "392.087 enlaces analizados",
+  "dayScanLabel": "4.276 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,25 +19,71 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-frente + final",
+      "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
+      "brief": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 54,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/3I7DO7BLQBHGNJKV7HZVBWE4IU.jpg?auth=f801baee1a10980ad9fcbd9232e238c5f819f429e72ed11a7e0ecdcfff3c7026",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965950428571.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El Betis le gana al Atlético una oda al fútbol de 11 goles",
+          "source": "El País",
+          "publishedAt": "2026-12-06T22:49:19.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-06/el-betis-le-gana-al-atletico-una-oda-al-futbol-de-11-goles.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/3I7DO7BLQBHGNJKV7HZVBWE4IU.jpg?auth=f801baee1a10980ad9fcbd9232e238c5f819f429e72ed11a7e0ecdcfff3c7026"
+        },
+        {
+          "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-06T22:13:45.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/06/6b15bf36e85ece81448b4591.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965950428571.jpg"
+        }
+      ],
+      "path": "/es/entity/el-betis-se-lleva-una-oda-al-futbol-de-once-goles-frente-a-un-atletico-que-se-de/"
+    },
+    {
       "id": "now-cluster-españa-gobierno + netanyahu",
       "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
       "brief": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 57,
+      "alertScore": 49,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
+        "Gana volumen rápido"
       ],
       "isHotNews": false,
       "sources": [
@@ -74,71 +120,23 @@
       "path": "/es/entity/eisenkot-anuncia-la-formacion-de-un-nuevo-gobierno-para-desbancar-a-netanyahu/"
     },
     {
-      "id": "now-cluster-españa-final + betis",
-      "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
-      "brief": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 54,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/3I7DO7BLQBHGNJKV7HZVBWE4IU.jpg?auth=f801baee1a10980ad9fcbd9232e238c5f819f429e72ed11a7e0ecdcfff3c7026",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965950428571.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Betis le gana al Atlético una oda al fútbol de 11 goles",
-          "source": "El País",
-          "publishedAt": "2026-12-06T22:49:19.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-06/el-betis-le-gana-al-atletico-una-oda-al-futbol-de-11-goles.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/3I7DO7BLQBHGNJKV7HZVBWE4IU.jpg?auth=f801baee1a10980ad9fcbd9232e238c5f819f429e72ed11a7e0ecdcfff3c7026"
-        },
-        {
-          "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-06T22:13:46.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/06/6b15bf36e85ece81448b4591.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965950428571.jpg"
-        }
-      ],
-      "path": "/es/entity/el-betis-se-lleva-una-oda-al-futbol-de-once-goles-frente-a-un-atletico-que-se-de/"
-    },
-    {
       "id": "now-cluster-españa-cerca + ormuz",
       "title": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo",
       "brief": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -166,51 +164,6 @@
         }
       ],
       "path": "/es/entity/el-caza-de-ee-uu-caido-el-viernes-cerca-de-ormuz-fue-derribado-por-fuego-amigo/"
-    },
-    {
-      "id": "now-cluster-españa-loteria + nacional",
-      "title": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre",
-      "brief": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/E5IZYKW75ZEBVNLMK2XJFX7PQY.png?auth=fddd6bdf23d478a1747f4b8f00a46227ecb62ba4fa28b746ff9f9e664f6d29a9"
-      ],
-      "evidence": [
-        {
-          "title": "Bilbao y Barakaldo venden parte del segundo premio de la Lotería Nacional",
-          "source": "El Correo",
-          "publishedAt": "2026-12-06T21:34:36.000Z",
-          "sourceUrl": "https://www.elcorreo.com/loteria/loteria-nacional/sorteo-extraordinario-dia-constitucion-loteria-nacional-comprobar-20261206202000-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre",
-          "source": "El País",
-          "publishedAt": "2026-12-06T20:21:32.000Z",
-          "sourceUrl": "https://elpais.com/sorteos/2026-12-06/loteria-nacional-sorteo-extraordinario-del-dia-de-la-constitucion-del-domingo-6-de-diciembre.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/E5IZYKW75ZEBVNLMK2XJFX7PQY.png?auth=fddd6bdf23d478a1747f4b8f00a46227ecb62ba4fa28b746ff9f9e664f6d29a9"
-        }
-      ],
-      "path": "/es/entity/loteria-nacional-comprobar-sorteo-extraordinario-del-dia-de-la-constitucion-del/"
     }
   ]
 }
