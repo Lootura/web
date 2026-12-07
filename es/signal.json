@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-07T08:00:48.083Z",
+  "updatedAt": "2026-12-07T09:00:47.911Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "392.506 enlaces analizados",
-  "dayScanLabel": "4.276 enlaces escaneados en 24h",
+  "ambientPulseLabel": "392.927 enlaces analizados",
+  "dayScanLabel": "4.269 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,63 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-hombre + casa",
+      "title": "Un hombre muere tiroteado en su casa y otro apuñalado en Tetuán (Madrid) en dos homicidios de madrugada sin relación entre sí",
+      "brief": "Un hombre muere tiroteado en su casa y otro apuñalado en Tetuán (Madrid) en dos homicidios de madrugada sin relación entre sí.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "Cadena SER",
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://cadenaser.com/resizer/v2/FQNZL7ZAN5BPDN4GHDOH3FURBM.jpg?auth=6b2b8d14cfdcbe5937a0936fa768dbf43616fc359b00f2cbbf40d6b2834f313b&width=1024&height=683&focal=533%2C521",
+        "https://imagenes.elpais.com/resizer/v2/HGXEE2W3R5FZ3DKUZFZ6R4FNSY.png?auth=cc50e169441f2bfd34d67577824188acd0e87631c575e1f0ece48d32fd3401b8",
+        "https://e01-phantom-elmundo.uecdn.es/459cedefeb030b4b5c212eeb0d8f4d51/crop/0x0/2000x1333/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/07/17966294536431.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Mueren asesinados dos hombres en Madrid: uno tiroteado y otro apuñalado",
+          "source": "Cadena SER",
+          "publishedAt": "2026-12-07T08:54:59.000Z",
+          "sourceUrl": "https://cadenaser.com/cmadrid/2026/12/07/mueren-asesinados-dos-hombres-en-madrid-uno-tiroteado-y-otro-apunalado-radio-madrid/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/FQNZL7ZAN5BPDN4GHDOH3FURBM.jpg?auth=6b2b8d14cfdcbe5937a0936fa768dbf43616fc359b00f2cbbf40d6b2834f313b&width=1024&height=683&focal=533%2C521"
+        },
+        {
+          "title": "Un hombre muere tiroteado en su casa y otro apuñalado en Tetuán (Madrid) en dos homicidios de madrugada sin relación entre sí",
+          "source": "El País",
+          "publishedAt": "2026-12-07T08:30:05.000Z",
+          "sourceUrl": "https://elpais.com/espana/madrid/2026-12-07/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-homicidios-de-madrugada-sin-relacion-entre-si.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/HGXEE2W3R5FZ3DKUZFZ6R4FNSY.png?auth=cc50e169441f2bfd34d67577824188acd0e87631c575e1f0ece48d32fd3401b8"
+        },
+        {
+          "title": "Dos hombres mueren asesinados esta madrugada en el distrito madrileño de Tetuán, uno degollado junto a una discoteca y otro tiroteado en un piso",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-07T07:47:12.000Z",
+          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/459cedefeb030b4b5c212eeb0d8f4d51/crop/0x0/2000x1333/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/07/17966294536431.jpg"
+        }
+      ],
+      "path": "/es/entity/un-hombre-muere-tiroteado-en-su-casa-y-otro-apunalado-en-tetuan-madrid-en-dos-ho/"
+    },
+    {
       "id": "now-cluster-españa-fagor + ederlan",
       "title": "Controlado un incendio de grandes dimensiones en la fundición de Fagor Ederlan en Arrasate",
       "brief": "Controlado un incendio de grandes dimensiones en la fundición de Fagor Ederlan en Arrasate.",
@@ -30,7 +87,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -50,7 +107,7 @@
         {
           "title": "Un incendio causa graves daños en la fundición de Fagor Ederlan en Arrasate",
           "source": "El Correo",
-          "publishedAt": "2026-12-07T07:09:43.000Z",
+          "publishedAt": "2026-12-07T07:59:57.000Z",
           "sourceUrl": "https://www.elcorreo.com/sociedad/sucesos/incendio-causa-graves-danos-fundicion-fagor-ederlan-20261207080943-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
@@ -63,143 +120,6 @@
         }
       ],
       "path": "/es/entity/controlado-un-incendio-de-grandes-dimensiones-en-la-fundicion-de-fagor-ederlan-e/"
-    },
-    {
-      "id": "now-cluster-españa-betis + atletico",
-      "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
-      "brief": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/3I7DO7BLQBHGNJKV7HZVBWE4IU.jpg?auth=f801baee1a10980ad9fcbd9232e238c5f819f429e72ed11a7e0ecdcfff3c7026",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965950428571.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Betis le gana al Atlético una oda al fútbol de 11 goles",
-          "source": "El País",
-          "publishedAt": "2026-12-06T22:49:19.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-06/el-betis-le-gana-al-atletico-una-oda-al-futbol-de-11-goles.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/3I7DO7BLQBHGNJKV7HZVBWE4IU.jpg?auth=f801baee1a10980ad9fcbd9232e238c5f819f429e72ed11a7e0ecdcfff3c7026"
-        },
-        {
-          "title": "El Betis se lleva una oda al fútbol de once goles frente a un Atlético que se desinfló al final",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-06T22:13:45.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/06/6b15bf36e85ece81448b4591.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965950428571.jpg"
-        }
-      ],
-      "path": "/es/entity/el-betis-se-lleva-una-oda-al-futbol-de-once-goles-frente-a-un-atletico-que-se-de/"
-    },
-    {
-      "id": "now-cluster-españa-cerca + ormuz",
-      "title": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo",
-      "brief": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/BON2RPSGPJIMHHKXCPQULGTU4A.jpg?auth=8817c43921f489c226af02b531e79f5eab5ff924ef80d5740b98aa5942cdf83a",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965961616494.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El caza de EE UU caído el viernes cerca de Ormuz fue derribado por fuego amigo",
-          "source": "El País",
-          "publishedAt": "2026-12-06T22:47:10.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-06/el-caza-de-ee-uu-caido-el-viernes-cerca-de-ormuz-fue-derribado-por-fuego-amigo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/BON2RPSGPJIMHHKXCPQULGTU4A.jpg?auth=8817c43921f489c226af02b531e79f5eab5ff924ef80d5740b98aa5942cdf83a"
-        },
-        {
-          "title": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-06T22:32:56.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965961616494.jpg"
-        }
-      ],
-      "path": "/es/entity/el-caza-de-ee-uu-caido-el-viernes-cerca-de-ormuz-fue-derribado-por-fuego-amigo/"
-    },
-    {
-      "id": "now-cluster-españa-netanyahu + historia",
-      "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
-      "brief": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
-      ],
-      "evidence": [
-        {
-          "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
-          "source": "El País",
-          "publishedAt": "2026-12-06T22:07:39.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
-        },
-        {
-          "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
-          "source": "El Correo",
-          "publishedAt": "2026-12-06T21:19:13.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/eisenkot-anuncia-nuevo-gobierno-israel-aparta-poder-20261206203543-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gober/"
     }
   ]
 }
