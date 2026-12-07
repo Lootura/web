@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-07T01:00:47.764Z",
+  "updatedAt": "2026-12-07T02:00:47.780Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "389.526 enlaces analizados",
-  "dayScanLabel": "4.232 enlaces escaneados en 24h",
+  "ambientPulseLabel": "389.956 enlaces analizados",
+  "dayScanLabel": "4.242 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,70 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-gobierno + netanyahu",
+      "title": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+      "brief": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 17,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "4h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 90,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819",
+        "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97",
+        "https://e01-phantom-elmundo.uecdn.es/943d40556853a99e819f5f6c0cd232a9/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965850811879.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
+          "source": "El País",
+          "publishedAt": "2026-12-06T22:07:39.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
+        },
+        {
+          "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
+          "source": "El Correo",
+          "publishedAt": "2026-12-06T21:19:13.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/eisenkot-anuncia-nuevo-gobierno-israel-aparta-poder-20261206203543-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+          "source": "El País",
+          "publishedAt": "2026-12-06T21:06:12.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97"
+        },
+        {
+          "title": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-06T19:27:37.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/943d40556853a99e819f5f6c0cd232a9/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965850811879.jpg"
+        }
+      ],
+      "path": "/es/entity/eisenkot-anuncia-que-ha-formado-gobierno-y-abre-la-via-a-una-investidura-sin-net/"
+    },
+    {
       "id": "moving-cluster-españa-mames + liga",
       "title": "El Madrid se aleja un poco más de la Liga tras empatar con un jugador menos en el combate de San Mamés",
       "brief": "El Madrid se aleja un poco más de la Liga tras empatar con un jugador menos en el combate de San Mamés.",
@@ -30,7 +94,7 @@
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 80,
@@ -81,12 +145,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 14,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 80,
@@ -143,7 +207,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -186,13 +250,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -233,13 +297,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -272,64 +336,9 @@
       "path": "/es/entity/el-caza-de-ee-uu-caido-el-viernes-cerca-de-ormuz-fue-derribado-por-fuego-amigo/"
     },
     {
-      "id": "now-cluster-españa-gobierno + netanyahu",
-      "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
-      "brief": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819",
-        "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97"
-      ],
-      "evidence": [
-        {
-          "title": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
-          "source": "El País",
-          "publishedAt": "2026-12-06T22:07:39.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GTUGQDNO2FNPLOONQ7ZDAWCMIM.jpg?auth=fa470d63ec98e5e9089be73733000bfc224e90076e31f89ceeb300d2a1b7e819"
-        },
-        {
-          "title": "Eisenkot anuncia la formación de un nuevo Gobierno para desbancar a Netanyahu",
-          "source": "El Correo",
-          "publishedAt": "2026-12-06T21:19:13.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/eisenkot-anuncia-nuevo-gobierno-israel-aparta-poder-20261206203543-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-          "source": "El País",
-          "publishedAt": "2026-12-06T21:06:12.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97"
-        }
-      ],
-      "path": "/es/entity/eisenkot-anuncia-la-formacion-de-un-nuevo-gobierno-para-desbancar-a-netanyahu/"
-    },
-    {
-      "id": "moving-cluster-españa-mundial + empate",
-      "title": "Otro empate tras lucha heroica en el Mundial de ajedrez, con Gukesh rozando la victoria",
-      "brief": "Otro empate tras lucha heroica en el Mundial de ajedrez, con Gukesh rozando la victoria.",
+      "id": "moving-cluster-españa-loteria + nacional",
+      "title": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre",
+      "brief": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -337,64 +346,8 @@
       "stateLabel": "Activa",
       "strength": 8,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/S6HNI4EXAJBB3G5NOHN26ARH4U.jpg?auth=6d6dfa5703ff73e0bc514469a8939bf4228fc07b83f47b803a71778b94e0f704",
-        "https://imagenes.elpais.com/resizer/v2/VLR7PFZDMBK7NHYJW7VSUEYWH4.jpg?auth=4a0fdd13cfe942e9ccd2b48932a9e452b0449e3dcf5329f4e064e9391e772272",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965687519344.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Otro empate tras lucha heroica en el Mundial de ajedrez, con Gukesh rozando la victoria",
-          "source": "El País",
-          "publishedAt": "2026-12-06T19:32:19.000Z",
-          "sourceUrl": "https://elpais.com/ajedrez/actualidad/2026-12-06/otro-empate-tras-lucha-heroica-en-el-mundial-de-ajedrez-con-gukesh-rozando-la-victoria.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/S6HNI4EXAJBB3G5NOHN26ARH4U.jpg?auth=6d6dfa5703ff73e0bc514469a8939bf4228fc07b83f47b803a71778b94e0f704"
-        },
-        {
-          "title": "Verstappen pone fin a un cuento de hadas: victoria en Abu Dabi para cerrar el Mundial",
-          "source": "El País",
-          "publishedAt": "2026-12-06T15:43:17.000Z",
-          "sourceUrl": "https://elpais.com/deportes/formula-1/2026-12-06/verstappen-pone-fin-a-un-cuento-de-hadas-victoria-en-abu-dabi-para-cerrar-el-mundial.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/VLR7PFZDMBK7NHYJW7VSUEYWH4.jpg?auth=4a0fdd13cfe942e9ccd2b48932a9e452b0449e3dcf5329f4e064e9391e772272"
-        },
-        {
-          "title": "Verstappen echa el cierre al Mundial 2026 con una exhibición en Yas Marina",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-06T14:56:51.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/formula-1/2026/12/06/6b156f85fdddff8b688b4573.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/06/17965687519344.jpg"
-        }
-      ],
-      "path": "/es/entity/otro-empate-tras-lucha-heroica-en-el-mundial-de-ajedrez-con-gukesh-rozando-la-vi/"
-    },
-    {
-      "id": "moving-cluster-españa-loteria + nacional",
-      "title": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre",
-      "brief": "Lotería Nacional comprobar sorteo extraordinario del Día de la Constitución del domingo 6 de diciembre.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -429,23 +382,24 @@
       "path": "/es/entity/loteria-nacional-comprobar-sorteo-extraordinario-del-dia-de-la-constitucion-del/"
     },
     {
-      "id": "fading-cluster-españa-meloni + entre",
+      "id": "moving-cluster-españa-meloni + entre",
       "title": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España",
       "brief": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España.",
       "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 64,
       "alertTriggers": [
-        "Cruza varias fuentes"
+        "Cruza varias fuentes",
+        "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
@@ -483,10 +437,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
