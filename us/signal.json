@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-07T05:00:47.974Z",
+  "updatedAt": "2026-12-07T06:00:47.834Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "569,689 links analyzed",
-  "dayScanLabel": "8,116 links scanned in 24h",
+  "ambientPulseLabel": "570,503 links analyzed",
+  "dayScanLabel": "8,112 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -23,12 +23,12 @@
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
     "mode": "now",
-    "state": "rising",
-    "stateLabel": "Rising",
-    "strength": 27,
+    "state": "active",
+    "stateLabel": "Active",
+    "strength": 26,
     "sourceCount": 6,
     "itemCount": 10,
-    "freshness": "3h fresh",
+    "freshness": "4h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -99,12 +99,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 27,
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 26,
       "sourceCount": 6,
       "itemCount": 10,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -176,10 +176,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 18,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 6,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 97,
@@ -246,10 +246,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 95,
@@ -304,6 +304,63 @@
       "path": "/us/entity/gadi-eisenkot-set-to-become-israel-s-next-prime-minister-here-s-what-to-know/"
     },
     {
+      "id": "now-cluster-united states-trump + tiktok",
+      "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+      "brief": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CNBC",
+        "The New York Times Politics",
+        "The Verge"
+      ],
+      "images": [
+        "https://image.cnbcfm.com/api/v1/image/108088767-17373189882025-01-19t185837z_1888681257_rc26dca2p0uv_rtrmadp_0_usa-tiktok.jpeg?v=1737319064&w=1920&h=1080",
+        "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100"
+      ],
+      "evidence": [
+        {
+          "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+          "source": "CNBC",
+          "publishedAt": "2026-12-07T05:48:54.000Z",
+          "sourceUrl": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://image.cnbcfm.com/api/v1/image/108088767-17373189882025-01-19t185837z_1888681257_rc26dca2p0uv_rtrmadp_0_usa-tiktok.jpeg?v=1737319064&w=1920&h=1080"
+        },
+        {
+          "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-07T01:18:47.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "source": "The Verge",
+          "publishedAt": "2026-12-07T01:05:21.000Z",
+          "sourceUrl": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ],
+      "path": "/us/entity/tiktok-s-300-million-settlement-reportedly-used-for-trump-s-d-c-makeover-nyt-say/"
+    },
+    {
       "id": "moving-cluster-united states-eisenkot + government",
       "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
       "brief": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel.",
@@ -315,7 +372,7 @@
       "strength": 15,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 86,
@@ -369,10 +426,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 84,
@@ -426,100 +483,6 @@
       "path": "/us/entity/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-airc/"
     },
     {
-      "id": "now-cluster-united states-trump + used",
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "brief": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "The Verge"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ],
-      "evidence": [
-        {
-          "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-07T01:18:47.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-          "source": "The Verge",
-          "publishedAt": "2026-12-07T01:05:21.000Z",
-          "sourceUrl": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100"
-        }
-      ],
-      "path": "/us/entity/trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-projects/"
-    },
-    {
-      "id": "now-cluster-united states-houthis + saudi",
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "brief": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "The New York Times World"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f489859b3b90f8447ac5ebc06dda85c7",
-        "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-07T01:05:11.000Z",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f489859b3b90f8447ac5ebc06dda85c7"
-        },
-        {
-          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-06T23:01:32.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/houthis-strike-riyadh-s-al-faisaliah-tower-and-power-plant-on-saudi-resort-islan/"
-    },
-    {
       "id": "fading-cluster-united states-storm + across",
       "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
       "brief": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South.",
@@ -528,10 +491,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 14,
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 62,
@@ -576,6 +539,53 @@
       "path": "/us/entity/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across/"
     },
     {
+      "id": "now-cluster-united states-houthis + saudi",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "brief": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 60,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "The New York Times World"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f489859b3b90f8447ac5ebc06dda85c7",
+        "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-07T01:05:11.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f489859b3b90f8447ac5ebc06dda85c7"
+        },
+        {
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-06T23:01:32.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/houthis-strike-riyadh-s-al-faisaliah-tower-and-power-plant-on-saudi-resort-islan/"
+    },
+    {
       "id": "now-cluster-united states-trump + chief",
       "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
       "brief": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran.",
@@ -587,7 +597,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 60,
@@ -631,13 +641,13 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Crosses several sources"
       ],
@@ -669,51 +679,6 @@
       "path": "/us/entity/gambia-s-president-adama-barrow-wins-third-term-despite-pledge/"
     },
     {
-      "id": "fading-cluster-united states-white + house",
-      "title": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
-      "brief": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "11h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "NBC News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796565709145_mtp_clip_vanhollennvidia_261206_S3_1920x1080-pzcfkd.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship",
-          "source": "CBS News",
-          "publishedAt": "2026-12-06T18:26:32.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/gop-lawmaker-says-midterms-woke-up-a-lot-of-the-republicans-about-white-house-relationship/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
-          "source": "NBC News",
-          "publishedAt": "2026-12-06T14:01:53.000Z",
-          "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796565709145_mtp_clip_vanhollennvidia_261206_S3_1920x1080-pzcfkd.jpg"
-        }
-      ],
-      "path": "/us/entity/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-th/"
-    },
-    {
       "id": "fading-cluster-united states-saudi + arabia",
       "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
       "brief": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis.",
@@ -725,7 +690,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
