@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-08T20:00:47.826Z",
+  "updatedAt": "2026-12-08T21:00:48.133Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "398.011 enlaces analizados",
-  "dayScanLabel": "4.243 enlaces escaneados en 24h",
+  "ambientPulseLabel": "398.437 enlaces analizados",
+  "dayScanLabel": "4.249 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,18 +19,137 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-hombre + prision",
+      "title": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
+      "brief": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/JKX2KKHAAZHPPBMXYUHHCSGXEM.jpg?auth=3feeaa1896771a4d91086b3c3baf17119834312f1305988c31f30a68d18d44f7",
+        "https://e01-phantom-elmundo.uecdn.es/4c8ff05c065b160a1785fda910212d2a/f/webp/assets/multimedia/imagenes/2026/12/07/17966641436431.png"
+      ],
+      "evidence": [
+        {
+          "title": "Prisión provisional para los tres detenidos por la muerte de un hombre que trataba de defender a una mujer agredida",
+          "source": "El País",
+          "publishedAt": "2026-12-08T20:38:22.000Z",
+          "sourceUrl": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/prision-provisional-para-los-tres-detenidos-por-la-muerte-de-un-hombre-en-valencia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/JKX2KKHAAZHPPBMXYUHHCSGXEM.jpg?auth=3feeaa1896771a4d91086b3c3baf17119834312f1305988c31f30a68d18d44f7"
+        },
+        {
+          "title": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-08T20:16:36.000Z",
+          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/4c8ff05c065b160a1785fda910212d2a/f/webp/assets/multimedia/imagenes/2026/12/07/17966641436431.png"
+        },
+        {
+          "title": "Prisión provisional sin fianza para el detenido por el crimen en Santander",
+          "source": "El Correo",
+          "publishedAt": "2026-12-08T19:02:27.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/prision-provisional-fianza-detenido-crimen-santander-20261208200227-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La Guardia Civil busca a un preso fugado desde este lunes de la prisión de Picassent (Valencia)",
+          "source": "El País",
+          "publishedAt": "2026-12-08T14:02:21.000Z",
+          "sourceUrl": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/la-guardia-civil-busca-a-un-preso-fugado-desde-este-lunes-de-la-prision-de-picassent-valencia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/prision-sin-fianza-para-los-tres-detenidos-por-la-muerte-de-jose-vicente-en-vale/"
+    },
+    {
+      "id": "now-cluster-españa-nvidia + chips",
+      "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
+      "brief": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "EE UU acusa a la empresa de la amante de Huang de contrabando de chips de Nvidia a China",
+          "source": "El Correo",
+          "publishedAt": "2026-12-08T20:19:32.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/acusa-empresa-amante-huang-contrabando-chips-nvidia-20261208211930-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
+          "source": "El País",
+          "publishedAt": "2026-12-08T18:34:27.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-08/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciudadanos-chinos-de-desviar-chips-de-nvidia-a-china.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347"
+        },
+        {
+          "title": "Crece el escándalo Nvidia: un ejecutivo de Megaspeed, acusado en EEUU de conspirar con otros empresarios para desviar tecnología a China",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-08T17:26:22.000Z",
+          "sourceUrl": "https://www.elmundo.es/economia/2026/12/08/6b183dbcfdddff481c8b4579.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
+        }
+      ],
+      "path": "/es/entity/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciud/"
+    },
+    {
       "id": "moving-cluster-españa-caballero + oscuro",
       "title": "Muere a los 69 años Frank Miller, leyenda del cómic y creador de 'Batman: el regreso del Caballero Oscuro', 'Sin City' y '300'",
       "brief": "Muere a los 69 años Frank Miller, leyenda del cómic y creador de 'Batman: el regreso del Caballero Oscuro', 'Sin City' y '300'.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 17,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 86,
@@ -76,60 +195,98 @@
       "path": "/es/entity/muere-a-los-69-anos-frank-miller-leyenda-del-comic-y-creador-de-batman-el-regres/"
     },
     {
-      "id": "moving-cluster-españa-alexandria + ocasio",
-      "title": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
-      "brief": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado.",
+      "id": "now-cluster-españa-ante + tiempo",
+      "title": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en Europa (4-2)",
+      "brief": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en Europa (4-2).",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
       "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "5h fresca",
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
+        "Diario de Sevilla",
+        "El País"
+      ],
+      "images": [
+        "https://static.grupojoly.com/clip/4de4a425-5391-4578-ac26-622dba5835ce_twitter-aspect-ratio_default_0.jpg",
+        "https://imagenes.elpais.com/resizer/v2/5TLJE7222JGZ3A73BT2M6LVAKQ.JPG?auth=34376050a4f1b954b056d839aaf748dd573e2fd33355d550ead1be5a1cd36525"
+      ],
+      "evidence": [
+        {
+          "title": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en Europa (4-2)",
+          "source": "Diario de Sevilla",
+          "publishedAt": "2026-12-08T20:46:56.000Z",
+          "sourceUrl": "https://www.diariodesevilla.es/deportes/villarreal-despierta-tiempo-sabah-mantiene-vivo-europa-4-2_0_2008689457.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.grupojoly.com/clip/4de4a425-5391-4578-ac26-622dba5835ce_twitter-aspect-ratio_default_0.jpg"
+        },
+        {
+          "title": "Un triunfo necesario y un susto imprevisto del Villarreal ante el Sabah",
+          "source": "El País",
+          "publishedAt": "2026-12-08T20:24:24.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-08/un-triunfo-necesario-y-un-susto-imprevisto-del-villarreal-ante-el-sabah.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/5TLJE7222JGZ3A73BT2M6LVAKQ.JPG?auth=34376050a4f1b954b056d839aaf748dd573e2fd33355d550ead1be5a1cd36525"
+        }
+      ],
+      "path": "/es/entity/el-villarreal-despierta-a-tiempo-ante-el-sabah-y-se-mantiene-vivo-en-europa-4-2/"
+    },
+    {
+      "id": "now-cluster-españa-gobierno + lecornu",
+      "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+      "brief": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
         "El Mundo",
         "El País"
       ],
       "images": [
-        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/eeuu-RYAvhSRyhGf9S4RAUzv4IgP-1200x840@RC.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967375840577.jpg"
+        "https://e01-phantom-elmundo.uecdn.es/653a3ad4a04210d6a4e1079a43428ac8/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/08/17967553383926.jpg",
+        "https://imagenes.elpais.com/resizer/v2/BECO5GMTKNNSPM55VZSZFLBF6Y.jpg?auth=985a23dfe96e973e8df5719a8398519b6aa0b2abe65f3c18ba700abb1270ab1d"
       ],
       "evidence": [
         {
-          "title": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T15:03:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/alexandria-ocasiocortez-deja-huerfana-izquierda-presidenciales-2028-20261208160156-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/eeuu-RYAvhSRyhGf9S4RAUzv4IgP-1200x840@RC.jpg"
-        },
-        {
-          "title": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
+          "title": "Lecornu aprueba por decreto el presupuesto de la Seguridad Social y se enfrenta a una moción de censura",
           "source": "El Mundo",
-          "publishedAt": "2026-12-08T13:47:57.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967375840577.jpg"
+          "publishedAt": "2026-12-08T18:49:05.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b184ee7e4d4d811618b4581.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/653a3ad4a04210d6a4e1079a43428ac8/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/08/17967553383926.jpg"
         },
         {
-          "title": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la Casa Blanca",
+          "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
           "source": "El País",
-          "publishedAt": "2026-12-08T13:28:19.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-08T16:51:08.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/BECO5GMTKNNSPM55VZSZFLBF6Y.jpg?auth=985a23dfe96e973e8df5719a8398519b6aa0b2abe65f3c18ba700abb1270ab1d"
         }
       ],
-      "path": "/es/entity/alexandria-ocasio-cortez-deja-huerfana-a-la-izquierda-de-ee-uu-para-las-presiden/"
+      "path": "/es/entity/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una/"
     },
     {
       "id": "moving-cluster-españa-sito + minanco",
@@ -140,13 +297,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -187,192 +344,6 @@
       "path": "/es/entity/laureano-oubina-habla-sobre-la-detencion-de-sito-minanco-siempre-pagamos-los-mis/"
     },
     {
-      "id": "now-cluster-españa-manchester + city",
-      "title": "Barcelona - Manchester City en directo, la Champions League en vivo",
-      "brief": "Barcelona - Manchester City en directo, la Champions League en vivo.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZENS476OAFID3BVOQH7GH56NQA.jpg?auth=c583f1ee76406c13f5580aa412437f185329554062c7bc3e3cd3b5a75f7d85f1"
-      ],
-      "evidence": [
-        {
-          "title": "Barcelona - Manchester City en directo, la Champions League en vivo",
-          "source": "El País",
-          "publishedAt": "2026-12-08T19:48:32.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-08/barcelona-manchester-city-en-directo-la-champions-league-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZENS476OAFID3BVOQH7GH56NQA.jpg?auth=c583f1ee76406c13f5580aa412437f185329554062c7bc3e3cd3b5a75f7d85f1"
-        },
-        {
-          "title": "Barcelona",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T19:42:50.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/liga-campeones/directo-barcelona-manchester-city-20261208112209-dirc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/barcelona-manchester-city-en-directo-la-champions-league-en-vivo/"
-    },
-    {
-      "id": "now-cluster-españa-gobierno + lecornu",
-      "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
-      "brief": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/653a3ad4a04210d6a4e1079a43428ac8/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/08/17967553383926.jpg",
-        "https://imagenes.elpais.com/resizer/v2/BECO5GMTKNNSPM55VZSZFLBF6Y.jpg?auth=985a23dfe96e973e8df5719a8398519b6aa0b2abe65f3c18ba700abb1270ab1d"
-      ],
-      "evidence": [
-        {
-          "title": "Lecornu aprueba por decreto el presupuesto de la Seguridad Social y se enfrenta a una moción de censura",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-08T18:49:05.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b184ee7e4d4d811618b4581.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/653a3ad4a04210d6a4e1079a43428ac8/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/08/17967553383926.jpg"
-        },
-        {
-          "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
-          "source": "El País",
-          "publishedAt": "2026-12-08T16:51:08.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/BECO5GMTKNNSPM55VZSZFLBF6Y.jpg?auth=985a23dfe96e973e8df5719a8398519b6aa0b2abe65f3c18ba700abb1270ab1d"
-        }
-      ],
-      "path": "/es/entity/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una/"
-    },
-    {
-      "id": "now-cluster-españa-otros + ejecutivo",
-      "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
-      "brief": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
-          "source": "El País",
-          "publishedAt": "2026-12-08T18:34:27.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-08/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciudadanos-chinos-de-desviar-chips-de-nvidia-a-china.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347"
-        },
-        {
-          "title": "Crece el escándalo Nvidia: un ejecutivo de Megaspeed, acusado en EEUU de conspirar con otros empresarios para desviar tecnología a China",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-08T17:27:05.000Z",
-          "sourceUrl": "https://www.elmundo.es/economia/2026/12/08/6b183dbcfdddff481c8b4579.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
-        }
-      ],
-      "path": "/es/entity/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciud/"
-    },
-    {
-      "id": "now-cluster-españa-rigoberta + bandini",
-      "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
-      "brief": "Rigoberta Bandini anuncia que ha sido madre por segunda vez.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/QOUCFVKGNRDHVJM2UHA5SVLQKU.jpg?auth=885c416d27c2571b0e3d66538bf8ba31cd20d84b3cd0c69a7c058e9d3f7e73f3"
-      ],
-      "evidence": [
-        {
-          "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T18:26:43.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/rigoberta-bandini-anuncia-madre-segunda-vez-20261208192643-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Rigoberta Bandini, madre de su segundo hijo",
-          "source": "El País",
-          "publishedAt": "2026-12-08T17:41:23.000Z",
-          "sourceUrl": "https://elpais.com/gente/2026-12-08/rigoberta-bandini-madre-de-su-segundo-hijo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/QOUCFVKGNRDHVJM2UHA5SVLQKU.jpg?auth=885c416d27c2571b0e3d66538bf8ba31cd20d84b3cd0c69a7c058e9d3f7e73f3"
-        }
-      ],
-      "path": "/es/entity/rigoberta-bandini-anuncia-que-ha-sido-madre-por-segunda-vez/"
-    },
-    {
       "id": "moving-cluster-españa-sajonia + anhalt",
       "title": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt",
       "brief": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt.",
@@ -381,10 +352,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -427,6 +398,52 @@
       "path": "/es/entity/merz-advierte-de-un-profundo-punto-de-inflexion-para-alemania-tras-la-llegada-de/"
     },
     {
+      "id": "moving-cluster-españa-rigoberta + bandini",
+      "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
+      "brief": "Rigoberta Bandini anuncia que ha sido madre por segunda vez.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/QOUCFVKGNRDHVJM2UHA5SVLQKU.jpg?auth=885c416d27c2571b0e3d66538bf8ba31cd20d84b3cd0c69a7c058e9d3f7e73f3"
+      ],
+      "evidence": [
+        {
+          "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
+          "source": "El Correo",
+          "publishedAt": "2026-12-08T18:26:43.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/rigoberta-bandini-anuncia-madre-segunda-vez-20261208192643-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Rigoberta Bandini, madre de su segundo hijo",
+          "source": "El País",
+          "publishedAt": "2026-12-08T17:41:23.000Z",
+          "sourceUrl": "https://elpais.com/gente/2026-12-08/rigoberta-bandini-madre-de-su-segundo-hijo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/QOUCFVKGNRDHVJM2UHA5SVLQKU.jpg?auth=885c416d27c2571b0e3d66538bf8ba31cd20d84b3cd0c69a7c058e9d3f7e73f3"
+        }
+      ],
+      "path": "/es/entity/rigoberta-bandini-anuncia-que-ha-sido-madre-por-segunda-vez/"
+    },
+    {
       "id": "fading-cluster-españa-deja + politica",
       "title": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
       "brief": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía.",
@@ -435,10 +452,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -481,10 +498,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -518,18 +535,18 @@
       "path": "/es/entity/ulrich-siegmund-el-vendedor-de-aromas-que-ha-llevado-a-la-ultraderecha-alemana-a/"
     },
     {
-      "id": "fading-cluster-españa-hombre + contra",
-      "title": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
-      "brief": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”.",
+      "id": "fading-cluster-españa-alexandria + ocasio",
+      "title": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
+      "brief": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado.",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -539,31 +556,32 @@
       "isHotNews": false,
       "sources": [
         "El Correo",
-        "El País"
+        "El Mundo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/B6ASMN37I5B7ZPVBI36CHWM2BA.jpg?auth=8ecd3e4fa5aeda486bc4fc90529f28351a4a72400146f002f5d3d92b49ca65d2"
+        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/eeuu-RYAvhSRyhGf9S4RAUzv4IgP-1200x840@RC.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967375840577.jpg"
       ],
       "evidence": [
         {
-          "title": "Un juez en activo pide firmas contra la vuelta de Marlaska a la carrera judicial tras su salida del Gobierno",
+          "title": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
           "source": "El Correo",
-          "publishedAt": "2026-12-08T16:46:54.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/juez-activo-pide-firmas-vuelta-marlaska-carrera-20261208174058-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-08T15:03:56.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/alexandria-ocasiocortez-deja-huerfana-izquierda-presidenciales-2028-20261208160156-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/eeuu-RYAvhSRyhGf9S4RAUzv4IgP-1200x840@RC.jpg"
         },
         {
-          "title": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
-          "source": "El País",
-          "publishedAt": "2026-12-08T15:54:56.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/B6ASMN37I5B7ZPVBI36CHWM2BA.jpg?auth=8ecd3e4fa5aeda486bc4fc90529f28351a4a72400146f002f5d3d92b49ca65d2"
+          "title": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-08T13:47:57.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967375840577.jpg"
         }
       ],
-      "path": "/es/entity/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre/"
+      "path": "/es/entity/alexandria-ocasio-cortez-deja-huerfana-a-la-izquierda-de-ee-uu-para-las-presiden/"
     },
     {
-      "id": "fading-cluster-españa-casa + contra",
+      "id": "fading-cluster-españa-contra + casa",
       "title": "Acosan a un ertzaina en su propia casa en Álava a gritos de «zipaio» mientras lanzaban petardos",
       "brief": "Acosan a un ertzaina en su propia casa en Álava a gritos de «zipaio» mientras lanzaban petardos.",
       "whyItMatters": "",
@@ -571,10 +589,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
