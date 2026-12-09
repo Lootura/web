@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-09T08:00:47.756Z",
+  "updatedAt": "2026-12-09T09:00:49.355Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "590,716 links analyzed",
-  "dayScanLabel": "8,022 links scanned in 24h",
+  "ambientPulseLabel": "591,518 links analyzed",
+  "dayScanLabel": "8,031 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,18 +17,18 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-trump + nvidia",
+    "id": "moving-cluster-united states-trump + nvidia",
     "title": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China",
     "brief": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "now",
+    "mode": "moving",
     "state": "active",
     "stateLabel": "Active",
-    "strength": 21,
+    "strength": 20,
     "sourceCount": 5,
     "itemCount": 7,
-    "freshness": "7h fresh",
+    "freshness": "8h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -92,18 +92,18 @@
   },
   "signals": [
     {
-      "id": "now-cluster-united states-trump + nvidia",
+      "id": "moving-cluster-united states-trump + nvidia",
       "title": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China",
       "brief": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 21,
+      "strength": 20,
       "sourceCount": 5,
       "itemCount": 7,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -177,7 +177,7 @@
       "strength": 17,
       "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 98,
@@ -247,10 +247,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 95,
@@ -304,75 +304,18 @@
       "path": "/us/entity/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote/"
     },
     {
-      "id": "now-cluster-united states-attack + helped",
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "brief": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "NPR",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/60d1aafc-1aa4-4b0b-b1e2-049436e1b754/thumbnail/1200x630/671cc0a0567d19576f4a2f04a91f1568/gettyimages-2260765348.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-23T225009Z_1042560320_RC2KKJAL7KDP_RTRMADP_3_CANADA-SHOOTING-OPENAI-1200x800.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
-          "source": "CBS News",
-          "publishedAt": "2026-12-09T04:54:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/60d1aafc-1aa4-4b0b-b1e2-049436e1b754/thumbnail/1200x630/671cc0a0567d19576f4a2f04a91f1568/gettyimages-2260765348.jpg"
-        },
-        {
-          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-          "source": "NPR",
-          "publishedAt": "2026-12-09T01:05:27.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg"
-        },
-        {
-          "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-08T22:37:54.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-23T225009Z_1042560320_RC2KKJAL7KDP_RTRMADP_3_CANADA-SHOOTING-OPENAI-1200x800.jpg"
-        }
-      ],
-      "path": "/us/entity/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection/"
-    },
-    {
       "id": "moving-cluster-united states-senate + house",
       "title": "AOC is Running for Senate. Who Could Replace Her in the House?",
       "brief": "AOC is Running for Senate. Who Could Replace Her in the House?",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 14,
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -417,12 +360,116 @@
       "path": "/us/entity/aoc-is-running-for-senate-who-could-replace-her-in-the-house/"
     },
     {
-      "id": "moving-cluster-united states-frank + miller",
-      "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
-      "brief": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died.",
+      "id": "now-cluster-united states-attack + helped",
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "brief": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 16,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "4h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "NPR",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/60d1aafc-1aa4-4b0b-b1e2-049436e1b754/thumbnail/1200x630/671cc0a0567d19576f4a2f04a91f1568/gettyimages-2260765348.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-23T225009Z_1042560320_RC2KKJAL7KDP_RTRMADP_3_CANADA-SHOOTING-OPENAI-1200x800.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
+          "source": "CBS News",
+          "publishedAt": "2026-12-09T04:54:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/60d1aafc-1aa4-4b0b-b1e2-049436e1b754/thumbnail/1200x630/671cc0a0567d19576f4a2f04a91f1568/gettyimages-2260765348.jpg"
+        },
+        {
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "source": "NPR",
+          "publishedAt": "2026-12-09T01:05:27.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg"
+        },
+        {
+          "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-08T22:37:54.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-23T225009Z_1042560320_RC2KKJAL7KDP_RTRMADP_3_CANADA-SHOOTING-OPENAI-1200x800.jpg"
+        }
+      ],
+      "path": "/us/entity/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection/"
+    },
+    {
+      "id": "now-cluster-united states-kingdom + tower",
+      "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+      "brief": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "CBS News"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-09T09:04:33.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-09T02:59:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
+        }
+      ],
+      "path": "/us/entity/kingdom-tower-in-riyadh-hit-by-houthi-strike-after-warning-wounding-13-officials/"
+    },
+    {
+      "id": "now-cluster-united states-senate + democratic",
+      "title": "AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists",
+      "brief": "AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
       "state": "active",
       "stateLabel": "Active",
       "strength": 7,
@@ -431,11 +478,113 @@
       "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 67,
+      "alertScore": 57,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
         "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The New York Times Politics"
+      ],
+      "images": [
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/fc862f93-9045-4c71-9559-8cae65842089/thumbnail/1200x630/8664a6192b43696867101f8a46e8b343/cbsn-fusion-what-aocs-senate-run-could-mean-for-the-democratic-party-thumbnail.jpg",
+        "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-DSA-topart-kbhq/08aoc-senate-DSA-topart-kbhq-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-race-ny-cost-topart-kvhm/08aoc-senate-race-ny-cost-topart-kvhm-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "What AOC's Senate run could mean for the Democratic party",
+          "source": "CBS News",
+          "publishedAt": "2026-12-09T01:35:13.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/what-aocs-senate-run-could-mean-for-the-democratic-party/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/fc862f93-9045-4c71-9559-8cae65842089/thumbnail/1200x630/8664a6192b43696867101f8a46e8b343/cbsn-fusion-what-aocs-senate-run-could-mean-for-the-democratic-party-thumbnail.jpg"
+        },
+        {
+          "title": "AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-08T22:46:18.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-DSA-topart-kbhq/08aoc-senate-DSA-topart-kbhq-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-08T18:14:17.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-race-ny-cost-topart-kvhm/08aoc-senate-race-ny-cost-topart-kvhm-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/aoc-s-decision-to-run-for-senate-lets-down-some-of-nyc-s-democratic-socialists/"
+    },
+    {
+      "id": "now-cluster-united states-attack + more",
+      "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
+      "brief": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 54,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796778912053_now_hallie_jacky_liang_nypd_261208_S3_1920x1080-z44c4n.jpg",
+        "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
+          "source": "NBC News",
+          "publishedAt": "2026-12-09T01:15:17.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-liang-274914885859?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796778912053_now_hallie_jacky_liang_nypd_261208_S3_1920x1080-z44c4n.jpg"
+        },
+        {
+          "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-08T19:00:20.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-lian/"
+    },
+    {
+      "id": "fading-cluster-united states-frank + miller",
+      "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
+      "brief": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "8h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 49,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast"
       ],
       "isHotNews": false,
       "sources": [
@@ -473,155 +622,6 @@
       "path": "/us/entity/frank-miller-comic-book-force-behind-sin-city-batman-and-more-has-died/"
     },
     {
-      "id": "now-cluster-united states-kingdom + tower",
-      "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
-      "brief": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 60,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times World"
-      ],
-      "images": [
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg",
-        "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-09T02:59:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
-        },
-        {
-          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-09T02:32:45.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/kingdom-tower-in-riyadh-hit-by-houthi-strike-after-warning-wounding-13-officials/"
-    },
-    {
-      "id": "now-cluster-united states-attack + more",
-      "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
-      "brief": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 54,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "The New York Times"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796778912053_now_hallie_jacky_liang_nypd_261208_S3_1920x1080-z44c4n.jpg",
-        "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
-          "source": "NBC News",
-          "publishedAt": "2026-12-09T01:15:17.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-liang-274914885859?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796778912053_now_hallie_jacky_liang_nypd_261208_S3_1920x1080-z44c4n.jpg"
-        },
-        {
-          "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-08T19:00:20.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-lian/"
-    },
-    {
-      "id": "fading-cluster-united states-senate + york",
-      "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
-      "brief": "‘I think she cruises’: AOC starts to clear the New York Senate field.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "9h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 49,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "Politico"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-DSA-topart-kbhq/08aoc-senate-DSA-topart-kbhq-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-race-ny-cost-topart-kvhm/08aoc-senate-race-ny-cost-topart-kvhm-mediumSquareAt3X.jpg",
-        "https://static.politico.com/a3/f8/cef9c8f140f4a6145c8c00a5c78a/u-s-congress-893-5.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-08T22:46:18.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-DSA-topart-kbhq/08aoc-senate-DSA-topart-kbhq-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-08T18:14:17.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-race-ny-cost-topart-kvhm/08aoc-senate-race-ny-cost-topart-kvhm-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
-          "source": "Politico",
-          "publishedAt": "2026-12-08T16:19:18.000Z",
-          "sourceUrl": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.politico.com/a3/f8/cef9c8f140f4a6145c8c00a5c78a/u-s-congress-893-5.jpg"
-        }
-      ],
-      "path": "/us/entity/i-think-she-cruises-aoc-starts-to-clear-the-new-york-senate-field/"
-    },
-    {
       "id": "fading-cluster-united states-saudi + arabia",
       "title": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia",
       "brief": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia.",
@@ -633,7 +633,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -666,52 +666,6 @@
         }
       ],
       "path": "/us/entity/senate-turns-down-resolution-to-reject-trump-s-nuclear-deal-with-saudi-arabia/"
-    },
-    {
-      "id": "fading-cluster-united states-white + house",
-      "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-      "brief": "Steven Cheung, Trump’s Communications Director, Will Leave the White House.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cheung-twvg/08dc-cheung-twvg-mediumSquareAt3X.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/7043cf58-f3dc-47e2-abfd-1db99d331160/thumbnail/1200x630g2/782f5e4c5775ed7495e8612faf95460e/gettyimages-2233244040.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-08T21:44:13.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cheung-twvg/08dc-cheung-twvg-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Steven Cheung, Trump communications director, to depart White House next year",
-          "source": "CBS News",
-          "publishedAt": "2026-12-08T20:50:52.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/7043cf58-f3dc-47e2-abfd-1db99d331160/thumbnail/1200x630g2/782f5e4c5775ed7495e8612faf95460e/gettyimages-2233244040.jpg"
-        }
-      ],
-      "path": "/us/entity/steven-cheung-trump-s-communications-director-will-leave-the-white-house/"
     }
   ]
 }
