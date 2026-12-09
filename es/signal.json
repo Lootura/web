@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-09T07:00:47.706Z",
+  "updatedAt": "2026-12-09T08:00:47.756Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "401.823 enlaces analizados",
-  "dayScanLabel": "4.240 enlaces escaneados en 24h",
+  "ambientPulseLabel": "402.245 enlaces analizados",
+  "dayScanLabel": "4.234 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,52 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-asamblea + nacional",
+      "title": "El PNV somete hoy a su Asamblea Nacional el plan de choque para levantar cabeza",
+      "brief": "El PNV somete hoy a su Asamblea Nacional el plan de choque para levantar cabeza.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/09/aitoresteban-kGLG-U40775124594YnG-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El PNV somete hoy a su Asamblea Nacional el plan de choque para levantar cabeza",
+          "source": "El Correo",
+          "publishedAt": "2026-12-09T06:37:28.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/pnv-somete-hoy-asamblea-nacional-plan-choque-20261209073728-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/09/aitoresteban-kGLG-U40775124594YnG-1200x840@El%20Correo.jpg"
+        },
+        {
+          "title": "El PNV reúne a su asamblea nacional para medir su cohesión y renovar su estrategia",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-09T06:23:52.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/pnv-reune-asamblea-nacional-medir-cohesion-renovar-20261209072252-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/el-pnv-somete-hoy-a-su-asamblea-nacional-el-plan-de-choque-para-levantar-cabeza/"
+    },
+    {
       "id": "now-cluster-españa-mallo + aguja",
       "title": "Dos escaladores vascos quedan atascados a 50 metros de altura en Mallo La Aguja Roja",
       "brief": "Dos escaladores vascos quedan atascados a 50 metros de altura en Mallo La Aguja Roja.",
@@ -30,7 +76,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -65,24 +111,23 @@
       "path": "/es/entity/dos-escaladores-vascos-quedan-atascados-a-50-metros-de-altura-en-mallo-la-aguja/"
     },
     {
-      "id": "now-cluster-españa-huelga + cuatro",
+      "id": "now-cluster-españa-huelga + osakidetza",
       "title": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza",
       "brief": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -120,10 +165,10 @@
       "mode": "now",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
