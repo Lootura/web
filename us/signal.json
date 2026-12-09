@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-09T12:00:47.747Z",
+  "updatedAt": "2026-12-09T13:00:48.042Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "593,923 links analyzed",
-  "dayScanLabel": "8,023 links scanned in 24h",
+  "ambientPulseLabel": "594,724 links analyzed",
+  "dayScanLabel": "8,020 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,21 +19,86 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-supreme + court",
-      "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
-      "brief": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy.",
+      "id": "now-cluster-united states-trump + third",
+      "title": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
+      "brief": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 5,
-      "freshness": "2h fresh",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NPR World",
+        "NBC News",
+        "The Guardian US",
+        "The New York Times"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-09/260924-third-country-deportation-vsb-1741-c297bf.jpg",
+        "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76",
+        "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "source": "NPR World",
+          "publishedAt": "2026-12-09T12:10:33.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
+          "source": "NBC News",
+          "publishedAt": "2026-12-09T12:00:24.000Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/scotus-third-countries-deportations-fed-interest-rates-morning-rundown-rcna613636?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-09/260924-third-country-deportation-vsb-1741-c297bf.jpg"
+        },
+        {
+          "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-09T11:06:49.000Z",
+          "sourceUrl": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76"
+        },
+        {
+          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-09T03:57:22.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/scotus-weighs-deporting-people-to-third-countries-and-fed-is-poised-to-hike-inte/"
+    },
+    {
+      "id": "moving-cluster-united states-supreme + court",
+      "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+      "brief": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 5,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 94,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -92,9 +157,66 @@
       "path": "/us/entity/we-are-outside-of-society-says-deportee-as-u-s-supreme-court-weighs-trump-policy/"
     },
     {
-      "id": "now-cluster-united states-president + ocasio",
-      "title": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
-      "brief": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
+      "id": "now-cluster-united states-houthi + attack",
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "brief": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "The New York Times World",
+        "CBS News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796819233784_tdy_news_7a_houthi_attack_skyscraper_261209_S3_1920x1080-7qvmt9.jpg",
+        "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Houthi Attack on Saudi Arabia Skyscraper Leaves at Least 13 Hurt",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-09T12:27:17.000Z",
+          "sourceUrl": "https://www.today.com/video/houthi-attack-on-saudi-arabia-skyscraper-leaves-at-least-13-hurt-274933317894?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796819233784_tdy_news_7a_houthi_attack_skyscraper_261209_S3_1920x1080-7qvmt9.jpg"
+        },
+        {
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-09T11:46:56.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-09T02:59:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
+        }
+      ],
+      "path": "/us/entity/houthi-attack-on-kingdom-tower-in-saudi-arabia-injures-13-officials-say/"
+    },
+    {
+      "id": "now-cluster-united states-federal + reserve",
+      "title": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+      "brief": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -102,11 +224,105 @@
       "stateLabel": "Rising",
       "strength": 16,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresh",
+      "itemCount": 2,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "The New York Times"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796818725536_tdy_news_7a_romans_fed_interest_rate_261209_S3_1920x1080-8cyvqo.jpg",
+        "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-09T12:18:50.000Z",
+          "sourceUrl": "https://www.today.com/video/all-eyes-on-federal-reserve-s-final-interest-rate-decision-of-2026-274933829900?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796818725536_tdy_news_7a_romans_fed_interest_rate_261209_S3_1920x1080-8cyvqo.jpg"
+        },
+        {
+          "title": "What to Watch at the Federal Reserve’s December Meeting",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-09T10:03:53.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/all-eyes-on-federal-reserve-s-final-interest-rate-decision-of-2026/"
+    },
+    {
+      "id": "now-cluster-united states-trump + putin",
+      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+      "brief": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "The New York Times"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/09/multimedia/09kuleba-fqwm/09kuleba-fqwm-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-09T12:17:18.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-09T06:00:10.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09kuleba-fqwm/09kuleba-fqwm-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/trump-insists-putin-wants-peace-europe-isn-t-buying-it/"
+    },
+    {
+      "id": "moving-cluster-united states-ocasio + cortez",
+      "title": "‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options",
+      "brief": "‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 73,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -145,148 +361,7 @@
           "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-2028-progressives-01-wkmz/08pol-2028-progressives-01-wkmz-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/ocasio-cortez-won-t-run-for-president-in-2028-which-women-will/"
-    },
-    {
-      "id": "now-cluster-united states-kingdom + tower",
-      "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
-      "brief": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-09T11:46:56.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-09T02:59:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/ba027bb7-73bf-470c-9727-4b15828e9da4/thumbnail/1200x630/ac1cc5f41466541ed174f1d398a505af/gettyimages-2189446856.jpg"
-        }
-      ],
-      "path": "/us/entity/kingdom-tower-in-riyadh-hit-by-houthi-strike-after-warning-wounding-13-officials/"
-    },
-    {
-      "id": "now-cluster-united states-trump + officials",
-      "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-      "brief": "Trump aide ‘emailed Fed officials urging them to cut interest rates’.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "The New York Times"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76",
-        "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-09T11:06:49.000Z",
-          "sourceUrl": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/f5ba7fb9893245be78209a25dbfb677e5bcbc0a3/55_326_3682_2947/master/3682.jpg?width=140&quality=85&auto=format&fit=max&s=5ac76a9e46b7808132008baa4a52eb76"
-        },
-        {
-          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-09T03:57:22.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-aide-emailed-fed-officials-urging-them-to-cut-interest-rates/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + putin",
-      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-      "brief": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "The New York Times"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/09/multimedia/09kuleba-fqwm/09kuleba-fqwm-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-09T09:47:27.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-09T06:00:10.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09kuleba-fqwm/09kuleba-fqwm-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-insists-putin-wants-peace-europe-isn-t-buying-it/"
+      "path": "/us/entity/no-clear-choice-with-ocasio-cortez-out-the-left-ponders-its-2028-options/"
     },
     {
       "id": "moving-cluster-united states-attack + school",
@@ -297,10 +372,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -336,7 +411,7 @@
       "path": "/us/entity/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection/"
     },
     {
-      "id": "moving-cluster-united states-more + attack",
+      "id": "moving-cluster-united states-attack + more",
       "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
       "brief": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang.",
       "whyItMatters": "",
@@ -347,7 +422,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "11h fresh",
+      "freshness": "12h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
