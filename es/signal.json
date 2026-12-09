@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-08T21:00:48.133Z",
+  "updatedAt": "2026-12-09T00:00:50.618Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "398.437 enlaces analizados",
-  "dayScanLabel": "4.249 enlaces escaneados en 24h",
+  "ambientPulseLabel": "398.868 enlaces analizados",
+  "dayScanLabel": "4.259 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,7 +19,7 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-hombre + prision",
+      "id": "now-cluster-españa-prision + hombre",
       "title": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
       "brief": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual.",
       "whyItMatters": "",
@@ -27,13 +27,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
+      "strength": 16,
       "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "fresca ahora",
+      "itemCount": 3,
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -70,33 +70,26 @@
           "publishedAt": "2026-12-08T19:02:27.000Z",
           "sourceUrl": "https://www.elcorreo.com/sociedad/prision-provisional-fianza-detenido-crimen-santander-20261208200227-ntrc.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "La Guardia Civil busca a un preso fugado desde este lunes de la prisión de Picassent (Valencia)",
-          "source": "El País",
-          "publishedAt": "2026-12-08T14:02:21.000Z",
-          "sourceUrl": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/la-guardia-civil-busca-a-un-preso-fugado-desde-este-lunes-de-la-prision-de-picassent-valencia.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
       "path": "/es/entity/prision-sin-fianza-para-los-tres-detenidos-por-la-muerte-de-jose-vicente-en-vale/"
     },
     {
-      "id": "now-cluster-españa-nvidia + chips",
+      "id": "moving-cluster-españa-nvidia + otros",
       "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
       "brief": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -109,6 +102,7 @@
         "El Mundo"
       ],
       "images": [
+        "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/1521172772-RAZZRicavD19cIveMQ4BE5N-1200x840@RC.jpg",
         "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
       ],
@@ -118,7 +112,7 @@
           "source": "El Correo",
           "publishedAt": "2026-12-08T20:19:32.000Z",
           "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/acusa-empresa-amante-huang-contrabando-chips-nvidia-20261208211930-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/1521172772-RAZZRicavD19cIveMQ4BE5N-1200x840@RC.jpg"
         },
         {
           "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
@@ -146,13 +140,13 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 16,
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "4h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 80,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -195,9 +189,120 @@
       "path": "/es/entity/muere-a-los-69-anos-frank-miller-leyenda-del-comic-y-creador-de-batman-el-regres/"
     },
     {
-      "id": "now-cluster-españa-ante + tiempo",
-      "title": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en Europa (4-2)",
-      "brief": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en Europa (4-2).",
+      "id": "now-cluster-españa-manchester + city",
+      "title": "El Barcelona supera al Manchester City y demuestra que ya tiene ritmo de Champions",
+      "brief": "El Barcelona supera al Manchester City y demuestra que ya tiene ritmo de Champions.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/EKJR2LN2YZO37KUJVFZBFFJXC4.jpg?auth=848b8278ed318d151363a8add643cd832e5e7ee35f32e0d0bf2d98ec0aeddcec",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967664025901.jpg",
+        "https://imagenes.elpais.com/resizer/v2/ZENS476OAFID3BVOQH7GH56NQA.jpg?auth=c583f1ee76406c13f5580aa412437f185329554062c7bc3e3cd3b5a75f7d85f1"
+      ],
+      "evidence": [
+        {
+          "title": "El Barcelona supera al Manchester City y demuestra que ya tiene ritmo de Champions",
+          "source": "El País",
+          "publishedAt": "2026-12-08T22:34:41.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champions.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/EKJR2LN2YZO37KUJVFZBFFJXC4.jpg?auth=848b8278ed318d151363a8add643cd832e5e7ee35f32e0d0bf2d98ec0aeddcec"
+        },
+        {
+          "title": "Raphinha resuelve una noche de vértigo ante el Manchester City",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-08T22:08:56.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/futbol/champions-league/2026/12/08/6b185a74fdddffc8398b4578.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967664025901.jpg"
+        },
+        {
+          "title": "Barcelona - Manchester City en directo, la Champions League en vivo",
+          "source": "El País",
+          "publishedAt": "2026-12-08T19:00:25.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-08/barcelona-manchester-city-en-directo-la-champions-league-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/ZENS476OAFID3BVOQH7GH56NQA.jpg?auth=c583f1ee76406c13f5580aa412437f185329554062c7bc3e3cd3b5a75f7d85f1"
+        }
+      ],
+      "path": "/es/entity/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champio/"
+    },
+    {
+      "id": "now-cluster-españa-sito + minanco",
+      "title": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
+      "brief": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "2h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/oubina-sito-losmismos-kh4B-U40766266408mYF-1200x840@El%20Correo.PNG"
+      ],
+      "evidence": [
+        {
+          "title": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
+          "source": "El País",
+          "publishedAt": "2026-12-08T22:24:18.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65"
+        },
+        {
+          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-08T12:50:22.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/laureano-oubina-sito-minanco-20261208134907-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos» | El Correo",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-08T10:54:31.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/laureano-oubina-habla-sobre-detencion-sito-minanco-20261208115339-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/oubina-sito-losmismos-kh4B-U40766266408mYF-1200x840@El%20Correo.PNG"
+        }
+      ],
+      "path": "/es/entity/la-jueza-envia-a-prision-a-sito-minanco-y-otros-12-detenidos-por-un-alijo-de-mas/"
+    },
+    {
+      "id": "now-cluster-españa-huelga + osakidetza",
+      "title": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza",
+      "brief": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -216,47 +321,44 @@
       ],
       "isHotNews": false,
       "sources": [
-        "Diario de Sevilla",
-        "El País"
+        "El Correo",
+        "El Diario Vasco"
       ],
-      "images": [
-        "https://static.grupojoly.com/clip/4de4a425-5391-4578-ac26-622dba5835ce_twitter-aspect-ratio_default_0.jpg",
-        "https://imagenes.elpais.com/resizer/v2/5TLJE7222JGZ3A73BT2M6LVAKQ.JPG?auth=34376050a4f1b954b056d839aaf748dd573e2fd33355d550ead1be5a1cd36525"
-      ],
+      "images": [],
       "evidence": [
         {
-          "title": "El Villarreal despierta a tiempo ante el Sabah y se mantiene vivo en Europa (4-2)",
-          "source": "Diario de Sevilla",
-          "publishedAt": "2026-12-08T20:46:56.000Z",
-          "sourceUrl": "https://www.diariodesevilla.es/deportes/villarreal-despierta-tiempo-sabah-mantiene-vivo-europa-4-2_0_2008689457.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.grupojoly.com/clip/4de4a425-5391-4578-ac26-622dba5835ce_twitter-aspect-ratio_default_0.jpg"
+          "title": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza",
+          "source": "El Correo",
+          "publishedAt": "2026-12-08T23:39:48.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/salud/festivo-hospitales-sabado-ambulatorios-huelga-osakidetza-20261208003948-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Un triunfo necesario y un susto imprevisto del Villarreal ante el Sabah",
-          "source": "El País",
-          "publishedAt": "2026-12-08T20:24:24.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-08/un-triunfo-necesario-y-un-susto-imprevisto-del-villarreal-ante-el-sabah.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/5TLJE7222JGZ3A73BT2M6LVAKQ.JPG?auth=34376050a4f1b954b056d839aaf748dd573e2fd33355d550ead1be5a1cd36525"
+          "title": "Osakidetza despide el año con cuatro jornadas de huelga para reclamar mejoras laborales",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-08T23:04:10.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/salud/osakidetza-despide-ano-cuatro-jornadas-huelga-reclamar-20261209000409-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/el-villarreal-despierta-a-tiempo-ante-el-sabah-y-se-mantiene-vivo-en-europa-4-2/"
+      "path": "/es/entity/como-un-festivo-en-los-hospitales-y-un-sabado-en-los-ambulatorios-por-la-huelga/"
     },
     {
-      "id": "now-cluster-españa-gobierno + lecornu",
+      "id": "moving-cluster-españa-gobierno + lecornu",
       "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
       "brief": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -289,64 +391,9 @@
       "path": "/es/entity/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una/"
     },
     {
-      "id": "moving-cluster-españa-sito + minanco",
-      "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos» | El Correo",
-      "brief": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos» | El Correo.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 10,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/oubina-sito-losmismos-kh4B-U40766266408mYF-1200x840@El%20Correo.PNG"
-      ],
-      "evidence": [
-        {
-          "title": "La jueza decreta ingreso en prisión provisional, comunicada y sin fianza para Sito Miñanco",
-          "source": "El País",
-          "publishedAt": "2026-12-08T17:41:10.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65"
-        },
-        {
-          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-08T12:50:22.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/laureano-oubina-sito-minanco-20261208134907-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos» | El Correo",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-08T10:54:31.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/laureano-oubina-habla-sobre-detencion-sito-minanco-20261208115339-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/oubina-sito-losmismos-kh4B-U40766266408mYF-1200x840@El%20Correo.PNG"
-        }
-      ],
-      "path": "/es/entity/laureano-oubina-habla-sobre-la-detencion-de-sito-minanco-siempre-pagamos-los-mis/"
-    },
-    {
-      "id": "moving-cluster-españa-sajonia + anhalt",
-      "title": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt",
-      "brief": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt.",
+      "id": "moving-cluster-españa-rigoberta + bandini",
+      "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
+      "brief": "Rigoberta Bandini anuncia que ha sido madre por segunda vez.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -354,62 +401,8 @@
       "stateLabel": "Activa",
       "strength": 8,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/e2ab62d37300971804e1bd4ba055b8db/f/webp/assets/multimedia/imagenes/2026/12/08/17967386155288.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Merz asume que la llegada al poder de la ultraderecha es «un punto de inflexión profundo»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T15:20:50.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/merz-asume-llegada-poder-ultraderecha-punto-inflexion-20261208160741-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-08T14:04:06.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b180c57e4d4d88c618b4598.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/e2ab62d37300971804e1bd4ba055b8db/f/webp/assets/multimedia/imagenes/2026/12/08/17967386155288.jpg"
-        },
-        {
-          "title": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener la presidencia de Sajonia-Anhalt",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T12:37:46.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/fracasa-primera-votacion-alemania-investir-candidato-ultraderecha-20261208111710-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/merz-advierte-de-un-profundo-punto-de-inflexion-para-alemania-tras-la-llegada-de/"
-    },
-    {
-      "id": "moving-cluster-españa-rigoberta + bandini",
-      "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
-      "brief": "Rigoberta Bandini anuncia que ha sido madre por segunda vez.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 14,
-      "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -442,189 +435,6 @@
         }
       ],
       "path": "/es/entity/rigoberta-bandini-anuncia-que-ha-sido-madre-por-segunda-vez/"
-    },
-    {
-      "id": "fading-cluster-españa-deja + politica",
-      "title": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
-      "brief": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967466298034.jpg",
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/08/1521365465-kS7B-U40769069287s5E-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-08T16:25:11.000Z",
-          "sourceUrl": "https://www.elmundo.es/economia/2026/12/08/6b182d71fdddff1e488b459f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967466298034.jpg"
-        },
-        {
-          "title": "Francia levantará dos nuevos reactores nucleares en la central de Gironda",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-08T15:25:02.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/francia-levantara-dos-nuevos-reactores-nucleares-central-gironda-20261208162424-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/08/1521365465-kS7B-U40769069287s5E-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/francia-deja-atras-decadas-de-politica-energetica-y-avanza-la-construccion-de-oc/"
-    },
-    {
-      "id": "fading-cluster-españa-ulrich + siegmund",
-      "title": "Ulrich Siegmund, el vendedor de aromas que ha llevado a la ultraderecha alemana al poder en Sajonia-Anhalt",
-      "brief": "Ulrich Siegmund, el vendedor de aromas que ha llevado a la ultraderecha alemana al poder en Sajonia-Anhalt.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967445081285.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Ulrich Siegmund, «el hombre más peligroso de Alemania»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T16:27:59.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/radical-derribo-cordon-sanitario-aleman-20261208130816-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Ulrich Siegmund, el vendedor de aromas que ha llevado a la ultraderecha alemana al poder en Sajonia-Anhalt",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-08T15:58:25.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b181e6cfc6c83da0d8b45a8.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967445081285.jpg"
-        }
-      ],
-      "path": "/es/entity/ulrich-siegmund-el-vendedor-de-aromas-que-ha-llevado-a-la-ultraderecha-alemana-a/"
-    },
-    {
-      "id": "fading-cluster-españa-alexandria + ocasio",
-      "title": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
-      "brief": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/eeuu-RYAvhSRyhGf9S4RAUzv4IgP-1200x840@RC.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967375840577.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Alexandria Ocasio-Cortez deja huérfana a la izquierda de EE UU para las presidenciales de 2028: se presenta al Senado",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T15:03:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/alexandria-ocasiocortez-deja-huerfana-izquierda-presidenciales-2028-20261208160156-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/eeuu-RYAvhSRyhGf9S4RAUzv4IgP-1200x840@RC.jpg"
-        },
-        {
-          "title": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-08T13:47:57.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/08/17967375840577.jpg"
-        }
-      ],
-      "path": "/es/entity/alexandria-ocasio-cortez-deja-huerfana-a-la-izquierda-de-ee-uu-para-las-presiden/"
-    },
-    {
-      "id": "fading-cluster-españa-contra + casa",
-      "title": "Acosan a un ertzaina en su propia casa en Álava a gritos de «zipaio» mientras lanzaban petardos",
-      "brief": "Acosan a un ertzaina en su propia casa en Álava a gritos de «zipaio» mientras lanzaban petardos.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/08/zpaio-U201305251745msG-U40766999932GPC-1200x840@Diario%20Vasco.JPG",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/pintada-contraertzaintza-kaPH-U40766830644EoE-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Acosan a un ertzaina en su propia casa en Álava a gritos de «zipaio» mientras lanzaban petardos",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-08T11:46:08.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/sucesos/atacan-ertzaina-casa-alava-gritos-zipaio-lanzaban-20261208124607-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/08/zpaio-U201305251745msG-U40766999932GPC-1200x840@Diario%20Vasco.JPG"
-        },
-        {
-          "title": "Lanzan petardos contra la casa de un ertzaina al grito de «zipaio»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T11:34:13.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/atacan-ertzaina-casa-gritos-zipaio-lanzaban-petardos-20261208123413-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/pintada-contraertzaintza-kaPH-U40766830644EoE-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/acosan-a-un-ertzaina-en-su-propia-casa-en-alava-a-gritos-de-zipaio-mientras-lanz/"
     }
   ]
 }
