@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-09T04:00:47.688Z",
+  "updatedAt": "2026-12-09T05:00:47.715Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "400.568 enlaces analizados",
-  "dayScanLabel": "4.268 enlaces escaneados en 24h",
+  "ambientPulseLabel": "400.991 enlaces analizados",
+  "dayScanLabel": "4.265 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-españa-nvidia + otros",
-      "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
-      "brief": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China.",
+      "id": "now-cluster-españa-gobierno + sanchez",
+      "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
+      "brief": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 14,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "8h fresca",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 80,
+      "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -41,56 +41,65 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El País",
-        "El Mundo"
+        "La Razón",
+        "OK Diario",
+        "El Mundo",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/1521172772-RAZZRicavD19cIveMQ4BE5N-1200x840@RC.jpg",
-        "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/01/18/29671E46-EE6D-42ED-9697-FA3D3FB3EF9D/96.jpg?crop=1920,1080,x0,y190&width=1200&height=675&optimize=low&format=webply",
+        "https://okdiario.com/img/2026/12/08/feijoo-pp-genova-1.jpg",
+        "https://e01-phantom-elmundo.uecdn.es/01485eb37ae20617e440b44c60c936bf/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964623139798.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/08/corominas-RwGTLIzzFDwoDjNGtdqzNKL-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
         {
-          "title": "EE UU acusa a la empresa de la amante de Huang de contrabando de chips de Nvidia a China",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T20:19:32.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/acusa-empresa-amante-huang-contrabando-chips-nvidia-20261208211930-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/08/1521172772-RAZZRicavD19cIveMQ4BE5N-1200x840@RC.jpg"
+          "title": "Lo que Feijóo teme encontrarse en Moncloa: las razones de su \"desconfianza\" hacia Sánchez",
+          "source": "La Razón",
+          "publishedAt": "2026-12-09T05:00:53.000Z",
+          "sourceUrl": "https://www.larazon.es/espana/que-feijoo-teme-encontrarse-moncloa-razones-desconfianza-sanchez_202612096b18e0851a01822aa0b97ff8.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/01/18/29671E46-EE6D-42ED-9697-FA3D3FB3EF9D/96.jpg?crop=1920,1080,x0,y190&width=1200&height=675&optimize=low&format=webply"
         },
         {
-          "title": "El Departamento de Justicia acusa a un ejecutivo de Megaspeed y a otros dos ciudadanos chinos de desviar chips de Nvidia a China",
-          "source": "El País",
-          "publishedAt": "2026-12-08T18:34:27.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-08/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciudadanos-chinos-de-desviar-chips-de-nvidia-a-china.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WUOZEARUNBNLPMVAAE6KMRLOBE.jpg?auth=dc51d73c9fca36ea2927f10875e18c62fc6aa23da73c3375a44e57b602a28347"
+          "title": "Feijóo exige documentación al Gobierno de Sánchez sobre los casos abiertos en la Fiscalía Europea: Urda, pulseras y Begoña",
+          "source": "OK Diario",
+          "publishedAt": "2026-12-09T04:45:52.000Z",
+          "sourceUrl": "https://okdiario.com/espana/feijoo-exige-documentacion-gobierno-sanchez-sobre-casos-abiertos-fiscalia-europea-urda-pulseras-begona-21360510?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://okdiario.com/img/2026/12/08/feijoo-pp-genova-1.jpg"
         },
         {
-          "title": "Crece el escándalo Nvidia: un ejecutivo de Megaspeed, acusado en EEUU de conspirar con otros empresarios para desviar tecnología a China",
+          "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
           "source": "El Mundo",
-          "publishedAt": "2026-12-08T17:26:22.000Z",
-          "sourceUrl": "https://www.elmundo.es/economia/2026/12/08/6b183dbcfdddff481c8b4579.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/10/17943117743987.jpg"
+          "publishedAt": "2026-12-09T00:02:51.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/01485eb37ae20617e440b44c60c936bf/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964623139798.jpg"
+        },
+        {
+          "title": "El PP vasco se reivindica como enlace con el Gobierno de Feijóo para los asuntos de Euskadi",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-08T23:06:36.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/pp-vasco-reivindica-enlace-gobierno-feijoo-asuntos-20261209204732-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/08/corominas-RwGTLIzzFDwoDjNGtdqzNKL-1200x840@Diario%20Vasco.jpg"
         }
       ],
-      "path": "/es/entity/el-departamento-de-justicia-acusa-a-un-ejecutivo-de-megaspeed-y-a-otros-dos-ciud/"
+      "path": "/es/entity/la-uco-apunta-a-la-doble-pertenencia-de-sanchez-al-psoe-y-al-gobierno-como-clave/"
     },
     {
-      "id": "now-cluster-españa-prision + hombre",
+      "id": "moving-cluster-españa-prision + hombre",
       "title": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
       "brief": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 14,
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 80,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -132,18 +141,65 @@
       "path": "/es/entity/prision-sin-fianza-para-los-tres-detenidos-por-la-muerte-de-jose-vicente-en-vale/"
     },
     {
-      "id": "moving-cluster-españa-rigoberta + bandini",
-      "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
-      "brief": "Rigoberta Bandini anuncia que ha sido madre por segunda vez.",
+      "id": "now-cluster-españa-viviendas + barajas",
+      "title": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+      "brief": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "La Razón",
+        "El Mundo"
+      ],
+      "images": [
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/08/0613FE45-130C-43B0-BBE6-16BD9C995AF8/borja-carabante-reciente-pleno-celebrado-cibeles_96.jpg?crop=4424,2489,x0,y393&width=1200&height=675&optimize=low&format=webply",
+        "https://e01-phantom-elmundo.uecdn.es/818a700a196b689c40eae9a9390aa484/crop/0x201/988x859/f/webp/assets/multimedia/imagenes/2026/12/08/17967213372915.png"
+      ],
+      "evidence": [
+        {
+          "title": "De Latina a Barajas: los 12 solares que Madrid ofrece para construir 240 viviendas",
+          "source": "La Razón",
+          "publishedAt": "2026-12-09T05:00:51.000Z",
+          "sourceUrl": "https://www.larazon.es/madrid/latina-barajas-12-solares-que-madrid-ofrece-construir-240-viviendas_202612096b18e0831a01822aa0b97fec.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/08/0613FE45-130C-43B0-BBE6-16BD9C995AF8/borja-carabante-reciente-pleno-celebrado-cibeles_96.jpg?crop=4424,2489,x0,y393&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-08T23:06:02.000Z",
+          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/818a700a196b689c40eae9a9390aa484/crop/0x201/988x859/f/webp/assets/multimedia/imagenes/2026/12/08/17967213372915.png"
+        }
+      ],
+      "path": "/es/entity/de-arganzuela-a-barajas-madrid-pone-en-el-mercado-12-parcelas-en-desuso-para-con/"
+    },
+    {
+      "id": "moving-cluster-españa-sito + minanco",
+      "title": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
+      "brief": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -153,29 +209,29 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El País"
+        "El País",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/QOUCFVKGNRDHVJM2UHA5SVLQKU.jpg?auth=885c416d27c2571b0e3d66538bf8ba31cd20d84b3cd0c69a7c058e9d3f7e73f3"
+        "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65"
       ],
       "evidence": [
         {
-          "title": "Rigoberta Bandini anuncia que ha sido madre por segunda vez",
-          "source": "El Correo",
-          "publishedAt": "2026-12-08T18:26:43.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/rigoberta-bandini-anuncia-madre-segunda-vez-20261208192643-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
+          "source": "El País",
+          "publishedAt": "2026-12-08T22:24:18.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65"
         },
         {
-          "title": "Rigoberta Bandini, madre de su segundo hijo",
-          "source": "El País",
-          "publishedAt": "2026-12-08T17:41:23.000Z",
-          "sourceUrl": "https://elpais.com/gente/2026-12-08/rigoberta-bandini-madre-de-su-segundo-hijo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/QOUCFVKGNRDHVJM2UHA5SVLQKU.jpg?auth=885c416d27c2571b0e3d66538bf8ba31cd20d84b3cd0c69a7c058e9d3f7e73f3"
+          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-08T12:50:22.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/laureano-oubina-sito-minanco-20261208134907-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/rigoberta-bandini-anuncia-que-ha-sido-madre-por-segunda-vez/"
+      "path": "/es/entity/la-jueza-envia-a-prision-a-sito-minanco-y-otros-12-detenidos-por-un-alijo-de-mas/"
     },
     {
       "id": "now-cluster-españa-manchester + city",
@@ -189,7 +245,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 63,
@@ -234,61 +290,6 @@
       "path": "/es/entity/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champio/"
     },
     {
-      "id": "now-cluster-españa-sito + minanco",
-      "title": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
-      "brief": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 63,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/oubina-sito-losmismos-kh4B-U40766266408mYF-1200x840@El%20Correo.PNG"
-      ],
-      "evidence": [
-        {
-          "title": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
-          "source": "El País",
-          "publishedAt": "2026-12-08T22:24:18.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WLMIVZ6FHRDBRN2SFTDR3BHB2A.JPG?auth=55a1c95ae2c30091315f10a3a6740485e4397bcc9e36bbb3218dbb366ee5ab65"
-        },
-        {
-          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-08T12:50:22.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/laureano-oubina-sito-minanco-20261208134907-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Laureano Oubiña habla sobre la detención de Sito Miñanco: «Siempre pagamos los mismos» | El Correo",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-08T10:54:31.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/laureano-oubina-habla-sobre-detencion-sito-minanco-20261208115339-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/oubina-sito-losmismos-kh4B-U40766266408mYF-1200x840@El%20Correo.PNG"
-        }
-      ],
-      "path": "/es/entity/la-jueza-envia-a-prision-a-sito-minanco-y-otros-12-detenidos-por-un-alijo-de-mas/"
-    },
-    {
       "id": "now-cluster-españa-huelga + osakidetza",
       "title": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza",
       "brief": "Como un festivo en los hospitales y un sábado en los ambulatorios por la huelga en Osakidetza.",
@@ -300,7 +301,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
