@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-10T04:00:49.635Z",
+  "updatedAt": "2026-12-10T05:00:48.589Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "405.221 enlaces analizados",
-  "dayScanLabel": "4.230 enlaces escaneados en 24h",
+  "ambientPulseLabel": "405.634 enlaces analizados",
+  "dayScanLabel": "4.226 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,68 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-electoral + recurso",
+      "title": "La Junta Electoral sopesa declararse «incompetente» para decidir el recurso de Vox por el recuento del voto exterior",
+      "brief": "La Junta Electoral sopesa declararse «incompetente» para decidir el recurso de Vox por el recuento del voto exterior.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "OK Diario",
+        "El Correo"
+      ],
+      "images": [
+        "https://okdiario.com/img/2026/01/16/europapress_5767311_varias_personas_realizan_escrutinio_votos_motivo_elecciones_autonomicas-1.jpg",
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/09/1468673403-RqRGoqzdV9pO4rBoGZ8EeiP-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La Junta Electoral sopesa declararse «incompetente» para decidir el recurso de Vox por el recuento del voto exterior",
+          "source": "OK Diario",
+          "publishedAt": "2026-12-10T04:52:50.000Z",
+          "sourceUrl": "https://okdiario.com/espana/junta-electoral-sopesa-declararse-incompetente-decidir-recurso-vox-recuento-del-voto-exterior-21368399?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://okdiario.com/img/2026/01/16/europapress_5767311_varias_personas_realizan_escrutinio_votos_motivo_elecciones_autonomicas-1.jpg"
+        },
+        {
+          "title": "El recurso de Vox por el voto CERA paraliza la entrega de credenciales a diputados",
+          "source": "El Correo",
+          "publishedAt": "2026-12-09T12:20:29.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/recurso-vox-voto-cera-paraliza-entrega-credenciales-20261209132028-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/09/1468673403-RqRGoqzdV9pO4rBoGZ8EeiP-1200x840@RC.jpg"
+        }
+      ],
+      "path": "/es/entity/la-junta-electoral-sopesa-declararse-incompetente-para-decidir-el-recurso-de-vox/"
+    },
+    {
       "id": "now-cluster-españa-dani + alves",
       "title": "El Barça rectifica y comunica a Dani Alves que no le cederá el Camp Nou para dar su versión tras ser absuelto de agresión sexual",
       "brief": "El Barça rectifica y comunica a Dani Alves que no le cederá el Camp Nou para dar su versión tras ser absuelto de agresión sexual.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 60,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -65,24 +112,23 @@
       "path": "/es/entity/el-barca-rectifica-y-comunica-a-dani-alves-que-no-le-cedera-el-camp-nou-para-dar/"
     },
     {
-      "id": "moving-cluster-españa-millones + hace",
+      "id": "now-cluster-españa-millones + contratos",
       "title": "CAF se apunta un doble tanto en EE UU para vender autobuses y tranvías en Los Ángeles y Portland por 100 millones",
       "brief": "CAF se apunta un doble tanto en EE UU para vender autobuses y tranvías en Los Ángeles y Portland por 100 millones.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "cooling",
       "stateLabel": "Bajando",
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "16h fresca",
+      "freshness": "17h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 59,
+      "alertScore": 41,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -107,141 +153,6 @@
         }
       ],
       "path": "/es/entity/caf-se-apunta-un-doble-tanto-en-ee-uu-para-vender-autobuses-y-tranvias-en-los-an/"
-    },
-    {
-      "id": "now-cluster-españa-otras + urtasun",
-      "title": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
-      "brief": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968398980230.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Urtasun da un paso atrás y no recogerá su acta como diputado",
-          "source": "El Correo",
-          "publishedAt": "2026-12-09T18:47:53.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/urtasun-paso-atras-recogera-acta-diputado-20261209190756-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-09T18:34:36.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968398980230.jpg"
-        }
-      ],
-      "path": "/es/entity/el-ministro-urtasun-renuncia-a-ser-diputado-para-dejar-que-otras-personas-lidere/"
-    },
-    {
-      "id": "now-cluster-españa-zapatero + tufenkjian",
-      "title": "Tufenkjian, la joyería de Beirut a la que ahora vinculan con las joyas de Zapatero",
-      "brief": "Tufenkjian, la joyería de Beirut a la que ahora vinculan con las joyas de Zapatero.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968365928020.png"
-      ],
-      "evidence": [
-        {
-          "title": "Tufenkjian, la joyería de Beirut a la que ahora vinculan con las joyas de Zapatero",
-          "source": "El Correo",
-          "publishedAt": "2026-12-09T18:27:39.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/historia-lujosa-firma-detras-joyas-zapatero-20261209190812-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-09T17:40:58.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968365928020.png"
-        }
-      ],
-      "path": "/es/entity/tufenkjian-la-joyeria-de-beirut-a-la-que-ahora-vinculan-con-las-joyas-de-zapater/"
-    },
-    {
-      "id": "now-cluster-españa-donostia + mundial",
-      "title": "Insausti, sobre la renuncia a ser sede del Mundial: «Nadie me ha pedido explicaciones. Donostia ha ganado 1-0 a la FIFA»",
-      "brief": "Insausti, sobre la renuncia a ser sede del Mundial: «Nadie me ha pedido explicaciones. Donostia ha ganado 1-0 a la FIFA».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "15h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 41,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/12/09/1521161228-ka4E-U40777526131cNE-1200x840@Diario%20Vasco.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "«Donostia 1-FIFA 0». Insausti da por zanjada su espantada del Mundial",
-          "source": "El Correo",
-          "publishedAt": "2026-12-09T12:51:12.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/donostia-1fifa-insausti-zanjada-espantada-mundial-20261209134350-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Insausti, sobre la renuncia a ser sede del Mundial: «Nadie me ha pedido explicaciones. Donostia ha ganado 1-0 a la FIFA»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-09T10:48:08.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/insausti-renuncia-sede-mundial-pedido-explicaciones-bilbao-fifa-20261209114647-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/12/09/1521161228-ka4E-U40777526131cNE-1200x840@Diario%20Vasco.JPG"
-        }
-      ],
-      "path": "/es/entity/insausti-sobre-la-renuncia-a-ser-sede-del-mundial-nadie-me-ha-pedido-explicacion/"
     }
   ]
 }
