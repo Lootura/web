@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-10T19:00:50.055Z",
+  "updatedAt": "2026-12-10T20:00:48.139Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "609,105 links analyzed",
-  "dayScanLabel": "7,989 links scanned in 24h",
+  "ambientPulseLabel": "609,899 links analyzed",
+  "dayScanLabel": "7,984 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -28,7 +28,7 @@
     "strength": 28,
     "sourceCount": 5,
     "itemCount": 6,
-    "freshness": "1h fresh",
+    "freshness": "2h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -102,7 +102,7 @@
       "strength": 28,
       "sourceCount": 5,
       "itemCount": 6,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -201,7 +201,7 @@
         {
           "title": "Luigi Mangione to Face State Murder Trial After Judge Rejects Double Jeopardy Defense",
           "source": "The New York Times",
-          "publishedAt": "2026-12-10T18:58:51.000Z",
+          "publishedAt": "2026-12-10T19:50:50.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-mangione-bgzq/10met-mangione-bgzq-mediumSquareAt3X.jpg"
         },
@@ -230,18 +230,18 @@
       "path": "/us/entity/luigi-mangione-to-face-state-murder-trial-after-n-y-judge-rejects-double-jeopard/"
     },
     {
-      "id": "now-cluster-united states-government + parliament",
+      "id": "moving-cluster-united states-government + parliament",
       "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
       "brief": "Israel will have a new prime minister if parliament backs Eisenkot's government.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 96,
@@ -293,12 +293,12 @@
       "path": "/us/entity/israel-will-have-a-new-prime-minister-if-parliament-backs-eisenkot-s-government/"
     },
     {
-      "id": "moving-cluster-united states-trump + some",
-      "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
-      "brief": "Trump administration proposes rule barring some immigrant kids from Head Start preschools.",
+      "id": "now-cluster-united states-jensen + huang",
+      "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+      "brief": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 23,
@@ -315,16 +315,134 @@
       ],
       "isHotNews": false,
       "sources": [
+        "CBS News",
+        "The New York Times",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/28656184-ebae-41d8-b562-7dd8e0437a5c/thumbnail/1200x630/5fd809981efed3fa52b80fba9fbee243/cbsn-fusion-jensen-huang-testifies-behind-closed-doors-again-on-capitol-hill-thumbnail.jpg",
+        "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T120014Z_1767563631_RC2E0PASX06X_RTRMADP_3_SUSTAINABLE-FINANCE-1200x800.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Jensen Huang testifies behind closed doors again on Capitol Hill",
+          "source": "CBS News",
+          "publishedAt": "2026-12-10T19:55:05.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/jensen-huang-testifies-behind-closed-doors-again-on-capitol-hill/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/28656184-ebae-41d8-b562-7dd8e0437a5c/thumbnail/1200x630/5fd809981efed3fa52b80fba9fbee243/cbsn-fusion-jensen-huang-testifies-behind-closed-doors-again-on-capitol-hill-thumbnail.jpg"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-10T19:03:48.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-10T17:57:58.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T120014Z_1767563631_RC2E0PASX06X_RTRMADP_3_SUSTAINABLE-FINANCE-1200x800.jpg"
+        }
+      ],
+      "path": "/us/entity/nvidia-ceo-jensen-huang-to-testify-before-house-intelligence-panel-in-closed-doo/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + bill",
+      "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
+      "brief": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
         "PBS NewsHour",
-        "NPR",
+        "CBS News",
         "The New York Times"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/08/2025-10-30T150954Z_414880989_RC2DMHA2H92L_RTRMADP_3_USA-SHUTDOWN-HEADSTART-1024x570.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg",
-        "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg"
+        "https://www.pbs.org/newshour/app/uploads/2026/12/2026-12-10T142321Z_1098415015_RC225PAGKJ0D_RTRMADP_3_USA-TRUMP-1024x683.jpg"
       ],
       "evidence": [
+        {
+          "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-10T19:00:12.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-trump-weighs-in-on-fed-rate-hike-epstein-files-bill-aocs-senate-bid?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/2026-12-10T142321Z_1098415015_RC225PAGKJ0D_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+        },
+        {
+          "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions",
+          "source": "CBS News",
+          "publishedAt": "2026-12-10T14:54:52.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-says-fed-hurt-the-country-by-increasing-interest-rate/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Late Night Takes Interest in Trump’s Unusual Appeal to the Fed",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-10T07:00:38.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/watch-trump-weighs-in-on-fed-rate-hike-epstein-files-bill-aoc-s-senate-bid/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + some",
+      "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
+      "brief": "Trump administration proposes rule barring some immigrant kids from Head Start preschools.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "NPR"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-01-24T222029Z_1379151287_RC2Y7JATDSB1_RTRMADP_3_USA-WEATHER-FEMA-1024x683.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/08/2025-10-30T150954Z_414880989_RC2DMHA2H92L_RTRMADP_3_USA-SHUTDOWN-HEADSTART-1024x570.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump administration ends Temporary Protected Status for Lebanon",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-10T19:04:12.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-01-24T222029Z_1379151287_RC2Y7JATDSB1_RTRMADP_3_USA-WEATHER-FEMA-1024x683.jpg"
+        },
         {
           "title": "Trump administration proposes rule barring some immigrant kids from Head Start preschools",
           "source": "PBS NewsHour",
@@ -338,118 +456,9 @@
           "publishedAt": "2026-12-10T16:24:06.000Z",
           "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools?utm_source=lootura.com&ref=lootura.com",
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg"
-        },
-        {
-          "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-10T01:44:51.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg"
         }
       ],
       "path": "/us/entity/trump-administration-proposes-rule-barring-some-immigrant-kids-from-head-start-p/"
-    },
-    {
-      "id": "moving-cluster-united states-putin + nuclear",
-      "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-      "brief": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T164714Z_941318952_RC2Z4PA3X3DC_RTRMADP_3_RUSSIA-PUTIN-1024x651.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/c5620e2b-00a3-4f7d-b88f-91a4d136a89c/thumbnail/1200x630/7f24066cd170e69e6fe4a74655dbd30a/cbsn-fusion-rubio-calls-ukraines-zelenskyy-ungrateful-thumbnail.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Putin touts nuclear arsenal during marathon year-end press conference",
-          "source": "CBS News",
-          "publishedAt": "2026-12-10T17:25:25.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-10T17:05:10.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T164714Z_941318952_RC2Z4PA3X3DC_RTRMADP_3_RUSSIA-PUTIN-1024x651.jpg"
-        },
-        {
-          "title": "Rubio calls Ukraine's Zelenskyy \"ungrateful\"; Putin boasts about Russia's nuclear arsenal",
-          "source": "CBS News",
-          "publishedAt": "2026-12-10T14:36:42.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/rubio-calls-ukraines-zelenskyy-ungrateful/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/c5620e2b-00a3-4f7d-b88f-91a4d136a89c/thumbnail/1200x630/7f24066cd170e69e6fe4a74655dbd30a/cbsn-fusion-rubio-calls-ukraines-zelenskyy-ungrateful-thumbnail.jpg"
-        }
-      ],
-      "path": "/us/entity/putin-boasts-about-russia-s-position-in-ukraine-and-nuclear-arsenal-in-his-year/"
-    },
-    {
-      "id": "now-cluster-united states-testify + house",
-      "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
-      "brief": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "NBC News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796905524406_tdy_news_7a_nvidia_jensen_hearing_261210_S3_1920x1080-c5zmb6.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-10T19:03:48.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Jensen Huang to Testify Before House Intelligence Committee",
-          "source": "NBC News",
-          "publishedAt": "2026-12-10T12:25:29.000Z",
-          "sourceUrl": "https://www.today.com/video/jensen-huang-returns-to-capitol-hill-for-classified-hearing-275016261828?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796905524406_tdy_news_7a_nvidia_jensen_hearing_261210_S3_1920x1080-c5zmb6.jpg"
-        }
-      ],
-      "path": "/us/entity/nvidia-ceo-jensen-huang-to-testify-before-house-intelligence-panel-in-closed-doo/"
     },
     {
       "id": "now-cluster-united states-inflation + more",
@@ -473,43 +482,43 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News",
-        "CBS News"
+        "CBS News",
+        "NBC News"
       ],
       "images": [
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-new-york-stock-exchange-ew-1253p-579f33.jpg"
       ],
       "evidence": [
         {
+          "title": "Stocks tumble as investors fret over inflation and interest rates",
+          "source": "CBS News",
+          "publishedAt": "2026-12-10T19:36:28.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
           "title": "Stocks sink after Fed hikes rates and signals more are on the way",
           "source": "NBC News",
           "publishedAt": "2026-12-10T18:29:29.000Z",
           "sourceUrl": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922?utm_source=lootura.com&ref=lootura.com",
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-new-york-stock-exchange-ew-1253p-579f33.jpg"
-        },
-        {
-          "title": "Stocks tumble as investors fret over inflation and interest rates",
-          "source": "CBS News",
-          "publishedAt": "2026-12-10T18:22:40.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
       "path": "/us/entity/stocks-sink-after-fed-hikes-rates-and-signals-more-are-on-the-way/"
     },
     {
-      "id": "moving-cluster-united states-2026 + anthropic",
-      "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
-      "brief": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year.",
+      "id": "now-cluster-united states-trump + federal",
+      "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+      "brief": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -519,117 +528,29 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796924400466_now_daily_a_amodei_time_person_year_261210_S3_1920x1080-c5rqo1.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
-          "source": "NBC News",
-          "publishedAt": "2026-12-10T17:40:07.000Z",
-          "sourceUrl": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796924400466_now_daily_a_amodei_time_person_year_261210_S3_1920x1080-c5rqo1.jpg"
-        },
-        {
-          "title": "Sunday on 60 Minutes: Anthropic's Dario Amodei",
-          "source": "CBS News",
-          "publishedAt": "2026-12-10T16:09:52.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year/"
-    },
-    {
-      "id": "fading-cluster-united states-trump + interest",
-      "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions",
-      "brief": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
         "CBS News",
-        "The New York Times"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions",
-          "source": "CBS News",
-          "publishedAt": "2026-12-10T14:54:52.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/trump-says-fed-hurt-the-country-by-increasing-interest-rate/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Late Night Takes Interest in Trump’s Unusual Appeal to the Fed",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-10T07:00:38.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/trump-blasts-fed-interest-rate-hike-gives-aoc-a-lot-of-credit-for-senate-ambitio/"
-    },
-    {
-      "id": "fading-cluster-united states-patel + kash",
-      "title": "FBI Director Kash Patel made unannounced visit to Russia, U.S. attorney general confirms",
-      "brief": "FBI Director Kash Patel made unannounced visit to Russia, U.S. attorney general confirms.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News"
+        "The New York Times Politics"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T151404Z_1314938480_RC235PAMISMO_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+        "https://static01.nyt.com/images/2026/12/09/multimedia/dc-blanche-mamdani-jtzv/dc-blanche-mamdani-jtzv-mediumSquareAt3X-v3.jpg"
       ],
       "evidence": [
         {
-          "title": "FBI Director Kash Patel made unannounced visit to Russia, U.S. attorney general confirms",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-10T16:00:21.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/fbi-director-kash-patel-made-unannounced-visit-to-russia-u-s-attorney-general-confirms?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T151404Z_1314938480_RC235PAMISMO_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+          "title": "Trump comments on deadly NYC subway attack, signs executive order to crack down on violent crime",
+          "source": "CBS News",
+          "publishedAt": "2026-12-10T19:34:56.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-comments-on-deadly-nyc-subway-attack-signs-executive-order-to-crack-down-on-violent-crime/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Questions emerge after Kash Patel made risky stock bet",
-          "source": "CBS News",
-          "publishedAt": "2026-12-10T14:20:40.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/questions-emerge-after-kash-patel-made-risky-stock-bet/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-10T19:32:00.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-blanche-mamdani-jtzv/dc-blanche-mamdani-jtzv-mediumSquareAt3X-v3.jpg"
         }
       ],
-      "path": "/us/entity/fbi-director-kash-patel-made-unannounced-visit-to-russia-u-s-attorney-general-co/"
+      "path": "/us/entity/trump-s-attorney-general-pushes-new-york-to-accept-federal-agents-to-combat-subw/"
     }
   ]
 }
