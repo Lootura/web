@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-10T14:00:50.907Z",
+  "updatedAt": "2026-12-10T15:00:47.848Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "409.809 enlaces analizados",
-  "dayScanLabel": "4.175 enlaces escaneados en 24h",
+  "ambientPulseLabel": "410.226 enlaces analizados",
+  "dayScanLabel": "4.169 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,77 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-diez + supersubmarina",
-      "title": "Supersubmarina vuelve a los escenarios, 10 años después del accidente que frenó su carrera, con un concierto el 2 de marzo en Madrid",
-      "brief": "Supersubmarina vuelve a los escenarios, 10 años después del accidente que frenó su carrera, con un concierto el 2 de marzo en Madrid.",
+      "id": "now-cluster-españa-dani + alves",
+      "title": "Dani Alves habla por primera vez tras ser absuelto de agresión sexual: celebra que se haya \"hecho justicia\" en un breve comunicado",
+      "brief": "Dani Alves habla por primera vez tras ser absuelto de agresión sexual: celebra que se haya \"hecho justicia\" en un breve comunicado.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 25,
-      "sourceCount": 4,
-      "itemCount": 4,
-      "freshness": "1h fresca",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e01-phantom-elmundo.uecdn.es/73f743ffe79f72316d901739a05da578/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/10/17969120568578.jpg",
+        "https://imagenes.elpais.com/resizer/v2/OBEUTYE53ZELLCMRR6JZ7N6BDI.jpg?auth=7766b8eaa15231046fad028072a99e223c24613610c5149a3fa61811083faa82"
+      ],
+      "evidence": [
+        {
+          "title": "Comunicado urgente de Dani Alves tras su absolución: «Ha sido muy duro»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-10T14:44:01.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/comunicado-urgente-dani-alves-tras-absolucion-duro-20261210154400-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Dani Alves habla por primera vez tras ser absuelto de agresión sexual: celebra que se haya \"hecho justicia\" en un breve comunicado",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-10T14:18:34.000Z",
+          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/10/6b1ab15dfc6c8354218b45a2.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/73f743ffe79f72316d901739a05da578/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/10/17969120568578.jpg"
+        },
+        {
+          "title": "Dani Alves celebra que “se ha hecho justicia” y denuncia un proceso judicial “muy duro”",
+          "source": "El País",
+          "publishedAt": "2026-12-10T13:58:53.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/OBEUTYE53ZELLCMRR6JZ7N6BDI.jpg?auth=7766b8eaa15231046fad028072a99e223c24613610c5149a3fa61811083faa82"
+        }
+      ],
+      "path": "/es/entity/dani-alves-habla-por-primera-vez-tras-ser-absuelto-de-agresion-sexual-celebra-qu/"
+    },
+    {
+      "id": "moving-cluster-españa-diez + despues",
+      "title": "Supersubmarina vuelve a los escenarios, 10 años después del accidente que frenó su carrera, con un concierto el 2 de marzo en Madrid",
+      "brief": "Supersubmarina vuelve a los escenarios, 10 años después del accidente que frenó su carrera, con un concierto el 2 de marzo en Madrid.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "2h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -43,13 +99,11 @@
       "sources": [
         "El Diario Vasco",
         "El Correo",
-        "El Mundo",
-        "El País"
+        "El Mundo"
       ],
       "images": [
         "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/10/supersub-1-kUSH-U40797514774teG-1200x840@El%20Correo.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968990458036.jpg",
-        "https://imagenes.elpais.com/resizer/v2/4CIIZO32QZAPNGAYR3UFBVV664.jpg?auth=99a147d8a5891e411535ba5a9f2efdf123f28d245976fdcae71fdf4cc9197393"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968990458036.jpg"
       ],
       "evidence": [
         {
@@ -72,30 +126,23 @@
           "publishedAt": "2026-12-10T10:46:16.000Z",
           "sourceUrl": "https://www.elmundo.es/cultura/musica/2026/12/10/6b1a7fd0fdddff621b8b458c.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968990458036.jpg"
-        },
-        {
-          "title": "Supersubmarina regresa para un único concierto",
-          "source": "El País",
-          "publishedAt": "2026-12-10T10:28:45.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-10/supersubmarina-regresa-para-un-unico-concierto.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/4CIIZO32QZAPNGAYR3UFBVV664.jpg?auth=99a147d8a5891e411535ba5a9f2efdf123f28d245976fdcae71fdf4cc9197393"
         }
       ],
       "path": "/es/entity/supersubmarina-vuelve-a-los-escenarios-10-anos-despues-del-accidente-que-freno-s/"
     },
     {
-      "id": "now-cluster-españa-leire + diez",
+      "id": "moving-cluster-españa-leire + diez",
       "title": "Pedraz cita en enero a declarar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez",
       "brief": "Pedraz cita en enero a declarar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -106,28 +153,29 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
         "El Mundo",
+        "El Correo",
         "El País"
       ],
       "images": [
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/03/18/17738580368926.jpg",
+        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/10/images%20(8).jpg",
         "https://imagenes.elpais.com/resizer/v2/67MHTYNOJVDATA64NDSPNM6QR4.jpg?auth=153c9c77747720ed93a178914bf889f704bf9ed9619bf3eb570dde9940d232ba"
       ],
       "evidence": [
-        {
-          "title": "Pedraz cita en enero a declarar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez",
-          "source": "El Correo",
-          "publishedAt": "2026-12-10T13:00:57.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/pedraz-cita-enero-declarar-cerdan-leire-diez-20261210133942-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
         {
           "title": "El juez cita a Santos Cerdán, Leire Díez y Javier Pérez Dolset para que declaren en enero",
           "source": "El Mundo",
           "publishedAt": "2026-12-10T12:39:49.000Z",
           "sourceUrl": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/03/18/17738580368926.jpg"
+        },
+        {
+          "title": "Pedraz cita en enero a declarar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez",
+          "source": "El Correo",
+          "publishedAt": "2026-12-10T12:39:42.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/pedraz-cita-enero-declarar-cerdan-leire-diez-20261210133942-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/10/images%20(8).jpg"
         },
         {
           "title": "El juez Pedraz cita a declarar en enero a Santos Cerdán, Leire Díez y Pérez Dolset",
@@ -140,6 +188,50 @@
       "path": "/es/entity/pedraz-cita-en-enero-a-declarar-a-cerdan-leire-diez-y-perez-dolset-antes-de-deci/"
     },
     {
+      "id": "now-cluster-españa-sito + minanco",
+      "title": "Así fue la última caída de Sito Miñanco: \"Es la primera vez que lo detenemos junto a la droga\"",
+      "brief": "Así fue la última caída de Sito Miñanco: \"Es la primera vez que lo detenemos junto a la droga\".",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
+          "source": "El País",
+          "publishedAt": "2026-12-10T13:53:25.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Así fue la última caída de Sito Miñanco: \"Es la primera vez que lo detenemos junto a la droga\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-10T11:33:36.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/asi-fue-la-ultima-caida-de-sito-minanco-es-la-primera-vez-que-lo-detenemos-junto/"
+    },
+    {
       "id": "now-cluster-españa-mundial + andueza",
       "title": "Eneko Andueza responde a Insausti por el Mundial: «El resultado ha sido Bilbao 1- 0 San Sebastián»",
       "brief": "Eneko Andueza responde a Insausti por el Mundial: «El resultado ha sido Bilbao 1- 0 San Sebastián».",
@@ -148,10 +240,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -194,10 +286,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -236,7 +328,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -272,7 +364,7 @@
       "path": "/es/entity/el-pp-se-reafirma-en-derogar-las-leyes-de-amnistia-y-memoria-democratica-y-en-ca/"
     },
     {
-      "id": "moving-cluster-españa-contra + amnistia",
+      "id": "moving-cluster-españa-justicia + amnistia",
       "title": "La justicia aplica la amnistía a Jové y Salvadó y cierra las causas contra los líderes del ‘procés’",
       "brief": "La justicia aplica la amnistía a Jové y Salvadó y cierra las causas contra los líderes del ‘procés’.",
       "whyItMatters": "",
@@ -280,13 +372,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -319,24 +411,23 @@
       "path": "/es/entity/la-justicia-aplica-la-amnistia-a-jove-y-salvado-y-cierra-las-causas-contra-los-l/"
     },
     {
-      "id": "moving-cluster-españa-santi + mina",
+      "id": "fading-cluster-españa-santi + mina",
       "title": "Santi Mina, ex delantero del Celta, ingresa en prisión para cumplir su condena de cuatro años por abuso sexual",
       "brief": "Santi Mina, ex delantero del Celta, ingresa en prisión para cumplir su condena de cuatro años por abuso sexual.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 14,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
