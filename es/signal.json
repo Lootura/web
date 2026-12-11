@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-11T20:00:48.871Z",
+  "updatedAt": "2026-12-11T21:00:47.957Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "422.471 enlaces analizados",
-  "dayScanLabel": "4.203 enlaces escaneados en 24h",
+  "ambientPulseLabel": "422.897 enlaces analizados",
+  "dayScanLabel": "4.209 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,63 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-entre + navidad",
+      "title": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+      "brief": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970125931696.jpg",
+        "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508",
+        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521484723-Rvpq3wlte61lSGcWYfshHyN-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-11T20:55:16.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970125931696.jpg"
+        },
+        {
+          "title": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+          "source": "El País",
+          "publishedAt": "2026-12-11T20:22:33.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508"
+        },
+        {
+          "title": "Trump anuncia que Putin ha aceptado una tregua navideña en Ucrania",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T18:14:27.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-anuncia-putin-aceptado-tregua-navidena-ucrania-20261211191426-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521484723-Rvpq3wlte61lSGcWYfshHyN-1200x840@RC.jpg"
+        }
+      ],
+      "path": "/es/entity/trump-anuncia-dos-treguas-navidenas-entre-rusia-y-ucrania-y-un-intercambio-de-3/"
+    },
+    {
       "id": "moving-cluster-españa-audiencia + nacional",
       "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
       "brief": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción.",
@@ -27,13 +84,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -83,61 +140,98 @@
       "path": "/es/entity/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion/"
     },
     {
-      "id": "moving-cluster-españa-trump + hace",
-      "title": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
-      "brief": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro.",
+      "id": "now-cluster-españa-centro + policia",
+      "title": "La Policía estadounidense investiga un tiroteo en un centro islámico de Milwaukee con posibles \"múltiples víctimas\"",
+      "brief": "La Policía estadounidense investiga un tiroteo en un centro islámico de Milwaukee con posibles \"múltiples víctimas\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresca",
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El Mundo",
-        "El País"
+        "El País",
+        "El Mundo"
       ],
       "images": [
-        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/diaz-canel-castro-kTKC-U40825390559eNC-1200x840@RC.JPG",
-        "https://e01-phantom-elmundo.uecdn.es/ed262d770a0ef773072f421bbaab49fb/crop/209x0/1803x1063/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970007557417.jpg",
-        "https://imagenes.elpais.com/resizer/v2/TZUBVMRT4NBIPDZYDIMJK647JM.jpg?auth=57d73da2187e7f08431ffd0ac1b703a8e249b2bc703948ced8c0d5f22e709936"
+        "https://imagenes.elpais.com/resizer/v2/YYK7LMNP4VPAXKSPFKCG3FJZSA.jpg?auth=7f010a21b88790189da302eae0b5d8c91c56ee0f9702d6cf7bfbea2667e2368d",
+        "https://e01-phantom-elmundo.uecdn.es/1c39ad7b8e940e7690bbb568c27813aa/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970212531922.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump ofrece el exilio en Turquía al presidente de Cuba y a los Castro o los detendrá como a Maduro",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T16:18:37.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-ofrece-exilio-turquia-presidente-cuba-castro-20261211171837-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/diaz-canel-castro-kTKC-U40825390559eNC-1200x840@RC.JPG"
-        },
-        {
-          "title": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T14:55:44.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/ed262d770a0ef773072f421bbaab49fb/crop/209x0/1803x1063/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970007557417.jpg"
-        },
-        {
-          "title": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+          "title": "La policía de Milwaukee responde a un tiroteo en una mezquita",
           "source": "El País",
-          "publishedAt": "2026-12-11T14:41:39.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/TZUBVMRT4NBIPDZYDIMJK647JM.jpg?auth=57d73da2187e7f08431ffd0ac1b703a8e249b2bc703948ced8c0d5f22e709936"
+          "publishedAt": "2026-12-11T20:43:46.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/YYK7LMNP4VPAXKSPFKCG3FJZSA.jpg?auth=7f010a21b88790189da302eae0b5d8c91c56ee0f9702d6cf7bfbea2667e2368d"
+        },
+        {
+          "title": "La Policía estadounidense investiga un tiroteo en un centro islámico de Milwaukee con posibles \"múltiples víctimas\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-11T20:34:41.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1c5d5efc6c83af728b4591.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/1c39ad7b8e940e7690bbb568c27813aa/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970212531922.jpg"
         }
       ],
-      "path": "/es/entity/trump-repite-ultimatum-ofrece-turquia-como-exilio-dorado-a-raul-castro-y-diaz-ca/"
+      "path": "/es/entity/la-policia-estadounidense-investiga-un-tiroteo-en-un-centro-islamico-de-milwauke/"
+    },
+    {
+      "id": "now-cluster-españa-carmen + iglesias",
+      "title": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
+      "brief": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/IXVN7RUMF5FZPAW5YOTRSPSLQI.jpg?auth=3ba645f70daef2571c45af06cb57d5a0f9088ccec5d2f443ba49b28aa44ce0d7",
+        "https://e01-phantom-elmundo.uecdn.es/2640685bf500d142a327ec26bcda1b65/f/webp/assets/multimedia/imagenes/2026/12/11/17970136739671.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Carmen Iglesias abandona la dirección de la Academia de Historia tras 12 años en el puesto",
+          "source": "El País",
+          "publishedAt": "2026-12-11T20:40:06.000Z",
+          "sourceUrl": "https://elpais.com/cultura/2026-12-11/carmen-iglesias-abandona-la-direccion-de-la-academia-de-historia-tras-12-anos-en-el-puesto.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/IXVN7RUMF5FZPAW5YOTRSPSLQI.jpg?auth=3ba645f70daef2571c45af06cb57d5a0f9088ccec5d2f443ba49b28aa44ce0d7"
+        },
+        {
+          "title": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-11T18:29:28.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/2640685bf500d142a327ec26bcda1b65/f/webp/assets/multimedia/imagenes/2026/12/11/17970136739671.jpg"
+        }
+      ],
+      "path": "/es/entity/carmen-iglesias-abandona-la-direccion-de-la-academia-de-la-historia-tras-12-anos/"
     },
     {
       "id": "now-cluster-españa-bill + gates",
@@ -148,10 +242,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -187,18 +281,18 @@
       "path": "/es/entity/angelina-jolie-bill-gates-harry-y-meghan-y-macron-entre-los-afectados-por-un-hac/"
     },
     {
-      "id": "now-cluster-españa-fiscalia + hija",
+      "id": "moving-cluster-españa-fiscalia + policia",
       "title": "La Fiscalía investiga la contratación de una hija de Orriols como policía local de Ripoll",
       "brief": "La Fiscalía investiga la contratación de una hija de Orriols como policía local de Ripoll.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -234,68 +328,21 @@
       "path": "/es/entity/la-fiscalia-investiga-la-contratacion-de-una-hija-de-orriols-como-policia-local/"
     },
     {
-      "id": "now-cluster-españa-trump + navidad",
-      "title": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-      "brief": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508",
-        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521484723-Rvpq3wlte61lSGcWYfshHyN-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-          "source": "El País",
-          "publishedAt": "2026-12-11T18:18:11.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508"
-        },
-        {
-          "title": "Trump anuncia que Putin ha aceptado una tregua navideña en Ucrania",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T18:14:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-anuncia-putin-aceptado-tregua-navidena-ucrania-20261211191426-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521484723-Rvpq3wlte61lSGcWYfshHyN-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania/"
-    },
-    {
-      "id": "now-cluster-españa-tres + militares",
+      "id": "moving-cluster-españa-tres + centro",
       "title": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”",
       "brief": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -335,13 +382,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -374,53 +421,6 @@
       "path": "/es/entity/espana-comenzara-en-brasil-2027-la-defensa-de-su-titulo-mundial-ante-australia-a/"
     },
     {
-      "id": "moving-cluster-españa-gobierno + milei",
-      "title": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-      "brief": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\".",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/AOCY72U22RPHDB2W2M5IL7VVZI.jpg?auth=bdc6de12706dcd9d3fec5a42b9ca3860310ce7cd668a3be54b7d1792ef1504db",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970032169697.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
-          "source": "El País",
-          "publishedAt": "2026-12-11T17:39:37.000Z",
-          "sourceUrl": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/AOCY72U22RPHDB2W2M5IL7VVZI.jpg?auth=bdc6de12706dcd9d3fec5a42b9ca3860310ce7cd668a3be54b7d1792ef1504db"
-        },
-        {
-          "title": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T15:43:45.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970032169697.jpg"
-        }
-      ],
-      "path": "/es/entity/el-gobierno-de-milei-le-impide-la-entrada-al-diputado-espanol-enrique-santiago-a/"
-    },
-    {
       "id": "fading-cluster-españa-prision + juez",
       "title": "El juez decreta prisión para el vicepresidente de Cosco en España por la trama para infiltrar a narcos en el Puerto de Valencia",
       "brief": "El juez decreta prisión para el vicepresidente de Cosco en España por la trama para infiltrar a narcos en el Puerto de Valencia.",
@@ -429,10 +429,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -467,7 +467,7 @@
       "path": "/es/entity/el-juez-decreta-prision-para-el-vicepresidente-de-cosco-en-espana-por-la-trama-p/"
     },
     {
-      "id": "fading-cluster-españa-hace + cientifica",
+      "id": "fading-cluster-españa-euskadi + vasca",
       "title": "La producción científica vasca supera los 8.500 artículos anuales y multiplica por 6,5 los que se publicaban hace 25 años",
       "brief": "La producción científica vasca supera los 8.500 artículos anuales y multiplica por 6,5 los que se publicaban hace 25 años.",
       "whyItMatters": "",
@@ -475,13 +475,13 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -512,18 +512,18 @@
       "path": "/es/entity/la-produccion-cientifica-vasca-supera-los-8-500-articulos-anuales-y-multiplica-p/"
     },
     {
-      "id": "fading-cluster-españa-londres + cuatro",
-      "title": "Ryanair ofrecerá siete destinos desde Bilbao: Londres, Dublín, Venecia y otras cuatro ciudades europeas",
-      "brief": "Ryanair ofrecerá siete destinos desde Bilbao: Londres, Dublín, Venecia y otras cuatro ciudades europeas.",
+      "id": "fading-cluster-españa-ryanair + londres",
+      "title": "Ryanair desembarcará en Loiu con 7 rutas: Londres, Dublín, Düsseldorf, Cagliari, Turín, Venecia y Breslavia",
+      "brief": "Ryanair desembarcará en Loiu con 7 rutas: Londres, Dublín, Düsseldorf, Cagliari, Turín, Venecia y Breslavia.",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -555,7 +555,7 @@
           "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/11/151121541-ko7-U40819197093ebC-1200x840@El%20Correo.jpg"
         }
       ],
-      "path": "/es/entity/ryanair-ofrecera-siete-destinos-desde-bilbao-londres-dublin-venecia-y-otras-cuat/"
+      "path": "/es/entity/ryanair-desembarcara-en-loiu-con-7-rutas-londres-dublin-dusseldorf-cagliari-turi/"
     },
     {
       "id": "fading-cluster-españa-2027 + vasca",
@@ -566,10 +566,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
