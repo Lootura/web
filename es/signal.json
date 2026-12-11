@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-11T13:00:49.044Z",
+  "updatedAt": "2026-12-11T14:00:47.622Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "419.534 enlaces analizados",
-  "dayScanLabel": "4.222 enlaces escaneados en 24h",
+  "ambientPulseLabel": "419.954 enlaces analizados",
+  "dayScanLabel": "4.214 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -18,6 +18,70 @@
   },
   "topAlert": null,
   "signals": [
+    {
+      "id": "now-cluster-españa-junta + electoral",
+      "title": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
+      "brief": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/5TTDRVP735DI3IVWGW4JJGYVGU.jpg?auth=82c09259d84ead168ef6da8b60d540608a459f39cb4caec2d1a2fd5c85499375",
+        "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo por criticar la negativa de Feijóo a ser entrevistado",
+          "source": "El País",
+          "publishedAt": "2026-12-11T13:47:44.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/5TTDRVP735DI3IVWGW4JJGYVGU.jpg?auth=82c09259d84ead168ef6da8b60d540608a459f39cb4caec2d1a2fd5c85499375"
+        },
+        {
+          "title": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre las elecciones en Melilla",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T13:00:15.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/junta-electoral-central-rechaza-recursos-pp-vox-20261211134034-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
+          "source": "El País",
+          "publishedAt": "2026-12-11T12:51:47.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f"
+        },
+        {
+          "title": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-11T12:40:34.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg"
+        }
+      ],
+      "path": "/es/entity/ultima-hora-de-la-actualidad-politica-en-directo-la-junta-electoral-central-rech/"
+    },
     {
       "id": "now-cluster-españa-delcy + rodriguez",
       "title": "Feijóo exige a Sánchez que rechace este lunes en la UE levantar las sanciones a Delcy Rodríguez: \"Es cómplice de la represión\"",
@@ -41,8 +105,8 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
         "El Correo",
+        "El País",
         "El Mundo"
       ],
       "images": [
@@ -51,18 +115,18 @@
       ],
       "evidence": [
         {
-          "title": "El PP y el PSOE chocan por las sanciones a Delcy Rodríguez",
-          "source": "El País",
-          "publishedAt": "2026-12-11T12:47:43.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b"
-        },
-        {
-          "title": "El PP exige al Gobierno que rechace en Bruselas el levantamiento de sanciones a Delcy Rodríguez",
+          "title": "El Gobierno deja ahora en manos de Feijóo la posición de España sobre las sanciones a Delcy Rodríguez",
           "source": "El Correo",
-          "publishedAt": "2026-12-11T12:21:23.000Z",
+          "publishedAt": "2026-12-11T13:22:13.000Z",
           "sourceUrl": "https://www.elcorreo.com/politica/pp-exige-gobierno-rechace-bruselas-levantamiento-sanciones-20261211132123-ntrc.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
+        },
+        {
+          "title": "Gobierno y PP chocan por la posición de España sobre las sanciones de la UE a Delcy Rodríguez",
+          "source": "El País",
+          "publishedAt": "2026-12-11T13:07:02.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b"
         },
         {
           "title": "Feijóo exige a Sánchez que rechace este lunes en la UE levantar las sanciones a Delcy Rodríguez: \"Es cómplice de la represión\"",
@@ -75,9 +139,9 @@
       "path": "/es/entity/feijoo-exige-a-sanchez-que-rechace-este-lunes-en-la-ue-levantar-las-sanciones-a/"
     },
     {
-      "id": "now-cluster-españa-junta + electoral",
-      "title": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-      "brief": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla.",
+      "id": "now-cluster-españa-cuatro + coche",
+      "title": "Al menos cuatro muertos en un ataque «terrorista» con coche bomba en el centro de Kiev",
+      "brief": "Al menos cuatro muertos en un ataque «terrorista» con coche bomba en el centro de Kiev.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -96,30 +160,29 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
+        "El Correo",
         "El Mundo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f",
-        "https://e01-phantom-elmundo.uecdn.es/8eb991dbd20d123ecc60c44b94249026/crop/0x0/1014x676/f/webp/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg"
+        "https://e01-phantom-elmundo.uecdn.es/832fc786b38beb6c87c9ff9aac8520ba/crop/33x0/1047x676/f/webp/assets/multimedia/imagenes/2026/12/11/17969875073937.jpg"
       ],
       "evidence": [
         {
-          "title": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-          "source": "El País",
-          "publishedAt": "2026-12-11T12:51:47.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f"
+          "title": "Al menos cuatro muertos en un ataque «terrorista» con coche bomba en el centro de Kiev",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T13:17:37.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/europa/cuatro-muertos-explosion-coche-centro-kiev-20261211130916-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+          "title": "Al menos cuatro muertos en un \"acto terrorista\" con coche bomba en el centro de Kiev",
           "source": "El Mundo",
-          "publishedAt": "2026-12-11T12:40:34.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/8eb991dbd20d123ecc60c44b94249026/crop/0x0/1014x676/f/webp/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg"
+          "publishedAt": "2026-12-11T11:13:07.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1bdac221efa0dc7e8b4594.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/832fc786b38beb6c87c9ff9aac8520ba/crop/33x0/1047x676/f/webp/assets/multimedia/imagenes/2026/12/11/17969875073937.jpg"
         }
       ],
-      "path": "/es/entity/ultima-hora-de-la-actualidad-politica-en-directo-la-junta-electoral-central-rech/"
+      "path": "/es/entity/al-menos-cuatro-muertos-en-un-ataque-terrorista-con-coche-bomba-en-el-centro-de/"
     },
     {
       "id": "now-cluster-españa-cuatro + ryanair",
@@ -130,10 +193,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -169,18 +232,18 @@
       "path": "/es/entity/ryanair-ofrecera-siete-destinos-desde-bilbao-londres-dublin-venecia-y-otras-cuat/"
     },
     {
-      "id": "now-cluster-españa-lamine + yamal",
+      "id": "moving-cluster-españa-lamine + yamal",
       "title": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal",
       "brief": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -215,99 +278,7 @@
       "path": "/es/entity/los-52-dias-de-espana-en-el-mundial-la-musica-que-pedia-de-la-fuente-el-golf-lam/"
     },
     {
-      "id": "moving-cluster-españa-meses + mundo",
-      "title": "El trasplante bipulmonar con el receptor más joven del mundo, Julieta: \"A los seis meses llegaron sus pulmoncitos y a los 11 ya respira sola\"",
-      "brief": "El trasplante bipulmonar con el receptor más joven del mundo, Julieta: \"A los seis meses llegaron sus pulmoncitos y a los 11 ya respira sola\".",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/8ce559794a8ac18f14c2d186e8c3c4f3/crop/110x0/1417x871/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17969801613770.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Julieta recibió los pulmones más pequeños del mundo, de apenas ocho centímetros",
-          "source": "El País",
-          "publishedAt": "2026-12-11T12:39:16.000Z",
-          "sourceUrl": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El trasplante bipulmonar con el receptor más joven del mundo, Julieta: \"A los seis meses llegaron sus pulmoncitos y a los 11 ya respira sola\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T09:38:20.000Z",
-          "sourceUrl": "https://www.elmundo.es/salud/2026/12/11/6b1bc2c4e85ece00208b4576.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/8ce559794a8ac18f14c2d186e8c3c4f3/crop/110x0/1417x871/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17969801613770.jpg"
-        }
-      ],
-      "path": "/es/entity/el-trasplante-bipulmonar-con-el-receptor-mas-joven-del-mundo-julieta-a-los-seis/"
-    },
-    {
-      "id": "moving-cluster-españa-cuatro + coche",
-      "title": "Al menos cuatro muertos en un ataque \"terrorista\" con coche bomba en el centro de Kiev",
-      "brief": "Al menos cuatro muertos en un ataque \"terrorista\" con coche bomba en el centro de Kiev.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/832fc786b38beb6c87c9ff9aac8520ba/crop/33x0/1047x676/f/webp/assets/multimedia/imagenes/2026/12/11/17969875073937.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Al menos cuatro muertos en un ataque \"terrorista\" con coche bomba en el centro de Kiev",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T12:23:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/cuatro-muertos-explosion-coche-centro-kiev-20261211130916-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Al menos cuatro muertos en un \"acto terrorista\" con coche bomba en el centro de Kiev",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T11:13:07.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1bdac221efa0dc7e8b4594.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/832fc786b38beb6c87c9ff9aac8520ba/crop/33x0/1047x676/f/webp/assets/multimedia/imagenes/2026/12/11/17969875073937.jpg"
-        }
-      ],
-      "path": "/es/entity/al-menos-cuatro-muertos-en-un-ataque-terrorista-con-coche-bomba-en-el-centro-de/"
-    },
-    {
-      "id": "moving-cluster-españa-vasca + euskadi",
+      "id": "moving-cluster-españa-euskadi + vasca",
       "title": "La producción científica vasca supera los 8.500 artículos anuales y multiplica por 6,5 los que se publicaban hace 25 años",
       "brief": "La producción científica vasca supera los 8.500 artículos anuales y multiplica por 6,5 los que se publicaban hace 25 años.",
       "whyItMatters": "",
@@ -315,10 +286,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -364,7 +335,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -400,9 +371,53 @@
       "path": "/es/entity/sebastian-lecornu-sobrevive-a-una-doble-mocion-de-censura-gracias-a-la-abstencio/"
     },
     {
-      "id": "fading-cluster-españa-accidente + contra",
-      "title": "El impacto contra un ganso provocó el accidente de helicóptero en el que murió una familia española en Nueva York",
-      "brief": "El impacto contra un ganso provocó el accidente de helicóptero en el que murió una familia española en Nueva York.",
+      "id": "moving-cluster-españa-euskadi + desmantelan",
+      "title": "Desmantelan una red de tráfico de migrantes asiáticos que operaba en Euskadi",
+      "brief": "Desmantelan una red de tráfico de migrantes asiáticos que operaba en Euskadi.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Desmantelan una red de tráfico de migrantes asiáticos que operaba en Euskadi",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-11T11:27:39.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/desmantelan-red-trafico-migrantes-asiaticos-operaba-euskadi-20261211122631-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Desmantelan una red de tráfico de migrantes asiáticos que también operaba en Bilbao",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T09:56:41.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/desmantelan-red-trafico-migrantes-asiaticos-operaba-bilbao-20261211105640-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/desmantelan-una-red-de-trafico-de-migrantes-asiaticos-que-operaba-en-euskadi/"
+    },
+    {
+      "id": "fading-cluster-españa-punch + peluche",
+      "title": "Muere ‘Punch’, el macaco de un zoo de Japón que se viralizó por no separarse de un peluche",
+      "brief": "Muere ‘Punch’, el macaco de un zoo de Japón que se viralizó por no separarse de un peluche.",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
@@ -411,7 +426,7 @@
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -424,26 +439,71 @@
         "El Correo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/5AHJ67BC3V4UENNDWHR2YUWPLY.jpg?auth=ec7ca31a82731a59e28f6a966f648f9301c113c086e35df81f4217ce5d069d80",
-        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/familia-espanola-RhI7WCOT4rHBgLxUgPdM2iO-1200x840@RC.JPG"
+        "https://imagenes.elpais.com/resizer/v2/MVUPWSCC3FLJHANAZYAZPOXF34.jpg?auth=818156b1f5998e8ae9c64b63c0622e82bb9e8cdbf8d828e0e553e7e6aff6135f"
       ],
       "evidence": [
         {
-          "title": "La investigación concluye que el impacto de un ganso causó el accidente de helicóptero donde murió una familia catalana en Nueva York",
+          "title": "Muere ‘Punch’, el macaco de un zoo de Japón que se viralizó por no separarse de un peluche",
           "source": "El País",
-          "publishedAt": "2026-12-11T09:24:40.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-11/la-investigacion-concluye-que-el-impacto-de-un-ganso-causo-el-accidente-de-helicoptero-donde-murio-una-familia-catalana-en-nueva-york.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/5AHJ67BC3V4UENNDWHR2YUWPLY.jpg?auth=ec7ca31a82731a59e28f6a966f648f9301c113c086e35df81f4217ce5d069d80"
+          "publishedAt": "2026-12-11T10:31:57.000Z",
+          "sourceUrl": "https://elpais.com/clima-y-medio-ambiente/2026-12-11/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un-peluche.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/MVUPWSCC3FLJHANAZYAZPOXF34.jpg?auth=818156b1f5998e8ae9c64b63c0622e82bb9e8cdbf8d828e0e553e7e6aff6135f"
         },
         {
-          "title": "El impacto contra un ganso provocó el accidente de helicóptero en el que murió una familia española en Nueva York",
+          "title": "Muere 'Punch', el mono japonés rechazado por su madre que emocionó al mundo con su peluche",
           "source": "El Correo",
-          "publishedAt": "2026-12-11T08:22:00.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/impacto-ganso-provoco-accidente-helicoptero-murio-familia-20261211092200-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/familia-espanola-RhI7WCOT4rHBgLxUgPdM2iO-1200x840@RC.JPG"
+          "publishedAt": "2026-12-11T09:54:21.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/muere-punch-mono-japones-rechazado-madre-emociono-20261211105239-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/el-impacto-contra-un-ganso-provoco-el-accidente-de-helicoptero-en-el-que-murio-u/"
+      "path": "/es/entity/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un/"
+    },
+    {
+      "id": "fading-cluster-españa-alemania + trenes",
+      "title": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania",
+      "brief": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/11/caf-kssC-U40817593768y0G-1200x840@Diario%20Vasco.jpg",
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/11/1515498445-RLByxB3bKcRS5oXZao7vR4L-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "CAF suministrará 16 unidades de trenes propulsados por baterías a Alemania",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-11T10:47:40.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/empresas/guipuzcoanas/caf-unidades-trenes-propulsados-baterias-alemania-20261211114500-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/11/caf-kssC-U40817593768y0G-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T10:42:50.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/caf-adjudica-contrato-suministrar-trenes-baterias-alemania-20261211114249-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/11/1515498445-RLByxB3bKcRS5oXZao7vR4L-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/caf-se-adjudica-un-contrato-para-suministrar-16-trenes-de-baterias-en-alemania/"
     }
   ]
 }
