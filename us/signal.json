@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-11T09:00:49.248Z",
+  "updatedAt": "2026-12-11T10:00:47.558Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "620,255 links analyzed",
-  "dayScanLabel": "7,973 links scanned in 24h",
+  "ambientPulseLabel": "621,056 links analyzed",
+  "dayScanLabel": "7,983 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,23 +16,97 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-united states-gadi + eisenkot",
+    "title": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu",
+    "brief": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu.",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 30,
+    "sourceCount": 5,
+    "itemCount": 7,
+    "freshness": "fresh now",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "NPR World",
+      "The New York Times World",
+      "CBS News",
+      "NBC News",
+      "PBS NewsHour"
+    ],
+    "images": [
+      "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071836",
+      "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072180",
+      "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
+      "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/d7bc5439-07f9-4930-b98d-88be2e16553f/thumbnail/1200x630/6812c0d2830b398e7854b6bd17db96b3/cbsn-fusion-former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government-thumbnail.jpg",
+      "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/7737298c-2ff2-41ac-b500-69c160e7add3/thumbnail/1200x630/dde5aff11a0b4a021d53204be3321a88/cbsn-fusion-trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister-thumbnail.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Israel's future under its new prime minister Gadi Eisenkot",
+        "source": "NPR World",
+        "publishedAt": "2026-12-11T09:39:48.000Z",
+        "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6071836/israels-future-under-its-new-prime-minister-gadi-eisenkot?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071836"
+      },
+      {
+        "title": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu",
+        "source": "NPR World",
+        "publishedAt": "2026-12-11T09:39:32.000Z",
+        "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6072180/israels-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072180"
+      },
+      {
+        "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+        "source": "The New York Times World",
+        "publishedAt": "2026-12-11T08:06:14.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government",
+        "source": "CBS News",
+        "publishedAt": "2026-12-11T01:11:00.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/d7bc5439-07f9-4930-b98d-88be2e16553f/thumbnail/1200x630/6812c0d2830b398e7854b6bd17db96b3/cbsn-fusion-former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government-thumbnail.jpg"
+      },
+      {
+        "title": "Trump reacts after Gadi Eisenkot replaces Netanyahu as Israeli prime minister",
+        "source": "CBS News",
+        "publishedAt": "2026-12-11T00:57:56.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/7737298c-2ff2-41ac-b500-69c160e7add3/thumbnail/1200x630/dde5aff11a0b4a021d53204be3321a88/cbsn-fusion-trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister-thumbnail.jpg"
+      }
+    ],
+    "path": "/us/entity/israel-s-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu/"
+  },
   "signals": [
     {
-      "id": "now-cluster-united states-prime + minister",
-      "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
-      "brief": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister.",
+      "id": "now-cluster-united states-gadi + eisenkot",
+      "title": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu",
+      "brief": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 5,
+      "strength": 30,
+      "sourceCount": 5,
+      "itemCount": 7,
       "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -41,19 +115,34 @@
       ],
       "isHotNews": false,
       "sources": [
+        "NPR World",
         "The New York Times World",
         "CBS News",
         "NBC News",
         "PBS NewsHour"
       ],
       "images": [
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071836",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072180",
         "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
         "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/d7bc5439-07f9-4930-b98d-88be2e16553f/thumbnail/1200x630/6812c0d2830b398e7854b6bd17db96b3/cbsn-fusion-former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government-thumbnail.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/7737298c-2ff2-41ac-b500-69c160e7add3/thumbnail/1200x630/dde5aff11a0b4a021d53204be3321a88/cbsn-fusion-trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796948357297_nn_mbr_new_israel_govt_261210_S3_1920x1080-diwkdh.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-1-1024x683.jpg"
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/7737298c-2ff2-41ac-b500-69c160e7add3/thumbnail/1200x630/dde5aff11a0b4a021d53204be3321a88/cbsn-fusion-trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister-thumbnail.jpg"
       ],
       "evidence": [
+        {
+          "title": "Israel's future under its new prime minister Gadi Eisenkot",
+          "source": "NPR World",
+          "publishedAt": "2026-12-11T09:39:48.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6071836/israels-future-under-its-new-prime-minister-gadi-eisenkot?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071836"
+        },
+        {
+          "title": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu",
+          "source": "NPR World",
+          "publishedAt": "2026-12-11T09:39:32.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6072180/israels-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072180"
+        },
         {
           "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
           "source": "The New York Times World",
@@ -74,40 +163,26 @@
           "publishedAt": "2026-12-11T00:57:56.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/7737298c-2ff2-41ac-b500-69c160e7add3/thumbnail/1200x630/dde5aff11a0b4a021d53204be3321a88/cbsn-fusion-trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister-thumbnail.jpg"
-        },
-        {
-          "title": "Netanyahu voted out as Israel’s Prime Minister",
-          "source": "NBC News",
-          "publishedAt": "2026-12-11T00:19:22.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796948357297_nn_mbr_new_israel_govt_261210_S3_1920x1080-diwkdh.jpg"
-        },
-        {
-          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-10T23:55:59.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-1-1024x683.jpg"
         }
       ],
-      "path": "/us/entity/eisenkot-takes-power-in-israel-ending-netanyahu-s-long-rule-as-prime-minister/"
+      "path": "/us/entity/israel-s-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu/"
     },
     {
       "id": "now-cluster-united states-american + mclean",
-      "title": "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81",
-      "brief": "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81.",
+      "title": "From the archives: Don McLean on \"American Pie\" and what's behind the song (2017)",
+      "brief": "From the archives: Don McLean on \"American Pie\" and what's behind the song (2017).",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 5,
-      "freshness": "1h fresh",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 99,
+      "alertScore": 96,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -117,14 +192,12 @@
       "sources": [
         "The New York Times",
         "NBC News",
-        "CBS News",
-        "PBS NewsHour"
+        "CBS News"
       ],
       "images": [
         "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1796951744332_nn_ath_DonMcLean_261210_S3_1920x1080-7uslr7.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/690764b5-0d4c-425f-b88a-1fde7af5f4bc/thumbnail/1200x630/e40a17c3c214d18fb4e685b723d7586e/donmclean.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-598587420-scaled-e1796941581136-1024x724.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/690764b5-0d4c-425f-b88a-1fde7af5f4bc/thumbnail/1200x630/e40a17c3c214d18fb4e685b723d7586e/donmclean.jpg"
       ],
       "evidence": [
         {
@@ -154,16 +227,9 @@
           "publishedAt": "2026-12-11T00:49:54.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/don-mclean-american-pie-singer-songwriter-dies-81/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-10T22:25:21.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/arts/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-598587420-scaled-e1796941581136-1024x724.jpg"
         }
       ],
-      "path": "/us/entity/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81/"
+      "path": "/us/entity/from-the-archives-don-mclean-on-american-pie-and-what-s-behind-the-song-2017/"
     },
     {
       "id": "moving-cluster-united states-trump + huang",
@@ -177,7 +243,7 @@
       "strength": 15,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 95,
@@ -240,13 +306,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 18,
+      "strength": 17,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 91,
+      "alertScore": 85,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -298,6 +364,119 @@
       "path": "/us/entity/jensen-huang-pledges-to-remake-nvidia-s-chip-business-to-prevent-smuggling/"
     },
     {
+      "id": "moving-cluster-united states-government + shutdown",
+      "title": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
+      "brief": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 13,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "9h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 80,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The New York Times Politics",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/4de21d06-7087-44f4-a2f8-d91df507f689/thumbnail/1200x630/8f7e9fac0662dedc23bb1cd5fa606263/thune3.jpg",
+        "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-hqwj/10dc-cong-hqwj-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/highstakes-1-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T00:51:37.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/progress-made-in-avoiding-government-shutdown-as-senate-to-vote-on-house-passed-funding-bill/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/4de21d06-7087-44f4-a2f8-d91df507f689/thumbnail/1200x630/8f7e9fac0662dedc23bb1cd5fa606263/thune3.jpg"
+        },
+        {
+          "title": "Congress races to avert government shutdown as Friday deadline looms",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-10T23:45:48.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/highstakes-1-1024x683.jpg"
+        },
+        {
+          "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-10T23:14:58.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-hqwj/10dc-cong-hqwj-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/progress-made-to-avoid-government-shutdown-senate-to-vote-on-house-passed-fundin/"
+    },
+    {
+      "id": "now-cluster-united states-netanyahu + prime",
+      "title": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
+      "brief": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "The New York Times Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-palestinians-fbmt/10israel-blog-palestinians-fbmt-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/10/multimedia/10pol-israel-us-politics-01-zftb/10pol-israel-us-politics-01-zftb-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-11T09:59:25.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-palestinians-fbmt/10israel-blog-palestinians-fbmt-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-11T03:33:54.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-10T22:26:24.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10pol-israel-us-politics-01-zftb/10pol-israel-us-politics-01-zftb-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/netanyahu-s-ouster-as-israel-s-prime-minister-gives-democrats-hope-and-some-caut/"
+    },
+    {
       "id": "moving-cluster-united states-data + hack",
       "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
       "brief": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says.",
@@ -306,10 +485,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -353,10 +532,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -391,24 +570,23 @@
       "path": "/us/entity/luigi-mangione-to-face-state-murder-trial-after-judge-rejects-double-jeopardy-de/"
     },
     {
-      "id": "moving-cluster-united states-more + another",
+      "id": "fading-cluster-united states-more + another",
       "title": "Salman Rushdie’s attacker gets 10 more years in federal prison added to sentence",
       "brief": "Salman Rushdie’s attacker gets 10 more years in federal prison added to sentence.",
       "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 64,
+      "alertScore": 46,
       "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
@@ -437,53 +615,6 @@
       "path": "/us/entity/salman-rushdie-s-attacker-gets-10-more-years-in-federal-prison-added-to-sentence/"
     },
     {
-      "id": "now-cluster-united states-government + plans",
-      "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
-      "brief": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 54,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/4de21d06-7087-44f4-a2f8-d91df507f689/thumbnail/1200x630/8f7e9fac0662dedc23bb1cd5fa606263/thune3.jpg",
-        "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-hqwj/10dc-cong-hqwj-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T00:51:37.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/progress-made-in-avoiding-government-shutdown-as-senate-to-vote-on-house-passed-funding-bill/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/4de21d06-7087-44f4-a2f8-d91df507f689/thumbnail/1200x630/8f7e9fac0662dedc23bb1cd5fa606263/thune3.jpg"
-        },
-        {
-          "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-10T23:14:58.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-hqwj/10dc-cong-hqwj-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/government-shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
-    },
-    {
       "id": "fading-cluster-united states-inflation + november",
       "title": "Inflation stays high at 3.7% in November even as gas prices fall",
       "brief": "Inflation stays high at 3.7% in November even as gas prices fall.",
@@ -495,7 +626,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "15h fresh",
+      "freshness": "16h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 41,
