@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-11T16:00:49.435Z",
+  "updatedAt": "2026-12-11T17:00:48.557Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "420.793 enlaces analizados",
-  "dayScanLabel": "4.204 enlaces escaneados en 24h",
+  "ambientPulseLabel": "421.208 enlaces analizados",
+  "dayScanLabel": "4.199 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,18 +19,18 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-junta + electoral",
+      "id": "moving-cluster-españa-junta + electoral",
       "title": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
       "brief": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 24,
       "sourceCount": 3,
       "itemCount": 5,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 99,
@@ -91,18 +91,18 @@
       "path": "/es/entity/ultima-hora-de-la-actualidad-politica-en-directo-la-junta-electoral-central-rech/"
     },
     {
-      "id": "now-cluster-españa-delcy + rodriguez",
-      "title": "Feijóo exige a Sánchez que rechace este lunes en la UE levantar las sanciones a Delcy Rodríguez: \"Es cómplice de la represión\"",
-      "brief": "Feijóo exige a Sánchez que rechace este lunes en la UE levantar las sanciones a Delcy Rodríguez: \"Es cómplice de la represión\".",
+      "id": "moving-cluster-españa-hace + exilio",
+      "title": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+      "brief": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -113,14 +113,262 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
         "El Correo",
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/diaz-canel-castro-kTKC-U40825390559eNC-1200x840@RC.JPG",
+        "https://e01-phantom-elmundo.uecdn.es/ed262d770a0ef773072f421bbaab49fb/crop/209x0/1803x1063/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970007557417.jpg",
+        "https://imagenes.elpais.com/resizer/v2/TZUBVMRT4NBIPDZYDIMJK647JM.jpg?auth=57d73da2187e7f08431ffd0ac1b703a8e249b2bc703948ced8c0d5f22e709936"
+      ],
+      "evidence": [
+        {
+          "title": "Trump ofrece el exilio en Turquía al presidente de Cuba y a los Castro o los detendrá como a Maduro",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T16:18:37.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-ofrece-exilio-turquia-presidente-cuba-castro-20261211171837-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/diaz-canel-castro-kTKC-U40825390559eNC-1200x840@RC.JPG"
+        },
+        {
+          "title": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-11T14:55:44.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/ed262d770a0ef773072f421bbaab49fb/crop/209x0/1803x1063/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970007557417.jpg"
+        },
+        {
+          "title": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+          "source": "El País",
+          "publishedAt": "2026-12-11T14:41:39.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/TZUBVMRT4NBIPDZYDIMJK647JM.jpg?auth=57d73da2187e7f08431ffd0ac1b703a8e249b2bc703948ced8c0d5f22e709936"
+        }
+      ],
+      "path": "/es/entity/trump-repite-ultimatum-ofrece-turquia-como-exilio-dorado-a-raul-castro-y-diaz-ca/"
+    },
+    {
+      "id": "now-cluster-españa-audiencia + nacional",
+      "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+      "brief": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798"
+      ],
+      "evidence": [
+        {
+          "title": "La Audiencia Nacional frena el cierre de la Fundación Franco por posibles irregularidades del Gobierno en el expediente",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T16:43:45.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-frena-cierre-fundacion-franco-posibles-20261211172840-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La Audiencia Nacional ordena sacar a Koldo el martes de la cárcel para entregarle en persona sus famosos discos duros",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T16:37:49.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-ordena-sacar-koldo-martes-carcel-20261211170659-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+          "source": "El País",
+          "publishedAt": "2026-12-11T16:07:12.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798"
+        }
+      ],
+      "path": "/es/entity/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion/"
+    },
+    {
+      "id": "now-cluster-españa-begona + gomez",
+      "title": "La Fiscalía se niega a retirar el pasaporte a Begoña Gómez: la derrota de Sánchez no aumenta el riesgo de fuga",
+      "brief": "La Fiscalía se niega a retirar el pasaporte a Begoña Gómez: la derrota de Sánchez no aumenta el riesgo de fuga.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/H64TT6YNENLN3JJ73IHH2GT3LY.jpg?auth=dbfb5abc25a06e855558c28f7f2692baa8d01e50399eea82dff6241c394d7c5b",
+        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/begopedro-Rh9pqgTPxfuunLuHsX2ORBP-1200x840@RC.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "La Fiscalía se opone a retirarle el pasaporte a Begoña Gómez",
+          "source": "El País",
+          "publishedAt": "2026-12-11T16:43:54.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-11/la-fiscalia-se-opone-a-retirarle-el-pasaporte-a-begona-gomez.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/H64TT6YNENLN3JJ73IHH2GT3LY.jpg?auth=dbfb5abc25a06e855558c28f7f2692baa8d01e50399eea82dff6241c394d7c5b"
+        },
+        {
+          "title": "La Fiscalía se niega a retirar el pasaporte a Begoña Gómez: la derrota de Sánchez no aumenta el riesgo de fuga",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T15:46:00.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/fiscalia-niega-retirar-pasaporte-begona-gomez-derrota-20261211164559-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/begopedro-Rh9pqgTPxfuunLuHsX2ORBP-1200x840@RC.jpeg"
+        }
+      ],
+      "path": "/es/entity/la-fiscalia-se-niega-a-retirar-el-pasaporte-a-begona-gomez-la-derrota-de-sanchez/"
+    },
+    {
+      "id": "now-cluster-españa-abre + expediente",
+      "title": "El Institut del Teatre de Barcelona abre un expediente por acoso sexual a un profesor denunciado por 11 alumnos",
+      "brief": "El Institut del Teatre de Barcelona abre un expediente por acoso sexual a un profesor denunciado por 11 alumnos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/7SWAAR2ALVEDZPFHETE4DS2MSE.jpg?auth=4345eec583f230043217452839a631af17bb20f5fc64326a9cbe0f471001c112"
+      ],
+      "evidence": [
+        {
+          "title": "El Institut del Teatre de Barcelona aparta a un profesor por denuncias de acoso sexual",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T16:34:03.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/institut-teatre-barcelona-aparta-profesor-denuncias-acoso-20261211173318-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Institut del Teatre de Barcelona abre un expediente por acoso sexual a un profesor denunciado por 11 alumnos",
+          "source": "El País",
+          "publishedAt": "2026-12-11T15:11:08.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-11/el-institut-del-teatre-de-barcelona-abre-un-expediente-por-acoso-sexual-a-un-profesor-denunciado-por-once-alumnos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/7SWAAR2ALVEDZPFHETE4DS2MSE.jpg?auth=4345eec583f230043217452839a631af17bb20f5fc64326a9cbe0f471001c112"
+        }
+      ],
+      "path": "/es/entity/el-institut-del-teatre-de-barcelona-abre-un-expediente-por-acoso-sexual-a-un-pro/"
+    },
+    {
+      "id": "now-cluster-españa-prision + cuatro",
+      "title": "El juez manda a prisión a cuatro de los detenidos por infiltrar el narco en el puerto de Valencia",
+      "brief": "El juez manda a prisión a cuatro de los detenidos por infiltrar el narco en el puerto de Valencia.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
         "El Mundo"
       ],
       "images": [
+        "https://imagenes.elpais.com/resizer/v2/YFW7IJJBBNCGPJCL7NSO3ZGD5I.jpg?auth=e5b4c1981adb8a039ac24c1195aa49eda6ccb05f6077b3527cb671ca2f9a6549",
+        "https://e01-phantom-elmundo.uecdn.es/96bf2ab54970adee5551b978575959fa/crop/4x0/1020x677/f/webp/assets/multimedia/imagenes/2025/07/15/17525984391472.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El juez manda a prisión a cuatro de los detenidos por infiltrar el narco en el puerto de Valencia",
+          "source": "El País",
+          "publishedAt": "2026-12-11T16:26:09.000Z",
+          "sourceUrl": "https://elpais.com/espana/comunidad-valenciana/2026-12-11/el-juez-manda-a-prision-a-cuatro-de-los-detenidos-por-la-infiltracion-del-narco-en-el-puerto-de-valencia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/YFW7IJJBBNCGPJCL7NSO3ZGD5I.jpg?auth=e5b4c1981adb8a039ac24c1195aa49eda6ccb05f6077b3527cb671ca2f9a6549"
+        },
+        {
+          "title": "El juez decreta prisión para el vicepresidente de Cosco en España por la trama para infiltrar a narcos en el Puerto de Valencia",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-11T15:57:01.000Z",
+          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/11/6b1c1a20fdddff3e468b4573.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/96bf2ab54970adee5551b978575959fa/crop/4x0/1020x677/f/webp/assets/multimedia/imagenes/2025/07/15/17525984391472.jpg"
+        }
+      ],
+      "path": "/es/entity/el-juez-manda-a-prision-a-cuatro-de-los-detenidos-por-infiltrar-el-narco-en-el-p/"
+    },
+    {
+      "id": "moving-cluster-españa-delcy + rodriguez",
+      "title": "Feijóo exige a Sánchez mantener las sanciones a Delcy Rodríguez y el Gobierno le reta a vetar la propuesta europea cuando gobierne",
+      "brief": "Feijóo exige a Sánchez mantener las sanciones a Delcy Rodríguez y el Gobierno le reta a vetar la propuesta europea cuando gobierne.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
         "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b",
-        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/delcy-sanchez-onu-Ra94LPembUYza2PqdDAyuHL-1200x840@RC.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969903787782.jpg"
+        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/delcy-sanchez-onu-Ra94LPembUYza2PqdDAyuHL-1200x840@RC.jpg"
       ],
       "evidence": [
         {
@@ -136,33 +384,26 @@
           "publishedAt": "2026-12-11T12:21:23.000Z",
           "sourceUrl": "https://www.elcorreo.com/politica/pp-exige-gobierno-rechace-bruselas-levantamiento-sanciones-20261211132123-ntrc.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/delcy-sanchez-onu-Ra94LPembUYza2PqdDAyuHL-1200x840@RC.jpg"
-        },
-        {
-          "title": "Feijóo exige a Sánchez que rechace este lunes en la UE levantar las sanciones a Delcy Rodríguez: \"Es cómplice de la represión\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T11:58:18.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969903787782.jpg"
         }
       ],
-      "path": "/es/entity/feijoo-exige-a-sanchez-que-rechace-este-lunes-en-la-ue-levantar-las-sanciones-a/"
+      "path": "/es/entity/feijoo-exige-a-sanchez-mantener-las-sanciones-a-delcy-rodriguez-y-el-gobierno-le/"
     },
     {
-      "id": "now-cluster-españa-hace + cientifica",
+      "id": "moving-cluster-españa-hace + cientifica",
       "title": "La producción científica vasca supera los 8.500 artículos anuales y multiplica por 6,5 los que se publicaban hace 25 años",
       "brief": "La producción científica vasca supera los 8.500 artículos anuales y multiplica por 6,5 los que se publicaban hace 25 años.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -194,207 +435,23 @@
       "path": "/es/entity/la-produccion-cientifica-vasca-supera-los-8-500-articulos-anuales-y-multiplica-p/"
     },
     {
-      "id": "now-cluster-españa-centro + coche",
-      "title": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”",
-      "brief": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/LK3GS6K5XBM2HJ2SBVIE2R5Y5E.jpg?auth=d08c5d24f5930309590f1e4b2b9f67319919652ae1ccfb49f7ae6b15f0066dcf"
-      ],
-      "evidence": [
-        {
-          "title": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”",
-          "source": "El País",
-          "publishedAt": "2026-12-11T14:12:28.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-11/varios-muertos-al-explotar-un-coche-en-el-centro-de-kiev-en-un-acto-terrorista.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LK3GS6K5XBM2HJ2SBVIE2R5Y5E.jpg?auth=d08c5d24f5930309590f1e4b2b9f67319919652ae1ccfb49f7ae6b15f0066dcf"
-        },
-        {
-          "title": "Al menos cuatro muertos en un ataque «terrorista» con coche bomba en el centro de Kiev",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T13:17:37.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/cuatro-muertos-explosion-coche-centro-kiev-20261211130916-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/tres-militares-ucranios-muertos-al-explotar-un-coche-en-el-centro-de-kiev-en-un/"
-    },
-    {
-      "id": "moving-cluster-españa-ryanair + londres",
-      "title": "Ryanair desembarcará en Loiu con 7 rutas: Londres, Dublín, Düsseldorf, Cagliari, Turín, Venecia y Breslavia",
-      "brief": "Ryanair desembarcará en Loiu con 7 rutas: Londres, Dublín, Düsseldorf, Cagliari, Turín, Venecia y Breslavia.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/11/1444754039-kCAB-U40820510859ygH-1200x840@Diario%20Vasco.jpg",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/11/151121541-ko7-U40819197093ebC-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Ryanair ofrecerá siete destinos desde Bilbao: Londres, Dublín, Venecia y otras cuatro ciudades europeas",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-11T12:43:58.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/ryanair-ofrecera-siete-destinos-bilbao-londres-dublin-20261211134358-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/11/1444754039-kCAB-U40820510859ygH-1200x840@Diario%20Vasco.jpg"
-        },
-        {
-          "title": "Ryanair desembarcará en Loiu con 7 rutas: Londres, Dublín, Düsseldorf, Cagliari, Turín, Venecia y Breslavia",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T12:27:53.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/ryanair-desembarcara-loiu-rutas-londres-dublin-dusseldorf-20261211132726-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/11/151121541-ko7-U40819197093ebC-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/ryanair-desembarcara-en-loiu-con-7-rutas-londres-dublin-dusseldorf-cagliari-turi/"
-    },
-    {
-      "id": "moving-cluster-españa-lamine + yamal",
-      "title": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal",
-      "brief": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/U5HAJVHHHFFFJM2NMZ7N3TMWH4.jpg?auth=e712fede24d987f0c5ab71a138a2add16a6e9322fea3383cbfda46bc393bc882"
-      ],
-      "evidence": [
-        {
-          "title": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal",
-          "source": "El País",
-          "publishedAt": "2026-12-11T12:43:35.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-11/los-52-dias-de-espana-en-el-mundial-la-musica-que-pedia-de-la-fuente-el-golf-lamentable-de-cucurella-y-la-siesta-final-de-lamine-yamal.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/U5HAJVHHHFFFJM2NMZ7N3TMWH4.jpg?auth=e712fede24d987f0c5ab71a138a2add16a6e9322fea3383cbfda46bc393bc882"
-        },
-        {
-          "title": "El pique entre Unai Simón y Lamine Yamal: «Dónde vamos con este chaval»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T11:06:16.000Z",
-          "sourceUrl": "https://www.elcorreo.com/athletic/pique-unai-simon-lamine-yamal-vamos-chaval-20261211120601-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/los-52-dias-de-espana-en-el-mundial-la-musica-que-pedia-de-la-fuente-el-golf-lam/"
-    },
-    {
-      "id": "moving-cluster-españa-euskadi + desmantelan",
-      "title": "Desmantelan una red de tráfico de migrantes asiáticos que operaba en Euskadi",
-      "brief": "Desmantelan una red de tráfico de migrantes asiáticos que operaba en Euskadi.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "Desmantelan una red de tráfico de migrantes asiáticos que operaba en Euskadi",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-11T11:27:39.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/desmantelan-red-trafico-migrantes-asiaticos-operaba-euskadi-20261211122631-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Desmantelan una red de tráfico de migrantes asiáticos que también operaba en Bilbao",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T09:56:41.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/desmantelan-red-trafico-migrantes-asiaticos-operaba-bilbao-20261211105640-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/desmantelan-una-red-de-trafico-de-migrantes-asiaticos-que-operaba-en-euskadi/"
-    },
-    {
-      "id": "moving-cluster-españa-vasca + 2027",
+      "id": "fading-cluster-españa-vasca + alemania",
       "title": "La industria vasca apunta a una «recuperación coyuntural» en 2027 gracias al plan de infraestructuras de Alemania",
       "brief": "La industria vasca apunta a una «recuperación coyuntural» en 2027 gracias al plan de infraestructuras de Alemania.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -423,9 +480,9 @@
       "path": "/es/entity/la-industria-vasca-apunta-a-una-recuperacion-coyuntural-en-2027-gracias-al-plan/"
     },
     {
-      "id": "fading-cluster-españa-alemania + trenes",
-      "title": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania",
-      "brief": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania.",
+      "id": "fading-cluster-españa-lamine + yamal",
+      "title": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal",
+      "brief": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal.",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
@@ -434,7 +491,98 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "4h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/U5HAJVHHHFFFJM2NMZ7N3TMWH4.jpg?auth=e712fede24d987f0c5ab71a138a2add16a6e9322fea3383cbfda46bc393bc882"
+      ],
+      "evidence": [
+        {
+          "title": "Los 52 días de España en el Mundial: la música que pedía De la Fuente, el golf lamentable de Cucurella y la siesta final de Lamine Yamal",
+          "source": "El País",
+          "publishedAt": "2026-12-11T12:43:35.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-11/los-52-dias-de-espana-en-el-mundial-la-musica-que-pedia-de-la-fuente-el-golf-lamentable-de-cucurella-y-la-siesta-final-de-lamine-yamal.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/U5HAJVHHHFFFJM2NMZ7N3TMWH4.jpg?auth=e712fede24d987f0c5ab71a138a2add16a6e9322fea3383cbfda46bc393bc882"
+        },
+        {
+          "title": "El pique entre Unai Simón y Lamine Yamal: «Dónde vamos con este chaval»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T11:06:16.000Z",
+          "sourceUrl": "https://www.elcorreo.com/athletic/pique-unai-simon-lamine-yamal-vamos-chaval-20261211120601-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/los-52-dias-de-espana-en-el-mundial-la-musica-que-pedia-de-la-fuente-el-golf-lam/"
+    },
+    {
+      "id": "fading-cluster-españa-londres + cuatro",
+      "title": "Ryanair ofrecerá siete destinos desde Bilbao: Londres, Dublín, Venecia y otras cuatro ciudades europeas",
+      "brief": "Ryanair ofrecerá siete destinos desde Bilbao: Londres, Dublín, Venecia y otras cuatro ciudades europeas.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "4h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/11/1444754039-kCAB-U40820510859ygH-1200x840@Diario%20Vasco.jpg",
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/11/151121541-ko7-U40819197093ebC-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Ryanair ofrecerá siete destinos desde Bilbao: Londres, Dublín, Venecia y otras cuatro ciudades europeas",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-11T12:43:58.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/ryanair-ofrecera-siete-destinos-bilbao-londres-dublin-20261211134358-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/11/1444754039-kCAB-U40820510859ygH-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "Ryanair desembarcará en Loiu con 7 rutas: Londres, Dublín, Düsseldorf, Cagliari, Turín, Venecia y Breslavia",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T12:27:53.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/ryanair-desembarcara-loiu-rutas-londres-dublin-dusseldorf-20261211132726-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/11/151121541-ko7-U40819197093ebC-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/ryanair-ofrecera-siete-destinos-desde-bilbao-londres-dublin-venecia-y-otras-cuat/"
+    },
+    {
+      "id": "fading-cluster-españa-alemania + trenes",
+      "title": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania",
+      "brief": "CAF se adjudica un contrato para suministrar 16 trenes de baterías en Alemania.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
