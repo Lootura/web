@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-11T15:00:47.932Z",
+  "updatedAt": "2026-12-11T16:00:49.435Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "625,066 links analyzed",
-  "dayScanLabel": "8,008 links scanned in 24h",
+  "ambientPulseLabel": "625,863 links analyzed",
+  "dayScanLabel": "8,005 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,12 +19,83 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-american + singer",
-      "title": "Remembering \"American Pie\" singer Don McLean after his death at 81",
-      "brief": "Remembering \"American Pie\" singer Don McLean after his death at 81.",
+      "id": "now-cluster-united states-trump + eisenkot",
+      "title": "Israel's new prime minister Eisenkot likely to visit White House within weeks, U.S. ambassador tells CBS News",
+      "brief": "Israel's new prime minister Eisenkot likely to visit White House within weeks, U.S. ambassador tells CBS News.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 25,
+      "sourceCount": 3,
+      "itemCount": 6,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour",
+        "The New York Times"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T222943Z_825834720_RC295PADFTGN_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/4aea73fb-51bd-4756-943d-fc3686551ec5/thumbnail/1200x630/b9213b93040a5a3930e27bac9d477fb2/cbsn-fusion-a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister-thumbnail.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/703b791b-262b-4c66-9c93-4f9b9e6bcd88/thumbnail/1200x630g2/dd6d778a12cd18a0f448196e36694585/eisenkot-2308734383.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump congratulated Eisenkot on becoming prime minister. Netanyahu vowed to fight back.",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T15:47:22.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-congratulated-eisenkot-for-becoming-prime-minister-netanyahu-vowed-to-fight-back/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Eisenkot vows to ‘change the course’ of Israel as world leaders congratulate the new prime minister",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-11T15:18:04.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T222943Z_825834720_RC295PADFTGN_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg"
+        },
+        {
+          "title": "Trump predicts Israeli foreign relations to improve under Eisenkot",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T15:14:46.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "A new era for Israel after Netanyahu ousted as prime minister",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T14:41:02.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/4aea73fb-51bd-4756-943d-fc3686551ec5/thumbnail/1200x630/b9213b93040a5a3930e27bac9d477fb2/cbsn-fusion-a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister-thumbnail.jpg"
+        },
+        {
+          "title": "Israel's new prime minister Eisenkot likely to visit White House within weeks, U.S. ambassador tells CBS News",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T13:31:58.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/israel-gadi-eisenkot-visit-us-trump-soon-huckabee-cbs-interview/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/703b791b-262b-4c66-9c93-4f9b9e6bcd88/thumbnail/1200x630g2/dd6d778a12cd18a0f448196e36694585/eisenkot-2308734383.jpg"
+        }
+      ],
+      "path": "/us/entity/israel-s-new-prime-minister-eisenkot-likely-to-visit-white-house-within-weeks-u/"
+    },
+    {
+      "id": "moving-cluster-united states-punch + monkey",
+      "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+      "brief": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 23,
@@ -41,15 +112,78 @@
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "NPR",
-        "The New York Times"
+        "PBS NewsHour",
+        "The New York Times World",
+        "CBS News"
       ],
       "images": [
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg",
-        "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T093314Z_1207210977_RC22CKA83N97_RTRMADP_3_JAPAN-PUNCH-MONKEY-1024x699.jpg",
+        "https://static01.nyt.com/images/2026/12/11/multimedia/11japan-punch-monkey-flqb/11japan-punch-monkey-flqb-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-11T15:44:20.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T093314Z_1207210977_RC22CKA83N97_RTRMADP_3_JAPAN-PUNCH-MONKEY-1024x699.jpg"
+        },
+        {
+          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-11T15:27:43.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11japan-punch-monkey-flqb/11japan-punch-monkey-flqb-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Punch the monkey dies in Japan, zoo says",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T14:55:08.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/punch-the-monkey-dies-in-japan-zoo-says/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/punch-the-monkey-who-went-viral-with-his-stuffed-orangutan-dies-from-parasitic-i/"
+    },
+    {
+      "id": "moving-cluster-united states-american + mclean",
+      "title": "Remembering \"American Pie\" singer Don McLean after his death at 81",
+      "brief": "Remembering \"American Pie\" singer Don McLean after his death at 81.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times",
+        "CBS News",
+        "NPR"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-11T15:06:18.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Remembering \"American Pie\" singer Don McLean after his death at 81",
           "source": "CBS News",
@@ -63,83 +197,20 @@
           "publishedAt": "2026-12-11T11:39:40.000Z",
           "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81?utm_source=lootura.com&ref=lootura.com",
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg"
-        },
-        {
-          "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-11T07:36:21.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg"
         }
       ],
       "path": "/us/entity/remembering-american-pie-singer-don-mclean-after-his-death-at-81/"
     },
     {
-      "id": "now-cluster-united states-senate + bill",
-      "title": "Senate tees up Friday test vote on funding bill to avoid shutdown",
-      "brief": "Senate tees up Friday test vote on funding bill to avoid shutdown.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "CBS News",
-        "NPR Politics"
-      ],
-      "images": [
-        "https://i.abcnewsfe.com/a/90530d50-d0a1-4fbe-9d16-f66a4044aeb2/thune-Congress-Government-Funding_1796953897826_hpMain_16x9.jpg?w=1600",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7830x5223+0+0/resize/7830x5223!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2Fe3%2Fc69a19784e68b5a042bd6d3a6c55%2Fgettyimages-2308889973.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Senate tees up Friday test vote on funding bill to avoid shutdown",
-          "source": "ABC News",
-          "publishedAt": "2026-12-11T14:44:00.000Z",
-          "sourceUrl": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.abcnewsfe.com/a/90530d50-d0a1-4fbe-9d16-f66a4044aeb2/thune-Congress-Government-Funding_1796953897826_hpMain_16x9.jpg?w=1600"
-        },
-        {
-          "title": "Senate to vote on funding bill hours before government shutdown deadline",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T14:35:46.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/senate-to-vote-on-funding-bill-hours-before-government-shutdown-deadline/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-11T10:00:00.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7830x5223+0+0/resize/7830x5223!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2Fe3%2Fc69a19784e68b5a042bd6d3a6c55%2Fgettyimages-2308889973.jpg"
-        }
-      ],
-      "path": "/us/entity/senate-tees-up-friday-test-vote-on-funding-bill-to-avoid-shutdown/"
-    },
-    {
-      "id": "moving-cluster-united states-nvidia + scandal",
-      "title": "What Are the Political Stakes in the Nvidia Scandal?",
-      "brief": "What Are the Political Stakes in the Nvidia Scandal?",
+      "id": "moving-cluster-united states-jensen + huang",
+      "title": "Lawmakers slam Jensen Huang after he testifies again: \"Stunning lack of either awareness or care\"",
+      "brief": "Lawmakers slam Jensen Huang after he testifies again: \"Stunning lack of either awareness or care\".",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
       "freshness": "2h fresh",
@@ -153,42 +224,43 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News Politics",
+        "CBS News",
         "The New York Times"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796994909325_tdy_news_8a_welker_nvidia_capitol_hill_261211_S3_1920x1080-tg1ec3.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796991678665_tdy_news_7a_nobles_market_nvidia_inflation_261210_S3_1920x1080-kykoy3.jpg"
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/3611f696-d060-4317-b7ff-02021334fc55/thumbnail/1200x630/d2315bfaa9226b5932cb1f214413698b/cbsn-fusion-lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-a-awareness-or-care-thumbnail.jpg",
+        "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "What Are the Political Stakes in the Nvidia Scandal?",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-11T13:15:15.000Z",
-          "sourceUrl": "https://www.today.com/video/what-are-the-political-stakes-in-the-nvidia-scandal-275097157776?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796994909325_tdy_news_8a_welker_nvidia_capitol_hill_261211_S3_1920x1080-tg1ec3.jpg"
+          "title": "Lawmakers slam Jensen Huang after he testifies again: \"Stunning lack of either awareness or care\"",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T13:55:01.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-a-awareness-or-care/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/3611f696-d060-4317-b7ff-02021334fc55/thumbnail/1200x630/d2315bfaa9226b5932cb1f214413698b/cbsn-fusion-lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-a-awareness-or-care-thumbnail.jpg"
         },
         {
-          "title": "Stocks Tumble Amid Inflation, Interest Rate Hike, Nvidia Scandal",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-11T12:21:24.000Z",
-          "sourceUrl": "https://www.today.com/video/scrutiny-into-embattled-nvidia-ceo-jensen-huang-intensifies-275092549556?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1796991678665_tdy_news_7a_nobles_market_nvidia_inflation_261210_S3_1920x1080-kykoy3.jpg"
-        },
-        {
-          "title": "Two Emerging Timelines in the Nvidia Scandal",
+          "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
           "source": "The New York Times",
-          "publishedAt": "2026-12-10T19:07:35.000Z",
-          "sourceUrl": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-10T23:03:46.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-10T22:39:27.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/what-are-the-political-stakes-in-the-nvidia-scandal/"
+      "path": "/us/entity/lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-awa/"
     },
     {
-      "id": "now-cluster-united states-punch + monkey",
-      "title": "Baby monkey Punch, global internet sensation, dies in Japan",
-      "brief": "Baby monkey Punch, global internet sensation, dies in Japan.",
+      "id": "now-cluster-united states-kelly + pentagon",
+      "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+      "brief": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -207,34 +279,34 @@
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "Phys.org"
+        "The New York Times Politics",
+        "CBS News"
       ],
       "images": [
-        "https://scx1.b-cdn.net/csz/news/tmb/2026/punch-a-japanese-baby.jpg"
+        "https://static01.nyt.com/images/2026/07/24/multimedia/00dc-kelly-photo-gwkj/00dc-kelly-photo-gwkj-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "Punch the monkey dies in Japan, zoo says",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T14:55:08.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/punch-the-monkey-dies-in-japan-zoo-says/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-11T15:59:16.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/07/24/multimedia/00dc-kelly-photo-gwkj/00dc-kelly-photo-gwkj-mediumSquareAt3X.jpg"
         },
         {
-          "title": "Baby monkey Punch, global internet sensation, dies in Japan",
-          "source": "Phys.org",
-          "publishedAt": "2026-12-11T13:40:01.000Z",
-          "sourceUrl": "https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/punch-a-japanese-baby.jpg"
+          "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T15:54:37.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/us/entity/baby-monkey-punch-global-internet-sensation-dies-in-japan/"
+      "path": "/us/entity/pentagon-s-efforts-to-punish-mark-kelly-were-unlawful-appeals-court-rules/"
     },
     {
-      "id": "now-cluster-united states-luigi + mangione",
-      "title": "What's next for Luigi Mangione after judge rejects double jeopardy argument",
-      "brief": "What's next for Luigi Mangione after judge rejects double jeopardy argument.",
+      "id": "now-cluster-united states-kyiv + russian",
+      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+      "brief": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -253,43 +325,44 @@
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "The New York Times"
+        "ABC News",
+        "The Guardian US"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/10/multimedia/10met-mangione-bgzq/10met-mangione-bgzq-mediumSquareAt3X.jpg"
+        "https://s.abcnews.com/images/International/kyiv-bomb-gty-jt-261211_1797002389924_hpMain_4x3t_384.jpg",
+        "https://i.guim.co.uk/img/media/5d4983821442d9c655ec58f15f839f960c42f967/673_108_1379_1103/master/1379.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=af5fb33594420d62a3f08b2c867dee24"
       ],
       "evidence": [
         {
-          "title": "What's next for Luigi Mangione after judge rejects double jeopardy argument",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T14:44:09.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-judge-rejects-double-jeopardy-argument/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Russian strike on passenger bus in Ukraine kills at least 20, injures 11: Officials",
+          "source": "ABC News",
+          "publishedAt": "2026-12-11T15:53:41.000Z",
+          "sourceUrl": "https://abcnews.com/International/4-killed-car-explosion-central-kyiv-ukraines-police/story?id=138842503&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/International/kyiv-bomb-gty-jt-261211_1797002389924_hpMain_4x3t_384.jpg"
         },
         {
-          "title": "Luigi Mangione to Face State Murder Trial After Judge Rejects Double Jeopardy Defense",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-10T20:11:58.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-mangione-bgzq/10met-mangione-bgzq-mediumSquareAt3X.jpg"
+          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-11T15:48:47.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/5d4983821442d9c655ec58f15f839f960c42f967/673_108_1379_1103/master/1379.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=af5fb33594420d62a3f08b2c867dee24"
         }
       ],
-      "path": "/us/entity/what-s-next-for-luigi-mangione-after-judge-rejects-double-jeopardy-argument/"
+      "path": "/us/entity/russian-strike-on-ukraine-bus-kills-20-as-senior-general-dies-in-kyiv-car-bombin/"
     },
     {
-      "id": "moving-cluster-united states-supreme + court",
-      "title": "Authors of the definitive AR-15 book on the supreme court’s potential ban: ‘a historic moment’",
-      "brief": "Authors of the definitive AR-15 book on the supreme court’s potential ban: ‘a historic moment’.",
+      "id": "now-cluster-united states-trump + jimmy",
+      "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
+      "brief": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -303,40 +376,39 @@
         "The New York Times"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/ec7b564c9cb513483e75f0dd563acf8899c3bddc/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=45ed961ff24d8b64d16a9502599063bb",
-        "https://static01.nyt.com/images/2026/12/08/multimedia/08koskoff-cqgw/08koskoff-cqgw-mediumSquareAt3X.jpg"
+        "https://i.guim.co.uk/img/media/3e1c70edf0b3ca461ed137d550ca87d1da503be2/288_0_1317_1054/master/1317.jpg?width=140&quality=85&auto=format&fit=max&s=2270b139fdfc13dee2ee8a4a6a6e42b5"
       ],
       "evidence": [
         {
-          "title": "Authors of the definitive AR-15 book on the supreme court’s potential ban: ‘a historic moment’",
+          "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
           "source": "The Guardian US",
-          "publishedAt": "2026-12-11T14:00:07.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/supreme-court-assault-rifles-american-gun-book?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/ec7b564c9cb513483e75f0dd563acf8899c3bddc/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=45ed961ff24d8b64d16a9502599063bb"
+          "publishedAt": "2026-12-11T15:44:22.000Z",
+          "sourceUrl": "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/3e1c70edf0b3ca461ed137d550ca87d1da503be2/288_0_1317_1054/master/1317.jpg?width=140&quality=85&auto=format&fit=max&s=2270b139fdfc13dee2ee8a4a6a6e42b5"
         },
         {
-          "title": "The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.",
+          "title": "Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’",
           "source": "The New York Times",
-          "publishedAt": "2026-12-10T17:51:04.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08koskoff-cqgw/08koskoff-cqgw-mediumSquareAt3X.jpg"
+          "publishedAt": "2026-12-11T06:39:13.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/us/entity/authors-of-the-definitive-ar-15-book-on-the-supreme-court-s-potential-ban-a-hist/"
+      "path": "/us/entity/jimmy-kimmel-on-trump-s-golf-breaks-no-accountability-no-shame/"
     },
     {
-      "id": "moving-cluster-united states-jensen + huang",
-      "title": "Lawmakers slam Jensen Huang after he testifies again: \"Stunning lack of either awareness or care\"",
-      "brief": "Lawmakers slam Jensen Huang after he testifies again: \"Stunning lack of either awareness or care\".",
+      "id": "moving-cluster-united states-princess + diana",
+      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+      "brief": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -347,122 +419,28 @@
       "isHotNews": false,
       "sources": [
         "CBS News",
-        "The New York Times"
+        "NPR"
       ],
       "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/3611f696-d060-4317-b7ff-02021334fc55/thumbnail/1200x630/d2315bfaa9226b5932cb1f214413698b/cbsn-fusion-lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-a-awareness-or-care-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg"
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2F27%2F8e37e4af430784d313c7a5495b38%2Fdiana-jensen-aoc.jpg"
       ],
       "evidence": [
         {
-          "title": "Lawmakers slam Jensen Huang after he testifies again: \"Stunning lack of either awareness or care\"",
+          "title": "Princess Diana's iconic \"revenge dress\" sold for nearly $7.2 million",
           "source": "CBS News",
-          "publishedAt": "2026-12-11T13:55:01.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-a-awareness-or-care/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/3611f696-d060-4317-b7ff-02021334fc55/thumbnail/1200x630/d2315bfaa9226b5932cb1f214413698b/cbsn-fusion-lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-a-awareness-or-care-thumbnail.jpg"
+          "publishedAt": "2026-12-11T15:10:25.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-10T22:39:27.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg"
+          "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+          "source": "NPR",
+          "publishedAt": "2026-12-11T10:00:00.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2F27%2F8e37e4af430784d313c7a5495b38%2Fdiana-jensen-aoc.jpg"
         }
       ],
-      "path": "/us/entity/lawmakers-slam-jensen-huang-after-he-testifies-again-stunning-lack-of-either-awa/"
-    },
-    {
-      "id": "moving-cluster-united states-kyiv + capital",
-      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
-      "brief": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/3d1dd2e2-cd9b-4a42-a5b5-de14a2f9004d/thumbnail/1200x630/daafdcd73334a66abbdb3141d1a96b7e/kyiv-car-bomb-ukraine.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-11T13:05:37.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg"
-        },
-        {
-          "title": "Car explodes in Kyiv, killing at least 4 people, Ukrainian capital's mayor says",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T10:34:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/3d1dd2e2-cd9b-4a42-a5b5-de14a2f9004d/thumbnail/1200x630/daafdcd73334a66abbdb3141d1a96b7e/kyiv-car-bomb-ukraine.jpg"
-        }
-      ],
-      "path": "/us/entity/car-bomb-explodes-in-kyiv-a-new-type-of-attack-in-ukraine-s-capital/"
-    },
-    {
-      "id": "fading-cluster-united states-netanyahu + government",
-      "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
-      "brief": "Palestinians React to New Israeli Government and Netanyahu’s Ouster.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-palestinians-fbmt/10israel-blog-palestinians-fbmt-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-11T09:59:25.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-palestinians-fbmt/10israel-blog-palestinians-fbmt-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-11T03:33:54.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/palestinians-react-to-new-israeli-government-and-netanyahu-s-ouster/"
+      "path": "/us/entity/fill-in-the-blank-in-the-quiz-princess-diana-s-sold-for-7-2-million/"
     }
   ]
 }
