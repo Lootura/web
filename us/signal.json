@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-12T02:00:48.416Z",
+  "updatedAt": "2026-12-12T03:00:48.997Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "633,839 links analyzed",
-  "dayScanLabel": "7,976 links scanned in 24h",
+  "ambientPulseLabel": "634,642 links analyzed",
+  "dayScanLabel": "7,981 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -30,7 +30,7 @@
       "strength": 34,
       "sourceCount": 4,
       "itemCount": 16,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -91,6 +91,79 @@
       "path": "/us/entity/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect/"
     },
     {
+      "id": "now-cluster-united states-government + bill",
+      "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+      "brief": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 5,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "NBC News Politics",
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797041630955_now_brk_senate_averts_shutdown_261210_S3_1920x1080-li3yop.jpg",
+        "https://www.pbs.org/newshour/app/uploads/2026/12/shutdown-1-1024x683.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/4c0826ed-fd8c-4efc-b3b5-c04e84468948/thumbnail/1200x630/6615c63855ceaebceed8b19ac47626fb/cbsn-fusion-senate-expected-to-pass-bill-to-prevent-government-shutdown-thumbnail.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-12T02:20:17.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Senate passes funding bill to avoid government shutdown",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-12T02:13:55.000Z",
+          "sourceUrl": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797041630955_now_brk_senate_averts_shutdown_261210_S3_1920x1080-li3yop.jpg"
+        },
+        {
+          "title": "Senate passes House-approved spending bill to avoid government shutdown",
+          "source": "CBS News",
+          "publishedAt": "2026-12-12T02:12:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-11T23:55:14.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/shutdown-1-1024x683.jpg"
+        },
+        {
+          "title": "Senate expected to pass bill to prevent government shutdown",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T22:44:19.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/senate-expected-to-pass-bill-to-prevent-government-shutdown-1/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/4c0826ed-fd8c-4efc-b3b5-c04e84468948/thumbnail/1200x630/6615c63855ceaebceed8b19ac47626fb/cbsn-fusion-senate-expected-to-pass-bill-to-prevent-government-shutdown-thumbnail.jpg"
+        }
+      ],
+      "path": "/us/entity/government-shutdown-is-averted-as-senate-votes-to-pass-spending-bill/"
+    },
+    {
       "id": "now-cluster-united states-trump + democrats",
       "title": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China",
       "brief": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China.",
@@ -99,10 +172,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 96,
@@ -156,128 +229,6 @@
       "path": "/us/entity/commerce-officials-say-nvidia-ceo-jensen-huang-s-clout-with-trump-slowed-export/"
     },
     {
-      "id": "now-cluster-united states-bill + government",
-      "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
-      "brief": "News Wrap: Senate moves forward on bill to avoid government shutdown.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 22,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://www.pbs.org/newshour/app/uploads/2026/12/shutdown-1-1024x683.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/4c0826ed-fd8c-4efc-b3b5-c04e84468948/thumbnail/1200x630/6615c63855ceaebceed8b19ac47626fb/cbsn-fusion-senate-expected-to-pass-bill-to-prevent-government-shutdown-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-11T23:55:14.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/shutdown-1-1024x683.jpg"
-        },
-        {
-          "title": "Senate expected to pass bill to prevent government shutdown",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T22:44:19.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/senate-expected-to-pass-bill-to-prevent-government-shutdown-1/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/4c0826ed-fd8c-4efc-b3b5-c04e84468948/thumbnail/1200x630/6615c63855ceaebceed8b19ac47626fb/cbsn-fusion-senate-expected-to-pass-bill-to-prevent-government-shutdown-thumbnail.jpg"
-        },
-        {
-          "title": "Senate Moves Toward Passing Spending Bill to Avert Government Shutdown",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-11T19:13:55.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown/"
-    },
-    {
-      "id": "moving-cluster-united states-supreme + court",
-      "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
-      "brief": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 90,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_1479919101_RC2D0PAMP2VG_RTRMADP_3_USA-COURT-1200x800.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/06/17/822df8f8-6c82-4e53-9f11-6421ceb08cd7/thumbnail/1200x630g3/c60a85d9b7f270bf9e6f878de389e818/gettyimages-2269699782.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T202049Z_2112712696_RC28ROAWS944_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/02/12/multimedia/11DC-TIKTOK/12dc-spend-print-pfhj-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-11T22:10:18.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_1479919101_RC2D0PAMP2VG_RTRMADP_3_USA-COURT-1200x800.jpg"
-        },
-        {
-          "title": "Supreme Court agrees to look at Trump's acting U.S. attorney appointments",
-          "source": "CBS News",
-          "publishedAt": "2026-12-11T21:14:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/06/17/822df8f8-6c82-4e53-9f11-6421ceb08cd7/thumbnail/1200x630g3/c60a85d9b7f270bf9e6f878de389e818/gettyimages-2269699782.jpg"
-        },
-        {
-          "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-11T19:56:47.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T202049Z_2112712696_RC28ROAWS944_RTRMADP_3_USA-CONGRESS-1024x683.jpg"
-        },
-        {
-          "title": "Senate Democrats Ask How TikTok Settlement Was Diverted to Fund Trump’s D.C. Projects",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-11T14:31:46.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/02/12/multimedia/11DC-TIKTOK/12dc-spend-print-pfhj-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/supreme-court-to-weigh-trump-s-bid-to-keep-u-s-attorneys-in-power-without-senate/"
-    },
-    {
       "id": "moving-cluster-united states-mclean + american",
       "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
       "brief": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died.",
@@ -289,10 +240,10 @@
       "strength": 15,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 86,
+      "alertScore": 80,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -345,7 +296,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -389,13 +340,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -420,12 +371,59 @@
         {
           "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-11T22:56:59.000Z",
+          "publishedAt": "2026-12-11T22:57:00.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/07/24/multimedia/00dc-kelly-photo-gwkj/00dc-kelly-photo-gwkj-mediumSquareAt3X-v2.jpg"
         }
       ],
       "path": "/us/entity/pentagon-can-t-retaliate-against-sen-kelly-for-urging-troops-to-disobey-illegal/"
+    },
+    {
+      "id": "moving-cluster-united states-supreme + court",
+      "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+      "brief": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_1479919101_RC2D0PAMP2VG_RTRMADP_3_USA-COURT-1200x800.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/06/17/822df8f8-6c82-4e53-9f11-6421ceb08cd7/thumbnail/1200x630g3/c60a85d9b7f270bf9e6f878de389e818/gettyimages-2269699782.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-11T22:10:18.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_1479919101_RC2D0PAMP2VG_RTRMADP_3_USA-COURT-1200x800.jpg"
+        },
+        {
+          "title": "Supreme Court agrees to look at Trump's acting U.S. attorney appointments",
+          "source": "CBS News",
+          "publishedAt": "2026-12-11T21:14:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/06/17/822df8f8-6c82-4e53-9f11-6421ceb08cd7/thumbnail/1200x630g3/c60a85d9b7f270bf9e6f878de389e818/gettyimages-2269699782.jpg"
+        }
+      ],
+      "path": "/us/entity/supreme-court-to-weigh-trump-s-bid-to-keep-u-s-attorneys-in-power-without-senate/"
     },
     {
       "id": "moving-cluster-united states-government + state",
@@ -439,7 +437,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
