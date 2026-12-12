@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-12T18:00:48.208Z",
+  "updatedAt": "2026-12-12T19:00:47.708Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "431.730 enlaces analizados",
-  "dayScanLabel": "4.179 enlaces escaneados en 24h",
+  "ambientPulseLabel": "432.156 enlaces analizados",
+  "dayScanLabel": "4.186 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -27,10 +27,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 25,
+      "strength": 24,
       "sourceCount": 3,
       "itemCount": 5,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 99,
@@ -90,6 +90,71 @@
       "path": "/es/entity/puigdemont-regresa-a-espana-nueve-anos-despues-de-su-fuga-y-tras-ser-amnistiado/"
     },
     {
+      "id": "moving-cluster-españa-junta + electoral",
+      "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+      "brief": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 16,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 90,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521015596-R2OpnBtHdmZoOPnU8D5WAPJ-1200x840@RC.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970839379212.jpg",
+        "https://imagenes.elpais.com/resizer/v2/BOBMCTVITNBTDJ7BCYOPAXG4UQ.jpeg?auth=090478bab150e01f8c930213b695aee0d4af3160994e30aadd5eb10131546510",
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/12/intxaurrondo-kntC-U40834704334MwB-1200x840@El%20Correo.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "La Junta Electoral Central rechaza los recursos de Vox por el voto CERA en 35 provincias",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T14:13:50.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/junta-electoral-central-rechaza-recursos-vox-voto-20261212151349-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521015596-R2OpnBtHdmZoOPnU8D5WAPJ-1200x840@RC.jpg"
+        },
+        {
+          "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-12T13:59:22.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970839379212.jpg"
+        },
+        {
+          "title": "La Junta Electoral Central rechaza todos los recursos de Vox por los resultados del voto exterior en 35 provincias",
+          "source": "El País",
+          "publishedAt": "2026-12-12T13:42:36.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-12/la-junta-electoral-central-rechaza-todos-los-recursos-de-vox-por-los-resultados-del-voto-exterior-en-35-provincias.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/BOBMCTVITNBTDJ7BCYOPAXG4UQ.jpeg?auth=090478bab150e01f8c930213b695aee0d4af3160994e30aadd5eb10131546510"
+        },
+        {
+          "title": "Silvia Intxaurrondo arremete contra la Junta Electoral tras el segundo expediente: «Recuerda al aparato censor franquista»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T09:51:03.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/silvia-intxaurrondo-arremete-jec-tras-segundo-expediente-20261212105103-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/12/intxaurrondo-kntC-U40834704334MwB-1200x840@El%20Correo.JPG"
+        }
+      ],
+      "path": "/es/entity/la-junta-electoral-central-desestima-todos-los-recursos-de-vox-contra-el-escruti/"
+    },
+    {
       "id": "moving-cluster-españa-estado + grave",
       "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
       "brief": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer.",
@@ -101,7 +166,7 @@
       "strength": 16,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 90,
@@ -155,66 +220,9 @@
       "path": "/es/entity/se-agrava-el-estado-de-salud-del-ex-presidente-de-la-generalitat-y-ex-alcalde-de/"
     },
     {
-      "id": "moving-cluster-españa-junta + electoral",
-      "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
-      "brief": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521015596-R2OpnBtHdmZoOPnU8D5WAPJ-1200x840@RC.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970839379212.jpg",
-        "https://imagenes.elpais.com/resizer/v2/BOBMCTVITNBTDJ7BCYOPAXG4UQ.jpeg?auth=090478bab150e01f8c930213b695aee0d4af3160994e30aadd5eb10131546510"
-      ],
-      "evidence": [
-        {
-          "title": "La Junta Electoral Central rechaza los recursos de Vox por el voto CERA en 35 provincias",
-          "source": "El Correo",
-          "publishedAt": "2026-12-12T14:13:50.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/junta-electoral-central-rechaza-recursos-vox-voto-20261212151349-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521015596-R2OpnBtHdmZoOPnU8D5WAPJ-1200x840@RC.jpg"
-        },
-        {
-          "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-12T13:59:22.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970839379212.jpg"
-        },
-        {
-          "title": "La Junta Electoral Central rechaza todos los recursos de Vox por los resultados del voto exterior en 35 provincias",
-          "source": "El País",
-          "publishedAt": "2026-12-12T13:42:36.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-12/la-junta-electoral-central-rechaza-todos-los-recursos-de-vox-por-los-resultados-del-voto-exterior-en-35-provincias.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/BOBMCTVITNBTDJ7BCYOPAXG4UQ.jpeg?auth=090478bab150e01f8c930213b695aee0d4af3160994e30aadd5eb10131546510"
-        }
-      ],
-      "path": "/es/entity/la-junta-electoral-central-desestima-todos-los-recursos-de-vox-contra-el-escruti/"
-    },
-    {
-      "id": "now-cluster-españa-malaga + barca",
-      "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín adelanta al Barça en el choque",
-      "brief": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín adelanta al Barça en el choque.",
+      "id": "now-cluster-españa-malaga + partido",
+      "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Comienza la segunda parte",
+      "brief": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Comienza la segunda parte.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -244,19 +252,65 @@
         {
           "title": "Málaga - Barca, en directo hoy: jornada 16 de LaLiga EA Sports",
           "source": "La Razón",
-          "publishedAt": "2026-12-12T18:00:08.000Z",
+          "publishedAt": "2026-12-12T18:56:55.000Z",
           "sourceUrl": "https://www.larazon.es/deportes/futbol/malaga-barca-directo-hoy-jornada-16-laliga-sports-b50m_202612126b1a9829d217125ea39a84d8.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/08/460477B5-7393-418E-866D-D0E09DAC402E/96.jpg?crop=4675,2630,x0,y0&width=1200&height=675&optimize=low&format=webply"
         },
         {
-          "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín adelanta al Barça en el choque",
+          "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Comienza la segunda parte",
           "source": "El País",
-          "publishedAt": "2026-12-12T17:51:42.000Z",
+          "publishedAt": "2026-12-12T18:52:34.000Z",
           "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://imagenes.elpais.com/resizer/v2/LZLQAUNQRJGKTLCPWEKYODOFSY.JPG?auth=e316214509dea2ea74c2e14baf7b316479478baed1b142109fdb46160fbfa8e7"
         }
       ],
-      "path": "/es/entity/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo-fermin-adelanta-al-barc/"
+      "path": "/es/entity/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo-comienza-la-segunda-par/"
+    },
+    {
+      "id": "now-cluster-españa-heridos + menos",
+      "title": "Al menos un fallecido y 1.000 heridos tras detonar una fábrica de explosivos en Serbia",
+      "brief": "Al menos un fallecido y 1.000 heridos tras detonar una fábrica de explosivos en Serbia.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/serbia%205-RZxDUFuUi5M91bQlOAUOm3M-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
+          "source": "El País",
+          "publishedAt": "2026-12-12T18:30:37.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Al menos un fallecido y 1.000 heridos tras detonar una fábrica de explosivos en Serbia",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T11:33:54.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/europa/muerto-700-heridos-tras-detonar-fabrica-explosivos-20261212123243-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/serbia%205-RZxDUFuUi5M91bQlOAUOm3M-1200x840@RC.jpg"
+        }
+      ],
+      "path": "/es/entity/al-menos-un-fallecido-y-1-000-heridos-tras-detonar-una-fabrica-de-explosivos-en/"
     },
     {
       "id": "now-cluster-españa-despues + elecciones",
@@ -267,10 +321,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -306,52 +360,6 @@
       "path": "/es/entity/maillo-llama-a-los-criticos-a-la-maxima-cohesion-para-encarar-las-elecciones-de/"
     },
     {
-      "id": "now-cluster-españa-heridos + muertos",
-      "title": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
-      "brief": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/serbia%205-RZxDUFuUi5M91bQlOAUOm3M-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
-          "source": "El País",
-          "publishedAt": "2026-12-12T16:37:35.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Al menos un fallecido y 1.000 heridos tras detonar una fábrica de explosivos en Serbia",
-          "source": "El Correo",
-          "publishedAt": "2026-12-12T11:33:54.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/muerto-700-heridos-tras-detonar-fabrica-explosivos-20261212123243-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/serbia%205-RZxDUFuUi5M91bQlOAUOm3M-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/mas-de-1-600-heridos-y-varios-muertos-por-varias-detonaciones-en-una-fabrica-de/"
-    },
-    {
       "id": "moving-cluster-españa-entre + navidad",
       "title": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI",
       "brief": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI.",
@@ -363,10 +371,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 64,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
