@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-12T05:00:47.848Z",
+  "updatedAt": "2026-12-12T06:00:49.430Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "426.286 enlaces analizados",
-  "dayScanLabel": "4.234 enlaces escaneados en 24h",
+  "ambientPulseLabel": "426.707 enlaces analizados",
+  "dayScanLabel": "4.236 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,7 +19,7 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-milwaukee + tirador",
+      "id": "now-cluster-españa-milwaukee + antes",
       "title": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
       "brief": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido.",
       "whyItMatters": "",
@@ -30,7 +30,7 @@
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -81,19 +81,18 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 14,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 62,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
+        "Gana volumen rápido"
       ],
       "isHotNews": false,
       "sources": [
@@ -130,52 +129,6 @@
         }
       ],
       "path": "/es/entity/trump-anuncia-dos-treguas-navidenas-entre-rusia-y-ucrania-y-un-intercambio-de-3/"
-    },
-    {
-      "id": "now-cluster-españa-carmen + iglesias",
-      "title": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
-      "brief": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/IXVN7RUMF5FZPAW5YOTRSPSLQI.jpg?auth=3ba645f70daef2571c45af06cb57d5a0f9088ccec5d2f443ba49b28aa44ce0d7",
-        "https://e01-phantom-elmundo.uecdn.es/2640685bf500d142a327ec26bcda1b65/f/webp/assets/multimedia/imagenes/2026/12/11/17970136739671.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Carmen Iglesias abandona la dirección de la Academia de Historia tras 12 años en el puesto",
-          "source": "El País",
-          "publishedAt": "2026-12-11T20:40:06.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-11/carmen-iglesias-abandona-la-direccion-de-la-academia-de-historia-tras-12-anos-en-el-puesto.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/IXVN7RUMF5FZPAW5YOTRSPSLQI.jpg?auth=3ba645f70daef2571c45af06cb57d5a0f9088ccec5d2f443ba49b28aa44ce0d7"
-        },
-        {
-          "title": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T18:29:28.000Z",
-          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/2640685bf500d142a327ec26bcda1b65/f/webp/assets/multimedia/imagenes/2026/12/11/17970136739671.jpg"
-        }
-      ],
-      "path": "/es/entity/carmen-iglesias-abandona-la-direccion-de-la-academia-de-la-historia-tras-12-anos/"
     }
   ]
 }
