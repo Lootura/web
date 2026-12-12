@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-12T13:00:49.926Z",
+  "updatedAt": "2026-12-12T14:00:47.755Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "642,655 links analyzed",
-  "dayScanLabel": "8,013 links scanned in 24h",
+  "ambientPulseLabel": "643,452 links analyzed",
+  "dayScanLabel": "8,008 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,23 +16,97 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-united states-milwaukee + mosque",
+    "title": "Two people dead, including suspect, in shooting at a Milwaukee mosque",
+    "brief": "Two people dead, including suspect, in shooting at a Milwaukee mosque.",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 29,
+    "sourceCount": 5,
+    "itemCount": 7,
+    "freshness": "1h fresh",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "NPR",
+      "The New York Times",
+      "NBC News",
+      "CBS News",
+      "NPR Politics"
+    ],
+    "images": [
+      "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076374",
+      "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-mosque-wwk-bmjv/12xp-mosque-wwk-bmjv-mediumSquareAt3X.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-Milwaukee-Mosque-Shooting-vsb-2125-8341a3.jpg",
+      "https://static01.nyt.com/images/2026/12/11/multimedia/11nat-mosque-shooting-gvcb/11nat-mosque-shooting-gvcb-mediumSquareAt3X.jpg",
+      "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c3c23038-aab6-4270-bcb5-7dff188b9c6a/thumbnail/1200x630/afa5336f55af5821a255aacda819cfbe/cbsn-fusion-at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead-thumbnail.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+        "source": "NPR",
+        "publishedAt": "2026-12-12T12:40:44.000Z",
+        "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076374"
+      },
+      {
+        "title": "What to Know About the Attack on a Milwaukee Mosque",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-12T12:13:46.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-mosque-wwk-bmjv/12xp-mosque-wwk-bmjv-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "Man killed in Islamic center shooting was a volunteer at the mosque",
+        "source": "NBC News",
+        "publishedAt": "2026-12-12T05:57:34.397Z",
+        "sourceUrl": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-Milwaukee-Mosque-Shooting-vsb-2125-8341a3.jpg"
+      },
+      {
+        "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-12T03:53:41.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11nat-mosque-shooting-gvcb/11nat-mosque-shooting-gvcb-mediumSquareAt3X.jpg"
+      },
+      {
+        "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
+        "source": "CBS News",
+        "publishedAt": "2026-12-12T01:45:14.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c3c23038-aab6-4270-bcb5-7dff188b9c6a/thumbnail/1200x630/afa5336f55af5821a255aacda819cfbe/cbsn-fusion-at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead-thumbnail.jpg"
+      }
+    ],
+    "path": "/us/entity/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque/"
+  },
   "signals": [
     {
-      "id": "moving-cluster-united states-shooting + milwaukee",
-      "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
-      "brief": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead.",
+      "id": "now-cluster-united states-milwaukee + mosque",
+      "title": "Two people dead, including suspect, in shooting at a Milwaukee mosque",
+      "brief": "Two people dead, including suspect, in shooting at a Milwaukee mosque.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 18,
-      "sourceCount": 4,
-      "itemCount": 6,
-      "freshness": "7h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 29,
+      "sourceCount": 5,
+      "itemCount": 7,
+      "freshness": "1h fresh",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -41,19 +115,34 @@
       ],
       "isHotNews": false,
       "sources": [
+        "NPR",
+        "The New York Times",
         "NBC News",
         "CBS News",
-        "NPR Politics",
-        "The New York Times"
+        "NPR Politics"
       ],
       "images": [
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076374",
+        "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-mosque-wwk-bmjv/12xp-mosque-wwk-bmjv-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-Milwaukee-Mosque-Shooting-vsb-2125-8341a3.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c3c23038-aab6-4270-bcb5-7dff188b9c6a/thumbnail/1200x630/afa5336f55af5821a255aacda819cfbe/cbsn-fusion-at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead-thumbnail.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/12/b3b84aee-2c87-4739-9b4a-668515937f20/thumbnail/1200x630/4d24ccc42191ce4039d64804c2e47f11/cbsn-fusion-what-to-know-about-deadly-milwaukee-islamic-center-shooting-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/11/multimedia/11milwaukee-mosque-violence-sub-vkzt/11milwaukee-mosque-violence-sub-vkzt-mediumSquareAt3X.jpg",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076311"
+        "https://static01.nyt.com/images/2026/12/11/multimedia/11nat-mosque-shooting-gvcb/11nat-mosque-shooting-gvcb-mediumSquareAt3X.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c3c23038-aab6-4270-bcb5-7dff188b9c6a/thumbnail/1200x630/afa5336f55af5821a255aacda819cfbe/cbsn-fusion-at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead-thumbnail.jpg"
       ],
       "evidence": [
+        {
+          "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+          "source": "NPR",
+          "publishedAt": "2026-12-12T12:40:44.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076374"
+        },
+        {
+          "title": "What to Know About the Attack on a Milwaukee Mosque",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-12T12:13:46.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-mosque-wwk-bmjv/12xp-mosque-wwk-bmjv-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Man killed in Islamic center shooting was a volunteer at the mosque",
           "source": "NBC News",
@@ -62,35 +151,77 @@
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-Milwaukee-Mosque-Shooting-vsb-2125-8341a3.jpg"
         },
         {
+          "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-12T03:53:41.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11nat-mosque-shooting-gvcb/11nat-mosque-shooting-gvcb-mediumSquareAt3X.jpg"
+        },
+        {
           "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
           "source": "CBS News",
           "publishedAt": "2026-12-12T01:45:14.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c3c23038-aab6-4270-bcb5-7dff188b9c6a/thumbnail/1200x630/afa5336f55af5821a255aacda819cfbe/cbsn-fusion-at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead-thumbnail.jpg"
-        },
-        {
-          "title": "What to know about deadly Milwaukee Islamic center shooting",
-          "source": "CBS News",
-          "publishedAt": "2026-12-12T00:07:21.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/what-to-know-about-deadly-milwaukee-islamic-center-shooting/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/12/b3b84aee-2c87-4739-9b4a-668515937f20/thumbnail/1200x630/4d24ccc42191ce4039d64804c2e47f11/cbsn-fusion-what-to-know-about-deadly-milwaukee-islamic-center-shooting-thumbnail.jpg"
-        },
-        {
-          "title": "Milwaukee Shooting Follows Over 70 Attacks or Threats on U.S. Mosques in 2026",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-11T23:56:42.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11milwaukee-mosque-violence-sub-vkzt/11milwaukee-mosque-violence-sub-vkzt-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Two people dead, including suspect, in shooting at a Milwaukee mosque",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-11T22:58:23.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076311"
         }
       ],
-      "path": "/us/entity/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect/"
+      "path": "/us/entity/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque/"
+    },
+    {
+      "id": "now-cluster-united states-world + woman",
+      "title": "116-year-old Pennsylvania woman confirmed as the world's oldest living person",
+      "brief": "116-year-old Pennsylvania woman confirmed as the world's oldest living person.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The Guardian US",
+        "The New York Times World"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/d3bcb4a5366f9ef1dd79c0916a61c49d53cbc8b8/0_16_1360_1087/master/1360.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f5b655219c2c1cd9b0362c9d607ce4a7",
+        "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "116-year-old Pennsylvania woman confirmed as the world's oldest living person",
+          "source": "CBS News",
+          "publishedAt": "2026-12-12T13:39:51.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/mercer-county-woman-named-oldest-living-person-on-earth/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "A 117-year-old American woman is now the world’s oldest person",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-12T12:00:37.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/d3bcb4a5366f9ef1dd79c0916a61c49d53cbc8b8/0_16_1360_1087/master/1360.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f5b655219c2c1cd9b0362c9d607ce4a7"
+        },
+        {
+          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-12T10:02:04.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/116-year-old-pennsylvania-woman-confirmed-as-the-world-s-oldest-living-person/"
     },
     {
       "id": "now-cluster-united states-bill + government",
@@ -104,7 +235,7 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -150,75 +281,64 @@
       "path": "/us/entity/government-shutdown-is-averted-as-senate-votes-to-pass-spending-bill/"
     },
     {
-      "id": "now-cluster-united states-jensen + huang",
-      "title": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China",
-      "brief": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China.",
+      "id": "now-cluster-united states-white + house",
+      "title": "Bringing up baby … in the White House? AOC decided the US may not be ready",
+      "brief": "Bringing up baby … in the White House? AOC decided the US may not be ready.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
       "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 92,
+      "alertScore": 76,
       "alertTriggers": [
         "Crosses several sources",
-        "Picks up volume fast",
         "Still active"
       ],
       "isHotNews": false,
       "sources": [
         "The Guardian US",
-        "CBS News",
-        "The New York Times Politics"
+        "CBS News"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/12/9daa84df-64a4-416d-8447-7d64bf33f90e/thumbnail/1200x630g2/1999ea41b3d8727ee7a2adb2c8116f2d/gettyimages-2298607332.jpg",
-        "https://static01.nyt.com/images/2026/12/11/multimedia/11DC-CONG-CHINA-kcpt/11DC-CONG-CHINA-kcpt-mediumSquareAt3X.jpg"
+        "https://i.guim.co.uk/img/media/0acc42d21bf047b702a3462f4f751e41ac272263/214_170_2597_2079/master/2597.jpg?width=140&quality=85&auto=format&fit=max&s=f401137e9253f5917127d56c3692ced7"
       ],
       "evidence": [
         {
-          "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+          "title": "Bringing up baby … in the White House? AOC decided the US may not be ready",
           "source": "The Guardian US",
-          "publishedAt": "2026-12-12T12:00:35.000Z",
-          "sourceUrl": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89"
+          "publishedAt": "2026-12-12T13:00:37.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/12/pregnancy-white-house-congress-alexandria-ocasio-cortez?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/0acc42d21bf047b702a3462f4f751e41ac272263/214_170_2597_2079/master/2597.jpg?width=140&quality=85&auto=format&fit=max&s=f401137e9253f5917127d56c3692ced7"
         },
         {
-          "title": "Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China",
+          "title": "Trump invites Eisenkot to White House, tells Axios \"it was time\" for Netanyahu's departure",
           "source": "CBS News",
-          "publishedAt": "2026-12-12T00:54:39.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/12/9daa84df-64a4-416d-8447-7d64bf33f90e/thumbnail/1200x630g2/1999ea41b3d8727ee7a2adb2c8116f2d/gettyimages-2298607332.jpg"
-        },
-        {
-          "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-11T20:55:06.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11DC-CONG-CHINA-kcpt/11DC-CONG-CHINA-kcpt-mediumSquareAt3X.jpg"
+          "publishedAt": "2026-12-12T01:21:14.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-invites-eisenkot-to-white-house-tells-axios-it-was-time-for-netanyahus-departure/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/us/entity/commerce-officials-say-nvidia-ceo-jensen-huang-s-clout-with-trump-slowed-export/"
+      "path": "/us/entity/bringing-up-baby-in-the-white-house-aoc-decided-the-us-may-not-be-ready/"
     },
     {
-      "id": "now-cluster-united states-luigi + mangione",
+      "id": "moving-cluster-united states-luigi + mangione",
       "title": "Federal prosecutors seek life sentence for Luigi Mangione",
       "brief": "Federal prosecutors seek life sentence for Luigi Mangione.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -246,18 +366,18 @@
       "path": "/us/entity/federal-prosecutors-seek-life-sentence-for-luigi-mangione/"
     },
     {
-      "id": "now-cluster-united states-world + woman",
-      "title": "A 117-year-old American woman is now the world’s oldest person",
-      "brief": "A 117-year-old American woman is now the world’s oldest person.",
+      "id": "moving-cluster-united states-jensen + huang",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "brief": "What did China get out of the Jensen Huang affair? The looming questions that need answers.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -268,29 +388,29 @@
       "isHotNews": false,
       "sources": [
         "The Guardian US",
-        "The New York Times World"
+        "The New York Times Politics"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/d3bcb4a5366f9ef1dd79c0916a61c49d53cbc8b8/0_16_1360_1087/master/1360.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f5b655219c2c1cd9b0362c9d607ce4a7",
-        "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-mediumSquareAt3X.jpg"
+        "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89",
+        "https://static01.nyt.com/images/2026/12/11/multimedia/11DC-CONG-CHINA-kcpt/11DC-CONG-CHINA-kcpt-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "A 117-year-old American woman is now the world’s oldest person",
+          "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
           "source": "The Guardian US",
-          "publishedAt": "2026-12-12T12:00:37.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/d3bcb4a5366f9ef1dd79c0916a61c49d53cbc8b8/0_16_1360_1087/master/1360.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f5b655219c2c1cd9b0362c9d607ce4a7"
+          "publishedAt": "2026-12-12T12:00:35.000Z",
+          "sourceUrl": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89"
         },
         {
-          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-12T10:02:04.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-caterham-wvch/11xp-caterham-wvch-mediumSquareAt3X.jpg"
+          "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-11T20:55:06.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11DC-CONG-CHINA-kcpt/11DC-CONG-CHINA-kcpt-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/a-117-year-old-american-woman-is-now-the-world-s-oldest-person/"
+      "path": "/us/entity/what-did-china-get-out-of-the-jensen-huang-affair-the-looming-questions-that-nee/"
     },
     {
       "id": "moving-cluster-united states-harry + potter",
@@ -304,7 +424,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -348,13 +468,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -385,53 +505,6 @@
         }
       ],
       "path": "/us/entity/over-700-hundred-injured-after-huge-blast-reported-at-explosives-factory-in-serb/"
-    },
-    {
-      "id": "moving-cluster-united states-guggenheim + dhabi",
-      "title": "Guggenheim Abu Dhabi opens its doors after a nearly two-decade wait",
-      "brief": "Guggenheim Abu Dhabi opens its doors after a nearly two-decade wait.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "12h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "The New York Times"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T101620Z_1947738148_RC2M5PASIBAF_RTRMADP_3_EMIRATES-MUSEUM-GUGGENHEIM-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/12/12/multimedia/11cul-guggenheim-abudhabi-06-wjmp/11cul-guggenheim-abudhabi-06-wjmp-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Guggenheim Abu Dhabi opens its doors after a nearly two-decade wait",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-12T00:37:29.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/arts/guggenheim-abu-dhabi-opens-its-doors-after-a-nearly-two-decade-wait?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T101620Z_1947738148_RC2M5PASIBAF_RTRMADP_3_EMIRATES-MUSEUM-GUGGENHEIM-1024x683.jpg"
-        },
-        {
-          "title": "New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-11T15:03:51.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/12/multimedia/11cul-guggenheim-abudhabi-06-wjmp/11cul-guggenheim-abudhabi-06-wjmp-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/guggenheim-abu-dhabi-opens-its-doors-after-a-nearly-two-decade-wait/"
     }
   ]
 }
