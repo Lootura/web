@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-12T21:00:47.913Z",
+  "updatedAt": "2026-12-12T22:00:49.059Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "432.999 enlaces analizados",
-  "dayScanLabel": "4.194 enlaces escaneados en 24h",
+  "ambientPulseLabel": "433.419 enlaces analizados",
+  "dayScanLabel": "4.200 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,18 +19,74 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-españa-puigdemont + entre",
+      "id": "now-cluster-españa-gobierno + ante",
+      "title": "1956 | «Raro es el día en que no se produce una caída» ante el nuevo Gobierno Civil",
+      "brief": "1956 | «Raro es el día en que no se produce una caída» ante el nuevo Gobierno Civil.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "20minutos",
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d0f64588679-79288052.jpeg",
+        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521156172-RcoSTpApww2ZW8dCFVBVNwM-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "EEUU pide al futuro Gobierno de España aumentar el gasto militar y frenar inmigración irregular",
+          "source": "20minutos",
+          "publishedAt": "2026-12-12T21:51:43.000Z",
+          "sourceUrl": "https://www.20minutos.es/internacional/estados-unidos-pide-futuro-gobierno-espana-aumentar-gasto-militar-frenar-inmigracion-irregular_7072550_0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d0f64588679-79288052.jpeg"
+        },
+        {
+          "title": "Feijóo y Abascal proyectan sus visiones propias sobre el futuro Gobierno ante sus socios en Italia",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T18:27:57.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/feijoo-abascal-proyectan-visiones-propias-sobre-futuro-20261212192757-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521156172-RcoSTpApww2ZW8dCFVBVNwM-1200x840@RC.jpg"
+        },
+        {
+          "title": "1956 | «Raro es el día en que no se produce una caída» ante el nuevo Gobierno Civil",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-12T07:53:44.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gipuzkoa/memoria/1956-raro-dia-produce-caida-ante-nuevo-20261212085344-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/1956-raro-es-el-dia-en-que-no-se-produce-una-caida-ante-el-nuevo-gobierno-civil/"
+    },
+    {
+      "id": "moving-cluster-españa-puigdemont + regreso",
       "title": "Emoción independentista en el regreso de Puigdemont: “Él puede rehacer la unidad del movimiento, pero será difícil”",
       "brief": "Emoción independentista en el regreso de Puigdemont: “Él puede rehacer la unidad del movimiento, pero será difícil”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 17,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 90,
@@ -93,7 +149,7 @@
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 80,
@@ -145,12 +201,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 14,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 80,
@@ -196,64 +252,9 @@
       "path": "/es/entity/se-agrava-el-estado-de-salud-del-ex-presidente-de-la-generalitat-y-ex-alcalde-de/"
     },
     {
-      "id": "now-cluster-españa-entre + hacia",
-      "title": "Donostia se despide de la histórica estación de Amara, de donde partió un primer tren hacia Zarautz en 1895",
-      "brief": "Donostia se despide de la histórica estación de Amara, de donde partió un primer tren hacia Zarautz en 1895.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 17,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "elDiario.es",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://static.eldiario.es/clip/97a1c7e1-c617-4455-bae3-08db7cfcf3d4_facebook-aspect-ratio-1200-675_default_0_x768y662.jpg",
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/12/1521543977-khW-U40837704846jSF-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Donostia se despide de la histórica estación de Amara, de donde partió un primer tren hacia Zarautz en 1895",
-          "source": "elDiario.es",
-          "publishedAt": "2026-12-12T21:00:56.000Z",
-          "sourceUrl": "https://www.eldiario.es/euskadi/donostia-despide-historica-estacion-amara-partio-primer-tren-zarautz-1895_1_13723633.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.eldiario.es/clip/97a1c7e1-c617-4455-bae3-08db7cfcf3d4_facebook-aspect-ratio-1200-675_default_0_x768y662.jpg"
-        },
-        {
-          "title": "Familias y vecinos despiden entre recuerdos la estación de Amara",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-12T13:41:37.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/familias-vecinos-despiden-recuerdos-estacion-amara-20261212144137-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/12/1521543977-khW-U40837704846jSF-1200x840@Diario%20Vasco.jpg"
-        },
-        {
-          "title": "Esculturas en Tolosa, trenes hacia Burdeos y Donostia, 'cosmo polita' o cosmopolita",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-12T06:40:49.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/esculturas-tolosa-trenes-burdeos-donostia-cosmo-polita-20261212073906-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/donostia-se-despide-de-la-historica-estacion-de-amara-de-donde-partio-un-primer/"
-    },
-    {
-      "id": "now-cluster-españa-entre + ante",
-      "title": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
-      "brief": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”.",
+      "id": "now-cluster-españa-gobierno + contra",
+      "title": "Cinco detenidos en los disturbios durante la manifestación contra el Gobierno de Eisenkot en Tel Aviv",
+      "brief": "Cinco detenidos en los disturbios durante la manifestación contra el Gobierno de Eisenkot en Tel Aviv.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -263,6 +264,52 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "La Razón",
+        "El Correo"
+      ],
+      "images": [
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/12/0FFF6058-F967-4D4E-9A2F-6EBF43D3329C/96.jpg?crop=5120,2880,x0,y0&width=1200&height=675&optimize=low&format=webply"
+      ],
+      "evidence": [
+        {
+          "title": "Cinco detenidos en los disturbios durante la manifestación contra el Gobierno de Eisenkot en Tel Aviv",
+          "source": "La Razón",
+          "publishedAt": "2026-12-12T22:00:15.000Z",
+          "sourceUrl": "https://www.larazon.es/internacional/cinco-detenidos-disturbios-manifestacion-gobierno-eisenkot-tel-aviv_202612126b1dc3efd217125ea39c492f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/12/0FFF6058-F967-4D4E-9A2F-6EBF43D3329C/96.jpg?crop=5120,2880,x0,y0&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "Netanyahu llama a sus seguidores a manifestarse contra el Gobierno de Eisenkot en Tel Aviv",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T18:06:54.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/netanyahu-llama-seguidores-manifestarse-gobierno-eisenkot-tel-20261212190654-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/cinco-detenidos-en-los-disturbios-durante-la-manifestacion-contra-el-gobierno-de/"
+    },
+    {
+      "id": "now-cluster-españa-ante + contra",
+      "title": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+      "brief": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -309,7 +356,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -344,18 +391,18 @@
       "path": "/es/entity/jaka-y-mariezkurrena-ii-meten-miedo-en-el-fronton-labrit/"
     },
     {
-      "id": "now-cluster-españa-ante + barca",
+      "id": "moving-cluster-españa-ante + barca",
       "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | El Barça golea al Málaga y le mete presión al Madrid ante el Osasuna",
       "brief": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | El Barça golea al Málaga y le mete presión al Madrid ante el Osasuna.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -391,24 +438,23 @@
       "path": "/es/entity/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo-el-barca-golea-al-malag/"
     },
     {
-      "id": "moving-cluster-españa-delcy + rodriguez",
+      "id": "fading-cluster-españa-delcy + rodriguez",
       "title": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez",
       "brief": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -446,10 +492,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -484,50 +530,58 @@
       "path": "/es/entity/maillo-llama-a-los-criticos-a-la-maxima-cohesion-para-encarar-las-elecciones-de/"
     },
     {
-      "id": "fading-cluster-españa-entre + donostia",
-      "title": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI",
-      "brief": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI.",
+      "id": "fading-cluster-españa-puigdemont + vuelta",
+      "title": "El PP, sobre la vuelta de Puigdemont: \"Regresa en los últimos días del sanchismo como ejemplo de la degradación a la que el PSOE ha sometido al país\"",
+      "brief": "El PP, sobre la vuelta de Puigdemont: \"Regresa en los últimos días del sanchismo como ejemplo de la degradación a la que el PSOE ha sometido al país\".",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 5,
+      "strength": 8,
       "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
+      "itemCount": 3,
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 46,
+      "alertScore": 49,
       "alertTriggers": [
-        "Cruza varias fuentes"
+        "Cruza varias fuentes",
+        "Gana volumen rápido"
       ],
       "isHotNews": false,
       "sources": [
-        "El Mundo",
-        "El Diario Vasco"
+        "El Correo",
+        "El Mundo"
       ],
       "images": [
-        "https://e01-phantom-elmundo.uecdn.es/fa1fada62252d8b2b68e3f1d7e7aac70/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970760428305.jpg",
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/12/SEO-JAVI%20(6)-kdkB-U40834174785USG-1200x840@Diario%20Vasco.jpg"
+        "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/p-ok-U201910722119isD-U40833973595ykG-1200x840@El%20Correo.JPG",
+        "https://e01-phantom-elmundo.uecdn.es/355a323cbdbb46abbc1ecb7883240b8a/crop/0x55/1003x724/f/webp/assets/multimedia/imagenes/2026/12/12/17970783641897.jpg"
       ],
       "evidence": [
         {
-          "title": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-12T11:48:20.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/12/6b1d32bae9cf4a12728b457f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/fa1fada62252d8b2b68e3f1d7e7aac70/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970760428305.jpg"
+          "title": "Valtònyc, el rapero fugitivo que ha 'fichado' Puigdemont como chófer",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T15:28:24.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/valtonyc-rapero-fugitivo-fichado-puigdemont-chofer-regreso-20261212111033-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Felipe y Letizia visitarán la nao San Juan y el GOe en Donostia, a las puertas de la Navidad",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-12T08:23:39.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/felipe-letizia-visitaran-nao-san-juan-goe-donostia-20261212092227-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/12/SEO-JAVI%20(6)-kdkB-U40834174785USG-1200x840@Diario%20Vasco.jpg"
+          "title": "El PP, sobre la vuelta de Puigdemont: \"Regresa en los últimos días del sanchismo como ejemplo de la degradación a la que el PSOE ha sometido al país\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-12T12:32:44.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/12/6b1d3dae21efa0e7088b4584.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/355a323cbdbb46abbc1ecb7883240b8a/crop/0x55/1003x724/f/webp/assets/multimedia/imagenes/2026/12/12/17970783641897.jpg"
+        },
+        {
+          "title": "Puigdemont ya está en Barcelona en un coche conducido por el rapero Valtonic: «De vuelta a casa»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-12T08:03:27.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/puigdemont-despega-bruselas-rumbo-barcelona-nueve-anos-20261212090326-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/p-ok-U201910722119isD-U40833973595ykG-1200x840@El%20Correo.JPG"
         }
       ],
-      "path": "/es/entity/la-mas-inteligente-de-la-familia-el-libro-que-destapa-21-anos-de-hostilidades-en/"
+      "path": "/es/entity/el-pp-sobre-la-vuelta-de-puigdemont-regresa-en-los-ultimos-dias-del-sanchismo-co/"
     }
   ]
 }
