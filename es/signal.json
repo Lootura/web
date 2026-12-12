@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-12T04:00:47.654Z",
+  "updatedAt": "2026-12-12T05:00:47.848Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "425.863 enlaces analizados",
+  "ambientPulseLabel": "426.286 enlaces analizados",
   "dayScanLabel": "4.234 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
@@ -19,7 +19,7 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-milwaukee + centro",
+      "id": "now-cluster-españa-milwaukee + tirador",
       "title": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
       "brief": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido.",
       "whyItMatters": "",
@@ -27,13 +27,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -75,7 +75,7 @@
       "path": "/es/entity/al-menos-dos-muertos-y-un-herido-en-un-tiroteo-en-un-centro-islamico-de-milwauke/"
     },
     {
-      "id": "now-cluster-españa-entre + navidad",
+      "id": "now-cluster-españa-navidad + entre",
       "title": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
       "brief": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros.",
       "whyItMatters": "",
@@ -86,7 +86,7 @@
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -132,125 +132,23 @@
       "path": "/es/entity/trump-anuncia-dos-treguas-navidenas-entre-rusia-y-ucrania-y-un-intercambio-de-3/"
     },
     {
-      "id": "moving-cluster-españa-audiencia + nacional",
-      "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
-      "brief": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 67,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798",
-        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/MINGORRUBIO-RT9ICPKwgNZuQtL3OkjuxYO-1200x840@RC.jpeg"
-      ],
-      "evidence": [
-        {
-          "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
-          "source": "El País",
-          "publishedAt": "2026-12-11T17:56:02.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798"
-        },
-        {
-          "title": "La Audiencia Nacional ordena sacar a Koldo el martes de la cárcel para entregarle en persona sus famosos discos duros",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T17:03:11.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-ordena-sacar-koldo-martes-carcel-20261211170659-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La Audiencia Nacional frena el cierre de la Fundación Franco por posibles irregularidades del Gobierno en el expediente",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T16:30:55.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/audiencia-nacional-frena-cierre-fundacion-franco-posibles-20261211172840-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/11/MINGORRUBIO-RT9ICPKwgNZuQtL3OkjuxYO-1200x840@RC.jpeg"
-        }
-      ],
-      "path": "/es/entity/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion/"
-    },
-    {
-      "id": "moving-cluster-españa-tres + centro",
-      "title": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”",
-      "brief": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/4PRM7DRKR5CZBIUTASIGHINBAE.jpg?auth=2a41ad3a0d8d668737fe9f4b2d86f53a9c0a96799e402a1a4451626c06239dff"
-      ],
-      "evidence": [
-        {
-          "title": "Tres militares ucranios muertos al explotar un coche en el centro de Kiev en un “acto terrorista”",
-          "source": "El País",
-          "publishedAt": "2026-12-11T17:57:49.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-11/varios-muertos-al-explotar-un-coche-en-el-centro-de-kiev-en-un-acto-terrorista.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/4PRM7DRKR5CZBIUTASIGHINBAE.jpg?auth=2a41ad3a0d8d668737fe9f4b2d86f53a9c0a96799e402a1a4451626c06239dff"
-        },
-        {
-          "title": "Un general y otros tres militares ucranianos mueren en un atentado «terrorista» en Kiev",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T17:51:08.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/cuatro-muertos-explosion-coche-centro-kiev-20261211130916-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/tres-militares-ucranios-muertos-al-explotar-un-coche-en-el-centro-de-kiev-en-un/"
-    },
-    {
       "id": "now-cluster-españa-carmen + iglesias",
       "title": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
       "brief": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -278,52 +176,6 @@
         }
       ],
       "path": "/es/entity/carmen-iglesias-abandona-la-direccion-de-la-academia-de-la-historia-tras-12-anos/"
-    },
-    {
-      "id": "now-cluster-españa-bill + gates",
-      "title": "Angelina Jolie, Bill Gates, Harry y Meghan y Macron, entre los afectados por un hackeo masivo de pasaportes",
-      "brief": "Angelina Jolie, Bill Gates, Harry y Meghan y Macron, entre los afectados por un hackeo masivo de pasaportes.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/11/megan-markle-macron-kUuF-U40829957322ma-1200x840@El%20Correo.JPG",
-        "https://e01-phantom-elmundo.uecdn.es/8f966dabae022638f0899479f18625de/crop/48x0/911x575/f/webp/assets/multimedia/imagenes/2026/12/11/17970138924079.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Un 'hacker' publica los pasaportes de Macron, Enrique de Inglaterra, Meghan Markle, Bill Gates...",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T19:43:16.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/hacker-publica-pasaportes-macron-enrique-inglaterra-meghan-20261211204316-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/11/megan-markle-macron-kUuF-U40829957322ma-1200x840@El%20Correo.JPG"
-        },
-        {
-          "title": "Angelina Jolie, Bill Gates, Harry y Meghan y Macron, entre los afectados por un hackeo masivo de pasaportes",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T18:16:44.000Z",
-          "sourceUrl": "https://www.elmundo.es/tecnologia/2026/12/11/6b1c3e09e4d4d898048b457e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/8f966dabae022638f0899479f18625de/crop/48x0/911x575/f/webp/assets/multimedia/imagenes/2026/12/11/17970138924079.jpg"
-        }
-      ],
-      "path": "/es/entity/angelina-jolie-bill-gates-harry-y-meghan-y-macron-entre-los-afectados-por-un-hac/"
     }
   ]
 }
