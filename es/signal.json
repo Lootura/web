@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-12T06:00:49.430Z",
+  "updatedAt": "2026-12-12T07:00:48.084Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "426.707 enlaces analizados",
-  "dayScanLabel": "4.236 enlaces escaneados en 24h",
+  "ambientPulseLabel": "427.131 enlaces analizados",
+  "dayScanLabel": "4.234 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-milwaukee + antes",
-      "title": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
-      "brief": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido.",
+      "id": "now-cluster-españa-puigdemont + despues",
+      "title": "Puigdemont, a punto de coger el avión desde Bruselas y llegar a España nueve años después de su fuga",
+      "brief": "Puigdemont, a punto de coger el avión desde Bruselas y llegar a España nueve años después de su fuga.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 14,
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 24,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 92,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -41,13 +41,113 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El País",
+        "La Razón",
+        "20minutos",
+        "El Correo"
+      ],
+      "images": [
+        "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/25/ADF48781-0686-4376-A2C0-310E84973897/96.jpg?crop=6216,3497,x0,y333&width=1200&height=675&optimize=low&format=webply",
+        "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1c78bde55c14-30749271.jpeg",
+        "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/puigdemont-ep-kpTF-U40824931348IuG-1200x840@RC.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Puigdemont regresa a España, en directo: última hora de su llegada a Barcelona tras nueve años en Bélgica y reacciones políticas",
+          "source": "La Razón",
+          "publishedAt": "2026-12-12T07:00:29.000Z",
+          "sourceUrl": "https://www.larazon.es/cataluna/puigdemont-regresa-espana-directo-ultima-hora-llegada-barcelona-nueve-anos-belgica-reacciones-politicas-b50m_202612126b1ce2ed086add055fe9aae0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/11/25/ADF48781-0686-4376-A2C0-310E84973897/96.jpg?crop=6216,3497,x0,y333&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "Puigdemont, a punto de coger el avión desde Bruselas y llegar a España nueve años después de su fuga",
+          "source": "20minutos",
+          "publishedAt": "2026-12-12T06:41:49.000Z",
+          "sourceUrl": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-directo-expresident-punto-coger-avion-desde-bruselas-llegar-espana-nueve-anos-despues-su-fuga_7072286_6.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1c78bde55c14-30749271.jpeg"
+        },
+        {
+          "title": "Puigdemont regresa en pie de guerra contra el gobierno de Illa en la Generalitat",
+          "source": "El Correo",
+          "publishedAt": "2026-12-11T23:02:46.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/puigdemont-regresa-pie-guerra-gobierno-illa-generalitat-20261212000246-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/puigdemont-ep-kpTF-U40824931348IuG-1200x840@RC.jpg"
+        }
+      ],
+      "path": "/es/entity/puigdemont-a-punto-de-coger-el-avion-desde-bruselas-y-llegar-a-espana-nueve-anos/"
+    },
+    {
+      "id": "now-cluster-españa-serbia + obliga",
+      "title": "Una enorme explosión en una fábrica de explosivos en Serbia causa numerosos heridos y obliga a evacuar la zona",
+      "brief": "Una enorme explosión en una fábrica de explosivos en Serbia causa numerosos heridos y obliga a evacuar la zona.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Debate",
         "El Mundo"
       ],
       "images": [
-        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521524217-kklB-U301159259815dWE-1200x840@RC.JPG",
-        "https://e01-phantom-elmundo.uecdn.es/8c08174dc433e7c1ba2a41391b01115a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970245821976.jpg"
+        "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1cec2860db8.r_d.1057-606-0.jpeg",
+        "https://e01-phantom-elmundo.uecdn.es/4672f939aaad1c9fe6109a3cb7344d11/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970575084153.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Varios estallidos en una fábrica de explosivos cerca de Belgrado (Serbia) obligan a evacuar a la población",
+          "source": "El Debate",
+          "publishedAt": "2026-12-12T06:41:08.000Z",
+          "sourceUrl": "https://www.eldebate.com/internacional/20261212/varios-estallidos-fabrica-explosivos-cerca-belgrado-serbia-obligan-evacuar-poblacion_490962.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1cec2860db8.r_d.1057-606-0.jpeg"
+        },
+        {
+          "title": "Una enorme explosión en una fábrica de explosivos en Serbia causa numerosos heridos y obliga a evacuar la zona",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-12T06:40:12.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/4672f939aaad1c9fe6109a3cb7344d11/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970575084153.jpg"
+        }
+      ],
+      "path": "/es/entity/una-enorme-explosion-en-una-fabrica-de-explosivos-en-serbia-causa-numerosos-heri/"
+    },
+    {
+      "id": "now-cluster-españa-tirador + mezquita",
+      "title": "Un tiroteo en una mezquita en Milwaukee deja dos muertos, incluido el tirador, que llevaba una esvástica",
+      "brief": "Un tiroteo en una mezquita en Milwaukee deja dos muertos, incluido el tirador, que llevaba una esvástica.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "9h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521524217-kklB-U301159259815dWE-1200x840@RC.JPG"
       ],
       "evidence": [
         {
@@ -63,72 +163,9 @@
           "publishedAt": "2026-12-11T21:42:47.000Z",
           "sourceUrl": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T20:34:41.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1c5d5efc6c83af728b4591.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/8c08174dc433e7c1ba2a41391b01115a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/11/17970245821976.jpg"
         }
       ],
-      "path": "/es/entity/al-menos-dos-muertos-y-un-herido-en-un-tiroteo-en-un-centro-islamico-de-milwauke/"
-    },
-    {
-      "id": "now-cluster-españa-navidad + entre",
-      "title": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
-      "brief": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 13,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 62,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970125931696.jpg",
-        "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508",
-        "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521484723-Rvpq3wlte61lSGcWYfshHyN-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-11T20:55:16.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970125931696.jpg"
-        },
-        {
-          "title": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
-          "source": "El País",
-          "publishedAt": "2026-12-11T20:22:33.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/THBQEYFLMJBTVNZ7RDWCQ2JJHA.jpg?auth=0922d99f441ec6e129ebc3127935490945f4e17ab75976094fa1a345e6f90508"
-        },
-        {
-          "title": "Trump anuncia que Putin ha aceptado una tregua navideña en Ucrania",
-          "source": "El Correo",
-          "publishedAt": "2026-12-11T18:14:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-anuncia-putin-aceptado-tregua-navidena-ucrania-20261211191426-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/internacional/2026/12/11/1521484723-Rvpq3wlte61lSGcWYfshHyN-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/trump-anuncia-dos-treguas-navidenas-entre-rusia-y-ucrania-y-un-intercambio-de-3/"
+      "path": "/es/entity/un-tiroteo-en-una-mezquita-en-milwaukee-deja-dos-muertos-incluido-el-tirador-que/"
     }
   ]
 }
