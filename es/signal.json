@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-12T17:00:50.558Z",
+  "updatedAt": "2026-12-12T18:00:48.208Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "431.310 enlaces analizados",
+  "ambientPulseLabel": "431.730 enlaces analizados",
   "dayScanLabel": "4.179 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
@@ -27,13 +27,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
+      "strength": 25,
       "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "3h fresca",
+      "itemCount": 5,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 90,
+      "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -41,15 +41,23 @@
       ],
       "isHotNews": false,
       "sources": [
+        "El Mundo",
         "El Correo",
-        "El País",
-        "El Mundo"
+        "El País"
       ],
       "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970961296584.jpg",
         "https://s3.ppllstatics.com/rc/www/multimedia/nacional/2026/12/12/1521543694.jpg",
         "https://e01-phantom-elmundo.uecdn.es/b728973b1d5e8170d509b2a1ed9a7eb0/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970655134792.jpg"
       ],
       "evidence": [
+        {
+          "title": "Puigdemont, el regreso de un jarrón belga que incomoda a todos",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-12T17:22:56.000Z",
+          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/12/6b1d7eddfdddff90038b459f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970961296584.jpg"
+        },
         {
           "title": "Puigdemont convierte su regreso amnistiado en una llamada a reactivar el pulso por la independencia",
           "source": "El Correo",
@@ -82,18 +90,18 @@
       "path": "/es/entity/puigdemont-regresa-a-espana-nueve-anos-despues-de-su-fuga-y-tras-ser-amnistiado/"
     },
     {
-      "id": "now-cluster-españa-estado + grave",
+      "id": "moving-cluster-españa-estado + grave",
       "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
       "brief": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 17,
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 90,
@@ -147,18 +155,18 @@
       "path": "/es/entity/se-agrava-el-estado-de-salud-del-ex-presidente-de-la-generalitat-y-ex-alcalde-de/"
     },
     {
-      "id": "now-cluster-españa-junta + electoral",
+      "id": "moving-cluster-españa-junta + electoral",
       "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
       "brief": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 86,
@@ -204,9 +212,9 @@
       "path": "/es/entity/la-junta-electoral-central-desestima-todos-los-recursos-de-vox-contra-el-escruti/"
     },
     {
-      "id": "now-cluster-españa-heridos + muertos",
-      "title": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
-      "brief": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia.",
+      "id": "now-cluster-españa-malaga + barca",
+      "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín adelanta al Barça en el choque",
+      "brief": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín adelanta al Barça en el choque.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -216,6 +224,100 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "La Razón",
+        "El País"
+      ],
+      "images": [
+        "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/08/460477B5-7393-418E-866D-D0E09DAC402E/96.jpg?crop=4675,2630,x0,y0&width=1200&height=675&optimize=low&format=webply",
+        "https://imagenes.elpais.com/resizer/v2/LZLQAUNQRJGKTLCPWEKYODOFSY.JPG?auth=e316214509dea2ea74c2e14baf7b316479478baed1b142109fdb46160fbfa8e7"
+      ],
+      "evidence": [
+        {
+          "title": "Málaga - Barca, en directo hoy: jornada 16 de LaLiga EA Sports",
+          "source": "La Razón",
+          "publishedAt": "2026-12-12T18:00:08.000Z",
+          "sourceUrl": "https://www.larazon.es/deportes/futbol/malaga-barca-directo-hoy-jornada-16-laliga-sports-b50m_202612126b1a9829d217125ea39a84d8.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/08/460477B5-7393-418E-866D-D0E09DAC402E/96.jpg?crop=4675,2630,x0,y0&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín adelanta al Barça en el choque",
+          "source": "El País",
+          "publishedAt": "2026-12-12T17:51:42.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/LZLQAUNQRJGKTLCPWEKYODOFSY.JPG?auth=e316214509dea2ea74c2e14baf7b316479478baed1b142109fdb46160fbfa8e7"
+        }
+      ],
+      "path": "/es/entity/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo-fermin-adelanta-al-barc/"
+    },
+    {
+      "id": "now-cluster-españa-despues + elecciones",
+      "title": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
+      "brief": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/SBPW5EYQ5ZJDNEFDITKGK3554A.jpg?auth=5e6c8c92f4b62e0bff617e8ae33f316c76f8b81fa59e7dc01fedb86e0b5f1d35",
+        "https://e01-phantom-elmundo.uecdn.es/ad4f4c573fe60c4e42883b466139c015/crop/0x0/3018x2012/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970774375822.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
+          "source": "El País",
+          "publishedAt": "2026-12-12T17:20:59.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/SBPW5EYQ5ZJDNEFDITKGK3554A.jpg?auth=5e6c8c92f4b62e0bff617e8ae33f316c76f8b81fa59e7dc01fedb86e0b5f1d35"
+        },
+        {
+          "title": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-12T12:13:24.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/ad4f4c573fe60c4e42883b466139c015/crop/0x0/3018x2012/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970774375822.jpg"
+        }
+      ],
+      "path": "/es/entity/maillo-llama-a-los-criticos-a-la-maxima-cohesion-para-encarar-las-elecciones-de/"
+    },
+    {
+      "id": "now-cluster-españa-heridos + muertos",
+      "title": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
+      "brief": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -250,53 +352,6 @@
       "path": "/es/entity/mas-de-1-600-heridos-y-varios-muertos-por-varias-detonaciones-en-una-fabrica-de/"
     },
     {
-      "id": "moving-cluster-españa-despues + elecciones",
-      "title": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
-      "brief": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/ad4f4c573fe60c4e42883b466139c015/crop/0x0/3018x2012/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970774375822.jpg",
-        "https://imagenes.elpais.com/resizer/v2/SBPW5EYQ5ZJDNEFDITKGK3554A.jpg?auth=5e6c8c92f4b62e0bff617e8ae33f316c76f8b81fa59e7dc01fedb86e0b5f1d35"
-      ],
-      "evidence": [
-        {
-          "title": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-12T12:13:24.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/ad4f4c573fe60c4e42883b466139c015/crop/0x0/3018x2012/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970774375822.jpg"
-        },
-        {
-          "title": "Maíllo busca aplacar las críticas y llama a la “cohesión” interna para afrontar las elecciones de mayo",
-          "source": "El País",
-          "publishedAt": "2026-12-12T10:58:50.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/SBPW5EYQ5ZJDNEFDITKGK3554A.jpg?auth=5e6c8c92f4b62e0bff617e8ae33f316c76f8b81fa59e7dc01fedb86e0b5f1d35"
-        }
-      ],
-      "path": "/es/entity/maillo-llama-a-los-criticos-a-la-maxima-cohesion-para-encarar-las-elecciones-de/"
-    },
-    {
       "id": "moving-cluster-españa-entre + navidad",
       "title": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI",
       "brief": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI.",
@@ -305,10 +360,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
