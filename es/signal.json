@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-13T13:00:47.668Z",
+  "updatedAt": "2026-12-13T14:00:49.368Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "439.657 enlaces analizados",
-  "dayScanLabel": "4.142 enlaces escaneados en 24h",
+  "ambientPulseLabel": "440.067 enlaces analizados",
+  "dayScanLabel": "4.134 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,51 +19,68 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-rescatados + neumatica",
-      "title": "Rescatados 73 inmigrantes en una neumática a 66 millas de Lanzarote",
-      "brief": "Rescatados 73 inmigrantes en una neumática a 66 millas de Lanzarote.",
+      "id": "now-cluster-españa-euskadi + caso",
+      "title": "Un anuncio en internet y una mujer inconsciente: el «caso Pelicot» que se juzga en Euskadi",
+      "brief": "Un anuncio en internet y una mujer inconsciente: el «caso Pelicot» que se juzga en Euskadi.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 96,
       "alertTriggers": [
         "Cruza varias fuentes",
+        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "elDiario.es",
-        "The Objective"
+        "El Mundo",
+        "El Correo",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://static.eldiario.es/clip/9c976218-1aa6-4fcb-84cd-443b4fef7d0f_facebook-aspect-ratio-1200-675_default_0.jpg",
-        "https://theobjective.com/wp-content/uploads/2026/09/salvamento-mari-timo.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971664979298.jpg",
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/12/hospital-cruces-R6gK6z0ItvoN1Hx89q3UYAO-1200x840@El%20Correo.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/12/227820124-kBNB-U40840361850ImE-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
         {
-          "title": "Rescatados 73 migrantes en una neumática cerca de Lanzarote",
-          "source": "elDiario.es",
-          "publishedAt": "2026-12-13T13:01:35.000Z",
-          "sourceUrl": "https://www.eldiario.es/canariasahora/migraciones/rescatados-73-migrantes-neumatica-cerca-lanzarote_1_13733228.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.eldiario.es/clip/9c976218-1aa6-4fcb-84cd-443b4fef7d0f_facebook-aspect-ratio-1200-675_default_0.jpg"
+          "title": "Confirmado un caso aislado de difteria en Euskadi ya controlado",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-13T12:56:14.000Z",
+          "sourceUrl": "https://www.elmundo.es/salud/2026/12/13/6b1e94b4fdddff30628b4593.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971664979298.jpg"
         },
         {
-          "title": "Rescatados 73 inmigrantes en una neumática a 66 millas de Lanzarote",
-          "source": "The Objective",
-          "publishedAt": "2026-12-13T13:01:06.000Z",
-          "sourceUrl": "https://theobjective.com/sociedad/suceso/2026-12-13/rescatados-73-inmigrantes-neumatica-lanzarote/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://theobjective.com/wp-content/uploads/2026/09/salvamento-mari-timo.jpg"
+          "title": "Un anuncio en internet y una mujer inconsciente: el «caso Pelicot» que se juzga en Euskadi",
+          "source": "El Correo",
+          "publishedAt": "2026-12-13T06:18:34.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/anuncio-internet-mujer-inconsciente-pelicot-juzga-euskadi-20261213071834-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Detectan el primer caso de difteria en Euskadi en varias décadas | El Correo",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-12T23:19:18.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/salud/detectan-primer-difteria-euskadi-varias-decadas-20261212181036-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/12/hospital-cruces-R6gK6z0ItvoN1Hx89q3UYAO-1200x840@El%20Correo.jpg"
+        },
+        {
+          "title": "Un anuncio en internet y una mujer inconsciente: el caso Pelicot de Lasarte-Oria se juzga en Gipuzkoa",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-12T22:53:00.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gipuzkoa/anuncio-internet-mujer-inconsciente-pelicot-lasarteoria-juzga-20261213235259-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/12/227820124-kBNB-U40840361850ImE-1200x840@Diario%20Vasco.jpg"
         }
       ],
-      "path": "/es/entity/rescatados-73-inmigrantes-en-una-neumatica-a-66-millas-de-lanzarote/"
+      "path": "/es/entity/un-anuncio-en-internet-y-una-mujer-inconsciente-el-caso-pelicot-que-se-juzga-en/"
     },
     {
       "id": "now-cluster-españa-regreso + embajadora",
@@ -74,10 +91,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -91,6 +108,7 @@
         "El Mundo"
       ],
       "images": [
+        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/13/yair-lapid-kJIG-U4084795226742D-1200x840@RC.JPG",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971623521524.jpg"
       ],
       "evidence": [
@@ -99,7 +117,7 @@
           "source": "El Correo",
           "publishedAt": "2026-12-13T12:28:13.000Z",
           "sourceUrl": "https://www.elcorreo.com/politica/israel-anuncia-regreso-embajadora-espana-20261213132812-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/13/yair-lapid-kJIG-U4084795226742D-1200x840@RC.JPG"
         },
         {
           "title": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
@@ -112,64 +130,7 @@
       "path": "/es/entity/israel-anuncia-el-regreso-de-su-embajadora-a-espana-tras-anos-de-crisis-diplomat/"
     },
     {
-      "id": "now-cluster-españa-ante + trump",
-      "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-      "brief": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 15,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971475653879.jpg",
-        "https://imagenes.elpais.com/resizer/v2/JKXRWIGY45JNNAB2AFTAHO5RMY.jpg?auth=4eaf87343799ca593b54eef396c69caeb0e395524a2232a39e2484d8d487b4f1",
-        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/1-1520868534.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump dice que \"por ahora\" no prevé una acción militar contra Cuba pero que \"probablemente\" pase algo en un futuro \"no muy lejano\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-13T07:40:18.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/13/6b1e4b3ce4d4d84d4b8b456d.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971475653879.jpg"
-        },
-        {
-          "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-          "source": "El País",
-          "publishedAt": "2026-12-13T03:14:13.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/JKXRWIGY45JNNAB2AFTAHO5RMY.jpg?auth=4eaf87343799ca593b54eef396c69caeb0e395524a2232a39e2484d8d487b4f1"
-        },
-        {
-          "title": "Cuba se prepara para defenderse ante las amenazas de Trump contra sus líderes",
-          "source": "El Correo",
-          "publishedAt": "2026-12-12T20:13:51.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/america-latina/cuba-prepara-defenderse-ante-amenazas-trump-lideres-20261212211350-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/1-1520868534.jpg"
-        }
-      ],
-      "path": "/es/entity/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso/"
-    },
-    {
-      "id": "now-cluster-españa-feijoo + sanchez",
+      "id": "now-cluster-españa-traspaso + equipo",
       "title": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
       "brief": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\".",
       "whyItMatters": "",
@@ -180,7 +141,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -216,105 +177,51 @@
       "path": "/es/entity/feijoo-pedira-manana-a-sanchez-la-designacion-formal-de-un-equipo-negociador-par/"
     },
     {
-      "id": "moving-cluster-españa-euskadi + caso",
-      "title": "Un anuncio en internet y una mujer inconsciente: el «caso Pelicot» que se juzga en Euskadi",
-      "brief": "Un anuncio en internet y una mujer inconsciente: el «caso Pelicot» que se juzga en Euskadi.",
+      "id": "now-cluster-españa-trump + ante",
+      "title": "Trump dice que \"por ahora\" no prevé una acción militar contra Cuba pero que \"probablemente\" pase algo en un futuro \"no muy lejano\"",
+      "brief": "Trump dice que \"por ahora\" no prevé una acción militar contra Cuba pero que \"probablemente\" pase algo en un futuro \"no muy lejano\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 67,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/12/hospital-cruces-R6gK6z0ItvoN1Hx89q3UYAO-1200x840@El%20Correo.jpg",
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/12/227820124-kBNB-U40840361850ImE-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Un anuncio en internet y una mujer inconsciente: el «caso Pelicot» que se juzga en Euskadi",
-          "source": "El Correo",
-          "publishedAt": "2026-12-13T06:18:34.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/anuncio-internet-mujer-inconsciente-pelicot-juzga-euskadi-20261213071834-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Detectan el primer caso de difteria en Euskadi en varias décadas | El Correo",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-12T23:19:18.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/salud/detectan-primer-difteria-euskadi-varias-decadas-20261212181036-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/12/hospital-cruces-R6gK6z0ItvoN1Hx89q3UYAO-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Un anuncio en internet y una mujer inconsciente: el caso Pelicot de Lasarte-Oria se juzga en Gipuzkoa",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-12T22:53:00.000Z",
-          "sourceUrl": "https://www.diariovasco.com/gipuzkoa/anuncio-internet-mujer-inconsciente-pelicot-lasarteoria-juzga-20261213235259-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/12/227820124-kBNB-U40840361850ImE-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/un-anuncio-en-internet-y-una-mujer-inconsciente-el-caso-pelicot-que-se-juzga-en/"
-    },
-    {
-      "id": "moving-cluster-españa-jaka + mariezkurrena",
-      "title": "Jaka y Mariezkurrena II meten miedo en el frontón Labrit",
-      "brief": "Jaka y Mariezkurrena II meten miedo en el frontón Labrit.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "17h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 59,
+      "alertScore": 60,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Diario Vasco",
+        "El Mundo",
         "El Correo"
       ],
       "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/12/jaka-RBkIdWlm9yR6rxeKqyR37sM-1200x840@Diario%20Vasco.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971475653879.jpg",
+        "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/1-1520868534.jpg"
       ],
       "evidence": [
         {
-          "title": "Jaka y Mariezkurrena II sacan la escoba",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-12T20:03:41.000Z",
-          "sourceUrl": "https://www.diariovasco.com/deportes/pelota/campeonato-parejas/jaka-mariezkurrena-sacan-escoba-20261212210340-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/12/jaka-RBkIdWlm9yR6rxeKqyR37sM-1200x840@Diario%20Vasco.jpg"
+          "title": "Trump dice que \"por ahora\" no prevé una acción militar contra Cuba pero que \"probablemente\" pase algo en un futuro \"no muy lejano\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-13T07:40:18.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/13/6b1e4b3ce4d4d84d4b8b456d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971475653879.jpg"
         },
         {
-          "title": "Jaka y Mariezkurrena II meten miedo en el frontón Labrit",
+          "title": "Cuba se prepara para defenderse ante las amenazas de Trump contra sus líderes",
           "source": "El Correo",
-          "publishedAt": "2026-12-12T19:24:41.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/pelota/jaka-mariezkurrena-meten-miedo-fronton-labrit-20261212202441-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-12T20:13:51.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/america-latina/cuba-prepara-defenderse-ante-amenazas-trump-lideres-20261212211350-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/rc/www/multimedia/internacional/2026/12/12/1-1520868534.jpg"
         }
       ],
-      "path": "/es/entity/jaka-y-mariezkurrena-ii-meten-miedo-en-el-fronton-labrit/"
+      "path": "/es/entity/trump-dice-que-por-ahora-no-preve-una-accion-militar-contra-cuba-pero-que-probab/"
     }
   ]
 }
