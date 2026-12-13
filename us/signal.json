@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-13T14:00:49.368Z",
+  "updatedAt": "2026-12-13T15:00:47.596Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "662,519 links analyzed",
-  "dayScanLabel": "7,965 links scanned in 24h",
+  "ambientPulseLabel": "663,321 links analyzed",
+  "dayScanLabel": "7,972 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,10 +16,84 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "moving-cluster-united states-trump + judge",
+    "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+    "brief": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp.",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "moving",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 28,
+    "sourceCount": 5,
+    "itemCount": 5,
+    "freshness": "fresh now",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "The Guardian US",
+      "NPR Politics",
+      "The New York Times Politics",
+      "NBC News Politics",
+      "CBS News"
+    ],
+    "images": [
+      "https://i.guim.co.uk/img/media/f777d447f6691f7151bb7dcb859533ecbfbfc47a/458_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1d07be94cfd886e06252525de47ce934",
+      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
+      "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-golf-bvkj/12dc-golf-bvkj-mediumSquareAt3X-v2.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg",
+      "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/13/1ea04b77-17e9-4522-8982-38aad698e85d/thumbnail/1200x630/3e979b8dbf7e0808b4360bba4641468c/gettyimages-2307161416.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
+        "source": "The Guardian US",
+        "publishedAt": "2026-12-13T14:18:32.000Z",
+        "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://i.guim.co.uk/img/media/f777d447f6691f7151bb7dcb859533ecbfbfc47a/458_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1d07be94cfd886e06252525de47ce934"
+      },
+      {
+        "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+        "source": "NPR Politics",
+        "publishedAt": "2026-12-13T12:04:23.000Z",
+        "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg"
+      },
+      {
+        "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+        "source": "The New York Times Politics",
+        "publishedAt": "2026-12-13T06:02:02.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-golf-bvkj/12dc-golf-bvkj-mediumSquareAt3X-v2.jpg"
+      },
+      {
+        "title": "Judge issues order keeping East Potomac golf course open indefinitely",
+        "source": "NBC News Politics",
+        "publishedAt": "2026-12-13T05:59:00.118Z",
+        "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg"
+      },
+      {
+        "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+        "source": "CBS News",
+        "publishedAt": "2026-12-13T05:10:00.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/13/1ea04b77-17e9-4522-8982-38aad698e85d/thumbnail/1200x630/3e979b8dbf7e0808b4360bba4641468c/gettyimages-2307161416.jpg"
+      }
+    ],
+    "path": "/us/entity/judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-for-the-president-s-w/"
+  },
   "signals": [
     {
-      "id": "moving-cluster-united states-trump + open",
+      "id": "moving-cluster-united states-trump + judge",
       "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
       "brief": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp.",
       "whyItMatters": "",
@@ -27,12 +101,12 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 25,
-      "sourceCount": 4,
-      "itemCount": 4,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "strength": 28,
+      "sourceCount": 5,
+      "itemCount": 5,
+      "freshness": "fresh now",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -41,18 +115,27 @@
       ],
       "isHotNews": false,
       "sources": [
+        "The Guardian US",
         "NPR Politics",
         "The New York Times Politics",
         "NBC News Politics",
         "CBS News"
       ],
       "images": [
+        "https://i.guim.co.uk/img/media/f777d447f6691f7151bb7dcb859533ecbfbfc47a/458_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1d07be94cfd886e06252525de47ce934",
         "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
         "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-golf-bvkj/12dc-golf-bvkj-mediumSquareAt3X-v2.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg",
         "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/13/1ea04b77-17e9-4522-8982-38aad698e85d/thumbnail/1200x630/3e979b8dbf7e0808b4360bba4641468c/gettyimages-2307161416.jpg"
       ],
       "evidence": [
+        {
+          "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-13T14:18:32.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/f777d447f6691f7151bb7dcb859533ecbfbfc47a/458_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1d07be94cfd886e06252525de47ce934"
+        },
         {
           "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
           "source": "NPR Politics",
@@ -85,21 +168,21 @@
       "path": "/us/entity/judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-for-the-president-s-w/"
     },
     {
-      "id": "now-cluster-united states-milwaukee + mosque",
-      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-      "brief": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans.",
+      "id": "now-cluster-united states-liang + jacky",
+      "title": "‘Justice is a complex issue’: Asian communities grapple with response to killing of Jacky Jie Cai Liang",
+      "brief": "‘Justice is a complex issue’: Asian communities grapple with response to killing of Jacky Jie Cai Liang.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 5,
       "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 92,
+      "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -107,179 +190,46 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News Politics",
+        "NBC News",
         "NPR",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170401493_mtp_full_mamdani_261213_S3_1920x1080-1nrg0u.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T153655Z_213941307_RC2D6PAHO5J4_RTRMADP_3_USA-SHOOTING-MILWAUKEE-2-1200x800.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-13T14:00:10.000Z",
-          "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full-interview-275189317772?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170401493_mtp_full_mamdani_261213_S3_1920x1080-1nrg0u.jpg"
-        },
-        {
-          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-          "source": "NPR",
-          "publishedAt": "2026-12-13T03:02:46.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg"
-        },
-        {
-          "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-12T21:02:19.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T153655Z_213941307_RC2D6PAHO5J4_RTRMADP_3_USA-SHOOTING-MILWAUKEE-2-1200x800.jpg"
-        }
-      ],
-      "path": "/us/entity/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-ame/"
-    },
-    {
-      "id": "now-cluster-united states-trump + florida",
-      "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
-      "brief": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Fox News",
-        "The Guardian US",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/donald-trump-christmas-eve-2025.jpg",
-        "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/452_0_4520_3616/master/4520.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ca4d0dd3c9c15bac46a560873d94f60",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T224419Z_395788750_RC2M6PA0ZRXP_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-1024x714.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump’s Florida schedule packs in CEOs, foreign leaders and policy meetings",
-          "source": "Fox News",
-          "publishedAt": "2026-12-13T13:52:50.000Z",
-          "sourceUrl": "https://www.foxnews.com/politics/trumps-florida-schedule-packs-ceos-foreign-leaders-policy-meetings?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/donald-trump-christmas-eve-2025.jpg"
-        },
-        {
-          "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-13T11:00:02.000Z",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/452_0_4520_3616/master/4520.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ca4d0dd3c9c15bac46a560873d94f60"
-        },
-        {
-          "title": "WATCH: ‘The era of globalism is over,’ Vance tells business leaders in Florida ahead of G20 summit",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-13T00:00:36.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T224419Z_395788750_RC2M6PA0ZRXP_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-1024x714.jpg"
-        }
-      ],
-      "path": "/us/entity/video-game-or-reality-grift-and-pomp-as-trump-hosts-g20-in-south-florida/"
-    },
-    {
-      "id": "now-cluster-united states-republicans + 2028",
-      "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
-      "brief": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
         "NBC News Politics",
         "The Guardian US"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170400692_mtp_full_kornacki_261213_S3_1920x1080-wxfswm.jpg",
-        "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b2c66a441cb12df88a8cd9caf042be1"
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797172747936_tdy_sun_castro_jacky_liang_vigils_261213_S3_1920x1080-xq5evx.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797119107198_wnn_vca_rallies_jacky_liang_261212_S3_1920x1080-advbwu.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170400627_mtp_clip_mamdaniliang_261213_S3_1920x1080-n3jppj.jpg",
+        "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4da122283de708fc0c5cc945679d6318"
       ],
       "evidence": [
         {
-          "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-13T14:00:07.000Z",
-          "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170400692_mtp_full_kornacki_261213_S3_1920x1080-wxfswm.jpg"
+          "title": "Thousands of Protesters March in Honor of Killed Chef Jacky Liang",
+          "source": "NBC News",
+          "publishedAt": "2026-12-13T14:39:15.000Z",
+          "sourceUrl": "https://www.today.com/video/vigils-nationwide-honor-killed-immigrant-chef-jacky-liang-275191877583?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797172747936_tdy_sun_castro_jacky_liang_vigils_261213_S3_1920x1080-xq5evx.jpg"
         },
-        {
-          "title": "Which Republicans might run for president in 2028?",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-13T11:00:03.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b2c66a441cb12df88a8cd9caf042be1"
-        }
-      ],
-      "path": "/us/entity/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional/"
-    },
-    {
-      "id": "now-cluster-united states-jacky + liang",
-      "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-      "brief": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News Politics",
-        "NPR"
-      ],
-      "images": [
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg"
-      ],
-      "evidence": [
         {
           "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
           "source": "NBC News Politics",
           "publishedAt": "2026-12-13T14:00:06.000Z",
           "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170400627_mtp_clip_mamdaniliang_261213_S3_1920x1080-n3jppj.jpg"
+        },
+        {
+          "title": "‘Justice is a complex issue’: Asian communities grapple with response to killing of Jacky Jie Cai Liang",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-13T12:00:06.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4da122283de708fc0c5cc945679d6318"
+        },
+        {
+          "title": "Thousands march for chef who died after Brooklyn subway beating",
+          "source": "NBC News",
+          "publishedAt": "2026-12-12T23:45:11.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797119107198_wnn_vca_rallies_jacky_liang_261212_S3_1920x1080-advbwu.jpg"
         },
         {
           "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
@@ -289,24 +239,24 @@
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg"
         }
       ],
-      "path": "/us/entity/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is/"
+      "path": "/us/entity/justice-is-a-complex-issue-asian-communities-grapple-with-response-to-killing-of/"
     },
     {
-      "id": "moving-cluster-united states-mosque + milwaukee",
-      "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
-      "brief": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting.",
+      "id": "now-cluster-united states-mosque + killed",
+      "title": "Community honors volunteer security guard killed in attack at Islamic center",
+      "brief": "Community honors volunteer security guard killed in attack at Islamic center.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "11h fresh",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 67,
+      "alertScore": 96,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -314,15 +264,24 @@
       ],
       "isHotNews": false,
       "sources": [
+        "ABC News",
         "The New York Times",
         "NBC News"
       ],
       "images": [
+        "https://s.abcnews.com/images/US/david-alston-ht-jt-261212_1797110023478_hpMain_4x3t_384.jpg",
         "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-armed-bystanders-topart-01-tbzg/12nat-armed-bystanders-topart-01-tbzg-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-mosque-folo-btfg/12nat-mosque-folo-btfg-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797120817576_wnn_mve_volunteer_security_guard_hailed_as_hero_after_deadly_mosque_attack_261212_S3_1920x1080-9e4zey.jpg"
       ],
       "evidence": [
+        {
+          "title": "Community honors volunteer security guard killed in attack at Islamic center",
+          "source": "ABC News",
+          "publishedAt": "2026-12-13T14:22:59.000Z",
+          "sourceUrl": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/david-alston-ht-jt-261212_1797110023478_hpMain_4x3t_384.jpg"
+        },
         {
           "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
           "source": "The New York Times",
@@ -345,74 +304,260 @@
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797120817576_wnn_mve_volunteer_security_guard_hailed_as_hero_after_deadly_mosque_attack_261212_S3_1920x1080-9e4zey.jpg"
         }
       ],
-      "path": "/us/entity/mosque-s-volunteer-security-guard-was-latest-bystander-to-stop-a-shooting/"
+      "path": "/us/entity/community-honors-volunteer-security-guard-killed-in-attack-at-islamic-center/"
     },
     {
-      "id": "moving-cluster-united states-liang + jiecai",
-      "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
-      "brief": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration.",
+      "id": "now-cluster-united states-india + tiger",
+      "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+      "brief": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 64,
+      "alertScore": 76,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times",
-        "PBS NewsHour"
+        "The New York Times World",
+        "CBS News"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/12/multimedia/12met-liang-vigil-topart-01-tzmk/12met-liang-vigil-topart-01-tzmk-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T172432Z_557929917_RC2H6PA8KOG0_RTRMADP_3_USA-CRIME-NEW-YORK-2-1024x683.jpg"
+        "https://static01.nyt.com/images/2026/12/13/multimedia/13xp-tiger-topart-01-lmwp/13xp-tiger-topart-01-lmwp-mediumSquareAt3X.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/13/9b3c16d0-feb6-47aa-a6d3-98e5e22b9a87/thumbnail/1200x630/0cc28050dff6342f1fa4517e61d8fc5e/ap26343334856124.jpg"
       ],
       "evidence": [
         {
-          "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-13T05:32:28.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-liang-vigil-topart-01-tzmk/12met-liang-vigil-topart-01-tzmk-mediumSquareAt3X.jpg"
+          "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-13T14:56:07.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13xp-tiger-topart-01-lmwp/13xp-tiger-topart-01-lmwp-mediumSquareAt3X.jpg"
         },
         {
-          "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-12T20:00:15.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecais-killing-has-muted-the-celebration?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T172432Z_557929917_RC2H6PA8KOG0_RTRMADP_3_USA-CRIME-NEW-YORK-2-1024x683.jpg"
+          "title": "\"Man-eater\" tiger captured in India after 8-day search",
+          "source": "CBS News",
+          "publishedAt": "2026-12-13T13:52:02.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/man-eater-bengal-tiger-captured-india/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/13/9b3c16d0-feb6-47aa-a6d3-98e5e22b9a87/thumbnail/1200x630/0cc28050dff6342f1fa4517e61d8fc5e/ap26343334856124.jpg"
         }
       ],
-      "path": "/us/entity/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecai-s-killing-has-mute/"
+      "path": "/us/entity/an-escaped-tiger-is-captured-in-india-ending-a-frantic-weeklong-search/"
     },
     {
-      "id": "moving-cluster-united states-republicans + house",
-      "title": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
-      "brief": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects.",
+      "id": "now-cluster-united states-trump + summit",
+      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+      "brief": "All eyes are on Trump and Xi at the Miami G20 summit.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069878"
+      ],
+      "evidence": [
+        {
+          "title": "Trump Criticized for Hosting G20 Summit at Florida Property",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-13T14:43:59.000Z",
+          "sourceUrl": "https://www.today.com/video/trump-criticized-for-hosting-g20-summit-at-florida-property-275190341548?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-13T12:15:36.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069878"
+        }
+      ],
+      "path": "/us/entity/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit/"
+    },
+    {
+      "id": "moving-cluster-united states-mosque + milwaukee",
+      "title": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
+      "brief": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "NPR"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170401493_mtp_full_mamdani_261213_S3_1920x1080-1nrg0u.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-13T14:00:10.000Z",
+          "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full-interview-275189317772?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170401493_mtp_full_mamdani_261213_S3_1920x1080-1nrg0u.jpg"
+        },
+        {
+          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+          "source": "NPR",
+          "publishedAt": "2026-12-13T03:02:46.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg"
+        }
+      ],
+      "path": "/us/entity/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full/"
+    },
+    {
+      "id": "moving-cluster-united states-republicans + 2028",
+      "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
+      "brief": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "The Guardian US"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170400692_mtp_full_kornacki_261213_S3_1920x1080-wxfswm.jpg",
+        "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b2c66a441cb12df88a8cd9caf042be1"
+      ],
+      "evidence": [
+        {
+          "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
+          "source": "NBC News",
+          "publishedAt": "2026-12-13T14:00:07.000Z",
+          "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797170400692_mtp_full_kornacki_261213_S3_1920x1080-wxfswm.jpg"
+        },
+        {
+          "title": "Which Republicans might run for president in 2028?",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-13T11:00:03.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b2c66a441cb12df88a8cd9caf042be1"
+        }
+      ],
+      "path": "/us/entity/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + florida",
+      "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
+      "brief": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "4h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/452_0_4520_3616/master/4520.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ca4d0dd3c9c15bac46a560873d94f60",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T224419Z_395788750_RC2M6PA0ZRXP_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-1024x714.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-13T11:00:02.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/452_0_4520_3616/master/4520.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ca4d0dd3c9c15bac46a560873d94f60"
+        },
+        {
+          "title": "WATCH: ‘The era of globalism is over,’ Vance tells business leaders in Florida ahead of G20 summit",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-13T00:00:36.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T224419Z_395788750_RC2M6PA0ZRXP_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-1024x714.jpg"
+        }
+      ],
+      "path": "/us/entity/video-game-or-reality-grift-and-pomp-as-trump-hosts-g20-in-south-florida/"
+    },
+    {
+      "id": "fading-cluster-united states-republicans + house",
+      "title": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+      "brief": "Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 64,
+      "alertScore": 46,
       "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
@@ -440,52 +585,6 @@
         }
       ],
       "path": "/us/entity/republicans-win-last-2-house-seats-of-midterms-in-louisiana-runoffs-cbs-news-pro/"
-    },
-    {
-      "id": "fading-cluster-united states-deal + india",
-      "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
-      "brief": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "15h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 41,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/612cc660-dceb-4594-b57a-2c4c99399a50/thumbnail/1200x630/c3ed9710fa87ee3d9310a96f7687722d/gettyimages-2309011671.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T215221Z_1824688058_RC2J6PA6VLKD_RTRMADP_3_CANADA-INDIA-1200x800.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
-          "source": "CBS News",
-          "publishedAt": "2026-12-12T22:53:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/612cc660-dceb-4594-b57a-2c4c99399a50/thumbnail/1200x630/c3ed9710fa87ee3d9310a96f7687722d/gettyimages-2309011671.jpg"
-        },
-        {
-          "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-12T22:41:32.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T215221Z_1824688058_RC2J6PA6VLKD_RTRMADP_3_CANADA-INDIA-1200x800.jpg"
-        }
-      ],
-      "path": "/us/entity/canada-and-india-reach-free-trade-deal-as-modi-echoes-carney-s-davos-message/"
     }
   ]
 }
