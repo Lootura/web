@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-14T19:00:47.718Z",
+  "updatedAt": "2026-12-14T20:00:48.020Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "452.072 enlaces analizados",
+  "ambientPulseLabel": "452.484 enlaces analizados",
   "dayScanLabel": "4.132 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
@@ -27,13 +27,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -74,60 +74,98 @@
       "path": "/es/entity/52-horas-y-49-minutos-sin-dormir-ni-ir-al-bano-por-un-fiat-500-las-tres-finalist/"
     },
     {
-      "id": "moving-cluster-españa-gobierno + feijoo",
-      "title": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-      "brief": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo.",
+      "id": "now-cluster-españa-gobierno + navarra",
+      "title": "El Gobierno de Navarra se mete en el consejo de Azkoyen a horas de conocerse la resolución de la opa vasca",
+      "brief": "El Gobierno de Navarra se mete en el consejo de Azkoyen a horas de conocerse la resolución de la opa vasca.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresca",
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Correo"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972740641369.jpg",
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/14/azk_cons-RrmZhmSCxMwh2URFuLvLOoN-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Navarra ya coloca en el consejo de Azkoyen al presidente de su estrategia de inversiones antes de confirmarse su venta a Jainaga",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-14T19:26:05.000Z",
+          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/14/6b2039a321efa0c4028b4579.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972740641369.jpg"
+        },
+        {
+          "title": "El Gobierno de Navarra se mete en el consejo de Azkoyen a horas de conocerse la resolución de la opa vasca",
+          "source": "El Correo",
+          "publishedAt": "2026-12-14T17:53:22.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/gobierno-navarra-mete-consejo-azkoyen-horas-conocerse-20261214185322-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/14/azk_cons-RrmZhmSCxMwh2URFuLvLOoN-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/el-gobierno-de-navarra-se-mete-en-el-consejo-de-azkoyen-a-horas-de-conocerse-la/"
+    },
+    {
+      "id": "now-cluster-españa-avalancha + nieve",
+      "title": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
+      "brief": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
         "El País",
-        "El Mundo",
-        "El Correo"
+        "El Mundo"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/UU63SNQBENE2FO5WKSM2WHNPTA.jpg?auth=4be603b39fcab74f658a97993120d5c1a1c1d2e899900e12f7f9571b05ba8a5d",
-        "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/14/sanchez-feijoo-traspaso-Rie9uGs3Ax5tBkI3QFQb8lK-1200x840@RC.jpg"
+        "https://imagenes.elpais.com/resizer/v2/DWJBIYZD3BTQBTQV4AG2NII3DA.jpg?auth=3d3b4de43dc55518e21520a301b0d04e5074c04e8aedecb4929a9c9b0abd0e9a",
+        "https://e01-phantom-elmundo.uecdn.es/f19e6b826c53d0992eec529fc3b5ccd0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/14/17972723222066.jpg"
       ],
       "evidence": [
         {
-          "title": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
+          "title": "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
           "source": "El País",
-          "publishedAt": "2026-12-14T15:02:48.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/UU63SNQBENE2FO5WKSM2WHNPTA.jpg?auth=4be603b39fcab74f658a97993120d5c1a1c1d2e899900e12f7f9571b05ba8a5d"
+          "publishedAt": "2026-12-14T19:19:51.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-14/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-estaba-de-erasmus-en-bulgaria.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/DWJBIYZD3BTQBTQV4AG2NII3DA.jpg?auth=3d3b4de43dc55518e21520a301b0d04e5074c04e8aedecb4929a9c9b0abd0e9a"
         },
         {
-          "title": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+          "title": "Muere en una avalancha de nieve en Bulgaria un estudiante del campus de Ourense de la Universidad de Vigo",
           "source": "El Mundo",
-          "publishedAt": "2026-12-14T13:03:25.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Feijóo oficializa su pacto con Vox al integrarlo en el traspaso de poderes con el Gobierno",
-          "source": "El Correo",
-          "publishedAt": "2026-12-14T12:41:39.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/sanchez-feijoo-acuerdan-crear-equipo-conjunto-traspaso-20261214134139-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/rc/www/multimedia/nacional/2026/12/14/sanchez-feijoo-traspaso-Rie9uGs3Ax5tBkI3QFQb8lK-1200x840@RC.jpg"
+          "publishedAt": "2026-12-14T18:13:44.000Z",
+          "sourceUrl": "https://www.elmundo.es/galicia/2026/12/14/6b20318d21efa0260e8b459d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/f19e6b826c53d0992eec529fc3b5ccd0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/14/17972723222066.jpg"
         }
       ],
-      "path": "/es/entity/vox-participara-en-las-reuniones-del-traspaso-de-poder-con-el-gobierno-a-peticio/"
+      "path": "/es/entity/fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de-vigo-que-e/"
     },
     {
       "id": "now-cluster-españa-euskadi + navarra",
@@ -141,7 +179,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -187,7 +225,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -222,146 +260,7 @@
       "path": "/es/entity/uno-de-cada-diez-jovenes-no-cree-que-obligar-a-la-pareja-a-tener-sexo-sea-violen/"
     },
     {
-      "id": "now-cluster-españa-intento + cumbre",
-      "title": "Trump dice que ve \"señales de un intento de alcanzar un acuerdo de paz\" para poner fin \"a esta guerra ridícula\" en el arranque de la cumbre del G-20",
-      "brief": "Trump dice que ve \"señales de un intento de alcanzar un acuerdo de paz\" para poner fin \"a esta guerra ridícula\" en el arranque de la cumbre del G-20.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972696846223.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump dice que ve \"señales de un intento de alcanzar un acuerdo de paz\" para poner fin \"a esta guerra ridícula\" en el arranque de la cumbre del G-20",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-14T16:43:48.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972696846223.jpg"
-        },
-        {
-          "title": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
-          "source": "El País",
-          "publishedAt": "2026-12-14T16:14:42.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/trump-dice-que-ve-senales-de-un-intento-de-alcanzar-un-acuerdo-de-paz-para-poner/"
-    },
-    {
-      "id": "now-cluster-españa-vasco + osakidetza",
-      "title": "Un sindicalista en huelga sustrae las muestras de sangre de medio centenar de pacientes de un hospital vasco",
-      "brief": "Un sindicalista en huelga sustrae las muestras de sangre de medio centenar de pacientes de un hospital vasco.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/14/muestra-sangre-kU0G-U40868438435QTF-1200x840@Diario%20Vasco.png",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/14/sangre-urduliz-RomuOdNuz8V9WAkNxDv3AAM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Un sindicalista en huelga sustrae las muestras de sangre de medio centenar de pacientes de un hospital vasco",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-14T16:37:41.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/salud/sindicalista-huelga-sustrae-muestras-sangre-medio-centenar-pacientes-hospital-urduliz-euskadi-20261214173452-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/14/muestra-sangre-kU0G-U40868438435QTF-1200x840@Diario%20Vasco.png"
-        },
-        {
-          "title": "Osakidetza denunciará a un sindicalista por sustraer muestras de sangre en el hospital de Urduliz",
-          "source": "El Correo",
-          "publishedAt": "2026-12-14T16:13:04.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/salud/expedientan-sindicalista-sustraer-muestras-sangre-hospital-urduliz-20261214171304-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/14/sangre-urduliz-RomuOdNuz8V9WAkNxDv3AAM-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/un-sindicalista-en-huelga-sustrae-las-muestras-de-sangre-de-medio-centenar-de-pa/"
-    },
-    {
-      "id": "moving-cluster-españa-gobierno + comision",
-      "title": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-      "brief": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/Y6U2VZ32RZA4NDRRI47LPZ2P5U.jpg?auth=20d35e7650a63f315cfdd968fe6683fedee38e51b7dd73b36cbfeb0dafa22667"
-      ],
-      "evidence": [
-        {
-          "title": "Eisenkot toma la histórica decisión de crear una comisión de investigación de la masacre de Hamás en 2023",
-          "source": "El Correo",
-          "publishedAt": "2026-12-14T16:33:01.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/eisenkot-toma-historica-decision-crean-comision-investigacion-20261214130553-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-          "source": "El País",
-          "publishedAt": "2026-12-14T13:11:05.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/Y6U2VZ32RZA4NDRRI47LPZ2P5U.jpg?auth=20d35e7650a63f315cfdd968fe6683fedee38e51b7dd73b36cbfeb0dafa22667"
-        }
-      ],
-      "path": "/es/entity/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-que-impidio-net/"
-    },
-    {
-      "id": "moving-cluster-españa-euros + euskadi",
+      "id": "moving-cluster-españa-euskadi + euros",
       "title": "Un juez permite a un padre en Euskadi dejar de pagar la pensión a su hijo de 26 años porque gana 1.600 euros al mes",
       "brief": "Un juez permite a un padre en Euskadi dejar de pagar la pensión a su hijo de 26 años porque gana 1.600 euros al mes.",
       "whyItMatters": "",
@@ -369,10 +268,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -415,6 +314,99 @@
       "path": "/es/entity/un-juez-permite-a-un-padre-en-euskadi-dejar-de-pagar-la-pension-a-su-hijo-de-26/"
     },
     {
+      "id": "moving-cluster-españa-intento + cumbre",
+      "title": "Trump dice que ve \"señales de un intento de alcanzar un acuerdo de paz\" para poner fin \"a esta guerra ridícula\" en el arranque de la cumbre del G-20",
+      "brief": "Trump dice que ve \"señales de un intento de alcanzar un acuerdo de paz\" para poner fin \"a esta guerra ridícula\" en el arranque de la cumbre del G-20.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972696846223.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump dice que ve \"señales de un intento de alcanzar un acuerdo de paz\" para poner fin \"a esta guerra ridícula\" en el arranque de la cumbre del G-20",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-14T16:43:48.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972696846223.jpg"
+        },
+        {
+          "title": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
+          "source": "El País",
+          "publishedAt": "2026-12-14T16:14:42.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/trump-dice-que-ve-senales-de-un-intento-de-alcanzar-un-acuerdo-de-paz-para-poner/"
+    },
+    {
+      "id": "moving-cluster-españa-vasco + osakidetza",
+      "title": "Un sindicalista en huelga sustrae las muestras de sangre de medio centenar de pacientes de un hospital vasco",
+      "brief": "Un sindicalista en huelga sustrae las muestras de sangre de medio centenar de pacientes de un hospital vasco.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/14/muestra-sangre-kU0G-U40868438435QTF-1200x840@Diario%20Vasco.png",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/14/sangre-urduliz-RomuOdNuz8V9WAkNxDv3AAM-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Un sindicalista en huelga sustrae las muestras de sangre de medio centenar de pacientes de un hospital vasco",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-14T16:37:41.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/salud/sindicalista-huelga-sustrae-muestras-sangre-medio-centenar-pacientes-hospital-urduliz-euskadi-20261214173452-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/14/muestra-sangre-kU0G-U40868438435QTF-1200x840@Diario%20Vasco.png"
+        },
+        {
+          "title": "Osakidetza denunciará a un sindicalista por sustraer muestras de sangre en el hospital de Urduliz",
+          "source": "El Correo",
+          "publishedAt": "2026-12-14T16:13:04.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/salud/expedientan-sindicalista-sustraer-muestras-sangre-hospital-urduliz-20261214171304-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/14/sangre-urduliz-RomuOdNuz8V9WAkNxDv3AAM-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/un-sindicalista-en-huelga-sustrae-las-muestras-de-sangre-de-medio-centenar-de-pa/"
+    },
+    {
       "id": "fading-cluster-españa-juez + cuando",
       "title": "La Fiscalía pide a la juez que cite al responsable de las unidades militares en Ceuta cuando se produjo la entrada masiva de inmigrantes",
       "brief": "La Fiscalía pide a la juez que cite al responsable de las unidades militares en Ceuta cuando se produjo la entrada masiva de inmigrantes.",
@@ -426,7 +418,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -472,7 +464,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -515,10 +507,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -551,7 +543,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
