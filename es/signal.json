@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-14T05:00:48.429Z",
+  "updatedAt": "2026-12-14T06:00:48.173Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "446.275 enlaces analizados",
-  "dayScanLabel": "4.146 enlaces escaneados en 24h",
+  "ambientPulseLabel": "446.692 enlaces analizados",
+  "dayScanLabel": "4.147 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -27,10 +27,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 20,
+      "strength": 19,
       "sourceCount": 4,
       "itemCount": 8,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 97,
@@ -104,7 +104,7 @@
       "strength": 17,
       "sourceCount": 3,
       "itemCount": 7,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 84,
@@ -165,6 +165,53 @@
       "path": "/es/entity/luto-y-consternacion-en-la-politica-por-la-muerte-de-pasqual-maragall-un-referen/"
     },
     {
+      "id": "now-cluster-españa-navidad + politico",
+      "title": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
+      "brief": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El País"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/12/11/1521506930-kX0G-U40820983771nI-1200x840@Diario%20Vasco.jpg",
+        "https://imagenes.elpais.com/resizer/v2/4MPROF4LZ5BRRD3NUUGD7BCAPU.jpg?auth=fe51ad45f1c3222272e1d5e3f3a9a909eaf11d9b37b6e5c2b04e8af6d17109d5"
+      ],
+      "evidence": [
+        {
+          "title": "La ilusión por ganar el Gordo en Gipuzkoa y las siete claves para evitar problemas con la lotería de Navidad",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-14T05:45:16.000Z",
+          "sourceUrl": "https://www.diariovasco.com/loteria/navidad/gordo-gipuzkoa-claves-20261214082828-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/12/11/1521506930-kX0G-U40820983771nI-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
+          "source": "El País",
+          "publishedAt": "2026-12-14T04:30:01.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/4MPROF4LZ5BRRD3NUUGD7BCAPU.jpg?auth=fe51ad45f1c3222272e1d5e3f3a9a909eaf11d9b37b6e5c2b04e8af6d17109d5"
+        }
+      ],
+      "path": "/es/entity/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni/"
+    },
+    {
       "id": "now-cluster-españa-menos + terremoto",
       "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
       "brief": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China.",
@@ -173,13 +220,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -210,51 +257,6 @@
         }
       ],
       "path": "/es/entity/al-menos-16-muertos-por-un-terremoto-de-magnitud-5-8-en-el-noroeste-de-china/"
-    },
-    {
-      "id": "now-cluster-españa-alex + grijelmo",
-      "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
-      "brief": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/rc/www/multimedia/culturas/2026/12/13/Grijelmo001-R2hqjSucp6jilA260K9tFNJ-1200x840@RC.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
-          "source": "El País",
-          "publishedAt": "2026-12-13T19:16:06.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores-que-nosotros-con-los-nuestros.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Álex Grijelmo, un académico de estilo aristotélico",
-          "source": "El Correo",
-          "publishedAt": "2026-12-13T19:04:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/culturas/alex-grijelmo-academico-estilo-aristotelico-20261213200427-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/rc/www/multimedia/culturas/2026/12/13/Grijelmo001-R2hqjSucp6jilA260K9tFNJ-1200x840@RC.jpg"
-        }
-      ],
-      "path": "/es/entity/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores/"
     }
   ]
 }
