@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-14T03:00:47.980Z",
+  "updatedAt": "2026-12-14T04:00:49.402Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "445.442 enlaces analizados",
-  "dayScanLabel": "4.139 enlaces escaneados en 24h",
+  "ambientPulseLabel": "445.860 enlaces analizados",
+  "dayScanLabel": "4.142 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -27,10 +27,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 21,
+      "strength": 20,
       "sourceCount": 4,
       "itemCount": 8,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 99,
@@ -101,10 +101,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 19,
+      "strength": 18,
       "sourceCount": 3,
       "itemCount": 7,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 90,
@@ -165,18 +165,65 @@
       "path": "/es/entity/luto-y-consternacion-en-la-politica-por-la-muerte-de-pasqual-maragall-un-referen/"
     },
     {
+      "id": "now-cluster-españa-menos + terremoto",
+      "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+      "brief": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/XSHKWZWU5VBG5JB6E22VC7DGLE.JPG?auth=1c3856c3a34734bdedfc6bbe566e53d93f6c087815df14d4d670c8b14788e959",
+        "https://e01-phantom-elmundo.uecdn.es/5f509461105f11db71eacd2ee0555d27/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/14/17972103095873.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Un terremoto golpea China y deja al menos 39 muertos",
+          "source": "El País",
+          "publishedAt": "2026-12-14T03:10:41.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-al-menos-39-muertos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/XSHKWZWU5VBG5JB6E22VC7DGLE.JPG?auth=1c3856c3a34734bdedfc6bbe566e53d93f6c087815df14d4d670c8b14788e959"
+        },
+        {
+          "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-14T01:38:48.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/5f509461105f11db71eacd2ee0555d27/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/14/17972103095873.jpg"
+        }
+      ],
+      "path": "/es/entity/al-menos-16-muertos-por-un-terremoto-de-magnitud-5-8-en-el-noroeste-de-china/"
+    },
+    {
       "id": "moving-cluster-españa-alex + grijelmo",
       "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
       "brief": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -211,99 +258,6 @@
       "path": "/es/entity/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores/"
     },
     {
-      "id": "moving-cluster-españa-pero + trump",
-      "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-      "brief": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/13/1521571707-Rna1xK5iuGwseKnFLOKv8EN-1200x840@RC.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "Trump no descarta una intervención en Cuba y asegura que «algo sucederá» pronto",
-          "source": "El Correo",
-          "publishedAt": "2026-12-13T19:13:53.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/eeuu/trump-descarta-intervencion-cuba-asegura-sucedera-2029-20261213201352-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/13/1521571707-Rna1xK5iuGwseKnFLOKv8EN-1200x840@RC.JPG"
-        },
-        {
-          "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-          "source": "El País",
-          "publishedAt": "2026-12-13T17:38:48.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso/"
-    },
-    {
-      "id": "moving-cluster-españa-ante + mundial",
-      "title": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
-      "brief": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/XOYGC7A37JPIDJNSASLXJNW5AY.jpg?auth=37cd62411af7065205906a696a6194f50b7d1ed500842709aa37e1e555c1d8a8",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971802037166.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Italia prolonga el maleficio de España en el Mundial sub-17 y conquista el título",
-          "source": "El País",
-          "publishedAt": "2026-12-13T18:10:58.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-13/italia-se-impone-a-espana-en-la-final-y-conquista-su-primer-mundial-sub-17.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/XOYGC7A37JPIDJNSASLXJNW5AY.jpg?auth=37cd62411af7065205906a696a6194f50b7d1ed500842709aa37e1e555c1d8a8"
-        },
-        {
-          "title": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-13T17:55:41.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/futbol/2026/12/13/6b1ec06be4d4d8391f8b4575.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971802037166.jpg"
-        }
-      ],
-      "path": "/es/entity/espana-llora-por-quinta-vez-ante-el-maldito-mundial-sub-17-que-se-lleva-italia/"
-    },
-    {
       "id": "now-cluster-españa-gobierno + volvera",
       "title": "El nuevo Gobierno de Israel anuncia que volverá a nombrar un embajador en España",
       "brief": "El nuevo Gobierno de Israel anuncia que volverá a nombrar un embajador en España.",
@@ -315,10 +269,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 60,
+      "alertScore": 54,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -349,53 +303,6 @@
         }
       ],
       "path": "/es/entity/el-nuevo-gobierno-de-israel-anuncia-que-volvera-a-nombrar-un-embajador-en-espana/"
-    },
-    {
-      "id": "now-cluster-españa-coche + cantante",
-      "title": "Hallan muerto en su coche en Valdemingómez al cantante de Los Calis, la voz del mítico tema 'Heroína'",
-      "brief": "Hallan muerto en su coche en Valdemingómez al cantante de Los Calis, la voz del mítico tema 'Heroína'.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 54,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/52R22INLVJE55MVFPFNYCWHYAU.jpg?auth=b7bcbc6b4c1b2df5a9bffa2858d84acacc2c393b5b71587f1f5822af8904b462",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971808447858.png"
-      ],
-      "evidence": [
-        {
-          "title": "Hallado muerto en el interior de su coche José Hernández, cantante de Los Calis",
-          "source": "El País",
-          "publishedAt": "2026-12-13T19:46:28.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-13/hallado-muerto-a-los-64-anos-jose-hernandez-cantante-de-los-calis-en-el-interior-de-su-coche.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/52R22INLVJE55MVFPFNYCWHYAU.jpg?auth=b7bcbc6b4c1b2df5a9bffa2858d84acacc2c393b5b71587f1f5822af8904b462"
-        },
-        {
-          "title": "Hallan muerto en su coche en Valdemingómez al cantante de Los Calis, la voz del mítico tema 'Heroína'",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-13T17:13:03.000Z",
-          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/13/6b1ecd0ce9cf4aae498b4570.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971808447858.png"
-        }
-      ],
-      "path": "/es/entity/hallan-muerto-en-su-coche-en-valdemingomez-al-cantante-de-los-calis-la-voz-del-m/"
     }
   ]
 }
