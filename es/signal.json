@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-14T04:00:49.402Z",
+  "updatedAt": "2026-12-14T05:00:48.429Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "445.860 enlaces analizados",
-  "dayScanLabel": "4.142 enlaces escaneados en 24h",
+  "ambientPulseLabel": "446.275 enlaces analizados",
+  "dayScanLabel": "4.146 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -30,10 +30,10 @@
       "strength": 20,
       "sourceCount": 4,
       "itemCount": 8,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 97,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -101,13 +101,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 18,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 7,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 90,
+      "alertScore": 84,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -173,10 +173,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -212,24 +212,23 @@
       "path": "/es/entity/al-menos-16-muertos-por-un-terremoto-de-magnitud-5-8-en-el-noroeste-de-china/"
     },
     {
-      "id": "moving-cluster-españa-alex + grijelmo",
+      "id": "now-cluster-españa-alex + grijelmo",
       "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
       "brief": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 64,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -256,53 +255,6 @@
         }
       ],
       "path": "/es/entity/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores/"
-    },
-    {
-      "id": "now-cluster-españa-gobierno + volvera",
-      "title": "El nuevo Gobierno de Israel anuncia que volverá a nombrar un embajador en España",
-      "brief": "El nuevo Gobierno de Israel anuncia que volverá a nombrar un embajador en España.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 54,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/13/DAMBin%20(1)-Ran7xBygsLPGcPTcYzsEllN-1200x840@RC.jpg",
-        "https://imagenes.elpais.com/resizer/v2/TEOWGGGHRNM25NQVHV54G2QBQM.jpg?auth=02134f8c8543a6e59bda482780c8e0c360eccef11903d914efe6eca7d36088a2"
-      ],
-      "evidence": [
-        {
-          "title": "El nuevo Gobierno de Israel anuncia que volverá a nombrar un embajador en España",
-          "source": "El Correo",
-          "publishedAt": "2026-12-13T20:45:14.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/oriente-proximo/nuevo-gobierno-israel-anuncia-volvera-nombrar-embajador-20261213214419-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/rc/www/multimedia/internacional/2026/12/13/DAMBin%20(1)-Ran7xBygsLPGcPTcYzsEllN-1200x840@RC.jpg"
-        },
-        {
-          "title": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-          "source": "El País",
-          "publishedAt": "2026-12-13T18:47:27.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/TEOWGGGHRNM25NQVHV54G2QBQM.jpg?auth=02134f8c8543a6e59bda482780c8e0c360eccef11903d914efe6eca7d36088a2"
-        }
-      ],
-      "path": "/es/entity/el-nuevo-gobierno-de-israel-anuncia-que-volvera-a-nombrar-un-embajador-en-espana/"
     }
   ]
 }
