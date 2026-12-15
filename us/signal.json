@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-15T17:00:49.639Z",
+  "updatedAt": "2026-12-15T18:00:48.312Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "703,059 links analyzed",
-  "dayScanLabel": "7,935 links scanned in 24h",
+  "ambientPulseLabel": "703,853 links analyzed",
+  "dayScanLabel": "7,937 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,18 +19,18 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-airport + collide",
+      "id": "moving-cluster-united states-airport + collide",
       "title": "Three people injured after 2 aircraft collide on taxiway at John F. Kennedy airport",
       "brief": "Three people injured after 2 aircraft collide on taxiway at John F. Kennedy airport.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 11,
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 4,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 77,
@@ -82,9 +82,9 @@
       "path": "/us/entity/three-people-injured-after-2-aircraft-collide-on-taxiway-at-john-f-kennedy-airpo/"
     },
     {
-      "id": "now-cluster-united states-trump + court",
-      "title": "DOJ channels Trump to ask appeals court to allow arch, warning of \"dramatic risks of harm and death\"",
-      "brief": "DOJ channels Trump to ask appeals court to allow arch, warning of \"dramatic risks of harm and death\".",
+      "id": "now-cluster-united states-dinner + hosted",
+      "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
+      "brief": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -94,6 +94,146 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "The New York Times Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png",
+        "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-AI-execs-jfcp/14g20-live-AI-execs-jfcp-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-15T17:53:04.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png"
+        },
+        {
+          "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-15T10:04:04.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-AI-execs-jfcp/14g20-live-AI-execs-jfcp-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/jensen-huang-nvidia-s-c-e-o-wasn-t-among-the-billionaires-at-the-g20-dinner-host/"
+    },
+    {
+      "id": "now-cluster-united states-2026 + best",
+      "title": "Best CD rates of December 2026: Up to 5.00% APY",
+      "brief": "Best CD rates of December 2026: Up to 5.00% APY.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/11/arts/11cul-best-pop-songs-promo/11cul-best-pop-songs-promo-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Best CD rates of December 2026: Up to 5.00% APY",
+          "source": "CBS News",
+          "publishedAt": "2026-12-15T17:23:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/moneywatch/banking/cd-rates/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Best Songs of 2026",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-14T23:03:25.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/11/arts/11cul-best-pop-songs-promo/11cul-best-pop-songs-promo-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/best-cd-rates-of-december-2026-up-to-5-00-apy/"
+    },
+    {
+      "id": "now-cluster-united states-florida + month",
+      "title": "Pet raccoon kills 4-month-old baby girl at home daycare in Florida; deputy and wife face charges",
+      "brief": "Pet raccoon kills 4-month-old baby girl at home daycare in Florida; deputy and wife face charges.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261215-highlands-county-sheriff-mn-1200-f1a9f7.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/15/6f3fc8e1-1245-489a-9fc6-cad4a325fc0a/thumbnail/1200x630/10ab7fa571c42a1d0cb397c4ba20cb3d/florida-cgstkz5q.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Pet raccoon mauls 4-month-old girl to death at Florida daycare",
+          "source": "NBC News",
+          "publishedAt": "2026-12-15T17:04:49.449Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/pet-raccoon-mauls-4-month-old-girl-death-florida-daycare-rcna614721?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261215-highlands-county-sheriff-mn-1200-f1a9f7.jpg"
+        },
+        {
+          "title": "Pet raccoon kills 4-month-old baby girl at home daycare in Florida; deputy and wife face charges",
+          "source": "CBS News",
+          "publishedAt": "2026-12-15T12:24:04.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/15/6f3fc8e1-1245-489a-9fc6-cad4a325fc0a/thumbnail/1200x630/10ab7fa571c42a1d0cb397c4ba20cb3d/florida-cgstkz5q.jpg"
+        }
+      ],
+      "path": "/us/entity/pet-raccoon-kills-4-month-old-baby-girl-at-home-daycare-in-florida-deputy-and-wi/"
+    },
+    {
+      "id": "now-cluster-united states-trump + court",
+      "title": "DOJ channels Trump to ask appeals court to allow arch, warning of \"dramatic risks of harm and death\"",
+      "brief": "DOJ channels Trump to ask appeals court to allow arch, warning of \"dramatic risks of harm and death\".",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -129,18 +269,18 @@
       "path": "/us/entity/doj-channels-trump-to-ask-appeals-court-to-allow-arch-warning-of-dramatic-risks/"
     },
     {
-      "id": "now-cluster-united states-early + sherrod",
+      "id": "moving-cluster-united states-back + ohio",
       "title": "WATCH: 'Welcome back.' Ohio's Sherrod Brown sworn in as senator after winning back a seat",
       "brief": "WATCH: 'Welcome back.' Ohio's Sherrod Brown sworn in as senator after winning back a seat.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -150,75 +290,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "PBS NewsHour"
+        "PBS NewsHour",
+        "CBS News"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-09T171418Z_992640941_RC2DKOA5VDHR_RTRMADP_3_USA-CONGRESS-1024x739.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-09T171418Z_992640941_RC2DKOA5VDHR_RTRMADP_3_USA-CONGRESS-1024x739.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/32e9134a-3c66-4f01-a58c-1e6b1e63b00b/thumbnail/1200x630/ffc3e0040c5f6e01941e76d700933cff/ap26349563128531.jpg"
       ],
       "evidence": [
-        {
-          "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
-          "source": "CBS News",
-          "publishedAt": "2026-12-15T16:20:27.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
         {
           "title": "WATCH: 'Welcome back.' Ohio's Sherrod Brown sworn in as senator after winning back a seat",
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-15T16:01:27.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/politics/watch-welcome-back-ohios-sherrod-brown-sworn-in-as-senator-after-winning-back-a-seat?utm_source=lootura.com&ref=lootura.com",
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-09T171418Z_992640941_RC2DKOA5VDHR_RTRMADP_3_USA-CONGRESS-1024x739.jpg"
+        },
+        {
+          "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
+          "source": "CBS News",
+          "publishedAt": "2026-12-15T15:05:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/32e9134a-3c66-4f01-a58c-1e6b1e63b00b/thumbnail/1200x630/ffc3e0040c5f6e01941e76d700933cff/ap26349563128531.jpg"
         }
       ],
       "path": "/us/entity/watch-welcome-back-ohio-s-sherrod-brown-sworn-in-as-senator-after-winning-back-a/"
-    },
-    {
-      "id": "now-cluster-united states-prisoner + swap",
-      "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
-      "brief": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/International/wirestory_80cd80e16240f05f9f13f17ba5768142_4x3_384.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
-          "source": "ABC News",
-          "publishedAt": "2026-12-15T16:18:17.000Z",
-          "sourceUrl": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/International/wirestory_80cd80e16240f05f9f13f17ba5768142_4x3_384.jpg"
-        },
-        {
-          "title": "Russia and Ukraine begin U.S.-mediated prisoner swap",
-          "source": "CBS News",
-          "publishedAt": "2026-12-15T15:35:29.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/russia-and-ukraine-say-major-prisoner-swap-is-underway-exchanging-500-from-each/"
     },
     {
       "id": "moving-cluster-united states-jacky + liang",
@@ -227,12 +322,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 10,
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 73,
@@ -282,12 +377,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
+      "state": "cooling",
+      "stateLabel": "Cooling",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
