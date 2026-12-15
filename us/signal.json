@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-15T07:00:47.644Z",
+  "updatedAt": "2026-12-15T08:00:49.357Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "695,124 links analyzed",
-  "dayScanLabel": "7,922 links scanned in 24h",
+  "ambientPulseLabel": "695,916 links analyzed",
+  "dayScanLabel": "7,914 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -23,12 +23,12 @@
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
     "mode": "now",
-    "state": "active",
-    "stateLabel": "Active",
-    "strength": 26,
-    "sourceCount": 5,
-    "itemCount": 15,
-    "freshness": "7h fresh",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 40,
+    "sourceCount": 7,
+    "itemCount": 17,
+    "freshness": "fresh now",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -39,20 +39,34 @@
     ],
     "isHotNews": false,
     "sources": [
-      "NBC News Politics",
-      "PBS NewsHour",
-      "CBS News",
+      "The Guardian US",
       "The New York Times Politics",
+      "CBS News",
+      "PBS NewsHour",
       "NBC News"
     ],
     "images": [
-      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293667696_nn_haake_g20_261214_S3_1920x1080-ak4ysg.jpg",
-      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20pic2-1024x683.jpg",
-      "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/14/b93bd698-fb0e-4d93-8c8b-25ab3930af69/thumbnail/1200x630/d8b9eba50742314344c4f677c2600d0f/cbsn-fusion-trump-sits-chinas-xi-g20-summit-thumbnail.jpg",
+      "https://i.guim.co.uk/img/media/18fa30949c39d2a580b0f4b6e2d5ba501abf5e15/99_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=c8c10d743f9fe19ed7ca899cf03c2874",
       "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg",
-      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T212512Z_1935285915_RC2X7PAY61WV_RTRMADP_3_G20-SUMMIT-1024x683.jpg"
+      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348627710084-1200x800.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293667696_nn_haake_g20_261214_S3_1920x1080-ak4ysg.jpg",
+      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20pic2-1024x683.jpg"
     ],
     "evidence": [
+      {
+        "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+        "source": "The Guardian US",
+        "publishedAt": "2026-12-15T07:28:25.000Z",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://i.guim.co.uk/img/media/18fa30949c39d2a580b0f4b6e2d5ba501abf5e15/99_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=c8c10d743f9fe19ed7ca899cf03c2874"
+      },
+      {
+        "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-15T07:04:54.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
       {
         "title": "Trump hosts high-stakes G-20 Summit in Florida",
         "source": "NBC News Politics",
@@ -73,20 +87,6 @@
         "publishedAt": "2026-12-14T23:45:59.000Z",
         "sourceUrl": "https://www.cbsnews.com/video/trump-sits-chinas-xi-g20-summit/?utm_source=lootura.com&ref=lootura.com",
         "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/14/b93bd698-fb0e-4d93-8c8b-25ab3930af69/thumbnail/1200x630/d8b9eba50742314344c4f677c2600d0f/cbsn-fusion-trump-sits-chinas-xi-g20-summit-thumbnail.jpg"
-      },
-      {
-        "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-        "source": "The New York Times Politics",
-        "publishedAt": "2026-12-14T23:06:59.000Z",
-        "sourceUrl": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
-        "source": "PBS NewsHour",
-        "publishedAt": "2026-12-14T23:03:41.000Z",
-        "sourceUrl": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T212512Z_1935285915_RC2X7PAY61WV_RTRMADP_3_G20-SUMMIT-1024x683.jpg"
       }
     ],
     "path": "/us/entity/g20-summit-opens-at-trump-s-golf-resort-with-ai-energy-and-trade-on-agenda/"
@@ -99,12 +99,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 26,
-      "sourceCount": 5,
-      "itemCount": 15,
-      "freshness": "7h fresh",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 40,
+      "sourceCount": 7,
+      "itemCount": 17,
+      "freshness": "fresh now",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -115,20 +115,34 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News Politics",
-        "PBS NewsHour",
-        "CBS News",
+        "The Guardian US",
         "The New York Times Politics",
+        "CBS News",
+        "PBS NewsHour",
         "NBC News"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293667696_nn_haake_g20_261214_S3_1920x1080-ak4ysg.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20pic2-1024x683.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/14/b93bd698-fb0e-4d93-8c8b-25ab3930af69/thumbnail/1200x630/d8b9eba50742314344c4f677c2600d0f/cbsn-fusion-trump-sits-chinas-xi-g20-summit-thumbnail.jpg",
+        "https://i.guim.co.uk/img/media/18fa30949c39d2a580b0f4b6e2d5ba501abf5e15/99_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=c8c10d743f9fe19ed7ca899cf03c2874",
         "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T212512Z_1935285915_RC2X7PAY61WV_RTRMADP_3_G20-SUMMIT-1024x683.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348627710084-1200x800.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293667696_nn_haake_g20_261214_S3_1920x1080-ak4ysg.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/g20pic2-1024x683.jpg"
       ],
       "evidence": [
+        {
+          "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-15T07:28:25.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/18fa30949c39d2a580b0f4b6e2d5ba501abf5e15/99_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=c8c10d743f9fe19ed7ca899cf03c2874"
+        },
+        {
+          "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-15T07:04:54.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
         {
           "title": "Trump hosts high-stakes G-20 Summit in Florida",
           "source": "NBC News Politics",
@@ -149,20 +163,6 @@
           "publishedAt": "2026-12-14T23:45:59.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/trump-sits-chinas-xi-g20-summit/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/14/b93bd698-fb0e-4d93-8c8b-25ab3930af69/thumbnail/1200x630/d8b9eba50742314344c4f677c2600d0f/cbsn-fusion-trump-sits-chinas-xi-g20-summit-thumbnail.jpg"
-        },
-        {
-          "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-14T23:06:59.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-14T23:03:41.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T212512Z_1935285915_RC2X7PAY61WV_RTRMADP_3_G20-SUMMIT-1024x683.jpg"
         }
       ],
       "path": "/us/entity/g20-summit-opens-at-trump-s-golf-resort-with-ai-energy-and-trade-on-agenda/"
@@ -179,7 +179,7 @@
       "strength": 16,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -244,7 +244,7 @@
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -290,173 +290,6 @@
       "path": "/us/entity/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools/"
     },
     {
-      "id": "moving-cluster-united states-netanyahu + security",
-      "title": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted",
-      "brief": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 14,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "7h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 80,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News",
-        "The New York Times"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-power-shift-1024x684.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/4c82f263-ff52-49c9-8142-c3079a907693/thumbnail/1200x630/dad50c74aa6497ed29db1f629a30eaaf/cbsn-fusion-israel-launching-probe-into-october-7-security-failures-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-14T23:45:28.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-power-shift-1024x684.jpg"
-        },
-        {
-          "title": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted",
-          "source": "CBS News",
-          "publishedAt": "2026-12-14T22:39:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/israel-launching-probe-into-october-7-security-failures/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/4c82f263-ff52-49c9-8142-c3079a907693/thumbnail/1200x630/dad50c74aa6497ed29db1f629a30eaaf/cbsn-fusion-israel-launching-probe-into-october-7-security-failures-thumbnail.jpg"
-        },
-        {
-          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-14T10:24:59.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/israel-launching-probe-into-october-7-security-failures-protests-break-out-after/"
-    },
-    {
-      "id": "now-cluster-united states-jacky + liang",
-      "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
-      "brief": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/14/multimedia/14met-subway-plea-btqc/14met-subway-plea-btqc-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/14/multimedia/14met-rally-zlfq/14met-rally-zlfq-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-15T03:09:14.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14met-subway-plea-btqc/14met-subway-plea-btqc-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-15T02:39:50.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14met-rally-zlfq/14met-rally-zlfq-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
-          "source": "CBS News",
-          "publishedAt": "2026-12-15T01:00:50.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/17-year-old-pleads-not-guilty-to-murder-in-nyc-subway-attack-on-jacky-liang/"
-    },
-    {
-      "id": "moving-cluster-united states-judge + milwaukee",
-      "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
-      "brief": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "7h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 67,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293062266_nn_sbr_hero_securityguard_mosque_shooting_261214_S3_1920x1080-apdpzd.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-08/260812-mangione-vsb-1605-a67e12.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Parents speak out on hero security guard in Milwaukee mosque shooting",
-          "source": "NBC News",
-          "publishedAt": "2026-12-15T00:04:27.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293062266_nn_sbr_hero_securityguard_mosque_shooting_261214_S3_1920x1080-apdpzd.jpg"
-        },
-        {
-          "title": "Family of slain security guard at Milwaukee Islamic center speaks out",
-          "source": "CBS News",
-          "publishedAt": "2026-12-14T23:24:44.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/family-of-slain-security-guard-at-milwaukee-islamic-center-speaks-out/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
-          "source": "NBC News",
-          "publishedAt": "2026-12-14T20:25:07.475Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-08/260812-mangione-vsb-1605-a67e12.jpg"
-        }
-      ],
-      "path": "/us/entity/family-of-slain-unitedhealthcare-ceo-asks-judge-to-sentence-luigi-mangione-to-li/"
-    },
-    {
       "id": "moving-cluster-united states-james + comey",
       "title": "Judge dismisses classified leak case against former FBI director James Comey",
       "brief": "Judge dismisses classified leak case against former FBI director James Comey.",
@@ -468,7 +301,7 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 67,
@@ -513,6 +346,154 @@
       "path": "/us/entity/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey/"
     },
     {
+      "id": "moving-cluster-united states-milwaukee + security",
+      "title": "Parents speak out on hero security guard in Milwaukee mosque shooting",
+      "brief": "Parents speak out on hero security guard in Milwaukee mosque shooting.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293062266_nn_sbr_hero_securityguard_mosque_shooting_261214_S3_1920x1080-apdpzd.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Parents speak out on hero security guard in Milwaukee mosque shooting",
+          "source": "NBC News",
+          "publishedAt": "2026-12-15T00:04:27.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797293062266_nn_sbr_hero_securityguard_mosque_shooting_261214_S3_1920x1080-apdpzd.jpg"
+        },
+        {
+          "title": "Family of slain security guard at Milwaukee Islamic center speaks out",
+          "source": "CBS News",
+          "publishedAt": "2026-12-14T23:24:44.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/family-of-slain-security-guard-at-milwaukee-islamic-center-speaks-out/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting/"
+    },
+    {
+      "id": "moving-cluster-united states-security + netanyahu",
+      "title": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted",
+      "brief": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-power-shift-1024x684.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/4c82f263-ff52-49c9-8142-c3079a907693/thumbnail/1200x630/dad50c74aa6497ed29db1f629a30eaaf/cbsn-fusion-israel-launching-probe-into-october-7-security-failures-thumbnail.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-14T23:45:28.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-power-shift-1024x684.jpg"
+        },
+        {
+          "title": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted",
+          "source": "CBS News",
+          "publishedAt": "2026-12-14T22:39:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/israel-launching-probe-into-october-7-security-failures/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/4c82f263-ff52-49c9-8142-c3079a907693/thumbnail/1200x630/dad50c74aa6497ed29db1f629a30eaaf/cbsn-fusion-israel-launching-probe-into-october-7-security-failures-thumbnail.jpg"
+        }
+      ],
+      "path": "/us/entity/israel-launching-probe-into-october-7-security-failures-protests-break-out-after/"
+    },
+    {
+      "id": "now-cluster-united states-jacky + liang",
+      "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
+      "brief": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "5h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 63,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times",
+        "CBS News"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/14/multimedia/14met-subway-plea-btqc/14met-subway-plea-btqc-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/14/multimedia/14met-rally-zlfq/14met-rally-zlfq-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-15T03:09:14.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14met-subway-plea-btqc/14met-subway-plea-btqc-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-15T02:39:50.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14met-rally-zlfq/14met-rally-zlfq-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
+          "source": "CBS News",
+          "publishedAt": "2026-12-15T01:00:50.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/17-year-old-pleads-not-guilty-to-murder-in-nyc-subway-attack-on-jacky-liang/"
+    },
+    {
       "id": "now-cluster-united states-oklahoma + woman",
       "title": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
       "brief": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered.",
@@ -524,10 +505,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 60,
+      "alertScore": 54,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -567,10 +548,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -613,10 +594,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -649,52 +630,6 @@
         }
       ],
       "path": "/us/entity/ohio-reports-first-measles-death-in-decades-bringing-u-s-toll-this-year-to-18/"
-    },
-    {
-      "id": "fading-cluster-united states-raoni + metuktire",
-      "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-      "brief": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T183923Z_168020215_RC2FY2A0PAI3_RTRMADP_3_PEOPLE-RAONI-METUKTIRE-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-14T23:23:23.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-14T20:42:08.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-14T183923Z_168020215_RC2FY2A0PAI3_RTRMADP_3_PEOPLE-RAONI-METUKTIRE-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-9/"
     }
   ]
 }
