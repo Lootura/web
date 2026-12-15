@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-15T18:00:48.312Z",
+  "updatedAt": "2026-12-15T19:00:50.560Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "461.595 enlaces analizados",
-  "dayScanLabel": "4.161 enlaces escaneados en 24h",
+  "ambientPulseLabel": "462.011 enlaces analizados",
+  "dayScanLabel": "4.163 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -27,13 +27,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 25,
+      "strength": 24,
       "sourceCount": 3,
       "itemCount": 6,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 97,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -92,9 +92,9 @@
       "path": "/es/entity/ultima-hora-de-la-actualidad-politica-en-directo-el-psoe-reclama-explicaciones-a/"
     },
     {
-      "id": "now-cluster-españa-entre + kallas",
-      "title": "Kallas se reúne con Lapid en Jerusalén y abre una nueva página en la relación entre Israel y la UE",
-      "brief": "Kallas se reúne con Lapid en Jerusalén y abre una nueva página en la relación entre Israel y la UE.",
+      "id": "now-cluster-españa-euskadi + ciberataque",
+      "title": "El ciberataque a Redsys impacta a Euskadi y lleva a la banca a ofrecer otras tarjetas a los afectados",
+      "brief": "El ciberataque a Redsys impacta a Euskadi y lleva a la banca a ofrecer otras tarjetas a los afectados.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -102,43 +102,108 @@
       "stateLabel": "Subiendo",
       "strength": 16,
       "sourceCount": 2,
-      "itemCount": 2,
+      "itemCount": 3,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 79,
       "alertTriggers": [
         "Cruza varias fuentes",
+        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Mundo",
+        "El Diario Vasco",
         "El Correo"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973548965959.jpg"
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/15/1521148372-k0XB-U40890559044LIC-1200x840@Diario%20Vasco.jpg",
+        "https://s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/15/1507790860-R2U2ER3nqgzLy44k4PEhvKJ-1200x840@RC.jpg",
+        "https://s3.ppllstatics.com/rc/www/multimedia/economia/2026/12/15/image_20261215130710-RAK8PEyQtcZjdCOiUvhMoRJ-1200x840@RC.png"
       ],
       "evidence": [
         {
-          "title": "Kallas se reúne con Lapid en Jerusalén y abre una nueva página en la relación entre Israel y la UE",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-15T17:24:41.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/15/6b2170c6e85ece32198b45bd.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973548965959.jpg"
+          "title": "El ciberataque a Redsys impacta a Euskadi y lleva a la banca a ofrecer otras tarjetas a los afectados",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-15T18:04:04.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/banca/ciberataque-redsys-llega-euskadi-lleva-banca-ofrecer-20261215190403-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/15/1521148372-k0XB-U40890559044LIC-1200x840@Diario%20Vasco.jpg"
         },
         {
-          "title": "Kallas se reúne con el ministro de Exteriores israelí en Jerusalén para tratar de relanzar las relaciones entre la UE e Israel",
+          "title": "La banca bloquea miles de tarjetas de crédito tras el ciberataque a Redsys",
           "source": "El Correo",
-          "publishedAt": "2026-12-15T09:55:48.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/europa/kallas-reune-ministro-exteriores-israeli-jerusalen-tratar-20261215105348-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-15T12:38:21.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/banca/banca-bloquea-miles-tarjetas-credito-tras-ciberataque-20261215133821-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/15/1507790860-R2U2ER3nqgzLy44k4PEhvKJ-1200x840@RC.jpg"
+        },
+        {
+          "title": "Otro ciberataque obliga a Indra a desconectar su pasarela de pagos tras el incidente de Redsys",
+          "source": "El Correo",
+          "publishedAt": "2026-12-15T12:08:07.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/empresas/ciberataque-obliga-indra-desconectar-pasarela-pagos-tras-20261215130806-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/rc/www/multimedia/economia/2026/12/15/image_20261215130710-RAK8PEyQtcZjdCOiUvhMoRJ-1200x840@RC.png"
+        }
+      ],
+      "path": "/es/entity/el-ciberataque-a-redsys-impacta-a-euskadi-y-lleva-a-la-banca-a-ofrecer-otras-tar/"
+    },
+    {
+      "id": "now-cluster-españa-kitchen + fernandez",
+      "title": "Las claves de la sentencia Kitchen: el espionaje a Bárcenas desde Interior y las pruebas que condenan a Fernández Díaz",
+      "brief": "Las claves de la sentencia Kitchen: el espionaje a Bárcenas desde Interior y las pruebas que condenan a Fernández Díaz.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/OF62HLYDU5AULGO3GWMBLATCAY.jpg?auth=58830a4b9bd2a43e2c244fc703a62c85947e6ae414d6af2f5ac0bec7a903ea95",
+        "https://imagenes.elpais.com/resizer/v2/6RA5YM3CANE4NJ7V5YWVO5DIE4.jpg?auth=3ae614e2627b4899045a6cc535c93ad370b264019ce5ced72d1478d5fdf90931"
+      ],
+      "evidence": [
+        {
+          "title": "De Fernández Díaz a Villarejo: los condenados por la Operación Kitchen, uno a uno",
+          "source": "El País",
+          "publishedAt": "2026-12-15T17:57:20.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-15/de-fernandez-diaz-a-villarejo-los-condenados-por-la-operacion-kitchen-uno-a-uno.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/OF62HLYDU5AULGO3GWMBLATCAY.jpg?auth=58830a4b9bd2a43e2c244fc703a62c85947e6ae414d6af2f5ac0bec7a903ea95"
+        },
+        {
+          "title": "Las anotaciones de las agendas de Villarejo, claves para condenar en Kitchen: “Llamada sistemática del ministro sobre Bárcenas”",
+          "source": "El País",
+          "publishedAt": "2026-12-15T17:11:00.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-15/las-anotaciones-de-las-agendas-de-villarejo-claves-para-condenar-en-kitchen-llamada-sistematica-del-ministro-sobre-barcenas.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/6RA5YM3CANE4NJ7V5YWVO5DIE4.jpg?auth=3ae614e2627b4899045a6cc535c93ad370b264019ce5ced72d1478d5fdf90931"
+        },
+        {
+          "title": "Las claves de la sentencia Kitchen: el espionaje a Bárcenas desde Interior y las pruebas que condenan a Fernández Díaz",
+          "source": "El Correo",
+          "publishedAt": "2026-12-15T14:59:56.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/claves-setencia-kitchen-espionaje-barcenas-interior-pruebas-20261215152829-ntrc.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         }
       ],
-      "path": "/es/entity/kallas-se-reune-con-lapid-en-jerusalen-y-abre-una-nueva-pagina-en-la-relacion-en/"
+      "path": "/es/entity/las-claves-de-la-sentencia-kitchen-el-espionaje-a-barcenas-desde-interior-y-las/"
     },
     {
-      "id": "now-cluster-españa-tres + contra",
+      "id": "now-cluster-españa-tres + centro",
       "title": "Denunciado por atentar contra la dignidad humana el centro comercial coruñés que tuvo a tres mujeres 53 horas con la mano en un Fiat",
       "brief": "Denunciado por atentar contra la dignidad humana el centro comercial coruñés que tuvo a tres mujeres 53 horas con la mano en un Fiat.",
       "whyItMatters": "",
@@ -146,10 +211,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -185,52 +250,6 @@
       "path": "/es/entity/denunciado-por-atentar-contra-la-dignidad-humana-el-centro-comercial-corunes-que/"
     },
     {
-      "id": "now-cluster-españa-kitchen + fernandez",
-      "title": "Las claves de la sentencia Kitchen: el espionaje a Bárcenas desde Interior y las pruebas que condenan a Fernández Díaz",
-      "brief": "Las claves de la sentencia Kitchen: el espionaje a Bárcenas desde Interior y las pruebas que condenan a Fernández Díaz.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/6RA5YM3CANE4NJ7V5YWVO5DIE4.jpg?auth=3ae614e2627b4899045a6cc535c93ad370b264019ce5ced72d1478d5fdf90931"
-      ],
-      "evidence": [
-        {
-          "title": "Las anotaciones de las agendas de Villarejo, claves para condenar en Kitchen: “Llamada sistemática del ministro sobre Bárcenas”",
-          "source": "El País",
-          "publishedAt": "2026-12-15T17:11:00.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-15/las-anotaciones-de-las-agendas-de-villarejo-claves-para-condenar-en-kitchen-llamada-sistematica-del-ministro-sobre-barcenas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/6RA5YM3CANE4NJ7V5YWVO5DIE4.jpg?auth=3ae614e2627b4899045a6cc535c93ad370b264019ce5ced72d1478d5fdf90931"
-        },
-        {
-          "title": "Las claves de la sentencia Kitchen: el espionaje a Bárcenas desde Interior y las pruebas que condenan a Fernández Díaz",
-          "source": "El Correo",
-          "publishedAt": "2026-12-15T14:59:56.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/claves-setencia-kitchen-espionaje-barcenas-interior-pruebas-20261215152829-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/las-claves-de-la-sentencia-kitchen-el-espionaje-a-barcenas-desde-interior-y-las/"
-    },
-    {
       "id": "now-cluster-españa-sanidad + bizkaia",
       "title": "El PNV se queda solo y las deducciones a la sanidad privada caen de la reforma fiscal de Bizkaia",
       "brief": "El PNV se queda solo y las deducciones a la sanidad privada caen de la reforma fiscal de Bizkaia.",
@@ -242,7 +261,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -279,7 +298,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -323,7 +342,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -367,13 +386,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -411,10 +430,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 55,
@@ -465,10 +484,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -503,52 +522,6 @@
       "path": "/es/entity/el-planton-del-pse-en-el-homenaje-a-leizaola-abre-otra-brecha-con-el-pnv-por-el/"
     },
     {
-      "id": "fading-cluster-españa-juez + calama",
-      "title": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe",
-      "brief": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/HLNOZ6KBSNHLTMFFRSWLSLWFQQ.jpg?auth=554ef1c2429bbeb967be392963400053e0012504cef64a892a8bae51a0c8ec41",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/06/17912812178342.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El juez Calama autoriza a Zapatero a hacer su propio peritaje de las joyas",
-          "source": "El País",
-          "publishedAt": "2026-12-15T13:39:52.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-15/el-juez-calama-autoriza-a-zapatero-a-hacer-su-propio-peritaje-de-las-joyas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/HLNOZ6KBSNHLTMFFRSWLSLWFQQ.jpg?auth=554ef1c2429bbeb967be392963400053e0012504cef64a892a8bae51a0c8ec41"
-        },
-        {
-          "title": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-15T13:30:02.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/15/6b213cb9e4d4d8a2418b45ae.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/06/17912812178342.jpg"
-        }
-      ],
-      "path": "/es/entity/el-juez-calama-autoriza-a-los-peritos-de-zapatero-a-examinar-las-joyas-para-elab/"
-    },
-    {
       "id": "fading-cluster-españa-carcel + tener",
       "title": "Rebajan de 28 a 20 años la petición de cárcel para el acusado de Lasarte que ofrecía a su pareja «dormida» para tener sexo",
       "brief": "Rebajan de 28 a 20 años la petición de cárcel para el acusado de Lasarte que ofrecía a su pareja «dormida» para tener sexo.",
@@ -560,10 +533,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
