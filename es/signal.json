@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-16T06:00:49.452Z",
+  "updatedAt": "2026-12-16T07:00:48.360Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "466.554 enlaces analizados",
-  "dayScanLabel": "4.127 enlaces escaneados en 24h",
+  "ambientPulseLabel": "466.966 enlaces analizados",
+  "dayScanLabel": "4.129 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,7 +19,63 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-casi + osakidetza",
+      "id": "now-cluster-españa-navidad + feijoo",
+      "title": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
+      "brief": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/Y2KOYJ762RDOBMHV6LIAHE37M4.jpg?auth=248baeb87431dc59ee04f9de565553ec5a01367eaa193eb822abbf49c3dc07f8",
+        "https://e01-phantom-elmundo.uecdn.es/c8617eff07805960857073d327f0f9f2/f/webp/assets/multimedia/imagenes/2026/12/15/17973682612769.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "¿Quiénes son las nuevas escuderas de Feijóo que supervisan su aterrizaje en Moncloa?",
+          "source": "El Correo",
+          "publishedAt": "2026-12-16T06:20:46.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/nuevas-escuderas-feijoo-monitorizan-aterrizaje-moncloa-20261216003349-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
+          "source": "El País",
+          "publishedAt": "2026-12-15T21:21:12.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-15/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-aplicamos-la-prioridad-humana.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/Y2KOYJ762RDOBMHV6LIAHE37M4.jpg?auth=248baeb87431dc59ee04f9de565553ec5a01367eaa193eb822abbf49c3dc07f8"
+        },
+        {
+          "title": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-15T20:58:37.000Z",
+          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/c8617eff07805960857073d327f0f9f2/f/webp/assets/multimedia/imagenes/2026/12/15/17973682612769.jpg"
+        }
+      ],
+      "path": "/es/entity/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-apl/"
+    },
+    {
+      "id": "now-cluster-españa-osakidetza + vacunas",
       "title": "Osakidetza inocula a 6 vizcaínos vacunas del covid que llevaban casi un año caducadas",
       "brief": "Osakidetza inocula a 6 vizcaínos vacunas del covid que llevaban casi un año caducadas.",
       "whyItMatters": "",
@@ -27,10 +83,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -71,19 +127,18 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 15,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 74,
+      "alertScore": 66,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
+        "Gana volumen rápido"
       ],
       "isHotNews": false,
       "sources": [
@@ -129,53 +184,6 @@
       "path": "/es/entity/gabriel-jesus-fulmina-los-suenos-del-zaragoza-con-un-doblete-de-cabeza-y-mete-al/"
     },
     {
-      "id": "moving-cluster-españa-alex + pretti",
-      "title": "Un agente federal es acusado de asesinato en segundo grado por la muerte de Alex Pretti en Minneapolis",
-      "brief": "Un agente federal es acusado de asesinato en segundo grado por la muerte de Alex Pretti en Minneapolis.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/356ba69d288ee0f438472df9e8843302/crop/2x0/1600x1066/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/15/17973682579911.jpg",
-        "https://imagenes.elpais.com/resizer/v2/PR7U36NQW5KZ5PEYTAXXRVTV6A.jpg?auth=d48286989e97f2bc62c075a3614f9ad7b279912fdd44b9f3d4d32ecf15eeee44"
-      ],
-      "evidence": [
-        {
-          "title": "Un agente federal, acusado del asesinato de Alex Pretti en Minneapolis",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-15T21:00:36.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/15/6b21a9ebe9cf4abe558b458e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/356ba69d288ee0f438472df9e8843302/crop/2x0/1600x1066/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/15/17973682579911.jpg"
-        },
-        {
-          "title": "Un agente federal es acusado de asesinato en segundo grado por la muerte de Alex Pretti en Minneapolis",
-          "source": "El País",
-          "publishedAt": "2026-12-15T20:03:31.000Z",
-          "sourceUrl": "https://elpais.com/us/migracion/2026-12-15/el-agente-federal-que-mato-a-alex-pretti-en-minneapolis-es-acusado-de-asesinato-en-segundo-grado.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/PR7U36NQW5KZ5PEYTAXXRVTV6A.jpg?auth=d48286989e97f2bc62c075a3614f9ad7b279912fdd44b9f3d4d32ecf15eeee44"
-        }
-      ],
-      "path": "/es/entity/un-agente-federal-es-acusado-de-asesinato-en-segundo-grado-por-la-muerte-de-alex/"
-    },
-    {
       "id": "now-cluster-españa-trump + presidente",
       "title": "Agua de marca Trump y suites a 900 dólares la noche en su resort: así se lucra el presidente de Estados Unidos con el G-20",
       "brief": "Agua de marca Trump y suites a 900 dólares la noche en su resort: así se lucra el presidente de Estados Unidos con el G-20.",
@@ -184,10 +192,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -221,52 +229,6 @@
         }
       ],
       "path": "/es/entity/agua-de-marca-trump-y-suites-a-900-dolares-la-noche-en-su-resort-asi-se-lucra-el/"
-    },
-    {
-      "id": "now-cluster-españa-navidad + feijoo",
-      "title": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
-      "brief": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/Y2KOYJ762RDOBMHV6LIAHE37M4.jpg?auth=248baeb87431dc59ee04f9de565553ec5a01367eaa193eb822abbf49c3dc07f8",
-        "https://e01-phantom-elmundo.uecdn.es/c8617eff07805960857073d327f0f9f2/f/webp/assets/multimedia/imagenes/2026/12/15/17973682612769.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
-          "source": "El País",
-          "publishedAt": "2026-12-15T21:21:12.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-15/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-aplicamos-la-prioridad-humana.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/Y2KOYJ762RDOBMHV6LIAHE37M4.jpg?auth=248baeb87431dc59ee04f9de565553ec5a01367eaa193eb822abbf49c3dc07f8"
-        },
-        {
-          "title": "El brindis de la victoria entre Feijóo y Ayuso: \"Vas a ser el mejor presidente. Ayudarte será ayudar a España\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-15T20:58:37.000Z",
-          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/15/6b21a2e0fdddff30428b459f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/c8617eff07805960857073d327f0f9f2/f/webp/assets/multimedia/imagenes/2026/12/15/17973682612769.jpg"
-        }
-      ],
-      "path": "/es/entity/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-apl/"
     }
   ]
 }
