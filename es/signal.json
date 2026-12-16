@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-16T15:00:49.163Z",
+  "updatedAt": "2026-12-16T16:00:48.383Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "470.308 enlaces analizados",
-  "dayScanLabel": "4.171 enlaces escaneados en 24h",
+  "ambientPulseLabel": "470.726 enlaces analizados",
+  "dayScanLabel": "4.172 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,75 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-rajoy + kitchen",
-      "title": "Rajoy apela al respeto institucional tras la condena por la 'Kitchen' y da por zanjado el castigo político",
-      "brief": "Rajoy apela al respeto institucional tras la condena por la 'Kitchen' y da por zanjado el castigo político.",
+      "id": "now-cluster-españa-entradas + concierto",
+      "title": "Caótica compra de entradas para el concierto de Supersubmarina: «Ha sido una vergüenza, me han echado de la cola virtual tras una hora de espera»",
+      "brief": "Caótica compra de entradas para el concierto de Supersubmarina: «Ha sido una vergüenza, me han echado de la cola virtual tras una hora de espera».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 5,
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
       "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://e01-phantom-elmundo.uecdn.es/d1ae7070bdbc5869b21c82954437f74b/f/webp/assets/multimedia/imagenes/2026/12/16/17974296110244.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Agotadas las entradas para el único concierto de vuelta a los escenarios de Supersubmarina",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-16T14:05:15.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/musica/2026/12/16/6b229929e9cf4a9d578b457e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/d1ae7070bdbc5869b21c82954437f74b/f/webp/assets/multimedia/imagenes/2026/12/16/17974296110244.jpg"
+        },
+        {
+          "title": "Caótica compra de entradas para el concierto de Supersubmarina: «Ha sido una vergüenza, me han echado de la cola virtual tras una hora de espera»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-16T12:38:57.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/musica/compra-entradas-concierto-especial-supersubmarina-movistar-arena-madrid-20261216115131-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La Oreja de Van Gogh activa la preventa de entradas para su concierto en el Royal Albert Hall",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-16T12:13:49.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/musica/historico-concierto-oreja-van-gogh-royal-albert-20261216123044-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/caotica-compra-de-entradas-para-el-concierto-de-supersubmarina-ha-sido-una-vergu/"
+    },
+    {
+      "id": "moving-cluster-españa-entre + rajoy",
+      "title": "Última hora de la actualidad política, en directo | Rajoy: “Respeto las decisiones de los tribunales, me parezcan bien o me parezcan mal”",
+      "brief": "Última hora de la actualidad política, en directo | Rajoy: “Respeto las decisiones de los tribunales, me parezcan bien o me parezcan mal”.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 11,
+      "sourceCount": 2,
+      "itemCount": 4,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 77,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -42,8 +96,7 @@
       "isHotNews": false,
       "sources": [
         "El País",
-        "El Correo",
-        "El Mundo"
+        "El Correo"
       ],
       "images": [
         "https://imagenes.elpais.com/resizer/v2/LNTKGI5EGBGBHIZMBW43RMINZ4.JPG?auth=91fc45cef60801b8443f0c79ff38764ddded1063113ac25f7b3f3afdb9f34b90",
@@ -74,13 +127,6 @@
           "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/16/rajoy-reaccion-kiHH-U40903462550R0C-1200x840@El%20Correo.jpg"
         },
         {
-          "title": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-16T11:34:11.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
           "title": "El PSOE pedirá que Fernández Díaz entre ya en prisión tras su condena por la 'Kitchen'",
           "source": "El Correo",
           "publishedAt": "2026-12-16T10:12:24.000Z",
@@ -88,75 +134,105 @@
           "image": "https://s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/16/fernandez-diaz-U40899897907it-1200x840@RC.jpg"
         }
       ],
-      "path": "/es/entity/rajoy-apela-al-respeto-institucional-tras-la-condena-por-la-kitchen-y-da-por-zan/"
+      "path": "/es/entity/ultima-hora-de-la-actualidad-politica-en-directo-rajoy-respeto-las-decisiones-de/"
     },
     {
-      "id": "now-cluster-españa-entradas + concierto",
-      "title": "Caótica compra de entradas para el concierto de Supersubmarina: «Ha sido una vergüenza, me han echado de la cola virtual tras una hora de espera»",
-      "brief": "Caótica compra de entradas para el concierto de Supersubmarina: «Ha sido una vergüenza, me han echado de la cola virtual tras una hora de espera».",
+      "id": "now-cluster-españa-fiscalia + peticiones",
+      "title": "La Fiscalía admite que rebaja las peticiones de penas para que los juicios rápidos se celebren sin los acusados",
+      "brief": "La Fiscalía admite que rebaja las peticiones de penas para que los juicios rápidos se celebren sin los acusados.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 4,
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Mundo",
         "El Diario Vasco",
-        "El País"
+        "El Correo"
       ],
       "images": [
-        "https://e01-phantom-elmundo.uecdn.es/d1ae7070bdbc5869b21c82954437f74b/f/webp/assets/multimedia/imagenes/2026/12/16/17974296110244.jpg",
-        "https://imagenes.elpais.com/resizer/v2/EDFJXK2MXBG6NGSSZUI74PWLGU.jpg?auth=2f29db8f0586eb75865458864a0019a068da304366d38f0dde5e730a044a4601"
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/16/web2026.12.16%20Justizia-Fiskal%20Nagusia%20(8)-U201400157647Xf-RnIaRnHbh9QbUDYxs2BvTPL-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
         {
-          "title": "Agotadas las entradas para el único concierto de vuelta a los escenarios de Supersubmarina",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-16T14:05:15.000Z",
-          "sourceUrl": "https://www.elmundo.es/cultura/musica/2026/12/16/6b229929e9cf4a9d578b457e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/d1ae7070bdbc5869b21c82954437f74b/f/webp/assets/multimedia/imagenes/2026/12/16/17974296110244.jpg"
-        },
-        {
-          "title": "Caótica compra de entradas para el concierto de Supersubmarina: «Ha sido una vergüenza, me han echado de la cola virtual tras una hora de espera»",
+          "title": "La Fiscalía admite que rebaja las peticiones de penas para que los juicios rápidos se celebren sin los acusados",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-16T12:38:57.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/musica/compra-entradas-concierto-especial-supersubmarina-movistar-arena-madrid-20261216115131-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-16T15:35:44.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/fiscalia-admite-rebaja-peticiones-penas-juicios-rapidos-acusados-20261216163518-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/16/web2026.12.16%20Justizia-Fiskal%20Nagusia%20(8)-U201400157647Xf-RnIaRnHbh9QbUDYxs2BvTPL-1200x840@Diario%20Vasco.jpg"
         },
         {
-          "title": "La Oreja de Van Gogh activa la preventa de entradas para su concierto en el Royal Albert Hall",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-16T12:13:49.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/musica/historico-concierto-oreja-van-gogh-royal-albert-20261216123044-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "title": "Los fiscales vascos rebajan peticiones de pena en juicios rápidos para poder celebrarlos sin el acusado y evitar más retrasos",
+          "source": "El Correo",
+          "publishedAt": "2026-12-16T12:49:14.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/fiscales-vascos-rebajan-peticiones-pena-juicios-rapidos-20261216134309-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Supersubmarina agota las entradas de su concierto de regreso en menos de dos horas",
-          "source": "El País",
-          "publishedAt": "2026-12-16T11:27:58.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-16/supersubmarina-agota-las-entradas-de-su-concierto-de-regreso-en-menos-de-dos-horas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/EDFJXK2MXBG6NGSSZUI74PWLGU.jpg?auth=2f29db8f0586eb75865458864a0019a068da304366d38f0dde5e730a044a4601"
         }
       ],
-      "path": "/es/entity/caotica-compra-de-entradas-para-el-concierto-de-supersubmarina-ha-sido-una-vergu/"
+      "path": "/es/entity/la-fiscalia-admite-que-rebaja-las-peticiones-de-penas-para-que-los-juicios-rapid/"
     },
     {
-      "id": "now-cluster-españa-ante + louzan",
-      "title": "Louzán, ante su Asamblea más complicada, se defiende de su sobresueldo de Novanet: \"Es una campaña de quienes sumieron en tinieblas al fútbol español\"",
-      "brief": "Louzán, ante su Asamblea más complicada, se defiende de su sobresueldo de Novanet: \"Es una campaña de quienes sumieron en tinieblas al fútbol español\".",
+      "id": "now-cluster-españa-nacho + vidal",
+      "title": "Detenido el actor porno Nacho Vidal como presunto autor de una agresión sexual",
+      "brief": "Detenido el actor porno Nacho Vidal como presunto autor de una agresión sexual.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/W6KDEART75F5BOVV6HH5XVD3KA.jpg?auth=d15acce3901ae9e66ee209f7e857b7c45277ad5d26b356efe9b05588616875b0",
+        "https://e01-phantom-elmundo.uecdn.es/78601f367dca9dfdcb5c3845b3b588f8/f/webp/assets/multimedia/imagenes/2023/05/09/16836329268161.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Detenido el actor porno Nacho Vidal como presunto autor de una agresión sexual",
+          "source": "El País",
+          "publishedAt": "2026-12-16T15:34:03.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-16/detenido-el-actor-porno-nacho-vidal-por-una-agresion-sexual.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/W6KDEART75F5BOVV6HH5XVD3KA.jpg?auth=d15acce3901ae9e66ee209f7e857b7c45277ad5d26b356efe9b05588616875b0"
+        },
+        {
+          "title": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-16T15:23:08.000Z",
+          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/78601f367dca9dfdcb5c3845b3b588f8/f/webp/assets/multimedia/imagenes/2023/05/09/16836329268161.jpg"
+        }
+      ],
+      "path": "/es/entity/detenido-el-actor-porno-nacho-vidal-como-presunto-autor-de-una-agresion-sexual/"
+    },
+    {
+      "id": "now-cluster-españa-arabia + saudi",
+      "title": "CAF se adjudica un contrato de hasta 600 millones en Arabia Saudí",
+      "brief": "CAF se adjudica un contrato de hasta 600 millones en Arabia Saudí.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -165,10 +241,54 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "CAF se adjudica un contrato de hasta 600 millones en Arabia Saudí",
+          "source": "El Correo",
+          "publishedAt": "2026-12-16T14:53:16.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/caf-adjudica-contrato-600-millones-arabia-saudi-20261216155232-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "CAF arranca un contrato de 600 millones de euros en Arabia Saudí",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-16T14:51:55.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/empresas/guipuzcoanas/caf-arranca-contrato-600-millones-arabia-saudi-20261216154855-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/caf-se-adjudica-un-contrato-de-hasta-600-millones-en-arabia-saudi/"
+    },
+    {
+      "id": "moving-cluster-españa-ante + louzan",
+      "title": "Louzán, ante su Asamblea más complicada, se defiende de su sobresueldo de Novanet: \"Es una campaña de quienes sumieron en tinieblas al fútbol español\"",
+      "brief": "Louzán, ante su Asamblea más complicada, se defiende de su sobresueldo de Novanet: \"Es una campaña de quienes sumieron en tinieblas al fútbol español\".",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -201,21 +321,21 @@
       "path": "/es/entity/louzan-ante-su-asamblea-mas-complicada-se-defiende-de-su-sobresueldo-de-novanet/"
     },
     {
-      "id": "now-cluster-españa-euskadi + coche",
+      "id": "moving-cluster-españa-euskadi + coche",
       "title": "Un coche a nombre de terceros, clave para poder encontrar en Euskadi a una bebé sustraída en Avilés",
       "brief": "Un coche a nombre de terceros, clave para poder encontrar en Euskadi a una bebé sustraída en Avilés.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -253,13 +373,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -292,117 +412,23 @@
       "path": "/es/entity/la-espanola-maria-jesus-lamas-elegida-para-dirigir-la-agencia-europea-del-medica/"
     },
     {
-      "id": "moving-cluster-españa-pasqual + maragall",
-      "title": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
-      "brief": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\".",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974164149691.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
-          "source": "El País",
-          "publishedAt": "2026-12-16T12:04:02.000Z",
-          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-16T10:37:47.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974164149691.jpg"
-        }
-      ],
-      "path": "/es/entity/largas-colas-en-barcelona-para-despedir-a-pasqual-maragall-en-el-palau-de-la-gen/"
-    },
-    {
-      "id": "moving-cluster-españa-hasta + feijoo",
-      "title": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
-      "brief": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974214723274.jpg",
-        "https://imagenes.elpais.com/resizer/v2/43VXPIU6RZNLFM7XMQNLKYQLPI.jpg?auth=c6ee813904b42dc67257e9daeb16f739d0d8cb3048cb056a0d7e3559942f0ebe"
-      ],
-      "evidence": [
-        {
-          "title": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-16T11:49:40.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974214723274.jpg"
-        },
-        {
-          "title": "Bruselas prorroga las sanciones a Venezuela hasta el 31 de enero para dar tiempo a Feijóo",
-          "source": "El País",
-          "publishedAt": "2026-12-16T11:17:27.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/43VXPIU6RZNLFM7XMQNLKYQLPI.jpg?auth=c6ee813904b42dc67257e9daeb16f739d0d8cb3048cb056a0d7e3559942f0ebe"
-        }
-      ],
-      "path": "/es/entity/bruselas-prorroga-las-sanciones-a-delcy-rodriguez-hasta-el-31-de-enero-y-el-gobi/"
-    },
-    {
-      "id": "moving-cluster-españa-andueza + historia",
+      "id": "fading-cluster-españa-andueza + historia",
       "title": "Andueza acusa al PNV de «trampear» la historia y le avisa de que el PSE es «socio, no lacayo»",
       "brief": "Andueza acusa al PNV de «trampear» la historia y le avisa de que el PSE es «socio, no lacayo».",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
