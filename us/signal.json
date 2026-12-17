@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-17T01:00:48.186Z",
+  "updatedAt": "2026-12-17T02:00:49.258Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "728,358 links analyzed",
-  "dayScanLabel": "7,954 links scanned in 24h",
+  "ambientPulseLabel": "729,152 links analyzed",
+  "dayScanLabel": "7,957 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -30,7 +30,7 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -83,10 +83,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -140,10 +140,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -189,9 +189,9 @@
       "path": "/us/entity/news-wrap-supreme-court-will-hear-trump-s-appeal-of-e-jean-carroll-judgment/"
     },
     {
-      "id": "now-cluster-united states-trump + congress",
-      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-      "brief": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "id": "now-cluster-united states-activity + reports",
+      "title": "Resy reports major outage of computer systems due to ‘suspicious activity’",
+      "brief": "Resy reports major outage of computer systems due to ‘suspicious activity’.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -199,11 +199,58 @@
       "stateLabel": "Rising",
       "strength": 16,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresh",
+      "itemCount": 2,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times",
+        "NBC News"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-restaurant-ew-433p-ac2efc.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-17T01:57:56.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png"
+        },
+        {
+          "title": "Resy reports major outage of computer systems due to ‘suspicious activity’",
+          "source": "NBC News",
+          "publishedAt": "2026-12-16T21:44:02.000Z",
+          "sourceUrl": "https://www.nbcnews.com/tech/security/resy-reports-major-outage-computer-systems-due-suspicious-activity-rcna615045?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-restaurant-ew-433p-ac2efc.jpg"
+        }
+      ],
+      "path": "/us/entity/resy-reports-major-outage-of-computer-systems-due-to-suspicious-activity/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + congress",
+      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "brief": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 73,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -253,10 +300,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -290,53 +337,6 @@
         }
       ],
       "path": "/us/entity/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws/"
-    },
-    {
-      "id": "moving-cluster-united states-nvidia + investigation",
-      "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-      "brief": "Letitia James, NY Attorney General, Opens Nvidia Investigation.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T201412Z_1460203467_RC20GOAK3KKO_RTRMADP_3_IHG-NEW-YORK-HOTEL-LAWSUIT-1200x800.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-16T21:30:46.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "AP report: New York attorney general is investigating Nvidia",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-16T20:48:01.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T201412Z_1460203467_RC20GOAK3KKO_RTRMADP_3_IHG-NEW-YORK-HOTEL-LAWSUIT-1200x800.jpg"
-        }
-      ],
-      "path": "/us/entity/letitia-james-ny-attorney-general-opens-nvidia-investigation/"
     }
   ]
 }
