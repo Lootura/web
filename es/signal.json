@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-17T22:00:47.804Z",
+  "updatedAt": "2026-12-17T23:00:48.338Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "483.250 enlaces analizados",
-  "dayScanLabel": "4.180 enlaces escaneados en 24h",
+  "ambientPulseLabel": "483.666 enlaces analizados",
+  "dayScanLabel": "4.171 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -27,10 +27,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -82,10 +82,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -138,13 +138,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -191,12 +191,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 10,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -240,64 +240,18 @@
       "path": "/es/entity/los-reyes-llegan-en-barco-a-su-visita-a-albaola/"
     },
     {
-      "id": "now-cluster-españa-navidad + otros",
-      "title": "La emotiva campaña de Navidad de Iberia: «La prioridad a veces debería ser la de otros»",
-      "brief": "La emotiva campaña de Navidad de Iberia: «La prioridad a veces debería ser la de otros».",
+      "id": "now-cluster-españa-estrella + belen",
+      "title": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
+      "brief": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/6K4Q7B2O2JDC7OQ5IIAKKUUTUY.png?auth=6d172dcc6a27a8a9adb49bac7066df892289be8b5632adf19e21a6ddc32c1d0b"
-      ],
-      "evidence": [
-        {
-          "title": "La emotiva campaña de Navidad de Iberia: «La prioridad a veces debería ser la de otros»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T19:15:43.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/emotiva-campana-navidad-iberia-prioridad-veces-deberia-20261217201543-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El emotivo y viral anuncio navideño de Iberia: “La prioridad, a veces, debería ser la de otros”",
-          "source": "El País",
-          "publishedAt": "2026-12-17T15:30:12.000Z",
-          "sourceUrl": "https://elpais.com/television/2026-12-17/el-emotivo-y-viral-anuncio-navideno-de-iberia-la-prioridad-a-veces-deberia-ser-la-de-otros.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/6K4Q7B2O2JDC7OQ5IIAKKUUTUY.png?auth=6d172dcc6a27a8a9adb49bac7066df892289be8b5632adf19e21a6ddc32c1d0b"
-        }
-      ],
-      "path": "/es/entity/la-emotiva-campana-de-navidad-de-iberia-la-prioridad-a-veces-deberia-ser-la-de-o/"
-    },
-    {
-      "id": "moving-cluster-españa-estrella + belen",
-      "title": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
-      "brief": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -333,18 +287,18 @@
       "path": "/es/entity/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-in/"
     },
     {
-      "id": "moving-cluster-españa-trump + veto",
+      "id": "moving-cluster-españa-entre + veto",
       "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
       "brief": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
+      "state": "active",
+      "stateLabel": "Activa",
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -386,12 +340,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
+      "state": "active",
+      "stateLabel": "Activa",
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -424,9 +378,55 @@
       "path": "/es/entity/herbie-hancock-branford-marsalis-y-ibrahim-maalouf-en-el-jazzaldia-donostiarra/"
     },
     {
-      "id": "fading-cluster-españa-detenido + exciclista",
-      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
-      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
+      "id": "moving-cluster-españa-vasco + euskadi",
+      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T18:14:14.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:38:42.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
+    },
+    {
+      "id": "fading-cluster-españa-empresa + automotive",
+      "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
+      "brief": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones.",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
@@ -436,6 +436,51 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T17:39:33.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/cie-automotive-compra-825-empresa-brasilena-millones-20261217183933-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
+        },
+        {
+          "title": "CIE Automotive compra la brasileña Paranoá",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T17:07:41.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/empresas/cie-automotive-compra-brasilena-paranoa-20261217180741-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/cie-automotive-compra-el-82-5-de-una-empresa-brasilena-por-37-millones/"
+    },
+    {
+      "id": "fading-cluster-españa-detenido + exciclista",
+      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
+      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -470,51 +515,6 @@
       "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
     },
     {
-      "id": "fading-cluster-españa-empresa + automotive",
-      "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
-      "brief": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T17:39:33.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/cie-automotive-compra-825-empresa-brasilena-millones-20261217183933-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
-        },
-        {
-          "title": "CIE Automotive compra la brasileña Paranoá",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T17:07:41.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/empresas/cie-automotive-compra-brasilena-paranoa-20261217180741-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/cie-automotive-compra-el-82-5-de-una-empresa-brasilena-por-37-millones/"
-    },
-    {
       "id": "fading-cluster-españa-contra + presupuestos",
       "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
       "brief": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE».",
@@ -526,7 +526,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "11h fresca",
+      "freshness": "12h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -572,7 +572,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresca",
+      "freshness": "11h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
