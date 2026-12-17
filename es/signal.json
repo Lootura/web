@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-17T19:00:50.209Z",
+  "updatedAt": "2026-12-17T20:00:48.762Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "482.001 enlaces analizados",
-  "dayScanLabel": "4.188 enlaces escaneados en 24h",
+  "ambientPulseLabel": "482.422 enlaces analizados",
+  "dayScanLabel": "4.192 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,76 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-trump + epstein",
-      "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-      "brief": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor.",
+      "id": "now-cluster-españa-contra + letizia",
+      "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
+      "brief": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 4,
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 3,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065073849.jpg",
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/17/reyes-chefs2-U201481921629aOF-U40930783546T0E-1200x840@Diario%20Vasco.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "Simpatizantes 'abertzales' protestan contra Felipe VI y Letizia en su visita al puerto de Pasajes que protegió Felipe III",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T19:41:24.000Z",
+          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/17/6b23c501e4d4d8fa3a8b459a.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065073849.jpg"
+        },
+        {
+          "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T17:12:22.000Z",
+          "sourceUrl": "https://www.diariovasco.com/san-sebastian/menu-restaurante-apar-felipe-letizia-reyes-alcachofas-rape-sidra-20261217175902-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Felipe VI y Letizia se empapan de la innovación gastronómica del GOe",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T16:18:02.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/felipe-letizia-aprenden-innovacion-gastronomica-goe-20261217171802-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/17/reyes-chefs2-U201481921629aOF-U40930783546T0E-1200x840@Diario%20Vasco.jpeg"
+        }
+      ],
+      "path": "/es/entity/el-especial-menu-del-que-han-disfrutado-felipe-vi-y-letizia-en-el-apar-alcachofa/"
+    },
+    {
+      "id": "moving-cluster-españa-trump + caso",
+      "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+      "brief": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -42,8 +97,7 @@
       "isHotNews": false,
       "sources": [
         "El País",
-        "El Mundo",
-        "El Correo"
+        "El Mundo"
       ],
       "images": [
         "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93",
@@ -70,21 +124,14 @@
           "publishedAt": "2026-12-17T14:17:45.000Z",
           "sourceUrl": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Trump se enfrenta a los republicanos y veta una nueva ley de transparencia sobre Epstein",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T07:07:41.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/trump-enfrenta-republicanos-veta-nueva-ley-transparencia-20261217074901-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
-      "path": "/es/entity/trump-veta-la-ley-que-buscaba-forzar-la-publicacion-de-los-archivos-de-epstein-p/"
+      "path": "/es/entity/el-congreso-de-ee-uu-anula-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos/"
     },
     {
-      "id": "moving-cluster-españa-contra + letizia",
-      "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
-      "brief": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0.",
+      "id": "moving-cluster-españa-visita + reyes",
+      "title": "Los Reyes llegan en barco a su visita a Albaola",
+      "brief": "Los Reyes llegan en barco a su visita a Albaola.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -93,7 +140,7 @@
       "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -104,42 +151,42 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Diario Vasco",
-        "El Mundo"
+        "El Correo",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/17/reyes-chefs2-U201481921629aOF-U40930783546T0E-1200x840@Diario%20Vasco.jpeg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065073849.jpg"
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/12/17/HZv7mZ3W4AApg3S-U201481921629YOB-U409271892376KE-1200x840@Diario%20Vasco.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/17/1521779869-U201481921629TMC-U40923579263Q0E-1200x840@Diario%20Vasco.JPG"
       ],
       "evidence": [
         {
-          "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T17:12:22.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/menu-restaurante-apar-felipe-letizia-reyes-alcachofas-rape-sidra-20261217175902-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "title": "Los Reyes visitan Pasaia y se suben a la nao San Juan",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T18:38:20.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/reyes-visitan-pasaia-suben-nao-san-juan-20261217193819-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "Felipe VI y Letizia se empapan de la innovación gastronómica del GOe",
+          "title": "Los Reyes visitan Albaola y la nao San Juan",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T16:18:02.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/felipe-letizia-aprenden-innovacion-gastronomica-goe-20261217171802-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/17/reyes-chefs2-U201481921629aOF-U40930783546T0E-1200x840@Diario%20Vasco.jpeg"
+          "publishedAt": "2026-12-17T13:18:34.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/reyes-visitan-albaola-20261217141833-ga.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/noticias/2026/12/17/HZv7mZ3W4AApg3S-U201481921629YOB-U409271892376KE-1200x840@Diario%20Vasco.jpg"
         },
         {
-          "title": "Simpatizantes 'abertzales' protestan contra Felipe VI y Letizia en su visita al puerto de Pasajes que protegió Felipe III",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T14:10:46.000Z",
-          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/17/6b23c501e4d4d8fa3a8b459a.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065073849.jpg"
+          "title": "Los Reyes llegan en barco a su visita a Albaola",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T12:52:27.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/reyes-pasaia-visita-albaola-nao-sanjuan-goe-20261217123628-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/17/1521779869-U201481921629TMC-U40923579263Q0E-1200x840@Diario%20Vasco.JPG"
         }
       ],
-      "path": "/es/entity/el-especial-menu-del-que-han-disfrutado-felipe-vi-y-letizia-en-el-apar-alcachofa/"
+      "path": "/es/entity/los-reyes-llegan-en-barco-a-su-visita-a-albaola/"
     },
     {
-      "id": "now-cluster-españa-navidad + vivienda",
-      "title": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
-      "brief": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal.",
+      "id": "now-cluster-españa-navidad + otros",
+      "title": "La emotiva campaña de Navidad de Iberia: «La prioridad a veces debería ser la de otros»",
+      "brief": "La emotiva campaña de Navidad de Iberia: «La prioridad a veces debería ser la de otros».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -158,35 +205,34 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
-        "El Mundo"
+        "El Correo",
+        "El País"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/IQ5STCDDIFAJFPO7UDRIBX2R4A.jpg?auth=3b055f4f7d36a72bd4fd6f347129c27862dfb8245950f407fe0407d44d64e82f",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975012196590.png"
+        "https://imagenes.elpais.com/resizer/v2/6K4Q7B2O2JDC7OQ5IIAKKUUTUY.png?auth=6d172dcc6a27a8a9adb49bac7066df892289be8b5632adf19e21a6ddc32c1d0b"
       ],
       "evidence": [
         {
-          "title": "Una alcaldesa de una pedanía de Badajoz retira el alumbrado navideño de su casa tras las quejas por conectarlo a una farola pública",
-          "source": "El País",
-          "publishedAt": "2026-12-17T18:46:55.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-17/una-alcaldesa-de-una-pedania-de-badajoz-retira-el-alumbrado-navideno-de-su-casa-tras-las-quejas-por-conectarlo-a-una-farola-publica.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/IQ5STCDDIFAJFPO7UDRIBX2R4A.jpg?auth=3b055f4f7d36a72bd4fd6f347129c27862dfb8245950f407fe0407d44d64e82f"
+          "title": "La emotiva campaña de Navidad de Iberia: «La prioridad a veces debería ser la de otros»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T19:15:43.000Z",
+          "sourceUrl": "https://www.elcorreo.com/gente-estilo/emotiva-campana-navidad-iberia-prioridad-veces-deberia-20261217201543-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T12:33:18.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/extremadura/2026/12/17/6b23af63fdddffb3068b4590.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975012196590.png"
+          "title": "El emotivo y viral anuncio navideño de Iberia: “La prioridad, a veces, debería ser la de otros”",
+          "source": "El País",
+          "publishedAt": "2026-12-17T15:30:12.000Z",
+          "sourceUrl": "https://elpais.com/television/2026-12-17/el-emotivo-y-viral-anuncio-navideno-de-iberia-la-prioridad-a-veces-deberia-ser-la-de-otros.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/6K4Q7B2O2JDC7OQ5IIAKKUUTUY.png?auth=6d172dcc6a27a8a9adb49bac7066df892289be8b5632adf19e21a6ddc32c1d0b"
         }
       ],
-      "path": "/es/entity/denuncian-a-una-alcaldesa-de-badajoz-por-decorar-la-fachada-de-su-vivienda-con-l/"
+      "path": "/es/entity/la-emotiva-campana-de-navidad-de-iberia-la-prioridad-a-veces-deberia-ser-la-de-o/"
     },
     {
-      "id": "now-cluster-españa-euskadi + vasco",
-      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
-      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "id": "now-cluster-españa-santo + tomas",
+      "title": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros»",
+      "brief": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -196,6 +242,143 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/17/lluvia%20(2)-kFRD-U40922190442IB-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Metro ofertará trenes cada dos minutos y medio en Santo Tomás y un servicio especial para el partido del Athletic",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T19:13:45.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/metro-ofertara-trenes-dos-minutos-medio-santo-20261217105044-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T14:43:48.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gipuzkoa/tren-borrascas-marcara-inicio-vacaciones-navidad-chubascos-tormentas-nieve-santo-tomas-20261217153418-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/17/lluvia%20(2)-kFRD-U40922190442IB-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/un-tren-de-borrascas-no-dara-tregua-y-empapara-gipuzkoa-por-santo-tomas-traera-c/"
+    },
+    {
+      "id": "now-cluster-españa-estrella + belen",
+      "title": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
+      "brief": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975341449680.jpg",
+        "https://imagenes.elpais.com/resizer/v2/AZ65USEWHVHCHEAFNIZKJ2H6AM.jpg?auth=f3b1e52b04c8322e4e8909ae665e47b5e2f5becb7b842f0514ac350bcb16f930"
+      ],
+      "evidence": [
+        {
+          "title": "Un estudio comprueba que la estrella de Belén no concuerda con ningún fenómeno astronómico de la época",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T19:03:02.000Z",
+          "sourceUrl": "https://www.elmundo.es/ciencia/2026/12/17/6b242c29e4d4d89b4f8b45af.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975341449680.jpg"
+        },
+        {
+          "title": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
+          "source": "El País",
+          "publishedAt": "2026-12-17T16:00:00.000Z",
+          "sourceUrl": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/AZ65USEWHVHCHEAFNIZKJ2H6AM.jpg?auth=f3b1e52b04c8322e4e8909ae665e47b5e2f5becb7b842f0514ac350bcb16f930"
+        }
+      ],
+      "path": "/es/entity/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-in/"
+    },
+    {
+      "id": "moving-cluster-españa-herbie + hancock",
+      "title": "Herbie Hancock, Branford Marsalis y Ibrahim Maalouf, en el Jazzaldia donostiarra",
+      "brief": "Herbie Hancock, Branford Marsalis y Ibrahim Maalouf, en el Jazzaldia donostiarra.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Herbie Hancock, Branford Marsalis y Ibrahim Maalouf, en el Jazzaldia donostiarra",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T18:52:46.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/musica/herbie-hancock-branford-marsalis-ibrahim-maalouf-jazzaldia-20261217194108-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Herbie Hancock, Branford Marsalis y Ibrahim Maalouf vuelven al Jazzaldia",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T12:34:35.000Z",
+          "sourceUrl": "https://www.diariovasco.com/culturas/jazzaldia/herbie-hancock-branford-marsalis-ibrahim-maalouf-vuelven-20261217112453-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/herbie-hancock-branford-marsalis-y-ibrahim-maalouf-en-el-jazzaldia-donostiarra/"
+    },
+    {
+      "id": "moving-cluster-españa-euskadi + vasco",
+      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -230,238 +413,6 @@
       "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
     },
     {
-      "id": "now-cluster-españa-reina + letizia",
-      "title": "La Reina Letizia confiesa que elabora tepache en La Zarzuela durante la visita real al centro de vanguardia de la cocina española",
-      "brief": "La Reina Letizia confiesa que elabora tepache en La Zarzuela durante la visita real al centro de vanguardia de la cocina española.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975284413137.jpg",
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/gipuzkoademoda/2026/12/17/letizia-moda-knEH-U40928804443OvE-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "La Reina Letizia confiesa que elabora tepache en La Zarzuela durante la visita real al centro de vanguardia de la cocina española",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T17:51:21.000Z",
-          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/17/6b241a6121efa0de548b4593.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975284413137.jpg"
-        },
-        {
-          "title": "La Reina Letizia visita Gipuzkoa con un look sobrio de dos piezas de inspiración marinera",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T15:37:39.000Z",
-          "sourceUrl": "https://www.diariovasco.com/gipuzkoademoda/reina-letizia-visita-gipuzkoa-look-sobrio-dos-20261217163739-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/gipuzkoademoda/2026/12/17/letizia-moda-knEH-U40928804443OvE-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/la-reina-letizia-confiesa-que-elabora-tepache-en-la-zarzuela-durante-la-visita-r/"
-    },
-    {
-      "id": "moving-cluster-españa-empresa + millones",
-      "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
-      "brief": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T17:39:33.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/cie-automotive-compra-825-empresa-brasilena-millones-20261217183933-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
-        },
-        {
-          "title": "CIE Automotive compra la brasileña Paranoá",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T17:07:41.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/empresas/cie-automotive-compra-brasilena-paranoa-20261217180741-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/cie-automotive-compra-el-82-5-de-una-empresa-brasilena-por-37-millones/"
-    },
-    {
-      "id": "moving-cluster-españa-detenido + vivienda",
-      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
-      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb",
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG"
-      ],
-      "evidence": [
-        {
-          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
-          "source": "El País",
-          "publishedAt": "2026-12-17T17:03:27.000Z",
-          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb"
-        },
-        {
-          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T09:06:47.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/ciclismo/detenido-exciclista-oscar-freire-agredir-exmujer-persona-20261217100646-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG"
-        }
-      ],
-      "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
-    },
-    {
-      "id": "moving-cluster-españa-santo + tomas",
-      "title": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros»",
-      "brief": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/17/lluvia%20(2)-kFRD-U40922190442IB-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T14:43:48.000Z",
-          "sourceUrl": "https://www.diariovasco.com/gipuzkoa/tren-borrascas-marcara-inicio-vacaciones-navidad-chubascos-tormentas-nieve-santo-tomas-20261217153418-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/17/lluvia%20(2)-kFRD-U40922190442IB-1200x840@Diario%20Vasco.jpg"
-        },
-        {
-          "title": "Metro ofertará trenes cada dos minutos y medio en Santo Tomás y un servicio especial para el partido del Athletic",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:12:26.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/metro-ofertara-trenes-dos-minutos-medio-santo-20261217105044-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Una «profunda borrasca» amenaza la feria de Santo Tomás: este es el tiempo que hará en Bilbao",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T09:20:46.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/profunda-borrasca-amenaza-feria-santo-tomas-tiempo-20261217102046-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/un-tren-de-borrascas-no-dara-tregua-y-empapara-gipuzkoa-por-santo-tomas-traera-c/"
-    },
-    {
-      "id": "fading-cluster-españa-empresa + vasco",
-      "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
-      "brief": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/16/jainaga-RTDzGrwwlNHUBtA73VGY4mI-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T12:17:39.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/jainaga-consorcio-vasco-imponen-opa-azkoyen-596-20261217131739-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/jainaga-y-el-consorcio-vasco-se-imponen-en-la-opa-de-azkoyen-y-se-hacen-con-el-5/"
-    },
-    {
       "id": "fading-cluster-españa-contra + presupuestos",
       "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
       "brief": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE».",
@@ -473,7 +424,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -506,6 +457,44 @@
         }
       ],
       "path": "/es/entity/ela-carga-contra-bildu-es-un-autentico-desproposito-que-regale-los-presupuestos/"
+    },
+    {
+      "id": "fading-cluster-españa-vasco + empresa",
+      "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
+      "brief": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/16/jainaga-RTDzGrwwlNHUBtA73VGY4mI-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T12:17:39.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/jainaga-consorcio-vasco-imponen-opa-azkoyen-596-20261217131739-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/jainaga-y-el-consorcio-vasco-se-imponen-en-la-opa-de-azkoyen-y-se-hacen-con-el-5/"
     }
   ]
 }
