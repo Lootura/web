@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-17T18:00:48.915Z",
+  "updatedAt": "2026-12-17T19:00:50.209Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "481.588 enlaces analizados",
-  "dayScanLabel": "4.194 enlaces escaneados en 24h",
+  "ambientPulseLabel": "482.001 enlaces analizados",
+  "dayScanLabel": "4.188 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,18 +19,81 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-contra + letizia",
-      "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
-      "brief": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0.",
+      "id": "now-cluster-españa-trump + epstein",
+      "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+      "brief": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93",
+        "https://e01-phantom-elmundo.uecdn.es/8e2b3f364f19182068d9cfccd82bffad/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975319987607.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+          "source": "El País",
+          "publishedAt": "2026-12-17T18:53:22.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93"
+        },
+        {
+          "title": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T18:42:46.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/8e2b3f364f19182068d9cfccd82bffad/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975319987607.jpg"
+        },
+        {
+          "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+          "source": "El País",
+          "publishedAt": "2026-12-17T14:17:45.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Trump se enfrenta a los republicanos y veta una nueva ley de transparencia sobre Epstein",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T07:07:41.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/trump-enfrenta-republicanos-veta-nueva-ley-transparencia-20261217074901-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/trump-veta-la-ley-que-buscaba-forzar-la-publicacion-de-los-archivos-de-epstein-p/"
+    },
+    {
+      "id": "moving-cluster-españa-contra + letizia",
+      "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
+      "brief": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
       "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -74,63 +137,9 @@
       "path": "/es/entity/el-especial-menu-del-que-han-disfrutado-felipe-vi-y-letizia-en-el-apar-alcachofa/"
     },
     {
-      "id": "moving-cluster-españa-trump + epstein",
-      "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-      "brief": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93"
-      ],
-      "evidence": [
-        {
-          "title": "La Cámara de Representantes de EE UU respalda anular el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-          "source": "El País",
-          "publishedAt": "2026-12-17T15:47:29.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93"
-        },
-        {
-          "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-          "source": "El País",
-          "publishedAt": "2026-12-17T14:17:45.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Trump se enfrenta a los republicanos y veta una nueva ley de transparencia sobre Epstein",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T07:07:41.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/trump-enfrenta-republicanos-veta-nueva-ley-transparencia-20261217074901-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/trump-veta-la-ley-que-buscaba-forzar-la-publicacion-de-los-archivos-de-epstein-p/"
-    },
-    {
-      "id": "now-cluster-españa-empresa + millones",
-      "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
-      "brief": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones.",
+      "id": "now-cluster-españa-navidad + vivienda",
+      "title": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
+      "brief": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -149,17 +158,159 @@
       ],
       "isHotNews": false,
       "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/IQ5STCDDIFAJFPO7UDRIBX2R4A.jpg?auth=3b055f4f7d36a72bd4fd6f347129c27862dfb8245950f407fe0407d44d64e82f",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975012196590.png"
+      ],
+      "evidence": [
+        {
+          "title": "Una alcaldesa de una pedanía de Badajoz retira el alumbrado navideño de su casa tras las quejas por conectarlo a una farola pública",
+          "source": "El País",
+          "publishedAt": "2026-12-17T18:46:55.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-17/una-alcaldesa-de-una-pedania-de-badajoz-retira-el-alumbrado-navideno-de-su-casa-tras-las-quejas-por-conectarlo-a-una-farola-publica.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/IQ5STCDDIFAJFPO7UDRIBX2R4A.jpg?auth=3b055f4f7d36a72bd4fd6f347129c27862dfb8245950f407fe0407d44d64e82f"
+        },
+        {
+          "title": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T12:33:18.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/extremadura/2026/12/17/6b23af63fdddffb3068b4590.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975012196590.png"
+        }
+      ],
+      "path": "/es/entity/denuncian-a-una-alcaldesa-de-badajoz-por-decorar-la-fachada-de-su-vivienda-con-l/"
+    },
+    {
+      "id": "now-cluster-españa-euskadi + vasco",
+      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T18:14:14.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:38:42.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
+    },
+    {
+      "id": "now-cluster-españa-reina + letizia",
+      "title": "La Reina Letizia confiesa que elabora tepache en La Zarzuela durante la visita real al centro de vanguardia de la cocina española",
+      "brief": "La Reina Letizia confiesa que elabora tepache en La Zarzuela durante la visita real al centro de vanguardia de la cocina española.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975284413137.jpg",
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/gipuzkoademoda/2026/12/17/letizia-moda-knEH-U40928804443OvE-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La Reina Letizia confiesa que elabora tepache en La Zarzuela durante la visita real al centro de vanguardia de la cocina española",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T17:51:21.000Z",
+          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/17/6b241a6121efa0de548b4593.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975284413137.jpg"
+        },
+        {
+          "title": "La Reina Letizia visita Gipuzkoa con un look sobrio de dos piezas de inspiración marinera",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T15:37:39.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gipuzkoademoda/reina-letizia-visita-gipuzkoa-look-sobrio-dos-20261217163739-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/gipuzkoademoda/2026/12/17/letizia-moda-knEH-U40928804443OvE-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/la-reina-letizia-confiesa-que-elabora-tepache-en-la-zarzuela-durante-la-visita-r/"
+    },
+    {
+      "id": "moving-cluster-españa-empresa + millones",
+      "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
+      "brief": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
         "El Correo",
         "El Diario Vasco"
       ],
-      "images": [],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
+      ],
       "evidence": [
         {
           "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
           "source": "El Correo",
           "publishedAt": "2026-12-17T17:39:33.000Z",
           "sourceUrl": "https://www.elcorreo.com/economia/cie-automotive-compra-825-empresa-brasilena-millones-20261217183933-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
         },
         {
           "title": "CIE Automotive compra la brasileña Paranoá",
@@ -172,18 +323,18 @@
       "path": "/es/entity/cie-automotive-compra-el-82-5-de-una-empresa-brasilena-por-37-millones/"
     },
     {
-      "id": "now-cluster-españa-detenido + vivienda",
+      "id": "moving-cluster-españa-detenido + vivienda",
       "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
       "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -219,112 +370,18 @@
       "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
     },
     {
-      "id": "now-cluster-españa-navidad + vivienda",
-      "title": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
-      "brief": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/5DRFYTXABFOFLH6CDWDOGTPFFM.jpg?auth=0b32b6c6c6c501fb3a3218f7a5b2979761aaf9c8632bc7b27691793777236c9f",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975012196590.png"
-      ],
-      "evidence": [
-        {
-          "title": "Organizaciones de derechos humanos denuncian que Cuba solo ha liberado a 29 de los 709 presos políticos prometidos por Navidad",
-          "source": "El País",
-          "publishedAt": "2026-12-17T16:06:54.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-17/organizaciones-de-derechos-humanos-denuncian-que-cuba-solo-ha-liberado-a-29-de-los-709-presos-politicos-prometidos-por-navidad.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/5DRFYTXABFOFLH6CDWDOGTPFFM.jpg?auth=0b32b6c6c6c501fb3a3218f7a5b2979761aaf9c8632bc7b27691793777236c9f"
-        },
-        {
-          "title": "Denuncian a una alcaldesa de Badajoz por decorar la fachada de su vivienda con luces de Navidad conectadas a la red municipal",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T12:33:18.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/extremadura/2026/12/17/6b23af63fdddffb3068b4590.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975012196590.png"
-        }
-      ],
-      "path": "/es/entity/denuncian-a-una-alcaldesa-de-badajoz-por-decorar-la-fachada-de-su-vivienda-con-l/"
-    },
-    {
-      "id": "moving-cluster-españa-contra + superviviente",
-      "title": "Macron carga contra el odio y el antisemitismo del partido de Le Pen en el homenaje a una superviviente del Holocausto",
-      "brief": "Macron carga contra el odio y el antisemitismo del partido de Le Pen en el homenaje a una superviviente del Holocausto.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/SDNV747MAFLXBI6SP4ZBHZUOOM.jpg?auth=02f57322c4ef2315c3932feb3e9ecbe209afcf925b85683f77a950fc682cf340",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975032474061.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Macron carga contra el odio y el antisemitismo del partido de Le Pen en el homenaje a una superviviente del Holocausto",
-          "source": "El País",
-          "publishedAt": "2026-12-17T15:55:35.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-17/macron-carga-contra-el-odio-y-el-antisemitismo-del-partido-de-le-pen-en-el-homenaje-a-una-superviviente-del-holocausto.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/SDNV747MAFLXBI6SP4ZBHZUOOM.jpg?auth=02f57322c4ef2315c3932feb3e9ecbe209afcf925b85683f77a950fc682cf340"
-        },
-        {
-          "title": "Macron arremete contra \"los asesinos de la memoria\" en el homenaje a la superviviente del Holocausto Ginette Kolinka",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T12:00:16.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/17/6b23b826fdddff85658b45ac.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975032474061.jpg"
-        }
-      ],
-      "path": "/es/entity/macron-carga-contra-el-odio-y-el-antisemitismo-del-partido-de-le-pen-en-el-homen/"
-    },
-    {
       "id": "moving-cluster-españa-santo + tomas",
       "title": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros»",
       "brief": "Un tren de borrascas no dará tregua y empapará Gipuzkoa por Santo Tomás: «Traerá chubascos, tormentas y nieve a 1.000 metros».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 10,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -367,24 +424,23 @@
       "path": "/es/entity/un-tren-de-borrascas-no-dara-tregua-y-empapara-gipuzkoa-por-santo-tomas-traera-c/"
     },
     {
-      "id": "moving-cluster-españa-empresa + vasco",
+      "id": "fading-cluster-españa-empresa + vasco",
       "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
       "brief": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -414,10 +470,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -450,51 +506,6 @@
         }
       ],
       "path": "/es/entity/ela-carga-contra-bildu-es-un-autentico-desproposito-que-regale-los-presupuestos/"
-    },
-    {
-      "id": "fading-cluster-españa-euskadi + vasco",
-      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
-      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T11:27:08.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:38:42.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
     }
   ]
 }
