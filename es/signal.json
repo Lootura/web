@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-17T11:00:48.391Z",
+  "updatedAt": "2026-12-17T12:00:48.359Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "478.650 enlaces analizados",
-  "dayScanLabel": "4.169 enlaces escaneados en 24h",
+  "ambientPulseLabel": "479.070 enlaces analizados",
+  "dayScanLabel": "4.172 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,9 +19,9 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-vivienda + detenido",
-      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
-      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
+      "id": "now-cluster-españa-trump + veta",
+      "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+      "brief": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -34,6 +34,61 @@
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://e01-phantom-elmundo.uecdn.es/3797fb7b082288d4d2dc406f29abb03a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17974888458680.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+          "source": "El País",
+          "publishedAt": "2026-12-17T11:32:34.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Trump se enfrenta a los republicanos y veta una nueva ley de transparencia sobre Epstein",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T07:07:41.000Z",
+          "sourceUrl": "https://www.elcorreo.com/internacional/trump-enfrenta-republicanos-veta-nueva-ley-transparencia-20261217074901-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Trump veta la ley de transparencia de archivos Epstein minutos antes de vencer el plazo",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T06:27:58.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/3797fb7b082288d4d2dc406f29abb03a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17974888458680.jpg"
+        }
+      ],
+      "path": "/es/entity/trump-veta-la-ley-que-buscaba-forzar-la-publicacion-de-los-archivos-de-epstein-p/"
+    },
+    {
+      "id": "moving-cluster-españa-vivienda + detenido",
+      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
+      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -54,7 +109,7 @@
         {
           "title": "Óscar Freire, detenido por una presunta agresión a su ex mujer y a un acompañante",
           "source": "El Mundo",
-          "publishedAt": "2026-12-17T10:42:11.000Z",
+          "publishedAt": "2026-12-17T09:15:48.000Z",
           "sourceUrl": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974988543621.jpg"
         },
@@ -76,66 +131,18 @@
       "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
     },
     {
-      "id": "now-cluster-españa-denis + itxaso",
-      "title": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido»",
-      "brief": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/17/1521770829-kbv-U40920815295biD-1200x840@Diario%20Vasco.JPG",
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/17/combo2-U201481546715IHG-R390PDhEMexZAGtQslm55EM-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:35:30.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/denis-itxaso-pide-pse-autonomia-donostia-alla-20261217113530-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La decisión de Itxaso anticipa una feroz batalla entre los cuatro principales candidatos por Donostia",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-16T23:05:51.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/cuatro-candidatos-batalla-donostia-renida-pnv-bildu-pse-pp-20261217184342-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/17/combo2-U201481546715IHG-R390PDhEMexZAGtQslm55EM-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/denis-itxaso-pide-al-pse-autonomia-porque-donostia-va-mas-alla-de-las-siglas-de/"
-    },
-    {
-      "id": "now-cluster-españa-pasqual + maragall",
+      "id": "moving-cluster-españa-pasqual + maragall",
       "title": "Culmina la despedida de Pasqual Maragall: \"Un visionario, un líder tozudo que despertó pasiones e incomprensiones\"",
       "brief": "Culmina la despedida de Pasqual Maragall: \"Un visionario, un líder tozudo que despertó pasiones e incomprensiones\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -190,7 +197,7 @@
       "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -231,9 +238,55 @@
       "path": "/es/entity/metro-ofertara-trenes-cada-dos-minutos-y-medio-en-santo-tomas-y-un-servicio-espe/"
     },
     {
-      "id": "now-cluster-españa-vivienda + palabra",
-      "title": "Vivienda, palabra del año 2026 para la FundéuRAE",
-      "brief": "Vivienda, palabra del año 2026 para la FundéuRAE.",
+      "id": "now-cluster-españa-euskadi + aprueba",
+      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T11:27:08.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:38:42.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
+    },
+    {
+      "id": "now-cluster-españa-millones + bruselas",
+      "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+      "brief": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -256,30 +309,78 @@
         "El País"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975024849879.jpg"
+        "https://e01-phantom-elmundo.uecdn.es/a74ebe6148f97b1e40a983fdf60543a1/crop/2x0/1024x682/f/webp/assets/multimedia/imagenes/2026/12/17/17975065339883.jpg",
+        "https://imagenes.elpais.com/resizer/v2/VVWWSAYIVNJZFFEJAYB5UWFEBA.jpg?auth=1a39a16c1d5e0defd8e5fc0e434daf4400aa9623de7e8b9bb2faf8fe5e7b1bff"
       ],
       "evidence": [
         {
-          "title": "Vivienda, palabra del año 2026 para la FundéuRAE",
+          "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
           "source": "El Mundo",
-          "publishedAt": "2026-12-17T10:17:16.000Z",
-          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975024849879.jpg"
+          "publishedAt": "2026-12-17T11:23:10.000Z",
+          "sourceUrl": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/a74ebe6148f97b1e40a983fdf60543a1/crop/2x0/1024x682/f/webp/assets/multimedia/imagenes/2026/12/17/17975065339883.jpg"
         },
         {
-          "title": "Vivienda, palabra del año para la FundéuRAE",
+          "title": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
           "source": "El País",
-          "publishedAt": "2026-12-17T10:04:03.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-17T11:01:15.000Z",
+          "sourceUrl": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/VVWWSAYIVNJZFFEJAYB5UWFEBA.jpg?auth=1a39a16c1d5e0defd8e5fc0e434daf4400aa9623de7e8b9bb2faf8fe5e7b1bff"
         }
       ],
-      "path": "/es/entity/vivienda-palabra-del-ano-2026-para-la-fundeurae/"
+      "path": "/es/entity/bruselas-multa-con-1-910-millones-a-tiktok-por-el-dano-de-su-diseno-adictivo-a-m/"
     },
     {
-      "id": "moving-cluster-españa-navidad + cada",
-      "title": "Los vizcaínos gastan cada Navidad más en lotería: hasta 110 euros en busca del Gordo",
-      "brief": "Los vizcaínos gastan cada Navidad más en lotería: hasta 110 euros en busca del Gordo.",
+      "id": "now-cluster-españa-padres + constitucional",
+      "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
+      "brief": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975050085519.jpg",
+        "https://imagenes.elpais.com/resizer/v2/HN5VJBPTFZF4ZDIDUCSSTQHZMI.jpg?auth=0e6aa4d5f1694a5bfdcfb06f03a71b4c72372702d2ed299f90361a15bce4515f"
+      ],
+      "evidence": [
+        {
+          "title": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T11:11:21.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/17/6b23bfe7e85ece6c3d8b4592.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975050085519.jpg"
+        },
+        {
+          "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
+          "source": "El País",
+          "publishedAt": "2026-12-17T10:12:25.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la-custodia-compartida.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/HN5VJBPTFZF4ZDIDUCSSTQHZMI.jpg?auth=0e6aa4d5f1694a5bfdcfb06f03a71b4c72372702d2ed299f90361a15bce4515f"
+        }
+      ],
+      "path": "/es/entity/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la/"
+    },
+    {
+      "id": "moving-cluster-españa-presupuestos + contra",
+      "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
+      "brief": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -298,50 +399,48 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
-        "El Correo"
+        "El Correo",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/APIK2CUKEZNYNMEY6CE5BNCTTI.jpg?auth=08992e20d8caa634cf94de0bb14050eea1620f4bbcda7f61970402725c899a3b",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/16/loteria-kgF-U40912839563nQG-1200x840@El%20Correo.jpg"
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/17/lakuntza-U40920476989TtB-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
         {
-          "title": "Una administración vende por error los décimos del Gordo de Navidad que respaldaban 450 papeletas de una asociación: “Está denunciado”",
-          "source": "El País",
-          "publishedAt": "2026-12-17T09:38:31.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-17/una-administracion-vende-por-error-los-decimos-del-gordo-de-navidad-que-respaldaban-450-papeletas-de-una-asociacion-esta-denunciado.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/APIK2CUKEZNYNMEY6CE5BNCTTI.jpg?auth=08992e20d8caa634cf94de0bb14050eea1620f4bbcda7f61970402725c899a3b"
+          "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:56:02.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/ela-carga-bildu-autentico-desproposito-regale-presupuestos-20261217115533-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Los vizcaínos gastan cada Navidad más en lotería: hasta 110 euros en busca del Gordo",
-          "source": "El Correo",
-          "publishedAt": "2026-12-16T23:54:20.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/vizcainos-gastan-navidad-loteria-110-euros-busca-20261216005420-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/16/loteria-kgF-U40912839563nQG-1200x840@El%20Correo.jpg"
+          "title": "ELA critica con dureza a EH Bildu por facilitar la aprobación de los Presupuestos vascos con su abstención: «Es un despropósito»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T09:29:19.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/ela-critica-dureza-bildu-facilitar-aprobacion-presupuestos-vascos-desproposito-20261217102849-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/17/lakuntza-U40920476989TtB-1200x840@Diario%20Vasco.jpg"
         }
       ],
-      "path": "/es/entity/los-vizcainos-gastan-cada-navidad-mas-en-loteria-hasta-110-euros-en-busca-del-go/"
+      "path": "/es/entity/ela-carga-contra-bildu-es-un-autentico-desproposito-que-regale-los-presupuestos/"
     },
     {
-      "id": "moving-cluster-españa-guardia + civil",
-      "title": "La Guardia Civil admite a la jueza que la llegada de migrantes a Ceuta había crecido de “manera exponencial” ya cinco días antes del salto masivo",
-      "brief": "La Guardia Civil admite a la jueza que la llegada de migrantes a Ceuta había crecido de “manera exponencial” ya cinco días antes del salto masivo.",
+      "id": "fading-cluster-españa-militar + valladolid",
+      "title": "Muere un militar y otros cuatro resultan heridos tras el vuelco de un vehículo en campo de maniobras de Valladolid",
+      "brief": "Muere un militar y otros cuatro resultan heridos tras el vuelco de un vehículo en campo de maniobras de Valladolid.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -349,45 +448,45 @@
         "El País"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974985273386.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974950152361.jpg",
+        "https://imagenes.elpais.com/resizer/v2/X2K4NZDPBBACHPEODI6RI5RA2I.jpg?auth=64580295a87459bdcc82df2b17728b912cf7a336880ec2f86b0ef5bddb2bfedb"
       ],
       "evidence": [
         {
-          "title": "La Guardia Civil libera a una joven de 21 años en Montroi (Valencia) que fue secuestrada, drogada y violada por dos hombres",
+          "title": "Muere un militar y otros cuatro resultan heridos tras el vuelco de un vehículo en campo de maniobras de Valladolid",
           "source": "El Mundo",
-          "publishedAt": "2026-12-17T09:30:24.000Z",
-          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b23a754e4d4d83b698b4588.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974985273386.jpg"
+          "publishedAt": "2026-12-17T08:11:25.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/17/6b239847e85ece68038b4573.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974950152361.jpg"
         },
         {
-          "title": "La Guardia Civil admite a la jueza que la llegada de migrantes a Ceuta había crecido de “manera exponencial” ya cinco días antes del salto masivo",
+          "title": "Muere un militar de 21 años tras volcar su vehículo en unas maniobras en Valladolid",
           "source": "El País",
-          "publishedAt": "2026-12-17T07:34:12.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-17/la-guardia-civil-admite-a-la-jueza-que-la-llegada-de-migrantes-a-ceuta-habia-crecido-de-manera-exponencial-ya-cinco-dias-antes-del-salto-masivo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-17T08:06:50.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-17/muere-un-militar-de-21-anos-en-unas-maniobras-en-valladolid.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/X2K4NZDPBBACHPEODI6RI5RA2I.jpg?auth=64580295a87459bdcc82df2b17728b912cf7a336880ec2f86b0ef5bddb2bfedb"
         }
       ],
-      "path": "/es/entity/la-guardia-civil-admite-a-la-jueza-que-la-llegada-de-migrantes-a-ceuta-habia-cre/"
+      "path": "/es/entity/muere-un-militar-y-otros-cuatro-resultan-heridos-tras-el-vuelco-de-un-vehiculo-e/"
     },
     {
-      "id": "moving-cluster-españa-busca + europeo",
+      "id": "fading-cluster-españa-europea + busca",
       "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
       "brief": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -415,106 +514,6 @@
         }
       ],
       "path": "/es/entity/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacio/"
-    },
-    {
-      "id": "fading-cluster-españa-trump + veta",
-      "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-      "brief": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 68,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/SLL5JRKEUZDI3FBYK7OBQOLJPI.jpg?auth=f0ce599a6b49f40b1794baaa6679980758330bfaaa5fe5ab5e952b5cc81a8c0e",
-        "https://e01-phantom-elmundo.uecdn.es/3797fb7b082288d4d2dc406f29abb03a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17974888458680.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump se enfrenta a los republicanos y veta una nueva ley de transparencia sobre Epstein",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T07:07:41.000Z",
-          "sourceUrl": "https://www.elcorreo.com/internacional/trump-enfrenta-republicanos-veta-nueva-ley-transparencia-20261217074901-ntrc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-          "source": "El País",
-          "publishedAt": "2026-12-17T06:54:48.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/SLL5JRKEUZDI3FBYK7OBQOLJPI.jpg?auth=f0ce599a6b49f40b1794baaa6679980758330bfaaa5fe5ab5e952b5cc81a8c0e"
-        },
-        {
-          "title": "Trump veta la ley de transparencia de archivos Epstein minutos antes de vencer el plazo",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T06:27:58.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/3797fb7b082288d4d2dc406f29abb03a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17974888458680.jpg"
-        }
-      ],
-      "path": "/es/entity/trump-veta-la-ley-que-buscaba-forzar-la-publicacion-de-los-archivos-de-epstein-p/"
-    },
-    {
-      "id": "fading-cluster-españa-unico + preso",
-      "title": "El preso de ETA Karrera, el único que sigue en Francia, será entregado hoy a España",
-      "brief": "El preso de ETA Karrera, el único que sigue en Francia, será entregado hoy a España.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/16/136771065-RMszdA92aj1WpnhnC1v63TO-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El único preso de ETA que sigue en Francia será entregado hoy a España",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T06:18:22.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/unico-preso-eta-sigue-francia-entregado-hoy-20261217070033-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El preso de ETA Karrera, el único que sigue en Francia, será entregado hoy a España",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-16T23:09:51.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/preso-eta-karrera-unico-sigue-francia-entregado-20261217000951-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/16/136771065-RMszdA92aj1WpnhnC1v63TO-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/el-preso-de-eta-karrera-el-unico-que-sigue-en-francia-sera-entregado-hoy-a-espan/"
     }
   ]
 }
