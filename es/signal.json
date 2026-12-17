@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-17T13:00:49.541Z",
+  "updatedAt": "2026-12-17T14:00:47.679Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "479.495 enlaces analizados",
-  "dayScanLabel": "4.182 enlaces escaneados en 24h",
+  "ambientPulseLabel": "479.915 enlaces analizados",
+  "dayScanLabel": "4.187 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,43 +19,61 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-vasco + jainaga",
-      "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
-      "brief": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra.",
+      "id": "moving-cluster-españa-vivienda + oscar",
+      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
+      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
       "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 86,
       "alertTriggers": [
         "Cruza varias fuentes",
+        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Diario Vasco",
-        "El Correo"
+        "El Mundo",
+        "El Correo",
+        "El País"
       ],
       "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/16/jainaga-RTDzGrwwlNHUBtA73VGY4mI-1200x840@El%20Correo.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974988543621.jpg",
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG",
+        "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb"
       ],
       "evidence": [
         {
-          "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T12:17:39.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/jainaga-consorcio-vasco-imponen-opa-azkoyen-596-20261217131739-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Óscar Freire, detenido por una presunta agresión a su ex mujer y a un acompañante",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T09:15:48.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974988543621.jpg"
+        },
+        {
+          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T09:06:47.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/ciclismo/detenido-exciclista-oscar-freire-agredir-exmujer-persona-20261217100646-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG"
+        },
+        {
+          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+          "source": "El País",
+          "publishedAt": "2026-12-17T08:49:59.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb"
         }
       ],
-      "path": "/es/entity/jainaga-y-el-consorcio-vasco-se-imponen-en-la-opa-de-azkoyen-y-se-hacen-con-el-5/"
+      "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
     },
     {
       "id": "now-cluster-españa-trump + veta",
@@ -69,7 +87,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -102,231 +120,6 @@
       "path": "/es/entity/trump-veta-la-ley-que-buscaba-forzar-la-publicacion-de-los-archivos-de-epstein-p/"
     },
     {
-      "id": "now-cluster-españa-euskadi + vasco",
-      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
-      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T11:27:08.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:38:42.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
-    },
-    {
-      "id": "now-cluster-españa-millones + bruselas",
-      "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-      "brief": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065339883.jpg",
-        "https://imagenes.elpais.com/resizer/v2/VVWWSAYIVNJZFFEJAYB5UWFEBA.jpg?auth=1a39a16c1d5e0defd8e5fc0e434daf4400aa9623de7e8b9bb2faf8fe5e7b1bff"
-      ],
-      "evidence": [
-        {
-          "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T11:23:10.000Z",
-          "sourceUrl": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065339883.jpg"
-        },
-        {
-          "title": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
-          "source": "El País",
-          "publishedAt": "2026-12-17T11:01:15.000Z",
-          "sourceUrl": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/VVWWSAYIVNJZFFEJAYB5UWFEBA.jpg?auth=1a39a16c1d5e0defd8e5fc0e434daf4400aa9623de7e8b9bb2faf8fe5e7b1bff"
-        }
-      ],
-      "path": "/es/entity/bruselas-multa-con-1-910-millones-a-tiktok-por-el-dano-de-su-diseno-adictivo-a-m/"
-    },
-    {
-      "id": "moving-cluster-españa-padres + constitucional",
-      "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
-      "brief": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975050085519.jpg",
-        "https://imagenes.elpais.com/resizer/v2/HN5VJBPTFZF4ZDIDUCSSTQHZMI.jpg?auth=0e6aa4d5f1694a5bfdcfb06f03a71b4c72372702d2ed299f90361a15bce4515f"
-      ],
-      "evidence": [
-        {
-          "title": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T11:07:29.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/17/6b23bfe7e85ece6c3d8b4592.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975050085519.jpg"
-        },
-        {
-          "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
-          "source": "El País",
-          "publishedAt": "2026-12-17T10:12:25.000Z",
-          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la-custodia-compartida.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/HN5VJBPTFZF4ZDIDUCSSTQHZMI.jpg?auth=0e6aa4d5f1694a5bfdcfb06f03a71b4c72372702d2ed299f90361a15bce4515f"
-        }
-      ],
-      "path": "/es/entity/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la/"
-    },
-    {
-      "id": "moving-cluster-españa-presupuestos + contra",
-      "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
-      "brief": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/17/lakuntza-U40920476989TtB-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:56:02.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/ela-carga-bildu-autentico-desproposito-regale-presupuestos-20261217115533-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "ELA critica con dureza a EH Bildu por facilitar la aprobación de los Presupuestos vascos con su abstención: «Es un despropósito»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T09:29:19.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/ela-critica-dureza-bildu-facilitar-aprobacion-presupuestos-vascos-desproposito-20261217102849-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/17/lakuntza-U40920476989TtB-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/ela-carga-contra-bildu-es-un-autentico-desproposito-que-regale-los-presupuestos/"
-    },
-    {
-      "id": "moving-cluster-españa-denis + itxaso",
-      "title": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido»",
-      "brief": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/17/1521770829-kbv-U40920815295biD-1200x840@Diario%20Vasco.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:35:30.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/denis-itxaso-pide-pse-autonomia-donostia-alla-20261217113530-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/denis-itxaso-pide-al-pse-autonomia-porque-donostia-va-mas-alla-de-las-siglas-de/"
-    },
-    {
       "id": "moving-cluster-españa-santo + tomas",
       "title": "Metro ofertará trenes cada dos minutos y medio en Santo Tomás y un servicio especial para el partido del Athletic",
       "brief": "Metro ofertará trenes cada dos minutos y medio en Santo Tomás y un servicio especial para el partido del Athletic.",
@@ -335,10 +128,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -379,60 +172,274 @@
       "path": "/es/entity/metro-ofertara-trenes-cada-dos-minutos-y-medio-en-santo-tomas-y-un-servicio-espe/"
     },
     {
-      "id": "fading-cluster-españa-vivienda + oscar",
-      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
-      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
+      "id": "now-cluster-españa-euskadi + parlamento",
+      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T11:27:08.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:38:42.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
+    },
+    {
+      "id": "now-cluster-españa-millones + bruselas",
+      "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+      "brief": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065339883.jpg",
+        "https://imagenes.elpais.com/resizer/v2/VVWWSAYIVNJZFFEJAYB5UWFEBA.jpg?auth=1a39a16c1d5e0defd8e5fc0e434daf4400aa9623de7e8b9bb2faf8fe5e7b1bff"
+      ],
+      "evidence": [
+        {
+          "title": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T11:23:10.000Z",
+          "sourceUrl": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975065339883.jpg"
+        },
+        {
+          "title": "Bruselas multa a TikTok con 1.900 millones por ignorar el diseño adictivo de su ‘app’: “Funciona como una tragaperras”",
+          "source": "El País",
+          "publishedAt": "2026-12-17T11:01:15.000Z",
+          "sourceUrl": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/VVWWSAYIVNJZFFEJAYB5UWFEBA.jpg?auth=1a39a16c1d5e0defd8e5fc0e434daf4400aa9623de7e8b9bb2faf8fe5e7b1bff"
+        }
+      ],
+      "path": "/es/entity/bruselas-multa-con-1-910-millones-a-tiktok-por-el-dano-de-su-diseno-adictivo-a-m/"
+    },
+    {
+      "id": "now-cluster-españa-padres + constitucional",
+      "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
+      "brief": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975050085519.jpg",
+        "https://imagenes.elpais.com/resizer/v2/HN5VJBPTFZF4ZDIDUCSSTQHZMI.jpg?auth=0e6aa4d5f1694a5bfdcfb06f03a71b4c72372702d2ed299f90361a15bce4515f"
+      ],
+      "evidence": [
+        {
+          "title": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T11:07:29.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/17/6b23bfe7e85ece6c3d8b4592.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975050085519.jpg"
+        },
+        {
+          "title": "El Constitucional avala que los padres acusados de violencia machista pierdan la custodia compartida",
+          "source": "El País",
+          "publishedAt": "2026-12-17T10:12:25.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la-custodia-compartida.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/HN5VJBPTFZF4ZDIDUCSSTQHZMI.jpg?auth=0e6aa4d5f1694a5bfdcfb06f03a71b4c72372702d2ed299f90361a15bce4515f"
+        }
+      ],
+      "path": "/es/entity/el-constitucional-avala-que-los-padres-acusados-de-violencia-machista-pierdan-la/"
+    },
+    {
+      "id": "moving-cluster-españa-presupuestos + contra",
+      "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
+      "brief": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/17/lakuntza-U40920476989TtB-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "ELA carga contra Bildu: «Es un auténtico despropósito que regale los Presupuestos al PNV y PSE»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:56:02.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/ela-carga-bildu-autentico-desproposito-regale-presupuestos-20261217115533-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "ELA critica con dureza a EH Bildu por facilitar la aprobación de los Presupuestos vascos con su abstención: «Es un despropósito»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T09:29:19.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/ela-critica-dureza-bildu-facilitar-aprobacion-presupuestos-vascos-desproposito-20261217102849-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/17/lakuntza-U40920476989TtB-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/ela-carga-contra-bildu-es-un-autentico-desproposito-que-regale-los-presupuestos/"
+    },
+    {
+      "id": "moving-cluster-españa-denis + itxaso",
+      "title": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido»",
+      "brief": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/17/1521770829-kbv-U40920815295biD-1200x840@Diario%20Vasco.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "Denis Itxaso pide al PSE autonomía porque «Donostia va más allá de las siglas de un partido»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T10:35:30.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/denis-itxaso-pide-pse-autonomia-donostia-alla-20261217113530-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/denis-itxaso-pide-al-pse-autonomia-porque-donostia-va-mas-alla-de-las-siglas-de/"
+    },
+    {
+      "id": "fading-cluster-españa-vivienda + palabra",
+      "title": "Vivienda, palabra del año 2026 para la FundéuRAE",
+      "brief": "Vivienda, palabra del año 2026 para la FundéuRAE.",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
       "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 68,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
         "El Mundo",
-        "El Correo",
         "El País"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974988543621.jpg",
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG",
-        "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975024849879.jpg"
       ],
       "evidence": [
         {
-          "title": "Óscar Freire, detenido por una presunta agresión a su ex mujer y a un acompañante",
+          "title": "Vivienda, palabra del año 2026 para la FundéuRAE",
           "source": "El Mundo",
-          "publishedAt": "2026-12-17T09:15:48.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974988543621.jpg"
+          "publishedAt": "2026-12-17T10:17:16.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975024849879.jpg"
         },
         {
-          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T09:06:47.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/ciclismo/detenido-exciclista-oscar-freire-agredir-exmujer-persona-20261217100646-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG"
-        },
-        {
-          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+          "title": "Vivienda, palabra del año para la FundéuRAE",
           "source": "El País",
-          "publishedAt": "2026-12-17T08:49:59.000Z",
-          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb"
+          "publishedAt": "2026-12-17T10:04:03.000Z",
+          "sourceUrl": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
+      "path": "/es/entity/vivienda-palabra-del-ano-2026-para-la-fundeurae/"
     },
     {
       "id": "fading-cluster-españa-navidad + cada",
@@ -443,10 +450,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -479,52 +486,6 @@
         }
       ],
       "path": "/es/entity/los-vizcainos-gastan-cada-navidad-mas-en-loteria-hasta-110-euros-en-busca-del-go/"
-    },
-    {
-      "id": "fading-cluster-españa-europea + busca",
-      "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
-      "brief": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/LEXUHFKD7RAEZLAUEQ2P4A545M.jpg?auth=843d2ba43e35afa8e79cda0a80b90e5c6257f0526e02603954cf417ff9e0d21c",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975006322184.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
-          "source": "El País",
-          "publishedAt": "2026-12-17T08:44:51.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LEXUHFKD7RAEZLAUEQ2P4A545M.jpg?auth=843d2ba43e35afa8e79cda0a80b90e5c6257f0526e02603954cf417ff9e0d21c"
-        },
-        {
-          "title": "La Udef entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude de ayudas de la UE",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T08:27:57.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975006322184.jpg"
-        }
-      ],
-      "path": "/es/entity/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacio/"
     }
   ]
 }
