@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-17T20:00:48.762Z",
+  "updatedAt": "2026-12-17T21:00:49.455Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "743,415 links analyzed",
-  "dayScanLabel": "7,906 links scanned in 24h",
+  "ambientPulseLabel": "744,213 links analyzed",
+  "dayScanLabel": "7,911 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,17 +17,17 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-commerce + secretary",
+    "id": "moving-cluster-united states-lutnick + nvidia",
     "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
     "brief": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "now",
+    "mode": "moving",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 39,
+    "strength": 36,
     "sourceCount": 6,
-    "itemCount": 18,
+    "itemCount": 14,
     "freshness": "fresh now",
     "alertLevel": "watch",
     "alertLabel": "Watch",
@@ -41,16 +41,24 @@
     "sources": [
       "PBS NewsHour",
       "CBS News",
-      "NBC News",
       "The New York Times",
-      "NPR Politics"
+      "NPR Politics",
+      "NBC News"
     ],
     "images": [
+      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T163703Z_2141934549_RC2S9PAFZXT0_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
       "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143822Z_257722061_RC2Q9PAZPN5S_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
-      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-New-York-Stock-Exchange-ew-134p-33a843.jpg",
-      "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg"
+      "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+      "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg"
     ],
     "evidence": [
+      {
+        "title": "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
+        "source": "PBS NewsHour",
+        "publishedAt": "2026-12-17T20:25:18.000Z",
+        "sourceUrl": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T163703Z_2141934549_RC2S9PAFZXT0_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg"
+      },
       {
         "title": "WATCH: ‘Do you just sit at the kiddie table?’ Warren slams Lutnick for deflecting blame in hearing",
         "source": "PBS NewsHour",
@@ -73,35 +81,102 @@
         "image": ""
       },
       {
-        "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-        "source": "NBC News",
-        "publishedAt": "2026-12-17T18:50:11.094Z",
-        "sourceUrl": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-New-York-Stock-Exchange-ew-134p-33a843.jpg"
-      },
-      {
-        "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+        "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
         "source": "The New York Times",
-        "publishedAt": "2026-12-17T18:48:54.000Z",
-        "sourceUrl": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg"
+        "publishedAt": "2026-12-17T19:22:20.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg"
       }
     ],
     "path": "/us/entity/tech-stocks-gain-1-5-trillion-in-value-after-lutnick-says-unlikely-nvidia-chips/"
   },
   "signals": [
     {
-      "id": "now-cluster-united states-commerce + secretary",
-      "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-      "brief": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China.",
+      "id": "now-cluster-united states-epstein + bill",
+      "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+      "brief": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 39,
+      "strength": 37,
+      "sourceCount": 4,
+      "itemCount": 19,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "PBS NewsHour",
+        "CBS News",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-epstein-veto-jhzg/17xp-epstein-veto-jhzg-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T161910Z_1145679934_RC2S9PAG0M35_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x696.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/5e2fe405-57a0-493b-834f-c2ea02f19224/thumbnail/1200x630/84c60ec7eed44df9d37786c228bacf53/cbsn-fusion-details-on-house-and-senate-override-of-trump-veto-on-epstein-files-bill-thumbnail.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Congress Overrides Trump’s Veto of Epstein Bill",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-17T21:01:12.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-17T20:51:26.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-17T20:15:31.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-epstein-veto-jhzg/17xp-epstein-veto-jhzg-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "WATCH: Lutnick 'hurting' Trump and the U.S., Sen. Kennedy says",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-17T20:12:18.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-lutnick-hurting-trump-and-the-u-s-sen-kennedy-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T161910Z_1145679934_RC2S9PAG0M35_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x696.jpg"
+        },
+        {
+          "title": "Details on House and Senate override of Trump veto on Epstein files bill",
+          "source": "CBS News",
+          "publishedAt": "2026-12-17T19:36:12.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/details-on-house-and-senate-override-of-trump-veto-on-epstein-files-bill/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/5e2fe405-57a0-493b-834f-c2ea02f19224/thumbnail/1200x630/84c60ec7eed44df9d37786c228bacf53/cbsn-fusion-details-on-house-and-senate-override-of-trump-veto-on-epstein-files-bill-thumbnail.jpg"
+        }
+      ],
+      "path": "/us/entity/trump-s-grip-on-g-o-p-seems-to-break-as-republicans-override-epstein-bill-veto-a/"
+    },
+    {
+      "id": "moving-cluster-united states-lutnick + nvidia",
+      "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+      "brief": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 36,
       "sourceCount": 6,
-      "itemCount": 18,
+      "itemCount": 14,
       "freshness": "fresh now",
       "alertLevel": "watch",
       "alertLabel": "Watch",
@@ -115,16 +190,24 @@
       "sources": [
         "PBS NewsHour",
         "CBS News",
-        "NBC News",
         "The New York Times",
-        "NPR Politics"
+        "NPR Politics",
+        "NBC News"
       ],
       "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T163703Z_2141934549_RC2S9PAFZXT0_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
         "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143822Z_257722061_RC2Q9PAZPN5S_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-New-York-Stock-Exchange-ew-134p-33a843.jpg",
-        "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-17T20:25:18.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T163703Z_2141934549_RC2S9PAFZXT0_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg"
+        },
         {
           "title": "WATCH: ‘Do you just sit at the kiddie table?’ Warren slams Lutnick for deflecting blame in hearing",
           "source": "PBS NewsHour",
@@ -147,109 +230,28 @@
           "image": ""
         },
         {
-          "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-          "source": "NBC News",
-          "publishedAt": "2026-12-17T18:50:11.094Z",
-          "sourceUrl": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-New-York-Stock-Exchange-ew-134p-33a843.jpg"
-        },
-        {
-          "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+          "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
           "source": "The New York Times",
-          "publishedAt": "2026-12-17T18:48:54.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg"
+          "publishedAt": "2026-12-17T19:22:20.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg"
         }
       ],
       "path": "/us/entity/tech-stocks-gain-1-5-trillion-in-value-after-lutnick-says-unlikely-nvidia-chips/"
     },
     {
-      "id": "now-cluster-united states-trump + epstein",
-      "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
-      "brief": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 37,
-      "sourceCount": 5,
-      "itemCount": 17,
-      "freshness": "fresh now",
-      "alertLevel": "watch",
-      "alertLabel": "Watch",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour",
-        "The New York Times Politics",
-        "NBC News Politics",
-        "NPR Politics"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg",
-        "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797535063062_nbc_spec_congress_overrides_trump_261217_S3_1920x1080-q5k1ji.jpg",
-        "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-epstein-veto-jhzg/17xp-epstein-veto-jhzg-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Details on House and Senate override of Trump veto on Epstein files bill",
-          "source": "CBS News",
-          "publishedAt": "2026-12-17T19:36:12.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/details-on-house-and-senate-override-of-trump-veto-on-epstein-files-bill/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Epstein files bill becomes law after Senate and House swiftly override Trump’s veto",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-17T19:22:50.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg"
-        },
-        {
-          "title": "Congress Sends Bill Banning Chinese Cars to Trump",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-17T19:21:57.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Senate and House override Trump's veto of Epstein files bill",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-17T19:17:53.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797535063062_nbc_spec_congress_overrides_trump_261217_S3_1920x1080-q5k1ji.jpg"
-        },
-        {
-          "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-17T19:16:57.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-epstein-veto-jhzg/17xp-epstein-veto-jhzg-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/epstein-survivor-reacts-to-trump-s-veto-of-epstein-transparency-legislation/"
-    },
-    {
-      "id": "now-cluster-united states-alice + huang",
+      "id": "moving-cluster-united states-alice + huang",
       "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming ‘very, very soon’",
       "brief": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming ‘very, very soon’.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
+      "strength": 25,
       "sourceCount": 3,
-      "itemCount": 7,
-      "freshness": "fresh now",
+      "itemCount": 6,
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -267,7 +269,7 @@
       "images": [
         "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
         "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/713c68c4-b6ce-41ff-81aa-7c636203775e/thumbnail/1200x630/8e11f5592f9d40f5adb0564ccd11a3bb/gettyimages-2309667582.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/479fda5d-2295-42c8-a204-3c163324d5b6/thumbnail/1200x630/d0e73d5cbaef443b79a76456f211f7fb/cbsn-fusion-lutnick-tells-senate-panel-he-expects-alice-huang-to-be-indicted-soon-special-report-thumbnail.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143546Z_1711821366_RC2P9PAMVSHE_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x684.jpg"
       ],
       "evidence": [
         {
@@ -309,63 +311,6 @@
       "path": "/us/entity/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-ve/"
     },
     {
-      "id": "moving-cluster-united states-house + lords",
-      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "brief": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "PBS NewsHour",
-        "NBC News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1200x800.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-house-of-lords-mb-1228-441ebc.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-17T19:31:23.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-17T15:28:56.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1200x800.jpg"
-        },
-        {
-          "title": "Britain’s leader lays out a plan to abolish the House of Lords",
-          "source": "NBC News",
-          "publishedAt": "2026-12-17T13:01:59.642Z",
-          "sourceUrl": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-house-of-lords-mb-1228-441ebc.jpg"
-        }
-      ],
-      "path": "/us/entity/what-is-the-uk-s-house-of-lords-and-why-does-burnham-want-to-abolish-it/"
-    },
-    {
       "id": "now-cluster-united states-epstein + files",
       "title": "When Will New Epstein Files Be Released? It Could Take a While.",
       "brief": "When Will New Epstein Files Be Released? It Could Take a While.",
@@ -374,7 +319,7 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 17,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
       "freshness": "fresh now",
@@ -392,24 +337,24 @@
         "CBS News"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/17/multimedia/17inv-epstein-next-kvgc/17inv-epstein-next-kvgc-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/9c2b5a25-6a85-4816-9f30-4837faa8c5c2/thumbnail/1200x630g2/0a674a1afc6a0c7e5a4c3346d50301c9/gettyimages-2308748479.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/9c2b5a25-6a85-4816-9f30-4837faa8c5c2/thumbnail/1200x630g2/0a674a1afc6a0c7e5a4c3346d50301c9/gettyimages-2308748479.jpg",
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17inv-epstein-next-kvgc/17inv-epstein-next-kvgc-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "When Will New Epstein Files Be Released? It Could Take a While.",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-17T19:45:31.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17inv-epstein-next-kvgc/17inv-epstein-next-kvgc-mediumSquareAt3X.jpg"
-        },
-        {
           "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-17T19:09:20.000Z",
+          "publishedAt": "2026-12-17T20:30:58.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "When Will New Epstein Files Be Released? It Could Take a While.",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-17T20:25:19.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17inv-epstein-next-kvgc/17inv-epstein-next-kvgc-mediumSquareAt3X.jpg"
         },
         {
           "title": "Blanche says Justice Department will challenge new Epstein files law in court",
@@ -422,7 +367,101 @@
       "path": "/us/entity/when-will-new-epstein-files-be-released-it-could-take-a-while/"
     },
     {
-      "id": "moving-cluster-united states-first + decline",
+      "id": "now-cluster-united states-house + lords",
+      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "brief": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1200x800.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-17T20:57:09.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-17T15:28:56.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1200x800.jpg"
+        }
+      ],
+      "path": "/us/entity/what-is-the-uk-s-house-of-lords-and-why-does-burnham-want-to-abolish-it/"
+    },
+    {
+      "id": "now-cluster-united states-2026 + more",
+      "title": "Brooks, Shark, Stanley and more just debuted their last new products of 2026",
+      "brief": "Brooks, Shark, Stanley and more just debuted their last new products of 2026.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-nn-december-dj-main-13d4c6.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-21T131326Z_1734740058_RC2CSOAKGRHG_RTRMADP_3_AI-BRITAIN-PROTEST-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Brooks, Shark, Stanley and more just debuted their last new products of 2026",
+          "source": "NBC News",
+          "publishedAt": "2026-12-17T20:50:43.000Z",
+          "sourceUrl": "https://www.nbcnews.com/select/shopping/best-new-products-december-2026-rcna615143?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-nn-december-dj-main-13d4c6.jpg"
+        },
+        {
+          "title": "AI doomsday fears have existed for years. In 2026, they went mainstream",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-17T20:46:55.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-21T131326Z_1734740058_RC2CSOAKGRHG_RTRMADP_3_AI-BRITAIN-PROTEST-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/brooks-shark-stanley-and-more-just-debuted-their-last-new-products-of-2026/"
+    },
+    {
+      "id": "moving-cluster-united states-immigration + first",
       "title": "Immigration in Outright Decline, for First Time Since 1930s",
       "brief": "Immigration in Outright Decline, for First Time Since 1930s.",
       "whyItMatters": "",
@@ -430,7 +469,7 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresh now",
@@ -452,9 +491,9 @@
       ],
       "evidence": [
         {
-          "title": "What to Know About the Historic Decline in U.S. Immigration",
+          "title": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-17T19:04:50.000Z",
+          "publishedAt": "2026-12-17T20:19:51.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/17/multimedia/nat-census-wwk-zpkm/nat-census-wwk-zpkm-mediumSquareAt3X.jpg"
         },
@@ -469,21 +508,21 @@
       "path": "/us/entity/immigration-in-outright-decline-for-first-time-since-1930s/"
     },
     {
-      "id": "moving-cluster-united states-tiktok + billion",
-      "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
-      "brief": "EU fines TikTok $2 billion as regulators target features that keep users scrolling.",
+      "id": "moving-cluster-united states-record + tiktok",
+      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+      "brief": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -513,7 +552,7 @@
           "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-eu-tiktok-01-lkhw/17biz-eu-tiktok-01-lkhw-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrollin/"
+      "path": "/us/entity/tiktok-fined-a-record-2-billion-in-europe-over-addictive-design/"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-17T20:00:48.762Z",
+  "updatedAt": "2026-12-17T21:00:49.455Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "482.422 enlaces analizados",
-  "dayScanLabel": "4.192 enlaces escaneados en 24h",
+  "ambientPulseLabel": "482.837 enlaces analizados",
+  "dayScanLabel": "4.187 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,9 +19,9 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-contra + letizia",
-      "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
-      "brief": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0.",
+      "id": "now-cluster-españa-real + sociedad",
+      "title": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo | El Madrid gana por la mínima al descanso",
+      "brief": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo | El Madrid gana por la mínima al descanso.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -31,6 +31,62 @@
       "sourceCount": 2,
       "itemCount": 3,
       "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/EK22CMO5CFPVJNTN236HCT5MRY.jpg?auth=705dcef6b0a03b804b0cd1a1edc3816cbd5ca513e186723fe917e5f2adb6bf61",
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/17/copa-U201481546715JLD-U40936191409mLF-1200x840@Diario%20Vasco.jpg",
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/17/1521791420.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo | El Madrid gana por la mínima al descanso",
+          "source": "El País",
+          "publishedAt": "2026-12-17T20:50:53.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-17/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/EK22CMO5CFPVJNTN236HCT5MRY.jpg?auth=705dcef6b0a03b804b0cd1a1edc3816cbd5ca513e186723fe917e5f2adb6bf61"
+        },
+        {
+          "title": "Aperribay pide perdón a la afición de la Real Sociedad por el documental de la Copa: «Es una porra»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T20:13:45.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/aperribay-pide-perdon-aficion-real-sociedad-documental-20261217211329-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/17/copa-U201481546715JLD-U40936191409mLF-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "Sigue en directo la Junta General de Accionistas de la Real Sociedad",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T17:52:40.000Z",
+          "sourceUrl": "https://www.diariovasco.com/real-sociedad/sigue-directo-junta-general-accionistas-real-sociedad-20261217185240-di.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/17/1521791420.jpg"
+        }
+      ],
+      "path": "/es/entity/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo-el-madri/"
+    },
+    {
+      "id": "now-cluster-españa-contra + letizia",
+      "title": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0",
+      "brief": "El especial menú del que han disfrutado Felipe VI y Letizia en el Apar: alcachofas y rape, con sidra 0,0.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -74,61 +130,6 @@
       "path": "/es/entity/el-especial-menu-del-que-han-disfrutado-felipe-vi-y-letizia-en-el-apar-alcachofa/"
     },
     {
-      "id": "moving-cluster-españa-trump + caso",
-      "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-      "brief": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "1h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93",
-        "https://e01-phantom-elmundo.uecdn.es/8e2b3f364f19182068d9cfccd82bffad/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975319987607.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-          "source": "El País",
-          "publishedAt": "2026-12-17T18:53:22.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93"
-        },
-        {
-          "title": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-17T18:42:46.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/8e2b3f364f19182068d9cfccd82bffad/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975319987607.jpg"
-        },
-        {
-          "title": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-          "source": "El País",
-          "publishedAt": "2026-12-17T14:17:45.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/el-congreso-de-ee-uu-anula-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos/"
-    },
-    {
       "id": "moving-cluster-españa-visita + reyes",
       "title": "Los Reyes llegan en barco a su visita a Albaola",
       "brief": "Los Reyes llegan en barco a su visita a Albaola.",
@@ -137,10 +138,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -192,10 +193,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -238,10 +239,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -276,18 +277,18 @@
       "path": "/es/entity/un-tren-de-borrascas-no-dara-tregua-y-empapara-gipuzkoa-por-santo-tomas-traera-c/"
     },
     {
-      "id": "now-cluster-españa-estrella + belen",
+      "id": "moving-cluster-españa-estrella + belen",
       "title": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
       "brief": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -301,7 +302,7 @@
         "El País"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975341449680.jpg",
+        "https://e01-phantom-elmundo.uecdn.es/27091f66200c127c8f9ca1ae9d511a8b/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975341449680.jpg",
         "https://imagenes.elpais.com/resizer/v2/AZ65USEWHVHCHEAFNIZKJ2H6AM.jpg?auth=f3b1e52b04c8322e4e8909ae665e47b5e2f5becb7b842f0514ac350bcb16f930"
       ],
       "evidence": [
@@ -310,7 +311,7 @@
           "source": "El Mundo",
           "publishedAt": "2026-12-17T19:03:02.000Z",
           "sourceUrl": "https://www.elmundo.es/ciencia/2026/12/17/6b242c29e4d4d89b4f8b45af.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975341449680.jpg"
+          "image": "https://e01-phantom-elmundo.uecdn.es/27091f66200c127c8f9ca1ae9d511a8b/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975341449680.jpg"
         },
         {
           "title": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
@@ -321,6 +322,53 @@
         }
       ],
       "path": "/es/entity/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-in/"
+    },
+    {
+      "id": "moving-cluster-españa-trump + entre",
+      "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+      "brief": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93",
+        "https://e01-phantom-elmundo.uecdn.es/8e2b3f364f19182068d9cfccd82bffad/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975319987607.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+          "source": "El País",
+          "publishedAt": "2026-12-17T18:53:22.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93"
+        },
+        {
+          "title": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-17T18:42:46.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/8e2b3f364f19182068d9cfccd82bffad/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975319987607.jpg"
+        }
+      ],
+      "path": "/es/entity/el-congreso-de-ee-uu-anula-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos/"
     },
     {
       "id": "moving-cluster-españa-herbie + hancock",
@@ -334,7 +382,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -367,24 +415,114 @@
       "path": "/es/entity/herbie-hancock-branford-marsalis-y-ibrahim-maalouf-en-el-jazzaldia-donostiarra/"
     },
     {
-      "id": "moving-cluster-españa-euskadi + vasco",
-      "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
-      "brief": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos.",
+      "id": "fading-cluster-españa-detenido + exciclista",
+      "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
+      "brief": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb",
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG"
+      ],
+      "evidence": [
+        {
+          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+          "source": "El País",
+          "publishedAt": "2026-12-17T17:03:27.000Z",
+          "sourceUrl": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/24AUKVI22BAQLOLT7JB2GGH2K4.jpg?auth=c3dd4d59179de8e63e35468573142efe03045be30ca4e0c55e61e037ec96bceb"
+        },
+        {
+          "title": "Detenido el exciclista Óscar Freire por agredir a su exmujer y al hombre que estaba con ella en la vivienda",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T09:06:47.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/ciclismo/detenido-exciclista-oscar-freire-agredir-exmujer-persona-20261217100646-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/17/freire-U2018900750773bF-U4092002012330G-1200x840@El%20Correo.PNG"
+        }
+      ],
+      "path": "/es/entity/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-al-hombre-que-est/"
+    },
+    {
+      "id": "fading-cluster-españa-empresa + automotive",
+      "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
+      "brief": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "CIE Automotive compra el 82,5% de una empresa brasileña por 37 millones",
+          "source": "El Correo",
+          "publishedAt": "2026-12-17T17:39:33.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/cie-automotive-compra-825-empresa-brasilena-millones-20261217183933-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176.jpg"
+        },
+        {
+          "title": "CIE Automotive compra la brasileña Paranoá",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-17T17:07:41.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/empresas/cie-automotive-compra-brasilena-paranoa-20261217180741-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/cie-automotive-compra-el-82-5-de-una-empresa-brasilena-por-37-millones/"
+    },
+    {
+      "id": "fading-cluster-españa-vasco + empresa",
+      "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
+      "brief": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "9h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -392,25 +530,18 @@
         "El Correo"
       ],
       "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/16/jainaga-RTDzGrwwlNHUBtA73VGY4mI-1200x840@El%20Correo.jpg"
       ],
       "evidence": [
         {
-          "title": "Euskadi aprueba la 'autopista regulatoria', la norma que recortará los plazos de los proyectos estratégicos",
+          "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T18:14:14.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/euskadi-aprueba-autopista-regulatoria-norma-recortara-plazos-proyectos-estrategicos-20261217122453-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-17T12:17:39.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/jainaga-consorcio-vasco-imponen-opa-azkoyen-596-20261217131739-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "El Parlamento vasco aprueba la 'autopista regulatoria' para acelerar la captación de inversiones",
-          "source": "El Correo",
-          "publishedAt": "2026-12-17T10:38:42.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/parlamento-vasco-aprueba-autopista-regulatoria-acelerar-captacion-20261217113828-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1521771572-RLrEZj7vyM5zgVoOgikUsCM-1200x840@El%20Correo.jpg"
         }
       ],
-      "path": "/es/entity/euskadi-aprueba-la-autopista-regulatoria-la-norma-que-recortara-los-plazos-de-lo/"
+      "path": "/es/entity/jainaga-y-el-consorcio-vasco-se-imponen-en-la-opa-de-azkoyen-y-se-hacen-con-el-5/"
     },
     {
       "id": "fading-cluster-españa-contra + presupuestos",
@@ -421,10 +552,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -457,44 +588,6 @@
         }
       ],
       "path": "/es/entity/ela-carga-contra-bildu-es-un-autentico-desproposito-que-regale-los-presupuestos/"
-    },
-    {
-      "id": "fading-cluster-españa-vasco + empresa",
-      "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
-      "brief": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/16/jainaga-RTDzGrwwlNHUBtA73VGY4mI-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Jainaga y el consorcio vasco se imponen en la opa de Azkoyen y se hacen con el 59,6% de la empresa navarra",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-17T12:17:39.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/jainaga-consorcio-vasco-imponen-opa-azkoyen-596-20261217131739-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/jainaga-y-el-consorcio-vasco-se-imponen-en-la-opa-de-azkoyen-y-se-hacen-con-el-5/"
     }
   ]
 }
