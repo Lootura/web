@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-18T21:00:48.332Z",
+  "updatedAt": "2026-12-18T22:00:49.444Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "492.780 enlaces analizados",
-  "dayScanLabel": "4.134 enlaces escaneados en 24h",
+  "ambientPulseLabel": "493.203 enlaces analizados",
+  "dayScanLabel": "4.143 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,53 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-luigi + mangione",
+      "title": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+      "brief": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976139752508.jpg",
+        "https://imagenes.elpais.com/resizer/v2/6Q7HT5GXCBNI5EYLHKQNSFJ7MU.jpg?auth=e4b43f2b6402ed3d216777dd208813ab6686cda39665048ccba1a06fb1edb7ad"
+      ],
+      "evidence": [
+        {
+          "title": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-18T21:30:42.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976139752508.jpg"
+        },
+        {
+          "title": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+          "source": "El País",
+          "publishedAt": "2026-12-18T21:27:57.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/6Q7HT5GXCBNI5EYLHKQNSFJ7MU.jpg?auth=e4b43f2b6402ed3d216777dd208813ab6686cda39665048ccba1a06fb1edb7ad"
+        }
+      ],
+      "path": "/es/entity/luigi-mangione-es-condenado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-united/"
+    },
+    {
       "id": "now-cluster-españa-oscar + dias",
       "title": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
       "brief": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años.",
@@ -30,7 +77,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -74,13 +121,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -121,10 +168,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -159,18 +206,18 @@
       "path": "/es/entity/eh-bildu-intenta-atraer-a-las-izquierdas-a-otegi-pide-abonar-el-terreno-mientras/"
     },
     {
-      "id": "now-cluster-españa-gobierno + pero",
+      "id": "moving-cluster-españa-gobierno + pero",
       "title": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
       "brief": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -212,12 +259,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
+      "state": "active",
+      "stateLabel": "Activa",
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -253,65 +300,18 @@
       "path": "/es/entity/la-cesta-de-la-compra-de-los-vascos-mas-gasto-en-huevos-aceite-carne-o-pescado-y/"
     },
     {
-      "id": "moving-cluster-españa-rita + barbera",
-      "title": "Anticorrupción pide 43 años de cárcel al cuñado de Rita Barberá y 20 al que fuera su número 2 por varios delitos",
-      "brief": "Anticorrupción pide 43 años de cárcel al cuñado de Rita Barberá y 20 al que fuera su número 2 por varios delitos.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/GZG5AW7GVRFH7H5JNDFSVUFUXY.jpg?auth=6844ada89f145336f0ea059d6b8713b7e2d335c1054e1b3810ad42b70a64a0d5",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/09/03/17884487492674.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Anticorrupción pide 43 años de cárcel al cuñado de Rita Barberá y 20 al que fuera su número 2 por varios delitos",
-          "source": "El País",
-          "publishedAt": "2026-12-18T16:32:01.000Z",
-          "sourceUrl": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/anticorrucion-pide-43-anos-de-carcel-al-cunado-de-rita-barera-y-20-al-que-fuera-su-numero-2-por-varios-delitos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GZG5AW7GVRFH7H5JNDFSVUFUXY.jpg?auth=6844ada89f145336f0ea059d6b8713b7e2d335c1054e1b3810ad42b70a64a0d5"
-        },
-        {
-          "title": "Anticorrupción solicita 43 años de cárcel para el cuñado de Rita Barberá en el 'caso Azud'",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-18T16:10:42.000Z",
-          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b255acffc6c83565b8b4582.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/09/03/17884487492674.jpg"
-        }
-      ],
-      "path": "/es/entity/anticorrupcion-pide-43-anos-de-carcel-al-cunado-de-rita-barbera-y-20-al-que-fuer/"
-    },
-    {
       "id": "moving-cluster-españa-juez + oscar",
       "title": "El juez manda a prisión provisional a Óscar Freire por la agresión a su exmujer y a la pareja actual de ella | El Diario Montañés",
       "brief": "El juez manda a prisión provisional a Óscar Freire por la agresión a su exmujer y a la pareja actual de ella | El Diario Montañés.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 67,
@@ -355,10 +355,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 67,
@@ -402,51 +402,6 @@
       "path": "/es/entity/aperribay-pide-perdon-a-la-aficion-de-la-real-sociedad-por-el-documental-de-la-c/"
     },
     {
-      "id": "fading-cluster-españa-anton + arriola",
-      "title": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más",
-      "brief": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/18/1508502400-RUXze672asLCfDSJjVA6BMM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Anton Arriola, reelegido presidente ejecutivo de Kutxabank por cuatro años",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-18T12:18:28.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/banca/anton-arriola-reelegido-presidente-ejecutivo-kutxabank-20261218131804-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más",
-          "source": "El Correo",
-          "publishedAt": "2026-12-18T11:14:54.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/kutxabank-renueva-anton-arriola-presidente-cuatro-anos-20261218121428-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/18/1508502400-RUXze672asLCfDSJjVA6BMM-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/kutxabank-renueva-a-anton-arriola-como-presidente-por-cuatro-anos-mas/"
-    },
-    {
       "id": "fading-cluster-españa-mesa + mercadona",
       "title": "Mercadona da un golpe sobre la mesa con los sueldos: una subida del 6,5% + IPC en 2027 y una 'extra' por los buenos resultados",
       "brief": "Mercadona da un golpe sobre la mesa con los sueldos: una subida del 6,5% + IPC en 2027 y una 'extra' por los buenos resultados.",
@@ -458,7 +413,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "11h fresca",
+      "freshness": "12h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -504,7 +459,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresca",
+      "freshness": "11h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -550,7 +505,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -583,6 +538,51 @@
         }
       ],
       "path": "/es/entity/la-preocupacion-por-la-vivienda-se-dispara-a-maximos-historicos-en-euskadi-y-uno/"
+    },
+    {
+      "id": "fading-cluster-españa-anton + arriola",
+      "title": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más",
+      "brief": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "10h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/18/1508502400-RUXze672asLCfDSJjVA6BMM-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Anton Arriola, reelegido presidente ejecutivo de Kutxabank por cuatro años",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-18T12:18:28.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/banca/anton-arriola-reelegido-presidente-ejecutivo-kutxabank-20261218131804-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más",
+          "source": "El Correo",
+          "publishedAt": "2026-12-18T11:14:54.000Z",
+          "sourceUrl": "https://www.elcorreo.com/economia/kutxabank-renueva-anton-arriola-presidente-cuatro-anos-20261218121428-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/18/1508502400-RUXze672asLCfDSJjVA6BMM-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/kutxabank-renueva-a-anton-arriola-como-presidente-por-cuatro-anos-mas/"
     }
   ]
 }
