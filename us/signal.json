@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-19T18:00:48.222Z",
+  "updatedAt": "2026-12-19T19:00:49.310Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "780,063 links analyzed",
-  "dayScanLabel": "7,942 links scanned in 24h",
+  "ambientPulseLabel": "780,855 links analyzed",
+  "dayScanLabel": "7,937 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-trump + administration",
-      "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
-      "brief": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States.",
+      "id": "now-cluster-united states-trump + congress",
+      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+      "brief": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "fresh now",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 5,
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 96,
+      "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -43,13 +43,15 @@
       "sources": [
         "The New York Times Politics",
         "The Guardian US",
-        "NPR Politics"
+        "NPR Politics",
+        "The New York Times"
       ],
       "images": [
         "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
         "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078571",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg"
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085202",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057",
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
@@ -60,13 +62,6 @@
           "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
         },
         {
-          "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-19T16:58:07.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg"
-        },
-        {
           "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
           "source": "The Guardian US",
           "publishedAt": "2026-12-19T15:55:16.000Z",
@@ -74,28 +69,42 @@
           "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306"
         },
         {
-          "title": "The Nvidia scandal is coming for the Trump administration",
+          "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
           "source": "NPR Politics",
-          "publishedAt": "2026-12-18T23:07:39.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078571"
+          "publishedAt": "2026-12-19T12:37:34.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085202"
+        },
+        {
+          "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-19T12:37:24.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057"
+        },
+        {
+          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-18T20:11:03.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/judge-orders-trump-administration-to-restore-billions-in-grants-to-blue-states/"
+      "path": "/us/entity/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia/"
     },
     {
-      "id": "now-cluster-united states-luigi + mangione",
+      "id": "moving-cluster-united states-luigi + mangione",
       "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
       "brief": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 96,
@@ -111,7 +120,7 @@
         "The New York Times"
       ],
       "images": [
-        "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production",
+        "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2",
         "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg"
       ],
@@ -119,9 +128,9 @@
         {
           "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
           "source": "TIME",
-          "publishedAt": "2026-12-19T16:59:57.000Z",
+          "publishedAt": "2026-12-19T16:59:57.044Z",
           "sourceUrl": "https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production"
+          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2"
         },
         {
           "title": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
@@ -159,7 +168,7 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -205,6 +214,146 @@
       "path": "/us/entity/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-unifor/"
     },
     {
+      "id": "now-cluster-united states-called + fatal",
+      "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+      "brief": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-Olivia-Kim-Quinn-ch-1303-7ff461.jpg",
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18nat-sf-quinn-tzhc/18nat-sf-quinn-tzhc-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+          "source": "NBC News",
+          "publishedAt": "2026-12-19T18:44:25.024Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-Olivia-Kim-Quinn-ch-1303-7ff461.jpg"
+        },
+        {
+          "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-19T02:54:23.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18nat-sf-quinn-tzhc/18nat-sf-quinn-tzhc-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/witness-called-911-and-reported-threat-made-by-san-francisco-driver-in-fatal-roa/"
+    },
+    {
+      "id": "now-cluster-united states-charges + killed",
+      "title": "Ukraine charges suspect for car bomb that killed military commander in Kyiv",
+      "brief": "Ukraine charges suspect for car bomb that killed military commander in Kyiv.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "CBS News"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-19T18:33:48.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf"
+        },
+        {
+          "title": "Ukraine charges suspect for car bomb that killed military commander in Kyiv",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T15:02:51.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
+        }
+      ],
+      "path": "/us/entity/ukraine-charges-suspect-for-car-bomb-that-killed-military-commander-in-kyiv/"
+    },
+    {
+      "id": "moving-cluster-united states-fatal + shooting",
+      "title": "4 arrested in connection with fatal shooting of teen camping with friends",
+      "brief": "4 arrested in connection with fatal shooting of teen camping with friends.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://s.abcnews.com/images/US/Vinson-ht-er-261123_1795469047090_hpMain_4x3t_384.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "4 arrested in connection with fatal shooting of teen camping with friends",
+          "source": "ABC News",
+          "publishedAt": "2026-12-19T17:02:52.000Z",
+          "sourceUrl": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/Vinson-ht-er-261123_1795469047090_hpMain_4x3t_384.jpg"
+        },
+        {
+          "title": "Several charged in connection with fatal campsite shooting",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T15:31:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/several-charged-in-connection-with-fatal-campsite-shooting/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/4-arrested-in-connection-with-fatal-shooting-of-teen-camping-with-friends/"
+    },
+    {
       "id": "moving-cluster-united states-trump + epstein",
       "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
       "brief": "Trump says he'll sign farm bill amid congressional Epstein files rebuke.",
@@ -213,13 +362,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -260,52 +409,6 @@
       "path": "/us/entity/trump-says-he-ll-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
     },
     {
-      "id": "now-cluster-united states-connection + fatal",
-      "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-      "brief": "4 arrested in connection with fatal shooting of teen camping with friends.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/US/Vinson-ht-er-261123_1795469047090_hpMain_4x3t_384.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-          "source": "ABC News",
-          "publishedAt": "2026-12-19T17:02:52.000Z",
-          "sourceUrl": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/US/Vinson-ht-er-261123_1795469047090_hpMain_4x3t_384.jpg"
-        },
-        {
-          "title": "Several charged in connection with fatal campsite shooting",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T15:31:03.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/several-charged-in-connection-with-fatal-campsite-shooting/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/4-arrested-in-connection-with-fatal-shooting-of-teen-camping-with-friends/"
-    },
-    {
       "id": "moving-cluster-united states-jacky + liang",
       "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
       "brief": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects.",
@@ -314,10 +417,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 73,
@@ -359,62 +462,6 @@
         }
       ],
       "path": "/us/entity/photos-at-jacky-liang-s-funeral-mourners-pour-into-brooklyn-to-pay-respects/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + congress",
-      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-      "brief": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NPR Politics",
-        "The New York Times"
-      ],
-      "images": [
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085202",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-19T12:37:34.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085202"
-        },
-        {
-          "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-19T12:37:24.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057"
-        },
-        {
-          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-18T20:11:03.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia/"
     }
   ]
 }
