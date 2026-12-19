@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-19T15:00:47.905Z",
+  "updatedAt": "2026-12-19T16:00:48.673Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "777,682 links analyzed",
-  "dayScanLabel": "7,954 links scanned in 24h",
+  "ambientPulseLabel": "778,475 links analyzed",
+  "dayScanLabel": "7,949 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,18 +19,18 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-trump + congress",
+      "id": "moving-cluster-united states-trump + congress",
       "title": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
       "brief": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 27,
+      "strength": 20,
       "sourceCount": 4,
-      "itemCount": 7,
-      "freshness": "2h fresh",
+      "itemCount": 6,
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -93,9 +93,72 @@
       "path": "/us/entity/nvidia-board-offers-congress-new-details-on-why-jensen-huang-was-rehired-talks-w/"
     },
     {
-      "id": "now-cluster-united states-remains + killing",
-      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-      "brief": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage.",
+      "id": "now-cluster-united states-jacky + liang",
+      "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
+      "brief": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 83,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18subway-funeral-voices-01-dhef/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "NYC community, family mourns Jacky Liang, man killed in subway attack",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T15:27:04.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/nyc-community-family-mourns-jacky-liang-man-killed-in-subway-attack/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-19T03:10:24.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-18T21:41:30.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-18T16:26:21.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18subway-funeral-voices-01-dhef/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/photos-at-jacky-liang-s-funeral-mourners-pour-into-brooklyn-to-pay-respects/"
+    },
+    {
+      "id": "now-cluster-united states-trump + epstein",
+      "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
+      "brief": "Trump says he'll sign farm bill amid congressional Epstein files rebuke.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -115,104 +178,103 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times",
+        "CBS News",
         "NBC News"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg"
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/c9385e02-0245-4912-848e-829176af8338/thumbnail/1200x630/193828a9bcb83c39636e7ab9e64d4a85/cbsn-fusion-trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke-thumbnail.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-news-quiz-jg-947865.png"
       ],
       "evidence": [
         {
-          "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-19T14:45:52.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg"
+          "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T15:44:31.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/c9385e02-0245-4912-848e-829176af8338/thumbnail/1200x630/193828a9bcb83c39636e7ab9e64d4a85/cbsn-fusion-trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke-thumbnail.jpg"
         },
         {
-          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-19T01:57:14.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg"
+          "title": "Blanche says DOJ will challenge new Epstein files law in court",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T13:16:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
           "source": "NBC News",
-          "publishedAt": "2026-12-19T01:09:11.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg"
+          "publishedAt": "2026-12-19T10:15:00.000Z",
+          "sourceUrl": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-news-quiz-jg-947865.png"
         }
       ],
-      "path": "/us/entity/two-years-after-brian-thompson-s-killing-unitedhealthcare-remains-a-target-of-co/"
+      "path": "/us/entity/trump-says-he-ll-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
     },
     {
-      "id": "now-cluster-united states-2026 + best",
-      "title": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis",
-      "brief": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis.",
+      "id": "now-cluster-united states-connection + fatal",
+      "title": "3 arrested, 1 sought in connection with fatal shooting of teen camping with friends",
+      "brief": "3 arrested, 1 sought in connection with fatal shooting of teen camping with friends.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 9,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 70,
+      "alertScore": 76,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "The Guardian US",
-        "CBS News"
+        "CBS News",
+        "ABC News"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/4289464101485bcd6b6bac492b136010fb253ab2/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=f4f20a5209771822b3879c5de6628e57",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg"
+        "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
       ],
       "evidence": [
         {
-          "title": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-19T12:00:36.000Z",
-          "sourceUrl": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/4289464101485bcd6b6bac492b136010fb253ab2/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=f4f20a5209771822b3879c5de6628e57"
+          "title": "Several charged in connection with fatal campsite shooting",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T15:31:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/several-charged-in-connection-with-fatal-campsite-shooting/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Recapping the movies, music and moments that shaped 2026",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T01:37:14.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/recapping-the-movies-music-and-moments-that-shaped-2026/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg"
+          "title": "3 arrested, 1 sought in connection with fatal shooting of teen camping with friends",
+          "source": "ABC News",
+          "publishedAt": "2026-12-19T13:43:19.000Z",
+          "sourceUrl": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
         }
       ],
-      "path": "/us/entity/rawness-extremes-and-pop-stars-going-for-broke-2026-s-best-music-existed-far-fro/"
+      "path": "/us/entity/3-arrested-1-sought-in-connection-with-fatal-shooting-of-teen-camping-with-frien/"
     },
     {
-      "id": "now-cluster-united states-more + adds",
-      "title": "Commerce Department adds more foreign companies to exports blacklist",
-      "brief": "Commerce Department adds more foreign companies to exports blacklist.",
+      "id": "now-cluster-united states-mangione + luigi",
+      "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+      "brief": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "14h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 41,
+      "alertScore": 76,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
@@ -220,25 +282,72 @@
         "The New York Times"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "Commerce Department adds more foreign companies to exports blacklist",
+          "title": "Luigi Mangione sentenced to 35 years in prison",
           "source": "CBS News",
-          "publishedAt": "2026-12-19T01:10:47.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/commerce-department-adds-more-foreign-companies-to-blacklist/?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-19T15:23:11.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
           "source": "The New York Times",
-          "publishedAt": "2026-12-18T23:48:00.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg"
+          "publishedAt": "2026-12-19T01:57:14.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/commerce-department-adds-more-foreign-companies-to-exports-blacklist/"
+      "path": "/us/entity/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo/"
+    },
+    {
+      "id": "moving-cluster-united states-pride + night",
+      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "brief": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "NPR"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/bac10c848a4dc5f8105948960fd83876c0d3749e/382_0_3802_3043/master/3802.jpg?width=140&quality=85&auto=format&fit=max&s=cf4b43f9f51c6cb387a0626c1b8a9dae",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "MLB bans Pride Night uniforms and rainbow caps citing ‘needless, counterproductive controversy’",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-19T15:04:50.000Z",
+          "sourceUrl": "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/bac10c848a4dc5f8105948960fd83876c0d3749e/382_0_3802_3043/master/3802.jpg?width=140&quality=85&auto=format&fit=max&s=cf4b43f9f51c6cb387a0626c1b8a9dae"
+        },
+        {
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+          "source": "NPR",
+          "publishedAt": "2026-12-19T07:29:05.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg"
+        }
+      ],
+      "path": "/us/entity/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-unifor/"
     }
   ]
 }
