@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-19T08:00:49.547Z",
+  "updatedAt": "2026-12-19T09:00:48.316Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "772,121 links analyzed",
-  "dayScanLabel": "7,971 links scanned in 24h",
+  "ambientPulseLabel": "772,918 links analyzed",
+  "dayScanLabel": "7,974 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -25,10 +25,10 @@
     "mode": "now",
     "state": "active",
     "stateLabel": "Active",
-    "strength": 26,
+    "strength": 25,
     "sourceCount": 6,
     "itemCount": 11,
-    "freshness": "6h fresh",
+    "freshness": "7h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -101,10 +101,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 26,
+      "strength": 25,
       "sourceCount": 6,
       "itemCount": 11,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -176,10 +176,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 25,
+      "strength": 20,
       "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -249,13 +249,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 21,
+      "strength": 20,
       "sourceCount": 4,
-      "itemCount": 9,
-      "freshness": "6h fresh",
+      "itemCount": 8,
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 99,
+      "alertScore": 97,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -326,10 +326,10 @@
       "strength": 17,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 99,
+      "alertScore": 95,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -380,9 +380,66 @@
       "path": "/us/entity/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduro-s-ouster-in/"
     },
     {
-      "id": "moving-cluster-united states-adds + more",
-      "title": "Commerce Department adds more foreign companies to exports blacklist",
-      "brief": "Commerce Department adds more foreign companies to exports blacklist.",
+      "id": "now-cluster-united states-somali + refugees",
+      "title": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence",
+      "brief": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 16,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "5h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-19T04:05:07.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T00:41:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
+        },
+        {
+          "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-19T00:31:58.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/rubio-clears-way-for-dhs-to-deport-somali-refugees-who-don-t-have-permanent-resi/"
+    },
+    {
+      "id": "moving-cluster-united states-2026 + movies",
+      "title": "The standout movies of 2026, selected by two leading film critics",
+      "brief": "The standout movies of 2026, selected by two leading film critics.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
@@ -392,6 +449,53 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "7h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Recapping the movies, music and moments that shaped 2026",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T01:37:14.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/recapping-the-movies-music-and-moments-that-shaped-2026/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg"
+        },
+        {
+          "title": "The standout movies of 2026, selected by two leading film critics",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-18T23:30:02.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/the-standout-movies-of-2026-selected-by-two-leading-film-critics/"
+    },
+    {
+      "id": "moving-cluster-united states-adds + more",
+      "title": "Commerce Department adds more foreign companies to exports blacklist",
+      "brief": "Commerce Department adds more foreign companies to exports blacklist.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -426,100 +530,6 @@
       "path": "/us/entity/commerce-department-adds-more-foreign-companies-to-exports-blacklist/"
     },
     {
-      "id": "moving-cluster-united states-somali + refugees",
-      "title": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence",
-      "brief": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T00:41:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
-        },
-        {
-          "title": "Somali refugees without permanent residence can be deported, Rubio determines",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-19T00:31:58.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/rubio-clears-way-for-dhs-to-deport-somali-refugees-who-don-t-have-permanent-resi/"
-    },
-    {
-      "id": "now-cluster-united states-2026 + movies",
-      "title": "The standout movies of 2026, selected by two leading film critics",
-      "brief": "The standout movies of 2026, selected by two leading film critics.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "6h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 60,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Recapping the movies, music and moments that shaped 2026",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T01:37:14.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/recapping-the-movies-music-and-moments-that-shaped-2026/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg"
-        },
-        {
-          "title": "The standout movies of 2026, selected by two leading film critics",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-18T23:30:02.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/the-standout-movies-of-2026-selected-by-two-leading-film-critics/"
-    },
-    {
       "id": "moving-cluster-united states-congress + bill",
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "brief": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts.",
@@ -531,7 +541,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "16h fresh",
+      "freshness": "17h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 59,
