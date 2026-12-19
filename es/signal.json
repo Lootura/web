@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-19T02:00:49.040Z",
+  "updatedAt": "2026-12-19T03:00:47.825Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "494.866 enlaces analizados",
-  "dayScanLabel": "4.160 enlaces escaneados en 24h",
+  "ambientPulseLabel": "495.286 enlaces analizados",
+  "dayScanLabel": "4.172 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -25,12 +25,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -66,18 +66,18 @@
       "path": "/es/entity/el-gobierno-envia-2-200-paginas-de-informacion-al-pp-pero-no-les-desvela-si-indu/"
     },
     {
-      "id": "moving-cluster-españa-menos + vascos",
+      "id": "moving-cluster-españa-menos + cesta",
       "title": "La cesta de la compra de los vascos: más gasto en huevos, aceite, carne o pescado y menos en cerveza y precocinados",
       "brief": "La cesta de la compra de los vascos: más gasto en huevos, aceite, carne o pescado y menos en cerveza y precocinados.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -124,7 +124,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "13h fresca",
+      "freshness": "14h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 62,
@@ -171,7 +171,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -206,6 +206,52 @@
       "path": "/es/entity/luigi-mangione-es-condenado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-united/"
     },
     {
+      "id": "moving-cluster-españa-ante + osakidetza",
+      "title": "Osakidetza habilita una treintena de camas extra en Gipuzkoa ante el aumento de casos de gripe",
+      "brief": "Osakidetza habilita una treintena de camas extra en Gipuzkoa ante el aumento de casos de gripe.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "14h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 59,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/18/1521437458-Rz5YtbPKRMi9qniSOi4CoBI-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Osakidetza abre 159 camas adicionales tras el aumento de casos de gripe",
+          "source": "El Correo",
+          "publishedAt": "2026-12-18T12:38:14.000Z",
+          "sourceUrl": "https://www.elcorreo.com/alava/araba/osakidetza-abre-159-camas-adicionales-tras-aumento-20261218133814-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/18/1521437458-Rz5YtbPKRMi9qniSOi4CoBI-1200x840@El%20Correo.jpg"
+        },
+        {
+          "title": "Osakidetza habilita una treintena de camas extra en Gipuzkoa ante el aumento de casos de gripe",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-18T12:19:20.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/salud/osakidetza-camas-extra-gripe-gipuzkoa-20261218124805-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/osakidetza-habilita-una-treintena-de-camas-extra-en-gipuzkoa-ante-el-aumento-de/"
+    },
+    {
       "id": "now-cluster-españa-oscar + dias",
       "title": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
       "brief": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años.",
@@ -217,10 +263,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 60,
+      "alertScore": 54,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -253,71 +299,23 @@
       "path": "/es/entity/muere-la-actriz-genevieve-bujold-nominada-al-oscar-por-ana-de-los-mil-dias-a-los/"
     },
     {
-      "id": "moving-cluster-españa-real + copa",
-      "title": "La Real Sociedad se enfrentará al Antequera en octavos de la Copa del Rey",
-      "brief": "La Real Sociedad se enfrentará al Antequera en octavos de la Copa del Rey.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "13h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 59,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/18/1521704075-R9urMxKxfZTNo88LNAhbQ7L-1200x840@Diario%20Vasco.jpg",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/12/18/sorteo-copa-kZGB-U409428288203bF-1200x840@El%20Correo.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "La Real Sociedad se enfrentará al Antequera en octavos de la Copa del Rey",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-18T12:42:33.000Z",
-          "sourceUrl": "https://www.diariovasco.com/real-sociedad/real-sociedad-antequera-octavos-copa-rey-20261218134137-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/real-sociedad/2026/12/18/1521704075-R9urMxKxfZTNo88LNAhbQ7L-1200x840@Diario%20Vasco.jpg"
-        },
-        {
-          "title": "Athletic-Deportivo de La Coruña, en los octavos de final de la Copa del Rey",
-          "source": "El Correo",
-          "publishedAt": "2026-12-18T11:06:05.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/copa-del-rey/sorteo-octavos-final-copa-rey-directo-20261218120605-di.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/12/18/sorteo-copa-kZGB-U409428288203bF-1200x840@El%20Correo.JPG"
-        }
-      ],
-      "path": "/es/entity/la-real-sociedad-se-enfrentara-al-antequera-en-octavos-de-la-copa-del-rey/"
-    },
-    {
       "id": "now-cluster-españa-juez + euros",
       "title": "Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra'",
       "brief": "Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra'.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -353,18 +351,17 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -391,96 +388,6 @@
         }
       ],
       "path": "/es/entity/eh-bildu-intenta-atraer-a-las-izquierdas-a-otegi-pide-abonar-el-terreno-mientras/"
-    },
-    {
-      "id": "fading-cluster-españa-anton + arriola",
-      "title": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más",
-      "brief": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "14h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 41,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/18/1508502400-RUXze672asLCfDSJjVA6BMM-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Anton Arriola, reelegido presidente ejecutivo de Kutxabank por cuatro años",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-18T12:18:28.000Z",
-          "sourceUrl": "https://www.diariovasco.com/economia/banca/anton-arriola-reelegido-presidente-ejecutivo-kutxabank-20261218131804-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Kutxabank renueva a Anton Arriola como presidente por cuatro años más",
-          "source": "El Correo",
-          "publishedAt": "2026-12-18T11:14:54.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/kutxabank-renueva-anton-arriola-presidente-cuatro-anos-20261218121428-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/18/1508502400-RUXze672asLCfDSJjVA6BMM-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/kutxabank-renueva-a-anton-arriola-como-presidente-por-cuatro-anos-mas/"
-    },
-    {
-      "id": "fading-cluster-españa-ante + osakidetza",
-      "title": "Osakidetza habilita una treintena de camas extra en Gipuzkoa ante el aumento de casos de gripe",
-      "brief": "Osakidetza habilita una treintena de camas extra en Gipuzkoa ante el aumento de casos de gripe.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "13h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 41,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/18/1521437458-Rz5YtbPKRMi9qniSOi4CoBI-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Osakidetza abre 159 camas adicionales tras el aumento de casos de gripe",
-          "source": "El Correo",
-          "publishedAt": "2026-12-18T12:38:14.000Z",
-          "sourceUrl": "https://www.elcorreo.com/alava/araba/osakidetza-abre-159-camas-adicionales-tras-aumento-20261218133814-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/18/1521437458-Rz5YtbPKRMi9qniSOi4CoBI-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Osakidetza habilita una treintena de camas extra en Gipuzkoa ante el aumento de casos de gripe",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-18T12:19:20.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/salud/osakidetza-camas-extra-gripe-gipuzkoa-20261218124805-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/osakidetza-habilita-una-treintena-de-camas-extra-en-gipuzkoa-ante-el-aumento-de/"
     }
   ]
 }
