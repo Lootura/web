@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-19T10:00:49.260Z",
+  "updatedAt": "2026-12-19T11:00:47.816Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "773,712 links analyzed",
-  "dayScanLabel": "7,971 links scanned in 24h",
+  "ambientPulseLabel": "774,507 links analyzed",
+  "dayScanLabel": "7,969 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,47 +17,61 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-trump + congress",
+    "id": "now-cluster-united states-trump + administration",
     "title": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
     "brief": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
     "mode": "now",
-    "state": "cooling",
-    "stateLabel": "Cooling",
+    "state": "active",
+    "stateLabel": "Active",
     "strength": 25,
     "sourceCount": 6,
-    "itemCount": 11,
-    "freshness": "8h fresh",
+    "itemCount": 10,
+    "freshness": "6h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
     "alertTriggers": [
       "Crosses several sources",
-      "Picks up volume fast"
+      "Picks up volume fast",
+      "Still active"
     ],
     "isHotNews": false,
     "sources": [
-      "CBS News",
+      "The New York Times Politics",
       "NBC News Politics",
+      "CBS News",
       "NPR Politics",
-      "The New York Times",
-      "The New York Times Politics"
+      "The New York Times"
     ],
     "images": [
+      "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg",
       "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/6cabb6f9-651d-43c5-8501-e5dc8aaf675a/thumbnail/1200x630/ae956ed2da328176079977a1ad643e52/poster-frame-1797556938084.jpg",
-      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg",
-      "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078571",
-      "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
-      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg"
+      "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
     ],
     "evidence": [
+      {
+        "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+        "source": "The New York Times Politics",
+        "publishedAt": "2026-12-19T05:26:16.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg"
+      },
       {
         "title": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
         "source": "CBS News",
         "publishedAt": "2026-12-19T01:42:28.000Z",
         "sourceUrl": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/?utm_source=lootura.com&ref=lootura.com",
         "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/6cabb6f9-651d-43c5-8501-e5dc8aaf675a/thumbnail/1200x630/ae956ed2da328176079977a1ad643e52/poster-frame-1797556938084.jpg"
+      },
+      {
+        "title": "Judge orders Trump administration to reinstate grants in blue states",
+        "source": "NBC News Politics",
+        "publishedAt": "2026-12-19T01:09:41.611Z",
+        "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg"
       },
       {
         "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
@@ -72,67 +86,67 @@
         "publishedAt": "2026-12-19T00:58:50.000Z",
         "sourceUrl": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html?utm_source=lootura.com&ref=lootura.com",
         "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-        "source": "NBC News Politics",
-        "publishedAt": "2026-12-19T00:56:54.411Z",
-        "sourceUrl": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg"
-      },
-      {
-        "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
-        "source": "PBS NewsHour",
-        "publishedAt": "2026-12-18T23:35:14.000Z",
-        "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg"
       }
     ],
     "path": "/us/entity/nvidia-board-offers-congress-new-details-on-why-jensen-huang-was-rehired-talks-w/"
   },
   "signals": [
     {
-      "id": "now-cluster-united states-trump + congress",
+      "id": "now-cluster-united states-trump + administration",
       "title": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
       "brief": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Cooling",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 25,
       "sourceCount": 6,
-      "itemCount": 11,
-      "freshness": "8h fresh",
+      "itemCount": 10,
+      "freshness": "6h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
-        "Picks up volume fast"
+        "Picks up volume fast",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
+        "The New York Times Politics",
         "NBC News Politics",
+        "CBS News",
         "NPR Politics",
-        "The New York Times",
-        "The New York Times Politics"
+        "The New York Times"
       ],
       "images": [
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg",
         "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/6cabb6f9-651d-43c5-8501-e5dc8aaf675a/thumbnail/1200x630/ae956ed2da328176079977a1ad643e52/poster-frame-1797556938084.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078571",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg"
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-19T05:26:16.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
           "source": "CBS News",
           "publishedAt": "2026-12-19T01:42:28.000Z",
           "sourceUrl": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/6cabb6f9-651d-43c5-8501-e5dc8aaf675a/thumbnail/1200x630/ae956ed2da328176079977a1ad643e52/poster-frame-1797556938084.jpg"
+        },
+        {
+          "title": "Judge orders Trump administration to reinstate grants in blue states",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-19T01:09:41.611Z",
+          "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg"
         },
         {
           "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
@@ -147,20 +161,6 @@
           "publishedAt": "2026-12-19T00:58:50.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-19T00:56:54.411Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg"
-        },
-        {
-          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-18T23:35:14.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg"
         }
       ],
       "path": "/us/entity/nvidia-board-offers-congress-new-details-on-why-jensen-huang-was-rehired-talks-w/"
@@ -172,15 +172,15 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 19,
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 21,
       "sourceCount": 4,
-      "itemCount": 8,
-      "freshness": "8h fresh",
+      "itemCount": 7,
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 97,
+      "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -194,13 +194,20 @@
         "CBS News"
       ],
       "images": [
+        "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
         "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg",
         "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-6-1024x683.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/a1530712-6a0e-488e-a987-ad785f14354f/thumbnail/1200x630/7bbaf213fcc8f685fed13390cdcfc16d/cbsn-fusion-what-to-know-after-luigi-mangione-gets-35-years-5-months-in-killing-of-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/vv-260617-mangione-ch-1038-bfd38f-9a4be9.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/a1530712-6a0e-488e-a987-ad785f14354f/thumbnail/1200x630/7bbaf213fcc8f685fed13390cdcfc16d/cbsn-fusion-what-to-know-after-luigi-mangione-gets-35-years-5-months-in-killing-of-thumbnail.jpg"
       ],
       "evidence": [
+        {
+          "title": "At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-19T08:00:07.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
           "source": "The New York Times",
@@ -228,13 +235,6 @@
           "publishedAt": "2026-12-18T23:49:00.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/what-to-know-after-luigi-mangione-gets-35-years-5-months-in-killing-of/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/a1530712-6a0e-488e-a987-ad785f14354f/thumbnail/1200x630/7bbaf213fcc8f685fed13390cdcfc16d/cbsn-fusion-what-to-know-after-luigi-mangione-gets-35-years-5-months-in-killing-of-thumbnail.jpg"
-        },
-        {
-          "title": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
-          "source": "NBC News",
-          "publishedAt": "2026-12-18T23:44:29.768Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/vv-260617-mangione-ch-1038-bfd38f-9a4be9.jpg"
         }
       ],
       "path": "/us/entity/luigi-mangione-went-off-script-in-court-and-said-evil-line-of-reasoning-led-him/"
@@ -248,10 +248,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 95,
@@ -305,21 +305,21 @@
       "path": "/us/entity/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduro-s-ouster-in/"
     },
     {
-      "id": "now-cluster-united states-trump + administration",
-      "title": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
-      "brief": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+      "id": "moving-cluster-united states-trump + congress",
+      "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+      "brief": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 19,
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 15,
       "sourceCount": 4,
-      "itemCount": 5,
-      "freshness": "5h fresh",
+      "itemCount": 4,
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 94,
+      "alertScore": 95,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -327,55 +327,48 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times Politics",
-        "NBC News Politics",
+        "PBS NewsHour",
         "CBS News",
-        "PBS NewsHour"
+        "The New York Times Politics",
+        "NPR Politics"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-jack-smith-ew-534p-88be13.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T232617Z_2059818397_RC261PAA45NG_RTRMADP_3_CUBA-FLIGHT-1024x650.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/80596db1-219b-4875-a9fe-3ee4a72da101/thumbnail/1200x630/51c444b0e70bb95dcc12c42673397ec2/poster-frame-1797635629565.jpg",
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-override-hzjv/18dc-override-hzjv-mediumSquareAt3X.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg"
       ],
       "evidence": [
         {
-          "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-19T05:26:16.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Judge orders Trump administration to reinstate grants in blue states",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-19T01:09:41.611Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-department-of-energy-washington-ww-1558-cbc35e.jpg"
-        },
-        {
-          "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T00:08:39.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
           "source": "PBS NewsHour",
-          "publishedAt": "2026-12-18T23:42:52.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T232617Z_2059818397_RC261PAA45NG_RTRMADP_3_CUBA-FLIGHT-1024x650.jpg"
+          "publishedAt": "2026-12-18T23:35:14.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooks-1-1024x576.jpg"
         },
         {
-          "title": "Trump administration claims Jack Smith needs DOJ permission to publish book",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-18T23:32:58.270Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261218-jack-smith-ew-534p-88be13.jpg"
+          "title": "Legal expert on why Trump is claiming the new Epstein files bill is unconstitutional",
+          "source": "CBS News",
+          "publishedAt": "2026-12-18T23:14:05.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/legal-expert-on-why-trump-is-claiming-the-new-epstein-files-bill-is-unconstitutional/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/80596db1-219b-4875-a9fe-3ee4a72da101/thumbnail/1200x630/51c444b0e70bb95dcc12c42673397ec2/poster-frame-1797635629565.jpg"
+        },
+        {
+          "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-18T18:47:02.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-override-hzjv/18dc-override-hzjv-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-18T15:26:52.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg"
         }
       ],
-      "path": "/us/entity/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-inv/"
+      "path": "/us/entity/congress-defied-trump-on-epstein-files-transparency-act-veto-by-a-historic-margi/"
     },
     {
       "id": "now-cluster-united states-somali + refugees",
@@ -386,13 +379,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -435,54 +428,7 @@
       "path": "/us/entity/rubio-clears-way-for-dhs-to-deport-somali-refugees-who-don-t-have-permanent-resi/"
     },
     {
-      "id": "moving-cluster-united states-2026 + movies",
-      "title": "The standout movies of 2026, selected by two leading film critics",
-      "brief": "The standout movies of 2026, selected by two leading film critics.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Recapping the movies, music and moments that shaped 2026",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T01:37:14.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/recapping-the-movies-music-and-moments-that-shaped-2026/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg"
-        },
-        {
-          "title": "The standout movies of 2026, selected by two leading film critics",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-18T23:30:02.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/the-standout-movies-of-2026-selected-by-two-leading-film-critics/"
-    },
-    {
-      "id": "moving-cluster-united states-adds + more",
+      "id": "moving-cluster-united states-adds + companies",
       "title": "Commerce Department adds more foreign companies to exports blacklist",
       "brief": "Commerce Department adds more foreign companies to exports blacklist.",
       "whyItMatters": "",
@@ -490,10 +436,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -539,7 +485,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "18h fresh",
+      "freshness": "19h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 59,
@@ -573,6 +519,52 @@
         }
       ],
       "path": "/us/entity/congress-passes-long-awaited-farm-bill-with-2-year-delay-to-federal-snap-cuts/"
+    },
+    {
+      "id": "now-cluster-united states-2026 + movies",
+      "title": "The standout movies of 2026, selected by two leading film critics",
+      "brief": "The standout movies of 2026, selected by two leading film critics.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "9h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Crosses several sources"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Recapping the movies, music and moments that shaped 2026",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T01:37:14.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/recapping-the-movies-music-and-moments-that-shaped-2026/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/89328024-72f1-4b91-a3e7-447c53d07c4b/thumbnail/1200x630/55cac7bf0e80cfa7511654af5f0f40aa/cbsn-fusion-recapping-the-movies-music-and-moments-that-shaped-2026-thumbnail.jpg"
+        },
+        {
+          "title": "The standout movies of 2026, selected by two leading film critics",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-18T23:30:02.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/movie-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/the-standout-movies-of-2026-selected-by-two-leading-film-critics/"
     }
   ]
 }
