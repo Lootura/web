@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-19T20:00:48.631Z",
+  "updatedAt": "2026-12-20T09:47:48.512Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "781,648 links analyzed",
-  "dayScanLabel": "7,936 links scanned in 24h",
+  "ambientPulseLabel": "782,439 links analyzed",
+  "dayScanLabel": "7,932 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,23 +16,97 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-united states-trump + college",
+    "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+    "brief": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature.",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 29,
+    "sourceCount": 5,
+    "itemCount": 6,
+    "freshness": "fresh now",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "CBS News",
+      "NPR",
+      "Fox News",
+      "The Guardian US",
+      "The New York Times Politics"
+    ],
+    "images": [
+      "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/20/58922286-353f-4248-859f-26f8fc70be8a/thumbnail/1200x630/685a4cdb9807f44bc340c2e923443afd/gettyimages-2308651848.jpg",
+      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg",
+      "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg",
+      "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0",
+      "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Congress approves sweeping overhaul of college sports, sending bill to Trump for signature",
+        "source": "CBS News",
+        "publishedAt": "2026-12-20T09:22:04.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/20/58922286-353f-4248-859f-26f8fc70be8a/thumbnail/1200x630/685a4cdb9807f44bc340c2e923443afd/gettyimages-2308651848.jpg"
+      },
+      {
+        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+        "source": "NPR",
+        "publishedAt": "2026-12-20T08:27:10.000Z",
+        "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg"
+      },
+      {
+        "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+        "source": "Fox News",
+        "publishedAt": "2026-12-20T07:21:33.000Z",
+        "sourceUrl": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg"
+      },
+      {
+        "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
+        "source": "The Guardian US",
+        "publishedAt": "2026-12-20T07:08:51.000Z",
+        "sourceUrl": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0"
+      },
+      {
+        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+        "source": "The New York Times Politics",
+        "publishedAt": "2026-12-20T06:51:42.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg"
+      }
+    ],
+    "path": "/us/entity/the-bill-washington-couldn-t-kill-senate-passes-protect-college-sports-act-await/"
+  },
   "signals": [
     {
-      "id": "moving-cluster-united states-trump + congress",
-      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-      "brief": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia.",
+      "id": "now-cluster-united states-trump + college",
+      "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+      "brief": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 25,
-      "sourceCount": 4,
-      "itemCount": 5,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "strength": 29,
+      "sourceCount": 5,
+      "itemCount": 6,
+      "freshness": "fresh now",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -41,32 +115,275 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times Politics",
+        "CBS News",
+        "NPR",
+        "Fox News",
         "The Guardian US",
-        "NPR Politics",
-        "The New York Times"
+        "The New York Times Politics"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
-        "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085202",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/20/58922286-353f-4248-859f-26f8fc70be8a/thumbnail/1200x630/685a4cdb9807f44bc340c2e923443afd/gettyimages-2308651848.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg",
+        "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg",
+        "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0",
+        "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-19T17:14:30.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
+          "title": "Congress approves sweeping overhaul of college sports, sending bill to Trump for signature",
+          "source": "CBS News",
+          "publishedAt": "2026-12-20T09:22:04.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/20/58922286-353f-4248-859f-26f8fc70be8a/thumbnail/1200x630/685a4cdb9807f44bc340c2e923443afd/gettyimages-2308651848.jpg"
         },
         {
-          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "source": "NPR",
+          "publishedAt": "2026-12-20T08:27:10.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg"
+        },
+        {
+          "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+          "source": "Fox News",
+          "publishedAt": "2026-12-20T07:21:33.000Z",
+          "sourceUrl": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg"
+        },
+        {
+          "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
           "source": "The Guardian US",
-          "publishedAt": "2026-12-19T15:55:16.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306"
+          "publishedAt": "2026-12-20T07:08:51.000Z",
+          "sourceUrl": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0"
+        },
+        {
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-20T06:51:42.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/the-bill-washington-couldn-t-kill-senate-passes-protect-college-sports-act-await/"
+    },
+    {
+      "id": "moving-cluster-united states-turning + point",
+      "title": "WATCH: Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix",
+      "brief": "WATCH: Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 16,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "9h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 95,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "CBS News",
+        "PBS NewsHour",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://s.abcnews.com/images/Politics/vance-gty-jt-261219_1797713657559_hpMain_4x3t_384.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T204403Z_1398419165_RC28BPACU0ZM_RTRMADP_3_USA-TURNING-POINT-1024x683.jpg",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081640"
+      ],
+      "evidence": [
+        {
+          "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+          "source": "ABC News",
+          "publishedAt": "2026-12-20T00:45:20.000Z",
+          "sourceUrl": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/Politics/vance-gty-jt-261219_1797713657559_hpMain_4x3t_384.jpg"
+        },
+        {
+          "title": "Tense moments at Turning Point USA's 'America Fest'",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-19T22:27:15.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081640"
+        },
+        {
+          "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+          "source": "CBS News",
+          "publishedAt": "2026-12-19T22:19:15.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "WATCH: Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-19T20:51:20.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T204403Z_1398419165_RC28BPACU0ZM_RTRMADP_3_USA-TURNING-POINT-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/watch-vance-speaks-at-turning-point-usa-s-americafest-conference-in-phoenix/"
+    },
+    {
+      "id": "now-cluster-united states-prime + minister",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "brief": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 86,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NPR World",
+        "NBC News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-19T192342Z_2075874599_RC27BPAFJ8U9_RTRMADP_3_ISRAEL-PROTESTS-2-1024x682.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "source": "NPR World",
+          "publishedAt": "2026-12-20T06:27:11.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg"
+        },
+        {
+          "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+          "source": "NBC News",
+          "publishedAt": "2026-12-19T23:39:29.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/thousands-gather-for-israel-s-biggest-protest-yet-since-prime-minister-eisenkot/"
+    },
+    {
+      "id": "now-cluster-united states-vance + speech",
+      "title": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+      "brief": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 16,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "5h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "NBC News",
+        "NBC News Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797724040358_wnn_kod_vance_booed_speech_261219_S3_1920x1080-bpvj9d.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-jd-vance-ch-1508-21e9ee.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-20T05:02:02.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Vance heckled in speech before conservative activists",
+          "source": "NBC News",
+          "publishedAt": "2026-12-19T23:47:25.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797724040358_wnn_kod_vance_booed_speech_261219_S3_1920x1080-bpvj9d.jpg"
+        },
+        {
+          "title": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-19T21:24:53.000Z",
+          "sourceUrl": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-jd-vance-ch-1508-21e9ee.jpg"
+        }
+      ],
+      "path": "/us/entity/vance-urges-conservatives-to-keep-the-faith-while-facing-boos-in-phoenix-speech/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + congress",
+      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+      "brief": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 4,
+      "freshness": "11h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 71,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085202",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057"
+      ],
+      "evidence": [
+        {
+          "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-19T22:55:39.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-19T17:14:31.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg"
         },
         {
           "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
@@ -81,191 +398,26 @@
           "publishedAt": "2026-12-19T12:37:24.000Z",
           "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia?utm_source=lootura.com&ref=lootura.com",
           "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081057"
-        },
-        {
-          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-18T20:11:03.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
         }
       ],
       "path": "/us/entity/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia/"
     },
     {
-      "id": "moving-cluster-united states-luigi + mangione",
-      "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
-      "brief": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
+      "id": "now-cluster-united states-deadly + shooting",
+      "title": "4 charged in deadly campsite shooting of Florida State student",
+      "brief": "4 charged in deadly campsite shooting of Florida State student.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 4,
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
       "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 90,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "TIME",
-        "CBS News",
-        "The New York Times"
-      ],
-      "images": [
-        "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
-          "source": "TIME",
-          "publishedAt": "2026-12-19T16:59:57.044Z",
-          "sourceUrl": "https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2"
-        },
-        {
-          "title": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-19T16:46:29.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Luigi Mangione sentenced to 35 years in prison",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T15:23:11.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-19T01:57:14.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/"
-    },
-    {
-      "id": "now-cluster-united states-christmas + france",
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "brief": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "The Guardian US"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
-        "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=77989bf98a2820f242d223ef99c8c061"
-      ],
-      "evidence": [
-        {
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-19T19:21:33.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg"
-        },
-        {
-          "title": "Police and courts crack down on France’s pre-Christmas protests",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-19T19:19:10.000Z",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=77989bf98a2820f242d223ef99c8c061"
-        }
-      ],
-      "path": "/us/entity/france-besieged-by-protests-and-fiscal-crisis-gets-an-election-year-budget/"
-    },
-    {
-      "id": "now-cluster-united states-christmas + these",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "brief": "These are our favorite on-sale gifts you can still grab ahead of Christmas.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "The Verge"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349745623930-2-1024x683.jpg",
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100"
-      ],
-      "evidence": [
-        {
-          "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-19T19:06:56.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349745623930-2-1024x683.jpg"
-        },
-        {
-          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-          "source": "The Verge",
-          "publishedAt": "2026-12-19T18:00:00.000Z",
-          "sourceUrl": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100"
-        }
-      ],
-      "path": "/us/entity/these-are-our-favorite-on-sale-gifts-you-can-still-grab-ahead-of-christmas/"
-    },
-    {
-      "id": "now-cluster-united states-called + fatal",
-      "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-      "brief": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -273,159 +425,18 @@
       "isHotNews": false,
       "sources": [
         "NBC News",
-        "The New York Times"
+        "CBS News"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-Olivia-Kim-Quinn-ch-1303-7ff461.jpg",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18nat-sf-quinn-tzhc/18nat-sf-quinn-tzhc-mediumSquareAt3X.jpg"
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261220-santa-rosa-cc-1238a-b3c2c2.png"
       ],
       "evidence": [
         {
-          "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+          "title": "4 charged in deadly campsite shooting of Florida State student",
           "source": "NBC News",
-          "publishedAt": "2026-12-19T18:44:25.024Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-Olivia-Kim-Quinn-ch-1303-7ff461.jpg"
-        },
-        {
-          "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-19T02:54:23.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18nat-sf-quinn-tzhc/18nat-sf-quinn-tzhc-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/witness-called-911-and-reported-threat-made-by-san-francisco-driver-in-fatal-roa/"
-    },
-    {
-      "id": "now-cluster-united states-charges + killed",
-      "title": "Ukraine charges suspect for car bomb that killed military commander in Kyiv",
-      "brief": "Ukraine charges suspect for car bomb that killed military commander in Kyiv.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "CBS News"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-19T18:33:48.000Z",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf"
-        },
-        {
-          "title": "Ukraine charges suspect for car bomb that killed military commander in Kyiv",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T15:02:51.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/3da39ff6-4842-4194-b53a-c2c7776b7546/thumbnail/1200x630/fd392792de56dff47841565d0f2d5b17/ap26345394829910.jpg"
-        }
-      ],
-      "path": "/us/entity/ukraine-charges-suspect-for-car-bomb-that-killed-military-commander-in-kyiv/"
-    },
-    {
-      "id": "moving-cluster-united states-pride + night",
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-      "brief": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "NPR"
-      ],
-      "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/2759b540-f84b-45d2-9b48-f128e7c5a99c/thumbnail/1200x630/4f9354b5b29a9452466b2f32b7a59d9b/ap26353068022257.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "MLB commissioner's memo to clubs says special Pride Night uniforms no longer allowed",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T17:23:17.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/2759b540-f84b-45d2-9b48-f128e7c5a99c/thumbnail/1200x630/4f9354b5b29a9452466b2f32b7a59d9b/ap26353068022257.jpg"
-        },
-        {
-          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-          "source": "NPR",
-          "publishedAt": "2026-12-19T07:29:05.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg"
-        }
-      ],
-      "path": "/us/entity/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-unifor/"
-    },
-    {
-      "id": "moving-cluster-united states-fatal + shooting",
-      "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-      "brief": "4 arrested in connection with fatal shooting of teen camping with friends.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/US/Vinson-ht-er-261123_1795469047090_hpMain_4x3t_384.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-          "source": "ABC News",
-          "publishedAt": "2026-12-19T17:02:52.000Z",
-          "sourceUrl": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/US/Vinson-ht-er-261123_1795469047090_hpMain_4x3t_384.jpg"
+          "publishedAt": "2026-12-20T07:16:43.000Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261220-santa-rosa-cc-1238a-b3c2c2.png"
         },
         {
           "title": "Several charged in connection with fatal campsite shooting",
@@ -435,115 +446,192 @@
           "image": ""
         }
       ],
-      "path": "/us/entity/4-arrested-in-connection-with-fatal-shooting-of-teen-camping-with-friends/"
+      "path": "/us/entity/4-charged-in-deadly-campsite-shooting-of-florida-state-student/"
     },
     {
-      "id": "fading-cluster-united states-jacky + liang",
-      "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
-      "brief": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects.",
+      "id": "moving-cluster-united states-travel + holiday",
+      "title": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+      "brief": "WATCH: DOT expects busiest holiday air travel season in 20 years.",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 9,
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 6,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "5h fresh",
+      "itemCount": 2,
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 55,
+      "alertScore": 64,
       "alertTriggers": [
         "Crosses several sources",
-        "Picks up volume fast"
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "The New York Times"
+        "ABC News",
+        "NPR"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-mediumSquareAt3X.jpg"
+        "https://s.abcnews.com/images/Travel/261219_abcnl_11a_mcmichael_travel_hpMain_4x3_384.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2200x1700+0+0/resize/2200x1700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1a%2Faf704eb540988f4740c805386874%2Fhazards-d3-7-contours.png"
       ],
       "evidence": [
         {
-          "title": "NYC community, family mourns Jacky Liang, man killed in subway attack",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T15:27:04.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/nyc-community-family-mourns-jacky-liang-man-killed-in-subway-attack/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+          "source": "ABC News",
+          "publishedAt": "2026-12-20T01:51:21.000Z",
+          "sourceUrl": "https://abcnews.com/video/139061427/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/Travel/261219_abcnl_11a_mcmichael_travel_hpMain_4x3_384.jpg"
         },
         {
-          "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-19T03:10:24.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-18T21:41:30.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-mediumSquareAt3X.jpg"
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "source": "NPR",
+          "publishedAt": "2026-12-19T22:31:42.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2200x1700+0+0/resize/2200x1700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1a%2Faf704eb540988f4740c805386874%2Fhazards-d3-7-contours.png"
         }
       ],
-      "path": "/us/entity/photos-at-jacky-liang-s-funeral-mourners-pour-into-brooklyn-to-pay-respects/"
+      "path": "/us/entity/watch-dot-expects-busiest-holiday-air-travel-season-in-20-years/"
     },
     {
-      "id": "fading-cluster-united states-trump + epstein",
-      "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
-      "brief": "Trump says he'll sign farm bill amid congressional Epstein files rebuke.",
+      "id": "moving-cluster-united states-christmas + time",
+      "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
+      "brief": "The last Saturday before Christmas means it's time for millions of people to go shopping.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://s.abcnews.com/images/GMA/261219_gma_mushro_toy1_hpMain_4x3_384.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-25T183543Z_131435587_RC21VOA836TL_RTRMADP_3_HOLIDAYSHOPPING-RETAIL-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "WATCH: Toys you can still order in time for Christmas",
+          "source": "ABC News",
+          "publishedAt": "2026-12-20T01:46:38.000Z",
+          "sourceUrl": "https://abcnews.com/video/139059735/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/GMA/261219_gma_mushro_toy1_hpMain_4x3_384.jpg"
+        },
+        {
+          "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-19T20:08:13.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/economy/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-25T183543Z_131435587_RC21VOA836TL_RTRMADP_3_HOLIDAYSHOPPING-RETAIL-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/the-last-saturday-before-christmas-means-it-s-time-for-millions-of-people-to-go/"
+    },
+    {
+      "id": "fading-cluster-united states-thousands + arrests",
+      "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+      "brief": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 9,
+      "strength": 5,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "4h fresh",
+      "itemCount": 2,
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 55,
+      "alertScore": 46,
       "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
         "CBS News",
-        "NBC News"
+        "NPR Politics"
       ],
       "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/c9385e02-0245-4912-848e-829176af8338/thumbnail/1200x630/193828a9bcb83c39636e7ab9e64d4a85/cbsn-fusion-trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-news-quiz-jg-947865.png"
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/3741x3174!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
+          "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
           "source": "CBS News",
-          "publishedAt": "2026-12-19T15:44:31.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/c9385e02-0245-4912-848e-829176af8338/thumbnail/1200x630/193828a9bcb83c39636e7ab9e64d4a85/cbsn-fusion-trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke-thumbnail.jpg"
-        },
-        {
-          "title": "Blanche says DOJ will challenge new Epstein files law in court",
-          "source": "CBS News",
-          "publishedAt": "2026-12-19T13:16:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-19T23:56:26.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-19T21:00:36.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/3741x3174!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg"
+        }
+      ],
+      "path": "/us/entity/ice-prepares-for-nationwide-arrests-of-somali-refugees-following-rubio-directive/"
+    },
+    {
+      "id": "fading-cluster-united states-christmas + travel",
+      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+      "brief": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "10h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Crosses several sources"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797725583692_wnn_rch_holidaytravel_261219_S3_1920x1080-vjxx39.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349745623930-2-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Powerful storm system threatens holiday travel rush",
           "source": "NBC News",
-          "publishedAt": "2026-12-19T10:15:00.000Z",
-          "sourceUrl": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261217-news-quiz-jg-947865.png"
+          "publishedAt": "2026-12-20T00:13:08.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797725583692_wnn_rch_holidaytravel_261219_S3_1920x1080-vjxx39.jpg"
+        },
+        {
+          "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-19T19:06:56.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349745623930-2-1024x683.jpg"
         }
       ],
-      "path": "/us/entity/trump-says-he-ll-sign-farm-bill-amid-congressional-epstein-files-rebuke/"
+      "path": "/us/entity/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the/"
     }
   ]
 }
