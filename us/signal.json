@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-22T02:00:49.896Z",
+  "updatedAt": "2026-12-22T03:00:49.794Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "790,340 links analyzed",
-  "dayScanLabel": "3,150 links scanned in 24h",
+  "ambientPulseLabel": "791,132 links analyzed",
+  "dayScanLabel": "3,942 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,18 +19,91 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-united states-congress + house",
+      "id": "now-cluster-united states-trump + accounts",
+      "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
+      "brief": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 5,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "NBC News Politics",
+        "The New York Times"
+      ],
+      "images": [
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg",
+        "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children",
+          "source": "CBS News",
+          "publishedAt": "2026-12-22T00:39:09.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg"
+        },
+        {
+          "title": "SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts",
+          "source": "CBS News",
+          "publishedAt": "2026-12-22T00:16:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg"
+        },
+        {
+          "title": "Trump pushes childhood investment accounts as sign-ups lag",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-21T23:50:01.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/trump-pushes-childhood-investment-accounts-as-sign-ups-lag-275685958002?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg"
+        },
+        {
+          "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-21T23:20:30.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg"
+        },
+        {
+          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-21T21:06:30.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-com/"
+    },
+    {
+      "id": "now-cluster-united states-congress + house",
       "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
       "brief": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 25,
+      "strength": 19,
       "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -93,79 +166,6 @@
       "path": "/us/entity/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-here-s-what-s-in-the/"
     },
     {
-      "id": "now-cluster-united states-trump + accounts",
-      "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
-      "brief": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 5,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "NBC News Politics",
-        "The New York Times"
-      ],
-      "images": [
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg",
-        "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children",
-          "source": "CBS News",
-          "publishedAt": "2026-12-22T00:39:09.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg"
-        },
-        {
-          "title": "SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts",
-          "source": "CBS News",
-          "publishedAt": "2026-12-22T00:16:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg"
-        },
-        {
-          "title": "Trump pushes childhood investment accounts as sign-ups lag",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-21T23:50:01.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/trump-pushes-childhood-investment-accounts-as-sign-ups-lag-275685958002?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg"
-        },
-        {
-          "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-21T23:20:30.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg"
-        },
-        {
-          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-21T21:06:30.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-com/"
-    },
-    {
       "id": "now-cluster-united states-lauren + boebert",
       "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
       "brief": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term.",
@@ -174,13 +174,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 92,
+      "alertScore": 86,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -229,12 +229,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 86,
@@ -280,52 +280,6 @@
       "path": "/us/entity/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-childr/"
     },
     {
-      "id": "now-cluster-united states-sentence + convicted",
-      "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
-      "brief": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26328737942593-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
-          "source": "CBS News",
-          "publishedAt": "2026-12-22T01:18:42.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-21T20:34:04.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26328737942593-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-cou/"
-    },
-    {
       "id": "now-cluster-united states-president + trump",
       "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
       "brief": "New Israeli prime minister to meet with President Trump amid major protests and Iran war.",
@@ -334,13 +288,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -379,12 +333,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -426,12 +380,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -466,50 +420,51 @@
       "path": "/us/entity/rep-ro-khanna-on-the-epstein-files-congress-override-of-trump-s-veto/"
     },
     {
-      "id": "fading-cluster-united states-2026 + democrats",
-      "title": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
-      "brief": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
+      "id": "moving-cluster-united states-sentence + federal",
+      "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+      "brief": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence.",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 9,
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 70,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News Politics",
-        "Politico"
+        "PBS NewsHour",
+        "CBS News"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797890957467_now_mtp_clip_midterms_261221_S3_1920x1080-dnsjn6.jpg",
-        "https://static.politico.com/11/86/a8ca237d4c2dabf5830b94237f48/https-delivery-gettyimages.com/downloads/2302963239"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26328737942593-1024x683.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2023/05/14/42469dbf-e580-47af-a3a3-e4f43d875ad1/thumbnail/1200x630/f5d2d95fe7911e1a1b4d812e510c67f4/gettyimages-1241898503.jpg"
       ],
       "evidence": [
         {
-          "title": "Democrats delivered an ‘extraordinary shift’ in 2026 midterms",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-21T22:09:23.000Z",
-          "sourceUrl": "https://www.nbcnews.com/meet-the-press/video/democrats-delivered-an-extraordinary-shift-in-2026-midterms-275679301575?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797890957467_now_mtp_clip_midterms_261221_S3_1920x1080-dnsjn6.jpg"
+          "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-21T20:34:04.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26328737942593-1024x683.jpg"
         },
         {
-          "title": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
-          "source": "Politico",
-          "publishedAt": "2026-12-21T20:07:00.000Z",
-          "sourceUrl": "https://www.politico.com/news/2026/12/21/poll-democrat-voters-emotions-01223081?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.politico.com/11/86/a8ca237d4c2dabf5830b94237f48/https-delivery-gettyimages.com/downloads/2302963239"
+          "title": "Buffalo supermarket shooter convicted of federal hate crimes and could get death sentence",
+          "source": "CBS News",
+          "publishedAt": "2026-12-21T20:14:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2023/05/14/42469dbf-e580-47af-a3a3-e4f43d875ad1/thumbnail/1200x630/f5d2d95fe7911e1a1b4d812e510c67f4/gettyimages-1241898503.jpg"
         }
       ],
-      "path": "/us/entity/democrats-rode-a-wave-of-frustration-to-power-in-2026-voters-are-still-angry/"
+      "path": "/us/entity/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-cou/"
     },
     {
       "id": "fading-cluster-united states-kelly + morrison",
@@ -520,10 +475,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
