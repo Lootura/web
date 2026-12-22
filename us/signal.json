@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-22T07:00:49.248Z",
+  "updatedAt": "2026-12-22T08:00:48.917Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "794,308 links analyzed",
-  "dayScanLabel": "7,118 links scanned in 24h",
+  "ambientPulseLabel": "795,101 links analyzed",
+  "dayScanLabel": "7,911 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-united states-trump + accounts",
-      "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
-      "brief": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation.",
+      "id": "now-cluster-united states-trump + accounts",
+      "title": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children",
+      "brief": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 16,
-      "sourceCount": 3,
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "6h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 94,
+      "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -41,18 +41,26 @@
       ],
       "isHotNews": false,
       "sources": [
+        "NPR Politics",
         "CBS News",
-        "NBC News Politics",
-        "The New York Times"
+        "The New York Times",
+        "NBC News Politics"
       ],
       "images": [
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
         "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg",
         "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg",
         "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-22T07:19:02.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg"
+        },
         {
           "title": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children",
           "source": "CBS News",
@@ -75,13 +83,6 @@
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1797896996230_nn_romans_trump_accounts_261221_S3_1920x1080-lb2sk7.jpg"
         },
         {
-          "title": "SpaceX shares land in 'Trump Accounts' for kids after Musk commits to matching company donation",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-21T23:20:30.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1797895225281_now_hallie_gha_trump_accounts_musk_261221_S3_1920x1080-kl7j7g.jpg"
-        },
-        {
           "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
           "source": "The New York Times",
           "publishedAt": "2026-12-21T21:06:30.000Z",
@@ -89,21 +90,78 @@
           "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-com/"
+      "path": "/us/entity/elon-musk-spacex-begin-gifting-shares-of-stock-into-trump-accounts-for-american/"
     },
     {
-      "id": "now-cluster-united states-seattle + christmas",
-      "title": "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas",
-      "brief": "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas.",
+      "id": "now-cluster-united states-spacex + starship",
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "brief": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresh",
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "Phys.org",
+        "PBS NewsHour",
+        "ABC News"
+      ],
+      "images": [
+        "https://scx2.b-cdn.net/gfx/news/hires/2026/spacex-starship-launch-19.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T220838Z_220168482_RC2MCPAWWFLS_RTRMADP_3_SPACEX-STARSHIP-1024x680.jpg",
+        "https://s.abcnews.com/images/US/261221_abcnl_4p_kilrain_hpMain_4x3_384.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+          "source": "Phys.org",
+          "publishedAt": "2026-12-22T07:23:27.000Z",
+          "sourceUrl": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/spacex-starship-launch-19.jpg"
+        },
+        {
+          "title": "WATCH: SpaceX Starship 16 successfully launches",
+          "source": "ABC News",
+          "publishedAt": "2026-12-22T05:59:21.000Z",
+          "sourceUrl": "https://abcnews.com/video/139103378/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/261221_abcnl_4p_kilrain_hpMain_4x3_384.jpg"
+        },
+        {
+          "title": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-21T22:56:45.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T220838Z_220168482_RC2MCPAWWFLS_RTRMADP_3_SPACEX-STARSHIP-1024x680.jpg"
+        }
+      ],
+      "path": "/us/entity/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-tim/"
+    },
+    {
+      "id": "moving-cluster-united states-seattle + christmas",
+      "title": "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas",
+      "brief": "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 86,
@@ -149,18 +207,18 @@
       "path": "/us/entity/father-daughter-arrested-by-ice-at-seattle-airport-will-reunite-for-christmas/"
     },
     {
-      "id": "moving-cluster-united states-congress + house",
+      "id": "moving-cluster-united states-house + congress",
       "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
       "brief": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
+      "state": "cooling",
+      "stateLabel": "Cooling",
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 84,
@@ -214,56 +272,9 @@
       "path": "/us/entity/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-here-s-what-s-in-the/"
     },
     {
-      "id": "now-cluster-united states-spacex + starship",
-      "title": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
-      "brief": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/US/261221_abcnl_4p_kilrain_hpMain_4x3_384.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T220838Z_220168482_RC2MCPAWWFLS_RTRMADP_3_SPACEX-STARSHIP-1024x680.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "WATCH: SpaceX Starship 16 successfully launches",
-          "source": "ABC News",
-          "publishedAt": "2026-12-22T05:59:21.000Z",
-          "sourceUrl": "https://abcnews.com/video/139103378/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/US/261221_abcnl_4p_kilrain_hpMain_4x3_384.jpg"
-        },
-        {
-          "title": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-21T22:56:45.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T220838Z_220168482_RC2MCPAWWFLS_RTRMADP_3_SPACEX-STARSHIP-1024x680.jpg"
-        }
-      ],
-      "path": "/us/entity/watch-spacex-s-starship-blasts-off-on-test-flight-redo-with-successful-booster-r/"
-    },
-    {
-      "id": "now-cluster-united states-congress + lauren",
-      "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
-      "brief": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term.",
+      "id": "now-cluster-united states-white + house",
+      "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+      "brief": "Red Cross says it will meet with White House following report its HQ will be sold.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -276,6 +287,52 @@
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://i.abcnewsfe.com/a/87575af8-0990-4cf3-8630-459819612106/wirestory_27a6939aa3258be9dc492d9846bba645_16x9.jpg?w=1600"
+      ],
+      "evidence": [
+        {
+          "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+          "source": "ABC News",
+          "publishedAt": "2026-12-22T05:36:10.000Z",
+          "sourceUrl": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.abcnewsfe.com/a/87575af8-0990-4cf3-8630-459819612106/wirestory_27a6939aa3258be9dc492d9846bba645_16x9.jpg?w=1600"
+        },
+        {
+          "title": "More staffers departing as Miller puts his mark on White House",
+          "source": "CBS News",
+          "publishedAt": "2026-12-21T23:19:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/red-cross-says-it-will-meet-with-white-house-following-report-its-hq-will-be-sol/"
+    },
+    {
+      "id": "now-cluster-united states-congress + lauren",
+      "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
+      "brief": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -308,65 +365,18 @@
       "path": "/us/entity/lauren-boebert-who-lost-her-re-election-bid-resigns-from-congress-before-end-of/"
     },
     {
-      "id": "now-cluster-united states-trump + chip",
-      "title": "Why are China and the EU unhappy about a US law to restrict chip exports",
-      "brief": "Why are China and the EU unhappy about a US law to restrict chip exports.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/3626125367e665caeafb883a345898f66439429a/0_0_5433_4347/master/5433.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f9005082b166b043111190e55bf82ba",
-        "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-assess-top-zgcl/21dc-assess-top-zgcl-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Why are China and the EU unhappy about a US law to restrict chip exports",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-22T03:55:45.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/3626125367e665caeafb883a345898f66439429a/0_0_5433_4347/master/5433.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f9005082b166b043111190e55bf82ba"
-        },
-        {
-          "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-21T23:38:07.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-assess-top-zgcl/21dc-assess-top-zgcl-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/why-are-china-and-the-eu-unhappy-about-a-us-law-to-restrict-chip-exports/"
-    },
-    {
       "id": "moving-cluster-united states-president + trump",
       "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
       "brief": "New Israeli prime minister to meet with President Trump amid major protests and Iran war.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -408,12 +418,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
+      "state": "cooling",
+      "stateLabel": "Cooling",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -459,7 +469,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -505,7 +515,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
