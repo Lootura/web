@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-22T19:00:48.018Z",
+  "updatedAt": "2026-12-22T20:00:51.468Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "803,821 links analyzed",
-  "dayScanLabel": "7,930 links scanned in 24h",
+  "ambientPulseLabel": "804,614 links analyzed",
+  "dayScanLabel": "7,932 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,18 +17,18 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-trump + cross",
-    "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-    "brief": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation.",
+    "id": "moving-cluster-united states-plan + measles",
+    "title": "CDC’s measles elimination plan is short on details but long on time",
+    "brief": "CDC’s measles elimination plan is short on details but long on time.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "now",
+    "mode": "moving",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 30,
+    "strength": 28,
     "sourceCount": 5,
-    "itemCount": 7,
-    "freshness": "fresh now",
+    "itemCount": 5,
+    "freshness": "1h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -39,147 +39,72 @@
     ],
     "isHotNews": false,
     "sources": [
+      "NBC News",
+      "CBS News",
       "PBS NewsHour",
-      "NBC News Politics",
-      "The New York Times Politics",
-      "NPR Politics",
-      "CBS News"
+      "NPR",
+      "The New York Times"
     ],
     "images": [
-      "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg",
-      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261222-american-red-cross-rs-85a106.jpg",
-      "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
-      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1200x800.jpg",
-      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg"
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261222-Schwartz-rs-6e53eb.jpg",
+      "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/20/b4da4d49-2c92-4227-9dbb-25be10a7d3a2/thumbnail/1200x630/d963793c2b6ee54c68a047faecf38bf4/gettyimages-2242752228.jpg",
+      "https://d3i6fh83elv35t.cloudfront.net/static/2025/03/Health-1024x683.jpg",
+      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
+      "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg"
     ],
     "evidence": [
       {
-        "title": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+        "title": "CDC’s measles elimination plan is short on details but long on time",
+        "source": "NBC News",
+        "publishedAt": "2026-12-22T18:57:07.748Z",
+        "sourceUrl": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261222-Schwartz-rs-6e53eb.jpg"
+      },
+      {
+        "title": "CDC announces plan to regain U.S. measles elimination status",
+        "source": "CBS News",
+        "publishedAt": "2026-12-22T18:32:49.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/20/b4da4d49-2c92-4227-9dbb-25be10a7d3a2/thumbnail/1200x630/d963793c2b6ee54c68a047faecf38bf4/gettyimages-2242752228.jpg"
+      },
+      {
+        "title": "CDC releases a measles-response plan short on specifics",
         "source": "PBS NewsHour",
-        "publishedAt": "2026-12-22T18:36:26.000Z",
-        "sourceUrl": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg"
+        "publishedAt": "2026-12-22T18:16:19.000Z",
+        "sourceUrl": "https://www.pbs.org/newshour/health/cdc-releases-a-measles-response-plan-short-on-specifics?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/03/Health-1024x683.jpg"
       },
       {
-        "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-        "source": "NBC News Politics",
-        "publishedAt": "2026-12-22T17:58:24.746Z",
-        "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261222-american-red-cross-rs-85a106.jpg"
+        "title": "CDC releases a measles-response plan, but it's short on specifics",
+        "source": "NPR",
+        "publishedAt": "2026-12-22T17:51:18.000Z",
+        "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg"
       },
       {
-        "title": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
-        "source": "The New York Times Politics",
-        "publishedAt": "2026-12-22T17:46:18.000Z",
-        "sourceUrl": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
-        "source": "PBS NewsHour",
-        "publishedAt": "2026-12-22T17:18:34.000Z",
-        "sourceUrl": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1200x800.jpg"
-      },
-      {
-        "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-        "source": "NPR Politics",
-        "publishedAt": "2026-12-22T15:48:40.000Z",
-        "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg"
+        "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-22T16:09:59.000Z",
+        "sourceUrl": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg"
       }
     ],
-    "path": "/us/entity/trump-says-his-administration-will-sell-the-red-cross-headquarters-in-d-c-to-his/"
+    "path": "/us/entity/cdc-s-measles-elimination-plan-is-short-on-details-but-long-on-time/"
   },
   "signals": [
     {
-      "id": "now-cluster-united states-trump + cross",
-      "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-      "brief": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 30,
-      "sourceCount": 5,
-      "itemCount": 7,
-      "freshness": "fresh now",
-      "alertLevel": "watch",
-      "alertLabel": "Watch",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "NBC News Politics",
-        "The New York Times Politics",
-        "NPR Politics",
-        "CBS News"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261222-american-red-cross-rs-85a106.jpg",
-        "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1200x800.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-22T18:36:26.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg"
-        },
-        {
-          "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-22T17:58:24.746Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261222-american-red-cross-rs-85a106.jpg"
-        },
-        {
-          "title": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-22T17:46:18.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-22T17:18:34.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1200x800.jpg"
-        },
-        {
-          "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-22T15:48:40.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-says-his-administration-will-sell-the-red-cross-headquarters-in-d-c-to-his/"
-    },
-    {
-      "id": "now-cluster-united states-plan + measles",
+      "id": "moving-cluster-united states-plan + measles",
       "title": "CDC’s measles elimination plan is short on details but long on time",
       "brief": "CDC’s measles elimination plan is short on details but long on time.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 28,
       "sourceCount": 5,
       "itemCount": 5,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -251,9 +176,9 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
+      "strength": 27,
       "sourceCount": 4,
-      "itemCount": 5,
+      "itemCount": 6,
       "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
@@ -267,21 +192,30 @@
       "sources": [
         "The New York Times Politics",
         "CBS News",
-        "PBS NewsHour",
-        "NBC News"
+        "NBC News",
+        "PBS NewsHour"
       ],
       "images": [
         "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/22/multimedia/22trump-eisenkot-protests-background-phtz/22trump-eisenkot-protests-background-phtz-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261215-tricare-ignored-warnings-shawn-arnett-vl-2-1007a-db059c.jpg",
         "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T204715Z_1034344419_RC2KCPAIYDW1_RTRMADP_3_USA-TRUMP-1200x932.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261215-tricare-ignored-warnings-shawn-arnett-vl-2-1007a-db059c.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg"
       ],
       "evidence": [
         {
           "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-22T18:18:53.000Z",
+          "publishedAt": "2026-12-22T19:59:09.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-22T19:56:42.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22trump-eisenkot-protests-background-phtz/22trump-eisenkot-protests-background-phtz-mediumSquareAt3X.jpg"
         },
         {
           "title": "Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks",
@@ -291,11 +225,11 @@
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T204715Z_1034344419_RC2KCPAIYDW1_RTRMADP_3_USA-TRUMP-1200x932.jpg"
         },
         {
-          "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
+          "title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
           "source": "CBS News",
           "publishedAt": "2026-12-22T15:30:39.000Z",
           "sourceUrl": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg"
         },
         {
           "title": "What to expect from Trump's meeting with new Israeli Prime Minister Eisenkot",
@@ -303,19 +237,77 @@
           "publishedAt": "2026-12-22T15:29:51.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/what-to-expect-from-trumps-meeting-with-new-israeli-prime-minister-eisenkot/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "How the military’s healthcare descended into disaster and Israel’s Eisenkot to meet with Trump: Morning Rundown",
-          "source": "NBC News",
-          "publishedAt": "2026-12-22T12:16:03.821Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/tricare-healthcare-eisenkot-trump-morning-rundown-rcna615929?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261215-tricare-ignored-warnings-shawn-arnett-vl-2-1007a-db059c.jpg"
         }
       ],
       "path": "/us/entity/trump-and-israel-s-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-fa/"
     },
     {
-      "id": "moving-cluster-united states-presidential + 2028",
+      "id": "now-cluster-united states-trump + plan",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "brief": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The New York Times Politics",
+        "PBS NewsHour",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1200x800.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump confirms deal to sell Red Cross headquarters to his library foundation",
+          "source": "CBS News",
+          "publishedAt": "2026-12-22T19:12:36.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-confirms-deal-to-sell-red-cross-headquarters-to-his-library-foundation/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-22T17:46:18.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-22T17:18:34.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T151746Z_1700719523_RC23DPACT739_RTRMADP_3_USA-TRUMP-RED-CROSS-1200x800.jpg"
+        },
+        {
+          "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-22T15:48:40.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg"
+        }
+      ],
+      "path": "/us/entity/watchdogs-democrats-slam-trump-s-plan-to-sell-red-cross-d-c-hq-to-his-foundation/"
+    },
+    {
+      "id": "moving-cluster-united states-right + 2028",
       "title": "2028's presidential swing states could be larger after Democrats won big this year",
       "brief": "2028's presidential swing states could be larger after Democrats won big this year.",
       "whyItMatters": "",
@@ -323,10 +315,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -392,43 +384,44 @@
       ],
       "isHotNews": false,
       "sources": [
-        "PBS NewsHour",
-        "The New York Times"
+        "The New York Times",
+        "PBS NewsHour"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/11/21/us/21NAT-ICE-ENCOUNTER-02/21NAT-ICE-ENCOUNTER-02-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2026/11/21/us/21NAT-ICE-ENCOUNTER-02/21NAT-ICE-ENCOUNTER-02-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-22T191454Z_1659293598_RC27TOAZRLK0_RTRMADP_3_USA-IMMIGRATION-SEATTLE.jpg"
       ],
       "evidence": [
+        {
+          "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-22T20:03:51.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/11/21/us/21NAT-ICE-ENCOUNTER-02/21NAT-ICE-ENCOUNTER-02-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Judge orders release of woman arrested by ICE on Seattle airport jet bridge",
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-22T18:55:31.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/politics/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-22T17:56:56.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/11/21/us/21NAT-ICE-ENCOUNTER-02/21NAT-ICE-ENCOUNTER-02-mediumSquareAt3X.jpg"
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-22T191454Z_1659293598_RC27TOAZRLK0_RTRMADP_3_USA-IMMIGRATION-SEATTLE.jpg"
         }
       ],
       "path": "/us/entity/judge-orders-release-of-woman-arrested-by-ice-on-seattle-airport-jet-bridge/"
     },
     {
-      "id": "moving-cluster-united states-amid + ramps",
+      "id": "now-cluster-united states-amid + ramps",
       "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
       "brief": "U.S. ramps up military activity near Cuba amid tensions with Havana.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -448,7 +441,7 @@
         {
           "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-22T17:45:24.000Z",
+          "publishedAt": "2026-12-22T19:53:19.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X.jpg"
         },
@@ -471,10 +464,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 73,
@@ -529,7 +522,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
