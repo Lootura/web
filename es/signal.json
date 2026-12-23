@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-23T15:00:47.961Z",
+  "updatedAt": "2026-12-23T16:00:50.989Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "522.181 enlaces analizados",
-  "dayScanLabel": "4.149 enlaces escaneados en 24h",
+  "ambientPulseLabel": "522.593 enlaces analizados",
+  "dayScanLabel": "4.147 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -25,12 +25,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 24,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 18,
       "sourceCount": 3,
       "itemCount": 6,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 97,
@@ -90,21 +90,21 @@
       "path": "/es/entity/muere-a-los-96-anos-clint-eastwood-leyenda-del-cine-y-el-tipo-mas-duro-de-hollyw/"
     },
     {
-      "id": "moving-cluster-españa-diputados + feijoo",
-      "title": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-      "brief": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero.",
+      "id": "now-cluster-españa-congreso + alvarez",
+      "title": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse»",
+      "brief": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse».",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 17,
+      "strength": 24,
       "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresca",
+      "itemCount": 4,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 86,
+      "alertScore": 96,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -112,38 +112,100 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El País",
         "El Mundo",
+        "El País",
         "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZMDSGCFXQJELFIBXMTFS2L3474.jpg?auth=062df5f1343dc6e087c0974ae2670115ba1077c3bf8763e87d1aaa130f4b4c86&width=1200",
-        "https://e01-phantom-elmundo.uecdn.es/1a4c9fa5872b9e1cee5c2c5b69583f4e/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980176513907.jpg"
+        "https://e01-phantom-elmundo.uecdn.es/91bc14bc9f62f56ccb53bafb45b53119/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980407668470.jpg",
+        "https://imagenes.elpais.com/resizer/v2/GT2HALBB2FFRHEYONO2JGJRU7I.jpg?auth=8e5eac8a79db2dd5de6fe1a8283a8fa76875a49ce13429118e83444c6e8f03ff"
       ],
       "evidence": [
         {
-          "title": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-          "source": "El País",
-          "publishedAt": "2026-12-23T11:58:34.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZMDSGCFXQJELFIBXMTFS2L3474.jpg?auth=062df5f1343dc6e087c0974ae2670115ba1077c3bf8763e87d1aaa130f4b4c86&width=1200"
-        },
-        {
-          "title": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+          "title": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
           "source": "El Mundo",
-          "publishedAt": "2026-12-23T09:36:07.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/1a4c9fa5872b9e1cee5c2c5b69583f4e/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980176513907.jpg"
+          "publishedAt": "2026-12-23T15:47:53.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/91bc14bc9f62f56ccb53bafb45b53119/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980407668470.jpg"
         },
         {
-          "title": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades»",
+          "title": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+          "source": "El País",
+          "publishedAt": "2026-12-23T14:58:43.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GT2HALBB2FFRHEYONO2JGJRU7I.jpg?auth=8e5eac8a79db2dd5de6fe1a8283a8fa76875a49ce13429118e83444c6e8f03ff"
+        },
+        {
+          "title": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse»",
           "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T09:23:49.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/borja-semper-sobre-posible-futuro-ministro-cultura-feijoo-quiere-gente-competente-20261223102004-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2026-12-23T11:38:09.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/jon-echeverria-pp-sobre-papel-alvarez-toledo-congreso-diputados-20261223122001-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:24:25.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/pnv-advierte-alvarez-toledo-derecho-diputado-hablar-20261223095606-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         }
       ],
-      "path": "/es/entity/feijoo-confirma-a-sus-diputados-que-la-investidura-sera-la-semana-del-11-de-ener/"
+      "path": "/es/entity/jon-echeverria-sobre-el-papel-de-alvarez-de-toledo-no-debe-moderarse-si-tiene-qu/"
+    },
+    {
+      "id": "now-cluster-españa-gobierno + vasco",
+      "title": "El Gobierno Vasco activa 482.000 euros en ayudas para compensar a la flota por el desplome del verdel",
+      "brief": "El Gobierno Vasco activa 482.000 euros en ayudas para compensar a la flota por el desplome del verdel.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/23/136532101-kTPI-U401036842837mY-1200x840@Diario%20Vasco.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/23/vacantes-k58C-U401032732293HzH-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El Gobierno Vasco activa 482.000 euros en ayudas para compensar a la flota por el desplome del verdel",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T15:16:13.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/gobierno-vasco-activa-ayudas-compensar-desplome-verdel-20261223161449-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/23/136532101-kTPI-U401036842837mY-1200x840@Diario%20Vasco.jpg"
+        },
+        {
+          "title": "Abadiño cede una parcela al Gobierno vasco para construir 84 VPO de alquiler",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T12:39:36.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/abadino-cede-parcela-gobierno-vasco-construir-vpo-20261223133935-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El Gobierno Vasco activa las bolsas de secretaría - intervención para cubrir cerca de 200 vacantes municipales",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:44:58.000Z",
+          "sourceUrl": "https://www.diariovasco.com/economia/trabajo/gobierno-vasco-activa-bolsas-secretaria-intervencion-cubrir-cerca-200-puestos-20261223124405-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/economia/2026/12/23/vacantes-k58C-U401032732293HzH-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/el-gobierno-vasco-activa-482-000-euros-en-ayudas-para-compensar-a-la-flota-por-e/"
     },
     {
       "id": "now-cluster-españa-entre + despues",
@@ -157,7 +219,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -176,7 +238,7 @@
       ],
       "evidence": [
         {
-          "title": "El corte de cinta de la nueva A-5: roscones de Reyes, ración de Last Christmas, selfies y un Almeida en modo Marc Márquez",
+          "title": "Fiesta de bienvenida para la nueva A-5 subterránea: roscones de Reyes, ración de Last Christmas, selfies y un Almeida en modo Marc Márquez",
           "source": "El Mundo",
           "publishedAt": "2026-12-23T14:10:13.000Z",
           "sourceUrl": "https://www.elmundo.es/madrid/2026/12/23/6b2bc5bafdddff6d7e8b45b4.html?utm_source=lootura.com&ref=lootura.com",
@@ -193,9 +255,9 @@
       "path": "/es/entity/madrid-entierra-la-a-5-despues-de-seis-decadas-y-se-convierte-en-la-obra-mas-car/"
     },
     {
-      "id": "now-cluster-españa-aprueba + reforma",
-      "title": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa",
-      "brief": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa.",
+      "id": "now-cluster-españa-pepa + millan",
+      "title": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+      "brief": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -204,7 +266,54 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/32ST3SVKDRFKRDHQCMIQNFWWOY.jpg?auth=56d177e760326834bdc8971619b3d75c569fbf73d44cf2836bacb529031dda10",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980270336621.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
+          "source": "El País",
+          "publishedAt": "2026-12-23T14:00:21.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/32ST3SVKDRFKRDHQCMIQNFWWOY.jpg?auth=56d177e760326834bdc8971619b3d75c569fbf73d44cf2836bacb529031dda10"
+        },
+        {
+          "title": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-23T11:58:05.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980270336621.jpg"
+        }
+      ],
+      "path": "/es/entity/vox-sorprende-con-la-vicepresidencia-del-congreso-para-pepa-millan-y-elige-a-car/"
+    },
+    {
+      "id": "moving-cluster-españa-reforma + aprueba",
+      "title": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa",
+      "brief": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -239,18 +348,18 @@
       "path": "/es/entity/sin-gimnasios-ni-seguros-medicos-privados-ni-bonus-a-los-directivos-bizkaia-apru/"
     },
     {
-      "id": "now-cluster-españa-gobierno + entre",
+      "id": "moving-cluster-españa-gobierno + entre",
       "title": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
       "brief": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -286,18 +395,18 @@
       "path": "/es/entity/abascal-aleja-la-idea-de-que-su-partido-entre-en-el-gobierno-sin-el-si-hay-coali/"
     },
     {
-      "id": "now-cluster-españa-entre + caso",
+      "id": "moving-cluster-españa-entre + caso",
       "title": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
       "brief": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -333,109 +442,18 @@
       "path": "/es/entity/guerra-abierta-entre-la-fiscalia-anticorrupcion-y-el-juez-calama-el-ministerio-p/"
     },
     {
-      "id": "moving-cluster-españa-jugador + manresa",
-      "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
-      "brief": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/6TYSZD5U6CZHBZ6ESS2H6YY6XM.jpg?auth=57ffa11efe15cc0420756200ead5bfa36e438e85fbb6dc37b27066b5808be750",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980203235951.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
-          "source": "El País",
-          "publishedAt": "2026-12-23T11:29:55.000Z",
-          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-23/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-el-prat.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/6TYSZD5U6CZHBZ6ESS2H6YY6XM.jpg?auth=57ffa11efe15cc0420756200ead5bfa36e438e85fbb6dc37b27066b5808be750"
-        },
-        {
-          "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de Barcelona",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-23T10:06:33.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/baloncesto/liga-endesa/2026/12/23/6b2b9d24e4d4d86c5c8b459f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980203235951.jpg"
-        }
-      ],
-      "path": "/es/entity/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-e/"
-    },
-    {
-      "id": "moving-cluster-españa-marcos + llorente",
-      "title": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?»",
-      "brief": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [],
-      "evidence": [
-        {
-          "title": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T11:01:32.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/marcos-llorente-confiesa-etxebarri-mejor-restaurante-mundo-20261223115740-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Marcos Llorente: «¿Seguir al 100% mis hábitos? Solo conozco a Ibai Gómez y Gerard Deulofeu»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-23T08:18:46.000Z",
-          "sourceUrl": "https://www.elcorreo.com/athletic/marcos-llorente-seguir-100-habitos-solo-conozco-20261223091746-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/marcos-llorente-sobre-lo-que-hizo-en-los-banos-del-etxebarri-el-mejor-restaurant/"
-    },
-    {
-      "id": "fading-cluster-españa-rauw + alejandro",
-      "title": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”",
-      "brief": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”.",
+      "id": "fading-cluster-españa-quiere + feijoo",
+      "title": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades»",
+      "brief": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades».",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 8,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -444,30 +462,29 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El País"
+        "El País",
+        "El Diario Vasco"
       ],
       "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/23/rauw3-kwZG-U401029005450SF-1200x840@El%20Correo.jpg",
-        "https://imagenes.elpais.com/resizer/v2/DZK6MDUATZDUDPYKQZ4H3N6JQY.jpg?auth=9f0108867deaa6aa1b84958cb498149fd8132e76cc00b62b03a1bd068cb476a9"
+        "https://imagenes.elpais.com/resizer/v2/ZMDSGCFXQJELFIBXMTFS2L3474.jpg?auth=062df5f1343dc6e087c0974ae2670115ba1077c3bf8763e87d1aaa130f4b4c86&width=1200"
       ],
       "evidence": [
         {
-          "title": "Rauw Alejandro publica las primeras fotos de su hijo: «Este amor es por siempre»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-23T10:19:27.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/rauw-alejandro-publica-primeras-fotos-hijo-amor-20261223111927-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2026/12/23/rauw3-kwZG-U401029005450SF-1200x840@El%20Correo.jpg"
+          "title": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+          "source": "El País",
+          "publishedAt": "2026-12-23T11:58:34.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/ZMDSGCFXQJELFIBXMTFS2L3474.jpg?auth=062df5f1343dc6e087c0974ae2670115ba1077c3bf8763e87d1aaa130f4b4c86&width=1200"
         },
         {
-          "title": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”",
-          "source": "El País",
-          "publishedAt": "2026-12-23T09:29:30.000Z",
-          "sourceUrl": "https://elpais.com/gente/2026-12-23/rauw-alejandro-confirma-que-es-padre-y-muestra-por-primera-vez-a-su-hijo-este-amor-es-por-siempre.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/DZK6MDUATZDUDPYKQZ4H3N6JQY.jpg?auth=9f0108867deaa6aa1b84958cb498149fd8132e76cc00b62b03a1bd068cb476a9"
+          "title": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T09:23:49.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/borja-semper-sobre-posible-futuro-ministro-cultura-feijoo-quiere-gente-competente-20261223102004-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/rauw-alejandro-confirma-que-es-padre-y-muestra-por-primera-vez-a-su-hijo-este-am/"
+      "path": "/es/entity/borja-semper-sobre-su-posible-futuro-como-ministro-de-cultura-feijoo-quiere-gent/"
     },
     {
       "id": "fading-cluster-españa-caso + ignacio",
@@ -481,7 +498,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -514,6 +531,49 @@
         }
       ],
       "path": "/es/entity/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-cas/"
+    },
+    {
+      "id": "fading-cluster-españa-marcos + llorente",
+      "title": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?»",
+      "brief": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?».",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:01:32.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/marcos-llorente-confiesa-etxebarri-mejor-restaurante-mundo-20261223115740-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Marcos Llorente: «¿Seguir al 100% mis hábitos? Solo conozco a Ibai Gómez y Gerard Deulofeu»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T08:18:46.000Z",
+          "sourceUrl": "https://www.elcorreo.com/athletic/marcos-llorente-seguir-100-habitos-solo-conozco-20261223091746-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/marcos-llorente-sobre-lo-que-hizo-en-los-banos-del-etxebarri-el-mejor-restaurant/"
     }
   ]
 }
