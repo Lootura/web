@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-23T20:00:51.264Z",
+  "updatedAt": "2026-12-23T21:00:48.077Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "524.235 enlaces analizados",
-  "dayScanLabel": "4.114 enlaces escaneados en 24h",
+  "ambientPulseLabel": "524.647 enlaces analizados",
+  "dayScanLabel": "4.108 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,7 +19,7 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-congreso + alvarez",
+      "id": "now-cluster-españa-congreso + mitad",
       "title": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
       "brief": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario.",
       "whyItMatters": "",
@@ -27,10 +27,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 26,
+      "strength": 25,
       "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 99,
@@ -102,7 +102,7 @@
       "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -147,6 +147,52 @@
       "path": "/es/entity/olentzero-y-mari-domingi-recogen-cientos-de-cartas-llenas-de-ilusion/"
     },
     {
+      "id": "now-cluster-españa-aprueba + 2027",
+      "title": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027",
+      "brief": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/23/getxobus-RwyTZPVMaaVnvrk2PtamPHJ-1200x840@El%20Correo.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El Ayuntamiento de Zumarraga aprueba un presupuesto de 16,4 millones para 2027",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T20:04:46.000Z",
+          "sourceUrl": "https://www.diariovasco.com/alto-urola/zumarraga/ayuntamiento-zumarraga-aprueba-presupuesto-164-millones-2027-20261223182135-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T13:00:26.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/margen-derecha/getxo-aprueba-reglamento-bus-urbano-echara-andar-20261223135948-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/23/getxobus-RwyTZPVMaaVnvrk2PtamPHJ-1200x840@El%20Correo.jpg"
+        }
+      ],
+      "path": "/es/entity/getxo-aprueba-el-reglamento-de-su-bus-urbano-que-echara-andar-en-2027/"
+    },
+    {
       "id": "now-cluster-españa-semana + adelanta",
       "title": "Francia adelanta una semana las dos jornadas de las presidenciales para evitar que el 1 de mayo sea jornada de reflexión",
       "brief": "Francia adelanta una semana las dos jornadas de las presidenciales para evitar que el 1 de mayo sea jornada de reflexión.",
@@ -155,10 +201,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -194,53 +240,6 @@
       "path": "/es/entity/francia-adelanta-una-semana-las-dos-jornadas-de-las-presidenciales-para-evitar-q/"
     },
     {
-      "id": "now-cluster-españa-navidad + contra",
-      "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
-      "brief": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/LMP5N4MYUBNJNIGEEYRF5VTNRA.jpg?auth=0aeea4e0749fe33bcf2c8f6e2ab05bf4467e6adc8830d7d95044673f41f1982a",
-        "https://e01-phantom-elmundo.uecdn.es/1a559967b3c1dcfd7b978daa4688804a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980380419555.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
-          "source": "El País",
-          "publishedAt": "2026-12-23T18:00:18.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LMP5N4MYUBNJNIGEEYRF5VTNRA.jpg?auth=0aeea4e0749fe33bcf2c8f6e2ab05bf4467e6adc8830d7d95044673f41f1982a"
-        },
-        {
-          "title": "Al menos 12 muertos en ataques rusos contra Zaporiyia y Kiev horas antes de la tregua navideña",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-23T15:08:36.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/1a559967b3c1dcfd7b978daa4688804a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980380419555.jpg"
-        }
-      ],
-      "path": "/es/entity/rusia-bombardea-ucrania-y-mata-al-menos-a-15-personas-horas-antes-de-la-tregua-d/"
-    },
-    {
       "id": "moving-cluster-españa-gobierno + vasco",
       "title": "El Gobierno Vasco activa 482.000 euros en ayudas para compensar a la flota por el desplome del verdel",
       "brief": "El Gobierno Vasco activa 482.000 euros en ayudas para compensar a la flota por el desplome del verdel.",
@@ -249,10 +248,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -296,15 +295,15 @@
       "path": "/es/entity/el-gobierno-vasco-activa-482-000-euros-en-ayudas-para-compensar-a-la-flota-por-e/"
     },
     {
-      "id": "moving-cluster-españa-2027 + aprueba",
-      "title": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027",
-      "brief": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027.",
+      "id": "moving-cluster-españa-navidad + contra",
+      "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+      "brief": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "3h fresca",
@@ -317,29 +316,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Diario Vasco",
-        "El Correo"
+        "El País",
+        "El Mundo"
       ],
       "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/23/getxobus-RwyTZPVMaaVnvrk2PtamPHJ-1200x840@El%20Correo.jpg"
+        "https://imagenes.elpais.com/resizer/v2/LMP5N4MYUBNJNIGEEYRF5VTNRA.jpg?auth=0aeea4e0749fe33bcf2c8f6e2ab05bf4467e6adc8830d7d95044673f41f1982a",
+        "https://e01-phantom-elmundo.uecdn.es/1a559967b3c1dcfd7b978daa4688804a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980380419555.jpg"
       ],
       "evidence": [
         {
-          "title": "El Ayuntamiento de Zumarraga aprueba un presupuesto de 16,4 millones para 2027",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T17:21:35.000Z",
-          "sourceUrl": "https://www.diariovasco.com/alto-urola/zumarraga/ayuntamiento-zumarraga-aprueba-presupuesto-164-millones-2027-20261223182135-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+          "source": "El País",
+          "publishedAt": "2026-12-23T18:00:18.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/LMP5N4MYUBNJNIGEEYRF5VTNRA.jpg?auth=0aeea4e0749fe33bcf2c8f6e2ab05bf4467e6adc8830d7d95044673f41f1982a"
         },
         {
-          "title": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027",
-          "source": "El Correo",
-          "publishedAt": "2026-12-23T13:00:26.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/margen-derecha/getxo-aprueba-reglamento-bus-urbano-echara-andar-20261223135948-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/23/getxobus-RwyTZPVMaaVnvrk2PtamPHJ-1200x840@El%20Correo.jpg"
+          "title": "Al menos 12 muertos en ataques rusos contra Zaporiyia y Kiev horas antes de la tregua navideña",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-23T15:08:36.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/1a559967b3c1dcfd7b978daa4688804a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980380419555.jpg"
         }
       ],
-      "path": "/es/entity/getxo-aprueba-el-reglamento-de-su-bus-urbano-que-echara-andar-en-2027/"
+      "path": "/es/entity/rusia-bombardea-ucrania-y-mata-al-menos-a-15-personas-horas-antes-de-la-tregua-d/"
     },
     {
       "id": "moving-cluster-españa-clint + eastwood",
@@ -348,12 +348,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -388,9 +388,9 @@
       "path": "/es/entity/clint-eastwood-el-director-que-nos-enseno-las-heridas-humanas/"
     },
     {
-      "id": "moving-cluster-españa-pepa + millan",
-      "title": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
-      "brief": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz.",
+      "id": "moving-cluster-españa-aprueba + gipuzkoa",
+      "title": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa",
+      "brief": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -399,59 +399,13 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 64,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/32ST3SVKDRFKRDHQCMIQNFWWOY.jpg?auth=56d177e760326834bdc8971619b3d75c569fbf73d44cf2836bacb529031dda10",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980270336621.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
-          "source": "El País",
-          "publishedAt": "2026-12-23T14:00:21.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/32ST3SVKDRFKRDHQCMIQNFWWOY.jpg?auth=56d177e760326834bdc8971619b3d75c569fbf73d44cf2836bacb529031dda10"
-        },
-        {
-          "title": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-23T11:55:49.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980270336621.jpg"
-        }
-      ],
-      "path": "/es/entity/vox-sorprende-con-la-vicepresidencia-del-congreso-para-pepa-millan-y-elige-a-car/"
-    },
-    {
-      "id": "fading-cluster-españa-aprueba + gipuzkoa",
-      "title": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa",
-      "brief": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -489,10 +443,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -522,97 +476,6 @@
         }
       ],
       "path": "/es/entity/marcos-llorente-sobre-lo-que-hizo-en-los-banos-del-etxebarri-el-mejor-restaurant/"
-    },
-    {
-      "id": "fading-cluster-españa-quiere + feijoo",
-      "title": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades»",
-      "brief": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades».",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZMDSGCFXQJELFIBXMTFS2L3474.jpg?auth=062df5f1343dc6e087c0974ae2670115ba1077c3bf8763e87d1aaa130f4b4c86&width=1200"
-      ],
-      "evidence": [
-        {
-          "title": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-          "source": "El País",
-          "publishedAt": "2026-12-23T11:58:34.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZMDSGCFXQJELFIBXMTFS2L3474.jpg?auth=062df5f1343dc6e087c0974ae2670115ba1077c3bf8763e87d1aaa130f4b4c86&width=1200"
-        },
-        {
-          "title": "Borja Sémper, sobre su posible futuro como ministro de Cultura: «Feijóo quiere gente competente y eso me resta posibilidades»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T09:23:49.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/borja-semper-sobre-posible-futuro-ministro-cultura-feijoo-quiere-gente-competente-20261223102004-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/borja-semper-sobre-su-posible-futuro-como-ministro-de-cultura-feijoo-quiere-gent/"
-    },
-    {
-      "id": "fading-cluster-españa-fiscalia + caso",
-      "title": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
-      "brief": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "8h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/NNZNGHQK6FGTHOSGOE5KKWUTRQ.jpg?auth=afd04f5a8ec69a25d1c120eaf20e8485acebb37a31d2a1f24d4843ee4f420dfe",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980267514457.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Choque entre la Fiscalía y el juez: Anticorrupción solicita que Calama deje de llevar el ‘caso Plus Ultra’",
-          "source": "El País",
-          "publishedAt": "2026-12-23T12:07:35.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-23/choque-entre-la-fiscalia-y-el-juez-anticorrupcion-solicita-que-calama-deje-de-llevar-el-caso-plus-ultra.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/NNZNGHQK6FGTHOSGOE5KKWUTRQ.jpg?auth=afd04f5a8ec69a25d1c120eaf20e8485acebb37a31d2a1f24d4843ee4f420dfe"
-        },
-        {
-          "title": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-23T11:55:31.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980267514457.jpg"
-        }
-      ],
-      "path": "/es/entity/guerra-abierta-entre-la-fiscalia-anticorrupcion-y-el-juez-calama-el-ministerio-p/"
     }
   ]
 }
