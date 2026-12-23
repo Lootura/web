@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-23T02:00:49.241Z",
+  "updatedAt": "2026-12-23T03:00:49.216Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "516.795 enlaces analizados",
-  "dayScanLabel": "4.140 enlaces escaneados en 24h",
+  "ambientPulseLabel": "517.206 enlaces analizados",
+  "dayScanLabel": "4.130 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,63 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-clint + eastwood",
+      "title": "Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+      "brief": "Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood y ganador de cuatro Oscar.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Debate",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/S2EGWIOPDBHOTMHZBQMS6LPVRE.jpg?auth=0f7c3bf02fb4b9a72e410970a619a27c683f0691db194f2d9bcf4843b88bb12e",
+        "https://www.eldebate.com/files/article_social/uploads/2026/12/23/6b2b33acd09dd.jpeg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2023/07/21/16899351536019.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+          "source": "El País",
+          "publishedAt": "2026-12-23T02:46:00.000Z",
+          "sourceUrl": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/S2EGWIOPDBHOTMHZBQMS6LPVRE.jpg?auth=0f7c3bf02fb4b9a72e410970a619a27c683f0691db194f2d9bcf4843b88bb12e"
+        },
+        {
+          "title": "Muere el histórico actor y director de cine Clint Eastwood a los 96 años",
+          "source": "El Debate",
+          "publishedAt": "2026-12-23T02:40:02.000Z",
+          "sourceUrl": "https://www.eldebate.com/cine-tv-series/20261223/muere-historico-actor-director-cine-clint-eastwood-96-anos_494638.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.eldebate.com/files/article_social/uploads/2026/12/23/6b2b33acd09dd.jpeg"
+        },
+        {
+          "title": "Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-23T02:09:34.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2023/07/21/16899351536019.jpg"
+        }
+      ],
+      "path": "/es/entity/muere-clint-eastwood-a-los-96-anos-leyenda-del-cine-de-hollywood-y-ganador-de-cu/"
+    },
+    {
       "id": "moving-cluster-españa-gordo + aranda",
       "title": "El calvo de la suerte de Michelin que llevó el Gordo a Aranda de Duero: \"Yo no he hecho nada, el destino ha querido que tocara aquí\"",
       "brief": "El calvo de la suerte de Michelin que llevó el Gordo a Aranda de Duero: \"Yo no he hecho nada, el destino ha querido que tocara aquí\".",
@@ -27,10 +84,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 14,
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 84,
@@ -89,10 +146,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -136,10 +193,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -175,18 +232,65 @@
       "path": "/es/entity/desconvocada-la-huelga-de-los-trabajadores-de-los-filtros-de-seguridad-de-el-pra/"
     },
     {
+      "id": "moving-cluster-españa-sufre + entre",
+      "title": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid",
+      "brief": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 6,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "8h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/TAV7YQA5VBBTTC5CJCQ2FJ5ANI.jpg?auth=ee83cd5f88b16fae0fdb2b8717c2a65785ba57dcecc41be2c9d1fd56fcf6a889",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979581791997.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid",
+          "source": "El País",
+          "publishedAt": "2026-12-22T19:02:48.000Z",
+          "sourceUrl": "https://elpais.com/cultura/2026-12-22/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sido-operado-en-madrid.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/TAV7YQA5VBBTTC5CJCQ2FJ5ANI.jpg?auth=ee83cd5f88b16fae0fdb2b8717c2a65785ba57dcecc41be2c9d1fd56fcf6a889"
+        },
+        {
+          "title": "¿Cuál es la dolencia del corazón que sufre Andrés Roca Rey?",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-22T16:50:49.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/toros/2026/12/22/6b2aa837e4d4d8e2398b4596.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979581791997.jpg"
+        }
+      ],
+      "path": "/es/entity/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sid/"
+    },
+    {
       "id": "moving-cluster-españa-millones + hasta",
       "title": "CAF aspira a facturar 6.700 millones y a duplicar su beneficio hasta los 490 millones en 2030",
       "brief": "CAF aspira a facturar 6.700 millones y a duplicar su beneficio hasta los 490 millones en 2030.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -225,12 +329,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -276,7 +380,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -310,53 +414,6 @@
         }
       ],
       "path": "/es/entity/peio-etxeberria-y-martija-borran-del-mapa-a-laso-y-landa-en-arrasate/"
-    },
-    {
-      "id": "now-cluster-españa-sufre + entre",
-      "title": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid",
-      "brief": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 54,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/TAV7YQA5VBBTTC5CJCQ2FJ5ANI.jpg?auth=ee83cd5f88b16fae0fdb2b8717c2a65785ba57dcecc41be2c9d1fd56fcf6a889",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979581791997.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Roca Rey sufre una abertura entre las dos aurículas del corazón de la que ha sido operado en Madrid",
-          "source": "El País",
-          "publishedAt": "2026-12-22T19:02:48.000Z",
-          "sourceUrl": "https://elpais.com/cultura/2026-12-22/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sido-operado-en-madrid.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/TAV7YQA5VBBTTC5CJCQ2FJ5ANI.jpg?auth=ee83cd5f88b16fae0fdb2b8717c2a65785ba57dcecc41be2c9d1fd56fcf6a889"
-        },
-        {
-          "title": "¿Cuál es la dolencia del corazón que sufre Andrés Roca Rey?",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-22T16:50:49.000Z",
-          "sourceUrl": "https://www.elmundo.es/cultura/toros/2026/12/22/6b2aa837e4d4d8e2398b4596.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979581791997.jpg"
-        }
-      ],
-      "path": "/es/entity/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sid/"
     }
   ]
 }
