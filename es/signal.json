@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-23T11:00:49.199Z",
+  "updatedAt": "2026-12-23T12:00:49.310Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "520.539 enlaces analizados",
-  "dayScanLabel": "4.153 enlaces escaneados en 24h",
+  "ambientPulseLabel": "520.954 enlaces analizados",
+  "dayScanLabel": "4.159 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,18 +19,18 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-clint + eastwood",
+      "id": "moving-cluster-españa-clint + eastwood",
       "title": "Muere a los 96 años Clint Eastwood, leyenda del cine y el tipo más duro de Hollywood",
       "brief": "Muere a los 96 años Clint Eastwood, leyenda del cine y el tipo más duro de Hollywood.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 30,
+      "strength": 28,
       "sourceCount": 4,
-      "itemCount": 10,
-      "freshness": "fresca ahora",
+      "itemCount": 8,
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 99,
@@ -91,9 +91,72 @@
       "path": "/es/entity/muere-a-los-96-anos-clint-eastwood-leyenda-del-cine-y-el-tipo-mas-duro-de-hollyw/"
     },
     {
-      "id": "now-cluster-españa-ignacio + gonzalez",
-      "title": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
-      "brief": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II.",
+      "id": "now-cluster-españa-congreso + feijoo",
+      "title": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
+      "brief": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980223394917.jpg",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/23/figaredo-saludo-ktZD-U401031815812FAB-1200x840@El%20Correo.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-23T11:51:14.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980223394917.jpg"
+        },
+        {
+          "title": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:38:09.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/jon-echeverria-pp-sobre-papel-alvarez-toledo-congreso-diputados-20261223122001-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:24:25.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/pnv-advierte-alvarez-toledo-derecho-diputado-hablar-20261223095606-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El saludo militar de Figaredo al entregar su voto para elegir a la Mesa del Congreso",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T11:19:54.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/saludo-militar-figaredo-entregar-voto-mesa-congreso-20261223121954-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/23/figaredo-saludo-ktZD-U401031815812FAB-1200x840@El%20Correo.JPG"
+        }
+      ],
+      "path": "/es/entity/feijoo-y-abascal-sellan-su-hermandad-en-la-mesa-del-congreso-con-alvarez-de-tole/"
+    },
+    {
+      "id": "now-cluster-españa-sexual + jugador",
+      "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
+      "brief": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -103,6 +166,136 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/6TYSZD5U6CZHBZ6ESS2H6YY6XM.jpg?auth=57ffa11efe15cc0420756200ead5bfa36e438e85fbb6dc37b27066b5808be750",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980203235951.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
+          "source": "El País",
+          "publishedAt": "2026-12-23T11:29:55.000Z",
+          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-23/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-el-prat.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/6TYSZD5U6CZHBZ6ESS2H6YY6XM.jpg?auth=57ffa11efe15cc0420756200ead5bfa36e438e85fbb6dc37b27066b5808be750"
+        },
+        {
+          "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de Barcelona",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-23T10:06:33.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/baloncesto/liga-endesa/2026/12/23/6b2b9d24e4d4d86c5c8b459f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980203235951.jpg"
+        }
+      ],
+      "path": "/es/entity/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-e/"
+    },
+    {
+      "id": "now-cluster-españa-maialen + lujanbio",
+      "title": "Maialen Lujanbio: «Txapelketa erakusleiho bezala ulertu behar da, baina abangoardia plazan dago»",
+      "brief": "Maialen Lujanbio: «Txapelketa erakusleiho bezala ulertu behar da, baina abangoardia plazan dago».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/23/1-1521975324_20261222201813-U409414614225UF-RgtrlCPgGOdLCE15o5u8LSN-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Maialen Lujanbio: «Txapelketa erakusleiho bezala ulertu behar da, baina abangoardia plazan dago»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T11:09:07.000Z",
+          "sourceUrl": "https://www.elcorreo.com/zurekin/maialen-lujanbio-txapelketa-erakusleiho-bezala-ulertu-behar-20261224082153-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/maialen-lujanbio-txapelketa-erakusleiho-bezala-ulertu-behar-da-baina-abangoardia/"
+    },
+    {
+      "id": "now-cluster-españa-marcos + llorente",
+      "title": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?»",
+      "brief": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Marcos Llorente, sobre lo que hizo en los baños del Etxebarri, el mejor restaurante del mundo: «¿Quién te lo ha dicho?»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:01:32.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/marcos-llorente-confiesa-etxebarri-mejor-restaurante-mundo-20261223115740-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Marcos Llorente: «¿Seguir al 100% mis hábitos? Solo conozco a Ibai Gómez y Gerard Deulofeu»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T08:18:46.000Z",
+          "sourceUrl": "https://www.elcorreo.com/athletic/marcos-llorente-seguir-100-habitos-solo-conozco-20261223091746-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/marcos-llorente-sobre-lo-que-hizo-en-los-banos-del-etxebarri-el-mejor-restaurant/"
+    },
+    {
+      "id": "moving-cluster-españa-ignacio + gonzalez",
+      "title": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
+      "brief": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -138,18 +331,18 @@
       "path": "/es/entity/la-audiencia-nacional-absuelve-a-ignacio-gonzalez-por-la-adjudicacion-del-campo/"
     },
     {
-      "id": "now-cluster-españa-rauw + alejandro",
+      "id": "moving-cluster-españa-rauw + alejandro",
       "title": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”",
       "brief": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -185,18 +378,18 @@
       "path": "/es/entity/rauw-alejandro-confirma-que-es-padre-y-muestra-por-primera-vez-a-su-hijo-este-am/"
     },
     {
-      "id": "now-cluster-españa-fiscalia + europea",
+      "id": "moving-cluster-españa-fiscalia + europea",
       "title": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores",
       "brief": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -230,185 +423,6 @@
         }
       ],
       "path": "/es/entity/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por/"
-    },
-    {
-      "id": "moving-cluster-españa-navidad + menos",
-      "title": "Rusia bombardea Ucrania y mata al menos a 12 personas en vísperas de la tregua de Navidad",
-      "brief": "Rusia bombardea Ucrania y mata al menos a 12 personas en vísperas de la tregua de Navidad.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/LMP5N4MYUBNJNIGEEYRF5VTNRA.jpg?auth=0aeea4e0749fe33bcf2c8f6e2ab05bf4467e6adc8830d7d95044673f41f1982a",
-        "https://e01-phantom-elmundo.uecdn.es/bf54cc37ebd6e095e26bd232523cc0c6/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980090299406.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Rusia bombardea Ucrania y mata al menos a 12 personas en vísperas de la tregua de Navidad",
-          "source": "El País",
-          "publishedAt": "2026-12-23T09:02:25.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/LMP5N4MYUBNJNIGEEYRF5VTNRA.jpg?auth=0aeea4e0749fe33bcf2c8f6e2ab05bf4467e6adc8830d7d95044673f41f1982a"
-        },
-        {
-          "title": "Al menos 10 muertos en Ucrania en los últimos ataques rusos antes de la tregua por Navidad",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-23T06:57:52.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/23/6b2b70e7fc6c83d3668b458b.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/bf54cc37ebd6e095e26bd232523cc0c6/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980090299406.jpg"
-        }
-      ],
-      "path": "/es/entity/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-d/"
-    },
-    {
-      "id": "moving-cluster-españa-alvarez + toledo",
-      "title": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua",
-      "brief": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/VGPOVDPCCFLSFIGJVKD4WPU5TI.jpg?auth=767185874464fb8488e878f139bc634128a56618a6a939c10ba479000d260256"
-      ],
-      "evidence": [
-        {
-          "title": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T08:56:06.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/pnv-advierte-alvarez-toledo-derecho-diputado-hablar-20261223095606-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Cayetana Álvarez de Toledo, “la portavoz de ella misma” que se erige en tercera autoridad del Estado",
-          "source": "El País",
-          "publishedAt": "2026-12-23T04:30:01.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-23/cayetana-alvarez-de-toledo-la-portavoz-de-ella-misma-que-sera-tercera-autoridad-del-estado.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/VGPOVDPCCFLSFIGJVKD4WPU5TI.jpg?auth=767185874464fb8488e878f139bc634128a56618a6a939c10ba479000d260256"
-        }
-      ],
-      "path": "/es/entity/el-pnv-advierte-a-alvarez-de-toledo-del-derecho-de-cada-diputado-a-hablar-en-su/"
-    },
-    {
-      "id": "moving-cluster-españa-maialen + lujanbio",
-      "title": "Maialen Lujanbio: «Txapelketa erakusleiho bezala ulertu behar da, baina abangoardia plazan dago»",
-      "brief": "Maialen Lujanbio: «Txapelketa erakusleiho bezala ulertu behar da, baina abangoardia plazan dago».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/23/1-1521975324_20261222201813-U409414614225UF-RgtrlCPgGOdLCE15o5u8LSN-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Maialen Lujanbio: «Txapelketa erakusleiho bezala ulertu behar da, baina abangoardia plazan dago»",
-          "source": "El Correo",
-          "publishedAt": "2026-12-23T07:23:45.000Z",
-          "sourceUrl": "https://www.elcorreo.com/zurekin/maialen-lujanbio-txapelketa-erakusleiho-bezala-ulertu-behar-20261224082153-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/maialen-lujanbio-txapelketa-erakusleiho-bezala-ulertu-behar-da-baina-abangoardia/"
-    },
-    {
-      "id": "moving-cluster-españa-peio + etxeberria",
-      "title": "Peio Etxeberria y Martija borran del mapa a Laso y Landa en Arrasate",
-      "brief": "Peio Etxeberria y Martija borran del mapa a Laso y Landa en Arrasate.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "13h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 59,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/22/pelota-arrasate-RpBvxhR8g6r4cEfhAzM9KBI-1200x840@El%20Correo.jpg",
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/22/arrasate-RVYFR9pfZ49zGomvnRXLcLL-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Peio Etxeberria y Martija siguen al alza en el Parejas",
-          "source": "El Correo",
-          "publishedAt": "2026-12-22T21:40:33.000Z",
-          "sourceUrl": "https://www.elcorreo.com/deportes/pelota/peio-etxeberria-martija-siguen-alza-parejas-20261222224033-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/deportes/2026/12/22/pelota-arrasate-RpBvxhR8g6r4cEfhAzM9KBI-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Peio Etxeberria y Martija borran del mapa a Laso y Landa en Arrasate",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-22T20:39:34.000Z",
-          "sourceUrl": "https://www.diariovasco.com/deportes/pelota/campeonato-parejas/peio-etxeberria-martija-borran-mapa-laso-landa-20261222213934-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/22/arrasate-RVYFR9pfZ49zGomvnRXLcLL-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/peio-etxeberria-y-martija-borran-del-mapa-a-laso-y-landa-en-arrasate/"
     }
   ]
 }
