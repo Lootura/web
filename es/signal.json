@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-23T18:00:49.609Z",
+  "updatedAt": "2026-12-23T19:00:49.406Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "523.406 enlaces analizados",
-  "dayScanLabel": "4.120 enlaces escaneados en 24h",
+  "ambientPulseLabel": "523.822 enlaces analizados",
+  "dayScanLabel": "4.118 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-españa-clint + eastwood",
-      "title": "Clint Eastwood, el director que nos enseñó las heridas humanas",
-      "brief": "Clint Eastwood, el director que nos enseñó las heridas humanas.",
+      "id": "now-cluster-españa-congreso + alvarez",
+      "title": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+      "brief": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "2h fresca",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 5,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -41,45 +41,54 @@
       ],
       "isHotNews": false,
       "sources": [
+        "El País",
         "El Mundo",
-        "El Correo",
-        "El Diario Vasco"
+        "El Diario Vasco",
+        "El Correo"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980422011795.jpg",
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/23/1497027103-kUd-U401027554429ZWF-1200x840@Diario%20Vasco.JPG"
+        "https://imagenes.elpais.com/resizer/v2/W55HGAIKM5FD5ABG3CJV2ASVDA.jpg?auth=65329b894f647aeeab5c5ee0286c4de069e437765c5bc5e9679a8f25a70ec3fd",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980407668470.jpg",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/23/figaredo-saludo-ktZD-U401031815812FAB-1200x840@El%20Correo.JPG"
       ],
       "evidence": [
         {
-          "title": "Clint Eastwood, el director que nos enseñó las heridas humanas",
+          "title": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+          "source": "El País",
+          "publishedAt": "2026-12-23T18:16:03.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/W55HGAIKM5FD5ABG3CJV2ASVDA.jpg?auth=65329b894f647aeeab5c5ee0286c4de069e437765c5bc5e9679a8f25a70ec3fd"
+        },
+        {
+          "title": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
           "source": "El Mundo",
-          "publishedAt": "2026-12-23T16:13:43.000Z",
-          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/23/6b2beecbe85ece930c8b45ac.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980422011795.jpg"
+          "publishedAt": "2026-12-23T15:47:53.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980407668470.jpg"
         },
         {
-          "title": "Clint Eastwood, ocho hijos con seis mujeres diferentes",
+          "title": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse»",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:38:09.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/jon-echeverria-pp-sobre-papel-alvarez-toledo-congreso-diputados-20261223122001-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-23T11:24:25.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/pnv-advierte-alvarez-toledo-derecho-diputado-hablar-20261223095606-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El saludo militar de Figaredo al entregar su voto para elegir a la Mesa del Congreso",
           "source": "El Correo",
-          "publishedAt": "2026-12-23T12:00:48.000Z",
-          "sourceUrl": "https://www.elcorreo.com/culturas/clint-eastwood-extensa-familia-ocho-hijos-seis-20261223084823-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Clint Eastwood y su visita pendiente a Donostia",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T07:06:51.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/cine/clint-eastwood-visita-pendiente-donostia-20261223071126-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La carrera de Clint Eastwood, en imágenes",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T06:53:00.000Z",
-          "sourceUrl": "https://www.diariovasco.com/culturas/cine/carrera-clint-eastwood-imagenes-20261223075300-ga.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/culturas/2026/12/23/1497027103-kUd-U401027554429ZWF-1200x840@Diario%20Vasco.JPG"
+          "publishedAt": "2026-12-23T11:19:54.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/saludo-militar-figaredo-entregar-voto-mesa-congreso-20261223121954-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/politica/2026/12/23/figaredo-saludo-ktZD-U401031815812FAB-1200x840@El%20Correo.JPG"
         }
       ],
-      "path": "/es/entity/clint-eastwood-el-director-que-nos-enseno-las-heridas-humanas/"
+      "path": "/es/entity/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asign/"
     },
     {
       "id": "now-cluster-españa-mari + domingi",
@@ -90,10 +99,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 17,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 79,
@@ -138,60 +147,6 @@
       "path": "/es/entity/olentzero-y-mari-domingi-reparten-ilusion-por-gipuzkoa-horarios-y-recorridos/"
     },
     {
-      "id": "moving-cluster-españa-congreso + alvarez",
-      "title": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse»",
-      "brief": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980407668470.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-23T15:47:53.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980407668470.jpg"
-        },
-        {
-          "title": "Jon Echeverría, sobre el papel de Álvarez de Toledo: «No debe moderarse; si tiene que expulsar a alguien, que expulse»",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T11:38:09.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/jon-echeverria-pp-sobre-papel-alvarez-toledo-congreso-diputados-20261223122001-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El PNV advierte a Álvarez de Toledo del derecho de cada diputado a hablar en su lengua",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-23T11:24:25.000Z",
-          "sourceUrl": "https://www.diariovasco.com/politica/pnv-advierte-alvarez-toledo-derecho-diputado-hablar-20261223095606-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/jon-echeverria-sobre-el-papel-de-alvarez-de-toledo-no-debe-moderarse-si-tiene-qu/"
-    },
-    {
       "id": "now-cluster-españa-antes + navidad",
       "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
       "brief": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad.",
@@ -200,10 +155,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -247,10 +202,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -286,18 +241,18 @@
       "path": "/es/entity/francia-adelanta-una-semana-las-dos-jornadas-de-las-presidenciales-para-evitar-q/"
     },
     {
-      "id": "now-cluster-españa-2027 + aprueba",
+      "id": "moving-cluster-españa-2027 + aprueba",
       "title": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027",
       "brief": "Getxo aprueba el reglamento de su bus urbano, que echará andar en 2027.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -340,10 +295,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 73,
@@ -387,18 +342,18 @@
       "path": "/es/entity/el-gobierno-vasco-activa-482-000-euros-en-ayudas-para-compensar-a-la-flota-por-e/"
     },
     {
-      "id": "moving-cluster-españa-entre + despues",
-      "title": "Madrid entierra la A-5 después de seis décadas y se convierte en la obra más cara de la ‘era Almeida’ entre aplausos y quejas",
-      "brief": "Madrid entierra la A-5 después de seis décadas y se convierte en la obra más cara de la ‘era Almeida’ entre aplausos y quejas.",
+      "id": "moving-cluster-españa-clint + eastwood",
+      "title": "Clint Eastwood, el director que nos enseñó las heridas humanas",
+      "brief": "Clint Eastwood, el director que nos enseñó las heridas humanas.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 9,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -409,32 +364,78 @@
       "isHotNews": false,
       "sources": [
         "El Mundo",
-        "El País"
+        "El Correo"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980311741452.jpg",
-        "https://imagenes.elpais.com/resizer/v2/WPRYL3M3PFBNNPZXYTGYYDSNG4.jpg?auth=bcb5136e7f1f0cda468837634fb139f7812b96d18a39b2f3a29c8dafd1bceeee"
+        "https://e01-phantom-elmundo.uecdn.es/80629d80c74a707dee84378e3b60683d/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980422011795.jpg"
       ],
       "evidence": [
         {
-          "title": "Fiesta de bienvenida para la nueva A-5 subterránea: roscones de Reyes, ración de Last Christmas, selfies y un Almeida en modo Marc Márquez",
+          "title": "Clint Eastwood, el director que nos enseñó las heridas humanas",
           "source": "El Mundo",
-          "publishedAt": "2026-12-23T14:10:13.000Z",
-          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/23/6b2bc5bafdddff6d7e8b45b4.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980311741452.jpg"
+          "publishedAt": "2026-12-23T16:13:43.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/23/6b2beecbe85ece930c8b45ac.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/80629d80c74a707dee84378e3b60683d/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/23/17980422011795.jpg"
         },
         {
-          "title": "Madrid entierra la A-5 después de seis décadas y se convierte en la obra más cara de la ‘era Almeida’ entre aplausos y quejas",
-          "source": "El País",
-          "publishedAt": "2026-12-23T11:44:41.000Z",
-          "sourceUrl": "https://elpais.com/espana/madrid/2026-12-23/madrid-entierra-la-a-5-despues-de-seis-decadas-y-se-convierte-en-la-obra-mas-cara-de-la-era-almeida-entre-aplausos-y-quejas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WPRYL3M3PFBNNPZXYTGYYDSNG4.jpg?auth=bcb5136e7f1f0cda468837634fb139f7812b96d18a39b2f3a29c8dafd1bceeee"
+          "title": "Clint Eastwood, ocho hijos con seis mujeres diferentes",
+          "source": "El Correo",
+          "publishedAt": "2026-12-23T12:00:48.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/clint-eastwood-extensa-familia-ocho-hijos-seis-20261223084823-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/madrid-entierra-la-a-5-despues-de-seis-decadas-y-se-convierte-en-la-obra-mas-car/"
+      "path": "/es/entity/clint-eastwood-el-director-que-nos-enseno-las-heridas-humanas/"
     },
     {
-      "id": "fading-cluster-españa-aprueba + gimnasios",
+      "id": "moving-cluster-españa-pepa + millan",
+      "title": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+      "brief": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/32ST3SVKDRFKRDHQCMIQNFWWOY.jpg?auth=56d177e760326834bdc8971619b3d75c569fbf73d44cf2836bacb529031dda10",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980270336621.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
+          "source": "El País",
+          "publishedAt": "2026-12-23T14:00:21.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/32ST3SVKDRFKRDHQCMIQNFWWOY.jpg?auth=56d177e760326834bdc8971619b3d75c569fbf73d44cf2836bacb529031dda10"
+        },
+        {
+          "title": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-23T11:55:49.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980270336621.jpg"
+        }
+      ],
+      "path": "/es/entity/vox-sorprende-con-la-vicepresidencia-del-congreso-para-pepa-millan-y-elige-a-car/"
+    },
+    {
+      "id": "fading-cluster-españa-gipuzkoa + aprueba",
       "title": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa",
       "brief": "Sin gimnasios ni seguros médicos privados ni bonus a los directivos: Bizkaia aprueba una reforma fiscal en línea a la de Gipuzkoa.",
       "whyItMatters": "",
@@ -442,10 +443,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -491,10 +492,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -525,7 +526,7 @@
       "path": "/es/entity/borja-semper-sobre-su-posible-futuro-como-ministro-de-cultura-feijoo-quiere-gent/"
     },
     {
-      "id": "fading-cluster-españa-entre + fiscalia",
+      "id": "fading-cluster-españa-fiscalia + caso",
       "title": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
       "brief": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'.",
       "whyItMatters": "",
@@ -536,10 +537,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -579,10 +580,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
