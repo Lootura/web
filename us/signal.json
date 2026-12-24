@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-24T14:00:50.890Z",
+  "updatedAt": "2026-12-24T15:00:48.053Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "837,772 links analyzed",
-  "dayScanLabel": "7,830 links scanned in 24h",
+  "ambientPulseLabel": "838,551 links analyzed",
+  "dayScanLabel": "7,823 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,18 +19,84 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-chip + megaspeed",
-      "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
-      "brief": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore.",
+      "id": "now-cluster-united states-east + coast",
+      "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+      "brief": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
-      "sourceCount": 3,
+      "strength": 26,
+      "sourceCount": 4,
       "itemCount": 4,
       "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "ABC News",
+        "NBC News",
+        "NPR"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c4384d2408b32661c311f5c6025e84ae",
+        "https://s.abcnews.com/images/US/weather-1-gty-jef-261224_1798117868551_hpMain_4x3t_384.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4842x3228+0+0/resize/4842x3228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Fc1%2F01ddb2804c8ca620f99cbd9384f3%2Fap26357482611643.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-24T14:32:05.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c4384d2408b32661c311f5c6025e84ae"
+        },
+        {
+          "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+          "source": "ABC News",
+          "publishedAt": "2026-12-24T13:37:12.000Z",
+          "sourceUrl": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/weather-1-gty-jef-261224_1798117868551_hpMain_4x3t_384.jpg"
+        },
+        {
+          "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
+          "source": "NBC News",
+          "publishedAt": "2026-12-24T13:06:59.000Z",
+          "sourceUrl": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg"
+        },
+        {
+          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "source": "NPR",
+          "publishedAt": "2026-12-23T17:19:49.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4842x3228+0+0/resize/4842x3228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Fc1%2F01ddb2804c8ca620f99cbd9384f3%2Fap26357482611643.jpg"
+        }
+      ],
+      "path": "/us/entity/christmas-eve-storm-brings-flood-threat-to-east-coast-blizzard-conditions-in-mid/"
+    },
+    {
+      "id": "moving-cluster-united states-chip + megaspeed",
+      "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+      "brief": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 96,
@@ -84,7 +150,64 @@
       "path": "/us/entity/megaspeed-linked-to-nvidia-in-chip-smuggling-probe-to-face-criminal-charges-in-s/"
     },
     {
-      "id": "now-cluster-united states-christmas + holiday",
+      "id": "now-cluster-united states-christmas + truce",
+      "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+      "brief": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NPR World",
+        "ABC News",
+        "The New York Times World"
+      ],
+      "images": [
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+        "https://s.abcnews.com/images/International/Ukraine-Kyiv-DB-261224_1798118705713_hpMain_16x9t_384.jpg",
+        "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "source": "NPR World",
+          "publishedAt": "2026-12-24T14:40:34.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg"
+        },
+        {
+          "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+          "source": "ABC News",
+          "publishedAt": "2026-12-24T14:02:15.000Z",
+          "sourceUrl": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/International/Ukraine-Kyiv-DB-261224_1798118705713_hpMain_16x9t_384.jpg"
+        },
+        {
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-24T08:58:13.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/ukraine-russia-both-allege-christmas-ceasefire-violations-as-truce-begins/"
+    },
+    {
+      "id": "now-cluster-united states-christmas + travel",
       "title": "What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks and more.",
       "brief": "What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks and more.",
       "whyItMatters": "",
@@ -92,13 +215,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 4,
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
       "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 96,
+      "alertScore": 79,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -107,20 +230,18 @@
       "isHotNews": false,
       "sources": [
         "The New York Times",
-        "CBS News",
-        "NPR"
+        "CBS News"
       ],
       "images": [
         "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
         "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0b814f1f-5453-481f-8e71-d0fcdf6b36b8/thumbnail/1200x630/f07947a1c8b70dd36d35238b5bbd9883/ap26353815175839.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4842x3228+0+0/resize/4842x3228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Fc1%2F01ddb2804c8ca620f99cbd9384f3%2Fap26357482611643.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg"
       ],
       "evidence": [
         {
           "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
           "source": "The New York Times",
-          "publishedAt": "2026-12-24T13:01:12.000Z",
+          "publishedAt": "2026-12-24T14:03:22.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg"
         },
@@ -137,78 +258,14 @@
           "publishedAt": "2026-12-24T10:00:09.000Z",
           "sourceUrl": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/?utm_source=lootura.com&ref=lootura.com",
           "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg"
-        },
-        {
-          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-          "source": "NPR",
-          "publishedAt": "2026-12-23T17:19:49.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4842x3228+0+0/resize/4842x3228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Fc1%2F01ddb2804c8ca620f99cbd9384f3%2Fap26357482611643.jpg"
         }
       ],
       "path": "/us/entity/what-s-open-and-closed-on-christmas-eve-2026-today-s-hours-for-stores-restaurant/"
     },
     {
-      "id": "moving-cluster-united states-trump + deal",
-      "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-      "brief": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "The New York Times Politics",
-        "NPR Politics"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/00742e0f51ada34c61ef26d5e90566dc1c70a721/600_0_5801_4639/master/5801.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=981bb7fc782ff869e493e92f8ecb0b5b",
-        "https://static01.nyt.com/images/2026/06/01/multimedia/23dc-trump-library/01-DC-LIBRARY-PRINT-qkml-mediumSquareAt3X.jpg",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089965"
-      ],
-      "evidence": [
-        {
-          "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-24T11:00:05.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/00742e0f51ada34c61ef26d5e90566dc1c70a721/600_0_5801_4639/master/5801.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=981bb7fc782ff869e493e92f8ecb0b5b"
-        },
-        {
-          "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-24T03:27:29.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/06/01/multimedia/23dc-trump-library/01-DC-LIBRARY-PRINT-qkml-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-23T23:36:02.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089965"
-        }
-      ],
-      "path": "/us/entity/is-trump-s-cut-price-deal-to-snaffle-a-washington-landmark-a-grift-too-far/"
-    },
-    {
-      "id": "now-cluster-united states-east + coast",
-      "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
-      "brief": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest.",
+      "id": "now-cluster-united states-trump + truce",
+      "title": "U.S., China extend trade truce as Trump weighs AI chip export bill",
+      "brief": "U.S., China extend trade truce as Trump weighs AI chip export bill.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -227,67 +284,20 @@
       ],
       "isHotNews": false,
       "sources": [
-        "ABC News",
-        "NBC News"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/US/weather-1-gty-jef-261224_1798117868551_hpMain_4x3t_384.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
-          "source": "ABC News",
-          "publishedAt": "2026-12-24T13:37:12.000Z",
-          "sourceUrl": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/US/weather-1-gty-jef-261224_1798117868551_hpMain_4x3t_384.jpg"
-        },
-        {
-          "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
-          "source": "NBC News",
-          "publishedAt": "2026-12-24T13:06:59.000Z",
-          "sourceUrl": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg"
-        }
-      ],
-      "path": "/us/entity/christmas-eve-storm-brings-flood-threat-to-east-coast-blizzard-conditions-in-mid/"
-    },
-    {
-      "id": "now-cluster-united states-extend + trade",
-      "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
-      "brief": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News Politics",
+        "NBC News",
         "The New York Times"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-gar-china-gzbbdr.jpg",
         "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-24T12:28:31.000Z",
-          "sourceUrl": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
+          "title": "U.S., China extend trade truce as Trump weighs AI chip export bill",
+          "source": "NBC News",
+          "publishedAt": "2026-12-24T14:12:04.000Z",
+          "sourceUrl": "https://www.today.com/video/u-s-china-extend-trade-truce-as-trump-weighs-ai-chip-export-bill-275840069526?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-gar-china-gzbbdr.jpg"
         },
         {
           "title": "U.S. and China Extend Trade Truce to July",
@@ -297,7 +307,101 @@
           "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/us-china-extend-trade-truce-as-trump-weighs-ai-chip-export-bill/"
+      "path": "/us/entity/u-s-china-extend-trade-truce-as-trump-weighs-ai-chip-export-bill/"
+    },
+    {
+      "id": "moving-cluster-united states-smart + meta",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "brief": "Dutch court bans sale of Meta smart glasses over personal privacy concerns.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "The Verge"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100"
+      ],
+      "evidence": [
+        {
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-24T14:01:14.000Z",
+          "sourceUrl": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97"
+        },
+        {
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "source": "The Verge",
+          "publishedAt": "2026-12-24T12:34:55.000Z",
+          "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ],
+      "path": "/us/entity/dutch-court-bans-sale-of-meta-smart-glasses-over-personal-privacy-concerns/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + against",
+      "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+      "brief": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "12h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/06/01/multimedia/23dc-trump-library/01-DC-LIBRARY-PRINT-qkml-mediumSquareAt3X.jpg",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089965"
+      ],
+      "evidence": [
+        {
+          "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-24T03:27:29.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/06/01/multimedia/23dc-trump-library/01-DC-LIBRARY-PRINT-qkml-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-23T23:36:02.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089965"
+        }
+      ],
+      "path": "/us/entity/red-cross-hq-deal-puts-trump-s-presidential-library-foundation-in-the-spotlight/"
     }
   ]
 }
