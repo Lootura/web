@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-24T18:00:50.665Z",
+  "updatedAt": "2026-12-24T19:00:48.050Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "533.292 enlaces analizados",
-  "dayScanLabel": "4.136 enlaces escaneados en 24h",
+  "ambientPulseLabel": "533.711 enlaces analizados",
+  "dayScanLabel": "4.149 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,53 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-paises + bajos",
+      "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "brief": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "Expansión",
+        "El País"
+      ],
+      "images": [
+        "https://e00-xlk-ue-expansion.uecdn.es/files/article_main_microformat/uploads/2026/10/26/17926062037064.jpeg",
+        "https://imagenes.elpais.com/resizer/v2/HTYXCTKP4BGXBOADYJLZWBCXNE.png?auth=a890a6007719b0b8b0ea17fbe831127ef9b5b2c45dc205885316b88fa9d64aa2&width=1200"
+      ],
+      "evidence": [
+        {
+          "title": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
+          "source": "Expansión",
+          "publishedAt": "2026-12-24T18:49:32.000Z",
+          "sourceUrl": "https://www.expansion.com/tecnologia/2026/12/24/paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-xlk-ue-expansion.uecdn.es/files/article_main_microformat/uploads/2026/10/26/17926062037064.jpeg"
+        },
+        {
+          "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+          "source": "El País",
+          "publishedAt": "2026-12-24T13:06:22.000Z",
+          "sourceUrl": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/HTYXCTKP4BGXBOADYJLZWBCXNE.png?auth=a890a6007719b0b8b0ea17fbe831127ef9b5b2c45dc205885316b88fa9d64aa2&width=1200"
+        }
+      ],
+      "path": "/es/entity/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad/"
+    },
+    {
       "id": "moving-cluster-españa-hasta + gobierno",
       "title": "El Gobierno Vasco ha abonado ya las ayudas de 200 euros a la crianza a siete de cada diez solicitantes",
       "brief": "El Gobierno Vasco ha abonado ya las ayudas de 200 euros a la crianza a siete de cada diez solicitantes.",
@@ -27,13 +74,13 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 4,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 77,
+      "alertScore": 71,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -81,21 +128,21 @@
       "path": "/es/entity/el-gobierno-vasco-ha-abonado-ya-las-ayudas-de-200-euros-a-la-crianza-a-siete-de/"
     },
     {
-      "id": "now-cluster-españa-tres + muertos",
-      "title": "Al menos tres muertos y siete heridos en la explosión de un taxi en Damasco",
-      "brief": "Al menos tres muertos y siete heridos en la explosión de un taxi en Damasco.",
+      "id": "now-cluster-españa-muertos + menos",
+      "title": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
+      "brief": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -124,101 +171,7 @@
           "image": ""
         }
       ],
-      "path": "/es/entity/al-menos-tres-muertos-y-siete-heridos-en-la-explosion-de-un-taxi-en-damasco/"
-    },
-    {
-      "id": "now-cluster-españa-valencia + hamas",
-      "title": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás",
-      "brief": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/XJLDP56EKFNCTDAAYDKJAEPLUM.jpg?auth=da0368075cc7de34bf768a758e1662e89b4993512d5d4ef9842c490798239b14",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981079289295.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás",
-          "source": "El País",
-          "publishedAt": "2026-12-24T14:51:14.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-24/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-valenciana-el-desvio-de-fondos-para-la-financiacion-de-hamas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/XJLDP56EKFNCTDAAYDKJAEPLUM.jpg?auth=da0368075cc7de34bf768a758e1662e89b4993512d5d4ef9842c490798239b14"
-        },
-        {
-          "title": "Desarticulada una red vinculada a la financiación de Hamas, con cuatro detenidos en Valencia",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-24T10:26:07.000Z",
-          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/24/6b2cf33ee9cf4adc1e8b458e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981079289295.jpg"
-        }
-      ],
-      "path": "/es/entity/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-de-valencia-el-desvio/"
-    },
-    {
-      "id": "now-cluster-españa-badalona + albiol",
-      "title": "Albiol firma un decreto de emergencia en Badalona por el riesgo sanitario de la basura",
-      "brief": "Albiol firma un decreto de emergencia en Badalona por el riesgo sanitario de la basura.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/0c8487cce0aee4a4b46cc1a3d919e147/f/webp/assets/multimedia/imagenes/2026/12/24/17981210784511.jpg",
-        "https://imagenes.elpais.com/resizer/v2/FZ2M2X6SHFLQFMB2NSMN75EALM.jpg?auth=01dbde4f145f326517e2ed98109e44ae62feaa47483b8acd27808b441b39edec"
-      ],
-      "evidence": [
-        {
-          "title": "Un juez de Badalona abre diligencias a Albiol por sus declaraciones contra los migrantes",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-24T14:05:38.000Z",
-          "sourceUrl": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/0c8487cce0aee4a4b46cc1a3d919e147/f/webp/assets/multimedia/imagenes/2026/12/24/17981210784511.jpg"
-        },
-        {
-          "title": "Albiol firma un decreto de emergencia en Badalona por el riesgo sanitario de la basura",
-          "source": "El País",
-          "publishedAt": "2026-12-24T13:58:23.000Z",
-          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-24/albiol-firma-un-decreto-de-emergencia-en-badalona-por-el-riesgo-sanitario-de-la-basura.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/FZ2M2X6SHFLQFMB2NSMN75EALM.jpg?auth=01dbde4f145f326517e2ed98109e44ae62feaa47483b8acd27808b441b39edec"
-        }
-      ],
-      "path": "/es/entity/albiol-firma-un-decreto-de-emergencia-en-badalona-por-el-riesgo-sanitario-de-la/"
+      "path": "/es/entity/al-menos-27-muertos-y-medio-centenar-de-heridos-en-un-atentado-suicida-durante-u/"
     },
     {
       "id": "moving-cluster-españa-hasta + tregua",
@@ -232,7 +185,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -268,64 +221,18 @@
       "path": "/es/entity/europa-pide-que-la-tregua-siga-hasta-el-8-de-enero-mientras-moscu-y-kiev-denunci/"
     },
     {
-      "id": "moving-cluster-españa-amplia + multas",
-      "title": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
-      "brief": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/IG4LLDQLENHIXCSM2VGWQVWUHM.jpg?auth=c06b35edd526844148c99ce4dcf49c337fd9f0f658efc129e84b209fb5d77327"
-      ],
-      "evidence": [
-        {
-          "title": "La DGT amplía el plazo del pago de multas",
-          "source": "El Correo",
-          "publishedAt": "2026-12-24T11:50:30.000Z",
-          "sourceUrl": "https://www.elcorreo.com/motor/dgt/dgt-amplia-plazo-pago-multas-20261224124949-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
-          "source": "El País",
-          "publishedAt": "2026-12-24T11:27:17.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/IG4LLDQLENHIXCSM2VGWQVWUHM.jpg?auth=c06b35edd526844148c99ce4dcf49c337fd9f0f658efc129e84b209fb5d77327"
-        }
-      ],
-      "path": "/es/entity/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-cibe/"
-    },
-    {
       "id": "moving-cluster-españa-despide + sido",
       "title": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
       "brief": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 67,
@@ -369,9 +276,55 @@
       "path": "/es/entity/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-esp/"
     },
     {
-      "id": "now-cluster-españa-aitziber + garmendia",
-      "title": "La actriz Aitziber Garmendia anuncia su primer embarazo a los 44 años: «Lo haremos lo mejor que sepamos»",
-      "brief": "La actriz Aitziber Garmendia anuncia su primer embarazo a los 44 años: «Lo haremos lo mejor que sepamos».",
+      "id": "moving-cluster-españa-amplia + multas",
+      "title": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
+      "brief": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "7h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/IG4LLDQLENHIXCSM2VGWQVWUHM.jpg?auth=c06b35edd526844148c99ce4dcf49c337fd9f0f658efc129e84b209fb5d77327"
+      ],
+      "evidence": [
+        {
+          "title": "La DGT amplía el plazo del pago de multas",
+          "source": "El Correo",
+          "publishedAt": "2026-12-24T11:50:30.000Z",
+          "sourceUrl": "https://www.elcorreo.com/motor/dgt/dgt-amplia-plazo-pago-multas-20261224124949-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "La DGT amplía los plazos para pagar multas y hacer gestiones tras sufrir un ciberataque",
+          "source": "El País",
+          "publishedAt": "2026-12-24T11:27:17.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/IG4LLDQLENHIXCSM2VGWQVWUHM.jpg?auth=c06b35edd526844148c99ce4dcf49c337fd9f0f658efc129e84b209fb5d77327"
+        }
+      ],
+      "path": "/es/entity/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-cibe/"
+    },
+    {
+      "id": "now-cluster-españa-valencia + hamas",
+      "title": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás",
+      "brief": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -381,6 +334,53 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "4h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 60,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/XJLDP56EKFNCTDAAYDKJAEPLUM.jpg?auth=da0368075cc7de34bf768a758e1662e89b4993512d5d4ef9842c490798239b14",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981079289295.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La Guardia Civil atribuye a una veterana ONG propalestina de Valencia el desvío de fondos a Hamás",
+          "source": "El País",
+          "publishedAt": "2026-12-24T14:51:14.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-24/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-valenciana-el-desvio-de-fondos-para-la-financiacion-de-hamas.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/XJLDP56EKFNCTDAAYDKJAEPLUM.jpg?auth=da0368075cc7de34bf768a758e1662e89b4993512d5d4ef9842c490798239b14"
+        },
+        {
+          "title": "Desarticulada una red vinculada a la financiación de Hamas, con cuatro detenidos en Valencia",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-24T10:26:07.000Z",
+          "sourceUrl": "https://www.elmundo.es/comunidad-valenciana/2026/12/24/6b2cf33ee9cf4adc1e8b458e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981079289295.jpg"
+        }
+      ],
+      "path": "/es/entity/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-de-valencia-el-desvio/"
+    },
+    {
+      "id": "now-cluster-españa-aitziber + garmendia",
+      "title": "La actriz Aitziber Garmendia anuncia su primer embarazo a los 44 años: «Lo haremos lo mejor que sepamos»",
+      "brief": "La actriz Aitziber Garmendia anuncia su primer embarazo a los 44 años: «Lo haremos lo mejor que sepamos».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -426,7 +426,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
