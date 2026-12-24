@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-24T13:00:47.874Z",
+  "updatedAt": "2026-12-24T14:00:50.890Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "836,993 links analyzed",
-  "dayScanLabel": "7,836 links scanned in 24h",
+  "ambientPulseLabel": "837,772 links analyzed",
+  "dayScanLabel": "7,830 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -18,6 +18,71 @@
   },
   "topAlert": null,
   "signals": [
+    {
+      "id": "now-cluster-united states-chip + megaspeed",
+      "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+      "brief": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 96,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "NBC News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/12/2252f997-a9c7-4904-ad27-15041705577a/thumbnail/1200x630/7924ef802d73daa8aac0819c6ab56450/cbsn-fusion-inside-nvidias-ties-to-megaspeed-thumbnail.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261123-jensen-huang-mb-1513-c8c37b.jpg",
+        "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+          "source": "CBS News",
+          "publishedAt": "2026-12-24T13:47:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/12/2252f997-a9c7-4904-ad27-15041705577a/thumbnail/1200x630/7924ef802d73daa8aac0819c6ab56450/cbsn-fusion-inside-nvidias-ties-to-megaspeed-thumbnail.jpg"
+        },
+        {
+          "title": "Megaspeed is facing criminal charges in Singapore",
+          "source": "NBC News",
+          "publishedAt": "2026-12-24T12:40:02.248Z",
+          "sourceUrl": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261123-jensen-huang-mb-1513-c8c37b.jpg"
+        },
+        {
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-24T12:27:23.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-24T11:17:29.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/megaspeed-linked-to-nvidia-in-chip-smuggling-probe-to-face-criminal-charges-in-s/"
+    },
     {
       "id": "now-cluster-united states-christmas + holiday",
       "title": "What's open and closed on Christmas Eve 2026? Today's hours for stores, restaurants, banks and more.",
@@ -84,21 +149,21 @@
       "path": "/us/entity/what-s-open-and-closed-on-christmas-eve-2026-today-s-hours-for-stores-restaurant/"
     },
     {
-      "id": "now-cluster-united states-trump + deal",
+      "id": "moving-cluster-united states-trump + deal",
       "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
       "brief": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 92,
+      "alertScore": 86,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -141,9 +206,9 @@
       "path": "/us/entity/is-trump-s-cut-price-deal-to-snaffle-a-washington-landmark-a-grift-too-far/"
     },
     {
-      "id": "now-cluster-united states-megaspeed + criminal",
-      "title": "Megaspeed is facing criminal charges in Singapore",
-      "brief": "Megaspeed is facing criminal charges in Singapore.",
+      "id": "now-cluster-united states-east + coast",
+      "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+      "brief": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -162,30 +227,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News",
-        "The New York Times"
+        "ABC News",
+        "NBC News"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261123-jensen-huang-mb-1513-c8c37b.jpg",
-        "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg"
+        "https://s.abcnews.com/images/US/weather-1-gty-jef-261224_1798117868551_hpMain_4x3t_384.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg"
       ],
       "evidence": [
         {
-          "title": "Megaspeed is facing criminal charges in Singapore",
-          "source": "NBC News",
-          "publishedAt": "2026-12-24T12:40:02.000Z",
-          "sourceUrl": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261123-jensen-huang-mb-1513-c8c37b.jpg"
+          "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+          "source": "ABC News",
+          "publishedAt": "2026-12-24T13:37:12.000Z",
+          "sourceUrl": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/weather-1-gty-jef-261224_1798117868551_hpMain_4x3t_384.jpg"
         },
         {
-          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-24T11:17:29.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg"
+          "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
+          "source": "NBC News",
+          "publishedAt": "2026-12-24T13:06:59.000Z",
+          "sourceUrl": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg"
         }
       ],
-      "path": "/us/entity/megaspeed-is-facing-criminal-charges-in-singapore/"
+      "path": "/us/entity/christmas-eve-storm-brings-flood-threat-to-east-coast-blizzard-conditions-in-mid/"
     },
     {
       "id": "now-cluster-united states-extend + trade",
@@ -196,10 +261,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -233,218 +298,6 @@
         }
       ],
       "path": "/us/entity/us-china-extend-trade-truce-as-trump-weighs-ai-chip-export-bill/"
-    },
-    {
-      "id": "moving-cluster-united states-clint + eastwood",
-      "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-      "brief": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 5,
-      "freshness": "10h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 75,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-eastwood-carmel-01-fkhc/23nat-eastwood-carmel-01-fkhc-mediumSquareAt3X.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/777b448d-f840-49ef-a9bc-cefaf199ac35/thumbnail/1200x630/6d9bff7c92ef016e2b8b11e93634bbb8/cbsn-fusion-hollywood-legends-remember-clint-eastwood-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/22/lens/22cul-eastwood-appraisal/22cul-eastwood-appraisal-mediumSquareAt3X-v2.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-24T02:34:30.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-eastwood-carmel-01-fkhc/23nat-eastwood-carmel-01-fkhc-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Hollywood legends remember Clint Eastwood",
-          "source": "CBS News",
-          "publishedAt": "2026-12-24T00:28:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/777b448d-f840-49ef-a9bc-cefaf199ac35/thumbnail/1200x630/6d9bff7c92ef016e2b8b11e93634bbb8/cbsn-fusion-hollywood-legends-remember-clint-eastwood-thumbnail.jpg"
-        },
-        {
-          "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-23T22:21:29.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-23T14:11:24.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-23T14:09:22.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/22/lens/22cul-eastwood-appraisal/22cul-eastwood-appraisal-mediumSquareAt3X-v2.jpg"
-        }
-      ],
-      "path": "/us/entity/clint-eastwood-hollywood-s-tough-guy-titan-and-oscar-winning-director-dies-at-96/"
-    },
-    {
-      "id": "moving-cluster-united states-christmas + ceasefire",
-      "title": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
-      "brief": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "13h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 59,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "NBC News"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/b98c71ba-6c23-4291-b4b8-df7cd5ffac05/thumbnail/1200x630/38b8f492b3eb5c74d8f25e871b213ef0/cbsn-fusion-ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798071054818_nn_dha_ukraine_ceasefire_starts_261223_S3_1920x1080-di6ivs.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
-          "source": "CBS News",
-          "publishedAt": "2026-12-24T00:26:29.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/b98c71ba-6c23-4291-b4b8-df7cd5ffac05/thumbnail/1200x630/38b8f492b3eb5c74d8f25e871b213ef0/cbsn-fusion-ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia-thumbnail.jpg"
-        },
-        {
-          "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
-          "source": "NBC News",
-          "publishedAt": "2026-12-24T00:10:59.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798071054818_nn_dha_ukraine_ceasefire_starts_261223_S3_1920x1080-di6ivs.jpg"
-        }
-      ],
-      "path": "/us/entity/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-from/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + farm",
-      "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-      "brief": "Trump signs farm bill, thanking Democrats and Republicans for its passage.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "13h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 59,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/dd4ec1f6-eb9c-4196-ac29-704c5da16469/thumbnail/1200x630/adc1553dbbe35373d5372a903ba15a57/cbsn-fusion-trump-signs-farm-bill-thanking-democrats-republicans-passage-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-          "source": "CBS News",
-          "publishedAt": "2026-12-24T00:25:29.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/dd4ec1f6-eb9c-4196-ac29-704c5da16469/thumbnail/1200x630/adc1553dbbe35373d5372a903ba15a57/cbsn-fusion-trump-signs-farm-bill-thanking-democrats-republicans-passage-thumbnail.jpg"
-        },
-        {
-          "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-24T00:10:13.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-signs-farm-bill-thanking-democrats-and-republicans-for-its-passage/"
-    },
-    {
-      "id": "moving-cluster-united states-still + texas",
-      "title": "Texas warehouse collapses with construction team still inside, killing at least 3",
-      "brief": "Texas warehouse collapses with construction team still inside, killing at least 3.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "13h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 59,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/8548ded4-95c1-4a72-823c-5978f5d33a3e/thumbnail/1200x630/45650876c262e233ba02520dce119196/cbsn-fusion-texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-storms-03-kvtb/23xp-storms-03-kvtb-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Texas warehouse collapses with construction team still inside, killing at least 3",
-          "source": "CBS News",
-          "publishedAt": "2026-12-24T00:23:13.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/8548ded4-95c1-4a72-823c-5978f5d33a3e/thumbnail/1200x630/45650876c262e233ba02520dce119196/cbsn-fusion-texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3-thumbnail.jpg"
-        },
-        {
-          "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-23T18:07:55.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-storms-03-kvtb/23xp-storms-03-kvtb-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/texas-warehouse-collapses-with-construction-team-still-inside-killing-at-least-3/"
     }
   ]
 }
