@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-25T09:00:50.311Z",
+  "updatedAt": "2026-12-25T10:00:48.084Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "852,638 links analyzed",
-  "dayScanLabel": "7,829 links scanned in 24h",
+  "ambientPulseLabel": "853,420 links analyzed",
+  "dayScanLabel": "7,828 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-united states-trump + bill",
+      "id": "moving-cluster-united states-trump + sign",
       "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
       "brief": "Trump says he'll sign chips export bill after announcing extension of trade truce with China.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 18,
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 16,
       "sourceCount": 4,
-      "itemCount": 7,
-      "freshness": "8h fresh",
+      "itemCount": 5,
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 99,
+      "alertScore": 98,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -51,7 +51,7 @@
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798156350565_nn_jts_trump_chips_bill_261224_S3_1920x1080-h9e51b.jpg",
         "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-chips-kmgv/24dc-chips-kmgv-mediumSquareAt3X.jpg",
         "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1200x800.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg"
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/b2f82bcd-04dc-4089-8d9c-a3755ab3fd99/thumbnail/1200x630g2/71d9880456566c5dfc7102e0dd14bcf2/gettyimages-2310644219.jpg"
       ],
       "evidence": [
         {
@@ -83,31 +83,78 @@
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1200x800.jpg"
         },
         {
-          "title": "Trump tells NBC News he won't veto chip export controls bill",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-24T18:45:53.000Z",
-          "sourceUrl": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg"
+          "title": "Trump says he will sign export controls bill into law",
+          "source": "CBS News",
+          "publishedAt": "2026-12-24T18:32:41.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/b2f82bcd-04dc-4089-8d9c-a3755ab3fd99/thumbnail/1200x630g2/71d9880456566c5dfc7102e0dd14bcf2/gettyimages-2310644219.jpg"
         }
       ],
       "path": "/us/entity/trump-says-he-ll-sign-chips-export-bill-after-announcing-extension-of-trade-truc/"
     },
     {
-      "id": "moving-cluster-united states-christmas + storm",
+      "id": "now-cluster-united states-christmas + more",
+      "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more.",
+      "brief": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The Guardian US"
+      ],
+      "images": [
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/b243971d-66bb-47e5-8efc-295c1e30b3f3/thumbnail/1200x630/b677b14dcfdf2f3748bcf1d188978499/gettyimages-2311263858.jpg",
+        "https://i.guim.co.uk/img/media/53a1e2cf4519c642b97417f889cdb8ba75f31f30/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3a6e2086980dddc4cd85acecc6e55b0f"
+      ],
+      "evidence": [
+        {
+          "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more.",
+          "source": "CBS News",
+          "publishedAt": "2026-12-25T10:00:12.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/b243971d-66bb-47e5-8efc-295c1e30b3f3/thumbnail/1200x630/b677b14dcfdf2f3748bcf1d188978499/gettyimages-2311263858.jpg"
+        },
+        {
+          "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-25T05:00:45.000Z",
+          "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/53a1e2cf4519c642b97417f889cdb8ba75f31f30/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3a6e2086980dddc4cd85acecc6e55b0f"
+        }
+      ],
+      "path": "/us/entity/what-s-open-and-closed-on-christmas-day-2026-today-s-hours-for-restaurants-post/"
+    },
+    {
+      "id": "now-cluster-united states-christmas + storm",
       "title": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
       "brief": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 90,
+      "alertScore": 74,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -164,15 +211,15 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 10,
       "sourceCount": 2,
       "itemCount": 4,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 77,
+      "alertScore": 67,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -221,100 +268,6 @@
       "path": "/us/entity/in-a-roar-of-rock-and-mud-from-nepal-s-flood-she-was-orphaned/"
     },
     {
-      "id": "now-cluster-united states-christmas + late",
-      "title": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
-      "brief": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "Fox News"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/cf18ff325e2ce672d7b9e4bfaeee1a7911bd3bf0/321_0_3204_2564/master/3204.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8aedc277d8521539730d879bd1745901",
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Jaylin-Smith-Houston-Texans.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-25T06:19:46.000Z",
-          "sourceUrl": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/cf18ff325e2ce672d7b9e4bfaeee1a7911bd3bf0/321_0_3204_2564/master/3204.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8aedc277d8521539730d879bd1745901"
-        },
-        {
-          "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
-          "source": "Fox News",
-          "publishedAt": "2026-12-25T04:46:18.000Z",
-          "sourceUrl": "https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Jaylin-Smith-Houston-Texans.jpg"
-        }
-      ],
-      "path": "/us/entity/marvin-harrison-jr-s-late-touchdown-lifts-texans-past-eagles-in-rain-soaked-phil/"
-    },
-    {
-      "id": "moving-cluster-united states-suicide + kills",
-      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-      "brief": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "The New York Times World"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-8-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-24T23:55:22.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-8-1024x683.jpg"
-        },
-        {
-          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-24T17:44:40.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/suicide-bombing-kills-at-least-21-at-funeral-in-pakistan/"
-    },
-    {
       "id": "moving-cluster-united states-judge + tracker",
       "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
       "brief": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker.",
@@ -326,7 +279,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -362,7 +315,54 @@
       "path": "/us/entity/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-on/"
     },
     {
-      "id": "now-cluster-united states-rules + judge",
+      "id": "moving-cluster-united states-national + guard",
+      "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal",
+      "brief": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "11h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/68926d85-5296-4fce-8bf4-3bd50c61aa90/thumbnail/1200x630/fcb1fd873aa608002c8c0354a6aee6c4/gettyimages-2306198277.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal",
+          "source": "CBS News",
+          "publishedAt": "2026-12-24T23:13:20.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/68926d85-5296-4fce-8bf4-3bd50c61aa90/thumbnail/1200x630/fcb1fd873aa608002c8c0354a6aee6c4/gettyimages-2306198277.jpg"
+        },
+        {
+          "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-24T21:14:30.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/u-s-military-to-provide-planes-national-guard-troops-to-support-trump-s-deportat/"
+    },
+    {
+      "id": "now-cluster-united states-judge + rules",
       "title": "Judge rules that ICE agents who arrested man at Seattle airport violated his rights",
       "brief": "Judge rules that ICE agents who arrested man at Seattle airport violated his rights.",
       "whyItMatters": "",
@@ -373,7 +373,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 60,
@@ -409,116 +409,24 @@
       "path": "/us/entity/judge-rules-that-ice-agents-who-arrested-man-at-seattle-airport-violated-his-rig/"
     },
     {
-      "id": "now-cluster-united states-christmas + more",
-      "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
-      "brief": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 60,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Fox News",
-        "NPR"
-      ],
-      "images": [
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/dj-diesel-shaquille-oneal-performs-atlanta-scaled.jpg",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6064016"
-      ],
-      "evidence": [
-        {
-          "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
-          "source": "Fox News",
-          "publishedAt": "2026-12-25T04:04:51.000Z",
-          "sourceUrl": "https://www.foxnews.com/outkick-sports/shaquille-oneal-rob-gronkowski-share-go-to-christmas-movies-all-time?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/dj-diesel-shaquille-oneal-performs-atlanta-scaled.jpg"
-        },
-        {
-          "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-          "source": "NPR",
-          "publishedAt": "2026-12-24T09:47:37.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6064016"
-        }
-      ],
-      "path": "/us/entity/shaquille-o-neal-rob-gronkowski-and-more-share-their-go-to-christmas-movies-of-a/"
-    },
-    {
-      "id": "fading-cluster-united states-national + guard",
-      "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal",
-      "brief": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/68926d85-5296-4fce-8bf4-3bd50c61aa90/thumbnail/1200x630/fcb1fd873aa608002c8c0354a6aee6c4/gettyimages-2306198277.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal",
-          "source": "CBS News",
-          "publishedAt": "2026-12-24T23:13:20.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/68926d85-5296-4fce-8bf4-3bd50c61aa90/thumbnail/1200x630/fcb1fd873aa608002c8c0354a6aee6c4/gettyimages-2306198277.jpg"
-        },
-        {
-          "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-24T21:14:30.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/u-s-military-to-provide-planes-national-guard-troops-to-support-trump-s-deportat/"
-    },
-    {
-      "id": "fading-cluster-united states-bring + megaspeed",
+      "id": "moving-cluster-united states-bring + megaspeed",
       "title": "Singapore to Bring Criminal Charges Against Megaspeed",
       "brief": "Singapore to Bring Criminal Charges Against Megaspeed.",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "14h fresh",
+      "freshness": "15h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 41,
+      "alertScore": 59,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
