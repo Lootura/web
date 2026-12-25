@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-25T02:00:47.950Z",
+  "updatedAt": "2026-12-25T03:00:50.168Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "847,159 links analyzed",
-  "dayScanLabel": "7,828 links scanned in 24h",
+  "ambientPulseLabel": "847,942 links analyzed",
+  "dayScanLabel": "7,831 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -25,10 +25,10 @@
     "mode": "now",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 35,
+    "strength": 34,
     "sourceCount": 7,
     "itemCount": 10,
-    "freshness": "1h fresh",
+    "freshness": "2h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -101,10 +101,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 35,
+      "strength": 34,
       "sourceCount": 7,
       "itemCount": 10,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -176,13 +176,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -233,21 +233,21 @@
       "path": "/us/entity/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s/"
     },
     {
-      "id": "now-cluster-united states-christmas + holiday",
-      "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
-      "brief": "Major cross-country Christmas storm snarling holiday travel plans for millions.",
+      "id": "moving-cluster-united states-first + time",
+      "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "brief": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 15,
+      "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 86,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -256,11 +256,66 @@
       "isHotNews": false,
       "sources": [
         "CBS News",
+        "PBS NewsHour",
+        "NPR"
+      ],
+      "images": [
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/03/36bd2e48-d34e-4ebb-8517-8109f24198dc/thumbnail/1200x630/d4871a9b2b7c2067b170476bb674b336/gettyimages-2294263524.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1024x683.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fa4%2F62a611604e33881a2ccd47e3957d%2Fgettyimages-2294761085.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Diesel prices dip below $5 for the first time since July",
+          "source": "CBS News",
+          "publishedAt": "2026-12-24T20:46:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/03/36bd2e48-d34e-4ebb-8517-8109f24198dc/thumbnail/1200x630/d4871a9b2b7c2067b170476bb674b336/gettyimages-2294263524.jpg"
+        },
+        {
+          "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-24T18:23:43.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1024x683.jpg"
+        },
+        {
+          "title": "Diesel falls below $5 a gallon for the first time in months",
+          "source": "NPR",
+          "publishedAt": "2026-12-24T08:43:50.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fa4%2F62a611604e33881a2ccd47e3957d%2Fgettyimages-2294761085.jpg"
+        }
+      ],
+      "path": "/us/entity/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-lead/"
+    },
+    {
+      "id": "now-cluster-united states-christmas + holiday",
+      "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
+      "brief": "Major cross-country Christmas storm snarling holiday travel plans for millions.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
         "The New York Times"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/d483e91d-7194-4792-baa2-8441387a343e/thumbnail/1200x630/7472fa12fb8c2c7dd2e7be269589ceaf/cbsn-fusion-hazardous-winter-storm-system-disrupts-holiday-travel-thumbnail.jpg"
+        "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
@@ -276,13 +331,6 @@
           "publishedAt": "2026-12-24T22:14:35.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Hazardous winter storm system disrupts holiday travel",
-          "source": "CBS News",
-          "publishedAt": "2026-12-24T14:02:23.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/hazardous-winter-storm-system-disrupts-holiday-travel/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/d483e91d-7194-4792-baa2-8441387a343e/thumbnail/1200x630/7472fa12fb8c2c7dd2e7be269589ceaf/cbsn-fusion-hazardous-winter-storm-system-disrupts-holiday-travel-thumbnail.jpg"
         }
       ],
       "path": "/us/entity/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/"
@@ -296,13 +344,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -352,13 +400,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -399,13 +447,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -446,10 +494,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -485,24 +533,23 @@
       "path": "/us/entity/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-on/"
     },
     {
-      "id": "moving-cluster-united states-national + guard",
+      "id": "fading-cluster-united states-national + guard",
       "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal",
       "brief": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal.",
       "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 14,
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 70,
+      "alertScore": 52,
       "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
@@ -543,10 +590,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Crosses several sources"
       ],
@@ -588,10 +635,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Crosses several sources"
       ],
@@ -630,10 +677,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -666,51 +713,6 @@
         }
       ],
       "path": "/us/entity/singapore-to-bring-criminal-charges-against-megaspeed/"
-    },
-    {
-      "id": "fading-cluster-united states-these + forward",
-      "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-      "brief": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Science News",
-        "The New York Times"
-      ],
-      "images": [
-        "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_MR_pancreatic-cancer-med_main.jpg?w=800"
-      ],
-      "evidence": [
-        {
-          "title": "Pancreatic cancer research leapt forward in 2026",
-          "source": "Science News",
-          "publishedAt": "2026-12-24T16:00:00.000Z",
-          "sourceUrl": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_MR_pancreatic-cancer-med_main.jpg?w=800"
-        },
-        {
-          "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-24T14:02:37.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/to-understand-a-i-s-leap-forward-in-2026-watch-it-play-these-games/"
     }
   ]
 }
