@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-25T19:00:49.348Z",
+  "updatedAt": "2026-12-25T20:00:49.751Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "860,437 links analyzed",
-  "dayScanLabel": "7,799 links scanned in 24h",
+  "ambientPulseLabel": "861,216 links analyzed",
+  "dayScanLabel": "7,796 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,18 +17,18 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-christmas + pope",
+    "id": "moving-cluster-united states-christmas + pope",
     "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
     "brief": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "now",
+    "mode": "moving",
     "state": "rising",
     "stateLabel": "Rising",
     "strength": 28,
     "sourceCount": 5,
     "itemCount": 6,
-    "freshness": "1h fresh",
+    "freshness": "2h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -93,18 +93,18 @@
   },
   "signals": [
     {
-      "id": "now-cluster-united states-christmas + pope",
+      "id": "moving-cluster-united states-christmas + pope",
       "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
       "brief": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 28,
       "sourceCount": 5,
       "itemCount": 6,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -169,19 +169,19 @@
     },
     {
       "id": "now-cluster-united states-king + charles",
-      "title": "King Charles delivers Christmas message from his home for the first time",
-      "brief": "King Charles delivers Christmas message from his home for the first time.",
+      "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+      "brief": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 28,
-      "sourceCount": 5,
+      "strength": 26,
+      "sourceCount": 4,
       "itemCount": 5,
       "freshness": "fresh now",
-      "alertLevel": "watch",
-      "alertLabel": "Watch",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -190,26 +190,32 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News Politics",
-        "PBS NewsHour",
         "ABC News",
+        "PBS NewsHour",
         "The Guardian US",
         "NBC News"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261225-donald-trump-vl-1245p-3b5f4b.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358819759659-1024x683.jpg",
         "https://s.abcnews.com/images/US/GettyImages-2310730710_1798205847658_hpMain_4x3t_384.jpg",
-        "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe8ea7e397a19434a010fd5d1371eb3b",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1200x800.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358819759659-1024x683.jpg",
+        "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=700&dpr=2&s=none&crop=none",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-25T18:31:56.039Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261225-donald-trump-vl-1245p-3b5f4b.jpg"
+          "title": "King Charles, William, Kate and kids step out for Christmas service",
+          "source": "ABC News",
+          "publishedAt": "2026-12-25T19:20:55.000Z",
+          "sourceUrl": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/GettyImages-2310730710_1798205847658_hpMain_4x3t_384.jpg"
+        },
+        {
+          "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-25T18:31:16.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1200x800.jpg"
         },
         {
           "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
@@ -219,18 +225,11 @@
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26358819759659-1024x683.jpg"
         },
         {
-          "title": "King Charles, William, Kate and kids step out for Christmas service",
-          "source": "ABC News",
-          "publishedAt": "2026-12-25T15:16:52.000Z",
-          "sourceUrl": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/US/GettyImages-2310730710_1798205847658_hpMain_4x3t_384.jpg"
-        },
-        {
           "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
           "source": "The Guardian US",
           "publishedAt": "2026-12-25T15:10:36.000Z",
           "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe8ea7e397a19434a010fd5d1371eb3b"
+          "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=700&dpr=2&s=none&crop=none"
         },
         {
           "title": "King Charles delivers Christmas message from his home for the first time",
@@ -240,7 +239,7 @@
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
         }
       ],
-      "path": "/us/entity/king-charles-delivers-christmas-message-from-his-home-for-the-first-time/"
+      "path": "/us/entity/king-charles-iii-s-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-ad/"
     },
     {
       "id": "now-cluster-united states-christmas + travel",
@@ -251,10 +250,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
+      "strength": 25,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -320,7 +319,7 @@
       "strength": 25,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -375,6 +374,63 @@
       "path": "/us/entity/finnish-president-says-it-s-highly-likley-downed-object-was-a-russian-cruise-mis/"
     },
     {
+      "id": "now-cluster-united states-christmas + russian",
+      "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
+      "brief": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour",
+        "ABC News"
+      ],
+      "images": [
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/25/9d75050e-de6e-4e94-9a34-ec48f1842e64/thumbnail/1200x630/954c42b429df7bca2c2058be02cf8654/gettyimages-2275367898.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+        "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-25T19:51:08.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/25/9d75050e-de6e-4e94-9a34-ec48f1842e64/thumbnail/1200x630/954c42b429df7bca2c2058be02cf8654/gettyimages-2275367898.jpg"
+        },
+        {
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-25T18:53:46.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg"
+        },
+        {
+          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "source": "ABC News",
+          "publishedAt": "2026-12-25T15:49:20.000Z",
+          "sourceUrl": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+        }
+      ],
+      "path": "/us/entity/stampede-at-christmas-charity-event-in-nigeria-kills-at-least-19-as-crowds-gathe/"
+    },
+    {
       "id": "moving-cluster-united states-trump + sign",
       "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
       "brief": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips.",
@@ -386,7 +442,7 @@
       "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -440,10 +496,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -490,7 +546,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
