@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-25T22:00:47.904Z",
+  "updatedAt": "2026-12-25T23:00:51.126Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "544.896 enlaces analizados",
-  "dayScanLabel": "4.099 enlaces escaneados en 24h",
+  "ambientPulseLabel": "545.307 enlaces analizados",
+  "dayScanLabel": "4.101 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,23 +16,97 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-españa-medina + sidonia",
+    "title": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+    "brief": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz).",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Subiendo",
+    "strength": 29,
+    "sourceCount": 5,
+    "itemCount": 6,
+    "freshness": "fresca ahora",
+    "alertLevel": "watch",
+    "alertLabel": "Vigilar",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "The Objective",
+      "Diario de Sevilla",
+      "El Confidencial",
+      "El País",
+      "El Mundo"
+    ],
+    "images": [
+      "https://theobjective.com/wp-content/uploads/2026/12/ambulancia-lee-gratis.jpg",
+      "https://static.grupojoly.com/clip/ec9f5dad-659d-417a-b373-8a45017abc39_source-aspect-ratio_1600w_0.jpg",
+      "https://images.ecestaticos.com/GSytHnOK7iGkWxEtoUi02ZixiAI=/0x0:930x548/1200x675/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6e6%2F4a2%2F011%2F6e64a2011f88ec529df47646feee3f4a.jpg",
+      "https://imagenes.elpais.com/resizer/v2/K3IUK6G7UPD3H5FDPPQN7CIGIE.jpg?auth=24e22216318cb3c0ce747558f86d73adf4bbbd9055fab43e4b51038da4123d63",
+      "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+        "source": "The Objective",
+        "publishedAt": "2026-12-25T22:44:57.000Z",
+        "sourceUrl": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-bebe-un-ano-caer-piscina-cadiz/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://theobjective.com/wp-content/uploads/2026/12/ambulancia-lee-gratis.jpg"
+      },
+      {
+        "title": "Muere una niña de un año tras caer a una piscina en Medina",
+        "source": "Diario de Sevilla",
+        "publishedAt": "2026-12-25T21:16:48.000Z",
+        "sourceUrl": "https://www.diariodesevilla.es/andalucia/muere-nina-ano-caer-piscina_0_2008818442.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static.grupojoly.com/clip/ec9f5dad-659d-417a-b373-8a45017abc39_source-aspect-ratio_1600w_0.jpg"
+      },
+      {
+        "title": "Muere una bebé de un año al caer a una piscina en Medina Sidonia (Cádiz)",
+        "source": "El Confidencial",
+        "publishedAt": "2026-12-25T20:20:00.000Z",
+        "sourceUrl": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/bebe-fallece-caer-piscina-cadiz-1tna-1tps_4494133/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://images.ecestaticos.com/GSytHnOK7iGkWxEtoUi02ZixiAI=/0x0:930x548/1200x675/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6e6%2F4a2%2F011%2F6e64a2011f88ec529df47646feee3f4a.jpg"
+      },
+      {
+        "title": "Muere una bebé de un año tras caer en una piscina en Cádiz",
+        "source": "El País",
+        "publishedAt": "2026-12-25T20:03:11.000Z",
+        "sourceUrl": "https://elpais.com/espana/2026-12-25/muere-una-bebe-de-un-ano-tras-caer-en-una-piscina-en-cadiz.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.elpais.com/resizer/v2/K3IUK6G7UPD3H5FDPPQN7CIGIE.jpg?auth=24e22216318cb3c0ce747558f86d73adf4bbbd9055fab43e4b51038da4123d63"
+      },
+      {
+        "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+        "source": "El Mundo",
+        "publishedAt": "2026-12-25T19:57:03.000Z",
+        "sourceUrl": "https://www.elmundo.es/andalucia/2026/12/25/6b2ec9ef21efa021148b4582.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg"
+      }
+    ],
+    "path": "/es/entity/muere-una-bebe-de-un-ano-tras-caer-a-una-piscina-en-medina-sidonia-cadiz/"
+  },
   "signals": [
     {
       "id": "now-cluster-españa-medina + sidonia",
-      "title": "Muere una bebé de un año al caer a una piscina en Medina Sidonia (Cádiz)",
-      "brief": "Muere una bebé de un año al caer a una piscina en Medina Sidonia (Cádiz).",
+      "title": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+      "brief": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz).",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 5,
+      "strength": 29,
+      "sourceCount": 5,
+      "itemCount": 6,
       "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
+      "alertLevel": "watch",
+      "alertLabel": "Vigilar",
       "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
@@ -41,19 +115,27 @@
       ],
       "isHotNews": false,
       "sources": [
+        "The Objective",
         "Diario de Sevilla",
         "El Confidencial",
         "El País",
         "El Mundo"
       ],
       "images": [
+        "https://theobjective.com/wp-content/uploads/2026/12/ambulancia-lee-gratis.jpg",
         "https://static.grupojoly.com/clip/ec9f5dad-659d-417a-b373-8a45017abc39_source-aspect-ratio_1600w_0.jpg",
         "https://images.ecestaticos.com/GSytHnOK7iGkWxEtoUi02ZixiAI=/0x0:930x548/1200x675/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6e6%2F4a2%2F011%2F6e64a2011f88ec529df47646feee3f4a.jpg",
         "https://imagenes.elpais.com/resizer/v2/K3IUK6G7UPD3H5FDPPQN7CIGIE.jpg?auth=24e22216318cb3c0ce747558f86d73adf4bbbd9055fab43e4b51038da4123d63",
-        "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg",
-        "https://static.grupojoly.com/clip/90cb9ea1-1410-42fa-a41a-ab219040aa39_source-aspect-ratio_default_0.jpg"
+        "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg"
       ],
       "evidence": [
+        {
+          "title": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+          "source": "The Objective",
+          "publishedAt": "2026-12-25T22:44:57.000Z",
+          "sourceUrl": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-bebe-un-ano-caer-piscina-cadiz/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/ambulancia-lee-gratis.jpg"
+        },
         {
           "title": "Muere una niña de un año tras caer a una piscina en Medina",
           "source": "Diario de Sevilla",
@@ -81,21 +163,14 @@
           "publishedAt": "2026-12-25T19:57:03.000Z",
           "sourceUrl": "https://www.elmundo.es/andalucia/2026/12/25/6b2ec9ef21efa021148b4582.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg"
-        },
-        {
-          "title": "Muere una niña pequeña tras caer a una piscina en Medina",
-          "source": "Diario de Sevilla",
-          "publishedAt": "2026-12-25T19:49:47.000Z",
-          "sourceUrl": "https://www.diariodecadiz.es/noticias-provincia-cadiz/muere-nina-pequena-caer-piscina-medina_0_2008818172.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.grupojoly.com/clip/90cb9ea1-1410-42fa-a41a-ab219040aa39_source-aspect-ratio_default_0.jpg"
         }
       ],
-      "path": "/es/entity/muere-una-bebe-de-un-ano-al-caer-a-una-piscina-en-medina-sidonia-cadiz/"
+      "path": "/es/entity/muere-una-bebe-de-un-ano-tras-caer-a-una-piscina-en-medina-sidonia-cadiz/"
     },
     {
-      "id": "now-cluster-españa-navidad + contra",
-      "title": "Materazzi defiende a Valentino Rossi y carga contra Márquez hasta en Navidad: \"Rossi fue víctima de la banda española\"",
-      "brief": "Materazzi defiende a Valentino Rossi y carga contra Márquez hasta en Navidad: \"Rossi fue víctima de la banda española\".",
+      "id": "now-cluster-españa-misil + ruso",
+      "title": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos",
+      "brief": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -116,38 +191,38 @@
       "isHotNews": false,
       "sources": [
         "The Objective",
-        "Heraldo de Aragón",
-        "Cadena SER"
+        "El País",
+        "El Mundo"
       ],
       "images": [
-        "https://theobjective.com/wp-content/uploads/2026/12/trump-lee-gratis-2.jpg",
-        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ec6cab0a5e3-49599960.jpeg",
-        "https://cadenaser.com/resizer/v2/6SEAPRGSDZFUVCWAIT5YFUQNVU.jpg?auth=f399d0482bb707c22daf160f32e590cdd9dea5b5c1a0e36af9d8d46cf178df3a&quality=70&width=1200&height=675&smart=true"
+        "https://theobjective.com/wp-content/uploads/2026/12/ue-finlandia-ucrania-lee-gratis.jpg",
+        "https://imagenes.elpais.com/resizer/v2/RPHUGF5K45LIHCI4T7E6CCMCIM.jpg?auth=567cdabdc4668857b38ae0127f4f5643540cb8d4da68861646d2e864fd1808ae",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982004051091.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump felicita la Navidad a los estadounidenses con críticas a los demócratas e inmigrantes",
+          "title": "Bruselas condena la incursión de un presunto misil ruso en Finlandia: «Es inaceptable»",
           "source": "The Objective",
-          "publishedAt": "2026-12-25T21:41:09.000Z",
-          "sourceUrl": "https://theobjective.com/internacional/2026-12-25/trump-felicita-navidad-criticas-democratas-inmigrantes/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://theobjective.com/wp-content/uploads/2026/12/trump-lee-gratis-2.jpg"
+          "publishedAt": "2026-12-25T22:14:34.000Z",
+          "sourceUrl": "https://theobjective.com/internacional/2026-12-25/bruselas-condena-misil-ruso-finlandia-inaceptable/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/ue-finlandia-ucrania-lee-gratis.jpg"
         },
         {
-          "title": "Materazzi defiende a Valentino Rossi y carga contra Márquez hasta en Navidad: \"Rossi fue víctima de la banda española\"",
-          "source": "Cadena SER",
-          "publishedAt": "2026-12-25T21:12:10.662Z",
-          "sourceUrl": "https://cadenaser.com/nacional/2026/12/25/materazzi-defiende-a-valentino-rossi-y-carga-contra-marquez-hasta-en-navidad-rossi-fue-victima-de-la-banda-espanola-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://cadenaser.com/resizer/v2/6SEAPRGSDZFUVCWAIT5YFUQNVU.jpg?auth=f399d0482bb707c22daf160f32e590cdd9dea5b5c1a0e36af9d8d46cf178df3a&quality=70&width=1200&height=675&smart=true"
+          "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+          "source": "El País",
+          "publishedAt": "2026-12-25T21:35:47.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/RPHUGF5K45LIHCI4T7E6CCMCIM.jpg?auth=567cdabdc4668857b38ae0127f4f5643540cb8d4da68861646d2e864fd1808ae"
         },
         {
-          "title": "Trump arremete contra los demócratas y los inmigrantes en su felicitación de Navidad",
-          "source": "Heraldo de Aragón",
-          "publishedAt": "2026-12-25T19:41:14.000Z",
-          "sourceUrl": "https://www.heraldo.es/noticias/internacional/2026/12/25/trump-arremete-democratas-inmigrantes-felicitacion-navidad-2079969.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ec6cab0a5e3-49599960.jpeg"
+          "title": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-25T12:11:24.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982004051091.jpg"
         }
       ],
-      "path": "/es/entity/materazzi-defiende-a-valentino-rossi-y-carga-contra-marquez-hasta-en-navidad-ros/"
+      "path": "/es/entity/finlandia-apunta-a-que-el-objeto-derribado-el-miercoles-tras-irrumpir-en-su-espa/"
     },
     {
       "id": "now-cluster-españa-sevilla + detenido",
@@ -158,10 +233,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 92,
@@ -207,61 +282,51 @@
       "path": "/es/entity/detenido-en-el-paseo-de-la-concha-por-herir-con-un-vaso-en-la-cara-a-una-joven-e/"
     },
     {
-      "id": "moving-cluster-españa-navidad + 2027",
-      "title": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad",
-      "brief": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad.",
+      "id": "now-cluster-españa-perez + llorca",
+      "title": "Revés judicial al Consell de Pérez Llorca per anul·lar els acords de plantilles del professorat del Botànic de forma irregular",
+      "brief": "Revés judicial al Consell de Pérez Llorca per anul·lar els acords de plantilles del professorat del Botànic de forma irregular.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 22,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "2h fresca",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "Diario de Sevilla",
-        "ABC",
-        "El Mundo"
+        "elDiario.es",
+        "El País"
       ],
       "images": [
-        "https://static.grupojoly.com/clip/70882a0e-c908-4147-9259-70257112a98e_16-9-aspect-ratio_default_0.jpg",
-        "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/25/morante-plaza-kQED-U401058354156y5E-1200x840@diario_abc.jpg",
-        "https://e01-phantom-elmundo.uecdn.es/2373bbdcf0dbf91af28bea9c1535a67b/f/webp/assets/multimedia/imagenes/2026/12/19/17977074029133.jpg"
+        "https://static.eldiario.es/clip/20c887ea-a9ee-4b9d-afcd-ba726fa95722_facebook-aspect-ratio-1200-675_default_1158681.jpg",
+        "https://imagenes.elpais.com/resizer/v2/KBO22VEH7VBD5BRJBPQWZGGFUU.jpg?auth=47996d81482291fe4e186ae4a7ec239df080ca2ae29e9497f9ab4b56778d2540"
       ],
       "evidence": [
         {
-          "title": "Morante cierra seis tardes en Sevilla para 2027",
-          "source": "Diario de Sevilla",
-          "publishedAt": "2026-12-25T20:12:01.000Z",
-          "sourceUrl": "https://www.diariodesevilla.es/toros/morante-cierra-seis-tardes-sevilla_0_2008818227.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.grupojoly.com/clip/70882a0e-c908-4147-9259-70257112a98e_16-9-aspect-ratio_default_0.jpg"
+          "title": "Revés judicial al Consell de Pérez Llorca per anul·lar els acords de plantilles del professorat del Botànic de forma irregular",
+          "source": "elDiario.es",
+          "publishedAt": "2026-12-25T22:00:46.000Z",
+          "sourceUrl": "https://www.eldiario.es/comunitat-valenciana/val/reves-judicial-consell-perez-llorca-per-anul-lar-els-acords-plantilles-professorat-botanic-forma-irregular_1_13759510.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.eldiario.es/clip/20c887ea-a9ee-4b9d-afcd-ba726fa95722_facebook-aspect-ratio-1200-675_default_1158681.jpg"
         },
         {
-          "title": "Morante de la Puebla toreará seis tardes en la Real Maestranza de Sevilla en 2027",
-          "source": "ABC",
-          "publishedAt": "2026-12-25T20:00:15.000Z",
-          "sourceUrl": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-torerara-seis-tardes-real-maestranza-20261225194955-nts.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/25/morante-plaza-kQED-U401058354156y5E-1200x840@diario_abc.jpg"
-        },
-        {
-          "title": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-25T18:39:10.000Z",
-          "sourceUrl": "https://www.elmundo.es/cultura/toros/2026/12/25/6b2eb7d5e85ece001d8b4587.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/2373bbdcf0dbf91af28bea9c1535a67b/f/webp/assets/multimedia/imagenes/2026/12/19/17977074029133.jpg"
+          "title": "Pérez Llorca asegura que pedirá a Feijóo lo mismo que a Sánchez para mejorar la financiación autonómica valenciana",
+          "source": "El País",
+          "publishedAt": "2026-12-25T16:10:03.000Z",
+          "sourceUrl": "https://elpais.com/espana/comunidad-valenciana/2026-12-25/perez-llorca-asegura-que-pedira-a-feijoo-lo-mismo-que-a-sanchez-para-mejorar-la-financiacion-autonomica-valenciana.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/KBO22VEH7VBD5BRJBPQWZGGFUU.jpg?auth=47996d81482291fe4e186ae4a7ec239df080ca2ae29e9497f9ab4b56778d2540"
         }
       ],
-      "path": "/es/entity/morante-de-la-puebla-suma-una-sexta-tarde-en-el-abono-de-sevilla-2027-como-regal/"
+      "path": "/es/entity/reves-judicial-al-consell-de-perez-llorca-per-anul-lar-els-acords-de-plantilles/"
     },
     {
       "id": "moving-cluster-españa-real + sociedad",
@@ -272,13 +337,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -320,21 +385,115 @@
       "path": "/es/entity/las-vacaciones-de-los-jugadores-de-la-real-sociedad-del-trineo-en-laponia-al-sol/"
     },
     {
-      "id": "now-cluster-españa-finlandia + espacio",
-      "title": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos",
-      "brief": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos.",
+      "id": "moving-cluster-españa-navidad + 2027",
+      "title": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad",
+      "brief": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "Diario de Sevilla",
+        "El Mundo"
+      ],
+      "images": [
+        "https://static.grupojoly.com/clip/70882a0e-c908-4147-9259-70257112a98e_16-9-aspect-ratio_default_0.jpg",
+        "https://e01-phantom-elmundo.uecdn.es/2373bbdcf0dbf91af28bea9c1535a67b/f/webp/assets/multimedia/imagenes/2026/12/19/17977074029133.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Morante cierra seis tardes en Sevilla para 2027",
+          "source": "Diario de Sevilla",
+          "publishedAt": "2026-12-25T20:12:01.000Z",
+          "sourceUrl": "https://www.diariodesevilla.es/toros/morante-cierra-seis-tardes-sevilla_0_2008818227.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.grupojoly.com/clip/70882a0e-c908-4147-9259-70257112a98e_16-9-aspect-ratio_default_0.jpg"
+        },
+        {
+          "title": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-25T18:39:10.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/toros/2026/12/25/6b2eb7d5e85ece001d8b4587.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/2373bbdcf0dbf91af28bea9c1535a67b/f/webp/assets/multimedia/imagenes/2026/12/19/17977074029133.jpg"
+        }
+      ],
+      "path": "/es/entity/morante-de-la-puebla-suma-una-sexta-tarde-en-el-abono-de-sevilla-2027-como-regal/"
+    },
+    {
+      "id": "moving-cluster-españa-2027 + quevedo",
+      "title": "Quevedo anuncia que actuará en los carnavales de Santa Cruz de Tenerife y Las Palmas 2027",
+      "brief": "Quevedo anuncia que actuará en los carnavales de Santa Cruz de Tenerife y Las Palmas 2027.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Objective",
+        "El Mundo"
+      ],
+      "images": [
+        "https://theobjective.com/wp-content/uploads/2026/12/quevedo-lee-gratis.jpg",
+        "https://e01-phantom-elmundo.uecdn.es/87ce659f73c1c78b3e1bb9d89da3de98/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17982198785211.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Quevedo anuncia que actuará en los carnavales de Tenerife y Gran Canaria en 2027",
+          "source": "The Objective",
+          "publishedAt": "2026-12-25T20:11:35.000Z",
+          "sourceUrl": "https://theobjective.com/cultura/musica/2026-12-25/quevedo-actuara-carnavales-tenerife-gran-canaria-2027/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/quevedo-lee-gratis.jpg"
+        },
+        {
+          "title": "Quevedo anuncia que actuará en los carnavales de Santa Cruz de Tenerife y Las Palmas 2027",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-25T17:34:03.000Z",
+          "sourceUrl": "https://www.elmundo.es/cultura/2026/12/25/6b2ea907fc6c83f7108b45a2.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/87ce659f73c1c78b3e1bb9d89da3de98/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17982198785211.jpg"
+        }
+      ],
+      "path": "/es/entity/quevedo-anuncia-que-actuara-en-los-carnavales-de-santa-cruz-de-tenerife-y-las-pa/"
+    },
+    {
+      "id": "moving-cluster-españa-harry + potter",
+      "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
+      "brief": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "10h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 64,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -342,177 +501,28 @@
       "isHotNews": false,
       "sources": [
         "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/RPHUGF5K45LIHCI4T7E6CCMCIM.jpg?auth=567cdabdc4668857b38ae0127f4f5643540cb8d4da68861646d2e864fd1808ae",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982004051091.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-          "source": "El País",
-          "publishedAt": "2026-12-25T21:35:47.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/RPHUGF5K45LIHCI4T7E6CCMCIM.jpg?auth=567cdabdc4668857b38ae0127f4f5643540cb8d4da68861646d2e864fd1808ae"
-        },
-        {
-          "title": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-25T12:11:24.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982004051091.jpg"
-        }
-      ],
-      "path": "/es/entity/finlandia-apunta-a-que-el-objeto-derribado-el-miercoles-tras-irrumpir-en-su-espa/"
-    },
-    {
-      "id": "moving-cluster-españa-solo + equipo",
-      "title": "El equipo que ha contactado con el entorno de Adrián Niño con la intención de sacarle del Málaga",
-      "brief": "El equipo que ha contactado con el entorno de Adrián Niño con la intención de sacarle del Málaga.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "La Razón",
-        "El Mundo"
-      ],
-      "images": [
-        "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/07/8B809055-EE11-424D-99B2-E7FCC662C6DE/96.jpg?crop=4580,2576,x0,y240&width=1200&height=675&optimize=low&format=webply",
-        "https://e01-phantom-elmundo.uecdn.es/34a67310e1520286956472d7121e6229/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17982003879159.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El equipo que ha contactado con el entorno de Adrián Niño con la intención de sacarle del Málaga",
-          "source": "La Razón",
-          "publishedAt": "2026-12-25T20:30:13.000Z",
-          "sourceUrl": "https://www.larazon.es/deportes/laotraliga/equipo-que-contactado-entorno-adrian-nino-intencion-sacarle-malaga_202612256b2ed255187d0d4959bf7e21.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/07/8B809055-EE11-424D-99B2-E7FCC662C6DE/96.jpg?crop=4580,2576,x0,y240&width=1200&height=675&optimize=low&format=webply"
-        },
-        {
-          "title": "Localizan a un niño de 4 años deambulando solo y en pijama en Mijas (Malaga)",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-25T10:58:30.000Z",
-          "sourceUrl": "https://www.elmundo.es/andalucia/2026/12/25/6b2e4c4fe85ece78488b4583.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/34a67310e1520286956472d7121e6229/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17982003879159.jpg"
-        }
-      ],
-      "path": "/es/entity/el-equipo-que-ha-contactado-con-el-entorno-de-adrian-nino-con-la-intencion-de-sa/"
-    },
-    {
-      "id": "moving-cluster-españa-navidad + vuelos",
-      "title": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad",
-      "brief": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "La Razón",
-        "El País"
-      ],
-      "images": [
-        "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/07/99096008-B98D-4729-9E63-008AC8EFB8E6/tormenta-electrica-rayos-alcanzando-superficie-terrestre_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply",
-        "https://imagenes.elpais.com/resizer/v2/5MXRJPQFB5MBXCHABQBYVKI7H4.jpg?auth=df97067ac7760a7b9e74dc35248b306a6bb1013b881e7cd14f9ae3228b2c7750"
-      ],
-      "evidence": [
-        {
-          "title": "Más de 186.000 hogares y negocios sin luz y vuelos cancelados en EE UU por una tormenta",
-          "source": "La Razón",
-          "publishedAt": "2026-12-25T20:11:41.000Z",
-          "sourceUrl": "https://www.larazon.es/sociedad/mas-186000-hogares-negocios-luz-vuelos-cancelados-tormenta_202612256b2ecdfca7447d0a78ca0e9b.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/07/99096008-B98D-4729-9E63-008AC8EFB8E6/tormenta-electrica-rayos-alcanzando-superficie-terrestre_96.jpg?crop=1900,1069,x0,y0&width=1200&height=675&optimize=low&format=webply"
-        },
-        {
-          "title": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad",
-          "source": "El País",
-          "publishedAt": "2026-12-25T14:03:53.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/5MXRJPQFB5MBXCHABQBYVKI7H4.jpg?auth=df97067ac7760a7b9e74dc35248b306a6bb1013b881e7cd14f9ae3228b2c7750"
-        }
-      ],
-      "path": "/es/entity/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-oblig/"
-    },
-    {
-      "id": "fading-cluster-españa-nochebuena + cuatro",
-      "title": "Violenta Nochebuena \"de mucha actividad\" en Madrid: las agresiones se multiplican por cuatro y los avisos por alcohol crecen un 700%",
-      "brief": "Violenta Nochebuena \"de mucha actividad\" en Madrid: las agresiones se multiplican por cuatro y los avisos por alcohol crecen un 700%.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 49,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
         "El Correo"
       ],
       "images": [
-        "https://e01-phantom-elmundo.uecdn.es/96c14fe645b61d735d4aaf6a0df1c908/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17981983953334.jpg",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/12/25/nico-cristina-morales-kC3D-U401054206110htD-1200x840@El%20Correo.JPG"
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
       ],
       "evidence": [
         {
-          "title": "Violenta Nochebuena \"de mucha actividad\" en Madrid: las agresiones se multiplican por cuatro y los avisos por alcohol crecen un 700%",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-25T11:35:46.000Z",
-          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/25/6b2e52a0fc6c83227d8b457a.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/96c14fe645b61d735d4aaf6a0df1c908/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17981983953334.jpg"
-        },
-        {
-          "title": "Así fue la Nochebuena de los jugadores del Athletic: la cena de los Williams, Nico y su concuñada y Laporte entre la nieve",
-          "source": "El Correo",
-          "publishedAt": "2026-12-25T10:37:37.000Z",
-          "sourceUrl": "https://www.elcorreo.com/athletic/nochebuena-jugadores-athletic-cena-williams-nico-concunada-20261225113705-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/athletic/2026/12/25/nico-cristina-morales-kC3D-U401054206110htD-1200x840@El%20Correo.JPG"
-        },
-        {
-          "title": "La polémica cena de Nochebuena de Marcos Llorente: cuatro cocineros a domicilio, wagyu... y mucho caviar",
-          "source": "El Correo",
-          "publishedAt": "2026-12-25T09:08:41.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/polemica-cena-nochebuena-marcos-llorente-cuatro-cocineros-20261225100427-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "title": "‘Harry Potter y la piedra filosofal’, una serie tan elegante como innecesaria y poco imaginativa",
+          "source": "El País",
+          "publishedAt": "2026-12-25T12:42:47.000Z",
+          "sourceUrl": "https://elpais.com/television/series/2026-12-25/harry-potter-y-la-piedra-filosofal-tan-elegante-como-innecesaria-y-poco-imaginativa.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
+        },
+        {
+          "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
+          "source": "El Correo",
+          "publishedAt": "2026-12-25T09:45:55.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/tv/fans-harry-potter-podran-maraton-serie-hbo-20261225104555-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
         }
       ],
-      "path": "/es/entity/violenta-nochebuena-de-mucha-actividad-en-madrid-las-agresiones-se-multiplican-p/"
+      "path": "/es/entity/los-fans-de-harry-potter-no-podran-hacer-una-maraton-de-la-serie-que-hbo-estrena/"
     },
     {
       "id": "fading-cluster-españa-leon + derecho",
@@ -526,7 +536,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresca",
+      "freshness": "11h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -571,7 +581,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -604,51 +614,6 @@
         }
       ],
       "path": "/es/entity/muere-un-hombre-de-56-anos-mientras-hacia-piraguismo-en-mutriku/"
-    },
-    {
-      "id": "fading-cluster-españa-harry + potter",
-      "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
-      "brief": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "‘Harry Potter y la piedra filosofal’, una serie tan elegante como innecesaria y poco imaginativa",
-          "source": "El País",
-          "publishedAt": "2026-12-25T12:42:47.000Z",
-          "sourceUrl": "https://elpais.com/television/series/2026-12-25/harry-potter-y-la-piedra-filosofal-tan-elegante-como-innecesaria-y-poco-imaginativa.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
-          "source": "El Correo",
-          "publishedAt": "2026-12-25T09:45:55.000Z",
-          "sourceUrl": "https://www.elcorreo.com/culturas/tv/fans-harry-potter-podran-maraton-serie-hbo-20261225104555-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
-        }
-      ],
-      "path": "/es/entity/los-fans-de-harry-potter-no-podran-hacer-una-maraton-de-la-serie-que-hbo-estrena/"
     }
   ]
 }
