@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-25T01:00:50.615Z",
+  "updatedAt": "2026-12-25T02:00:47.950Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "536.236 enlaces analizados",
-  "dayScanLabel": "4.202 enlaces escaneados en 24h",
+  "ambientPulseLabel": "536.653 enlaces analizados",
+  "dayScanLabel": "4.200 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,53 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-seguridad + social",
+      "title": "Seguridad Social recauda 650 millones con la cotización impuesta a los salarios más altos, un 71% más que en 2025",
+      "brief": "Seguridad Social recauda 650 millones con la cotización impuesta a los salarios más altos, un 71% más que en 2025.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC",
+        "El Independiente"
+      ],
+      "images": [
+        "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/25/compartir-piso-ingreso-minimo-vital-U03024868568NOY-1200x630@diario_abc.jpg",
+        "https://www.elindependiente.com/wp-content/uploads/2026/12/seguridad-social-cotizacion-salarios-1440x808.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "¿Se puede cobrar el Ingreso Mínimo Vital compartiendo piso? Requisitos y cuantías de la Seguridad Social",
+          "source": "ABC",
+          "publishedAt": "2026-12-25T00:50:59.000Z",
+          "sourceUrl": "https://www.abc.es/economia/cuentas-corrientes/puede-cobrar-ingreso-minimo-vital-compartiendo-piso-20261225015059-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/25/compartir-piso-ingreso-minimo-vital-U03024868568NOY-1200x630@diario_abc.jpg"
+        },
+        {
+          "title": "Seguridad Social recauda 650 millones con la cotización impuesta a los salarios más altos, un 71% más que en 2025",
+          "source": "El Independiente",
+          "publishedAt": "2026-12-24T23:04:00.000Z",
+          "sourceUrl": "https://www.elindependiente.com/economia/2026/12/25/seguridad-social-recauda-650-millones-con-la-cotizacion-impuesta-a-los-salarios-mas-altos-un-71-mas-que-en-2025/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.elindependiente.com/wp-content/uploads/2026/12/seguridad-social-cotizacion-salarios-1440x808.jpg"
+        }
+      ],
+      "path": "/es/entity/seguridad-social-recauda-650-millones-con-la-cotizacion-impuesta-a-los-salarios/"
+    },
+    {
       "id": "now-cluster-españa-navidad + discurso",
       "title": "Ana Redondo lamenta que el Rey no mencione en su discurso de Navidad a las asesinadas por violencia machista",
       "brief": "Ana Redondo lamenta que el Rey no mencione en su discurso de Navidad a las asesinadas por violencia machista.",
@@ -27,13 +74,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 10,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 73,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -73,53 +120,6 @@
       "path": "/es/entity/ana-redondo-lamenta-que-el-rey-no-mencione-en-su-discurso-de-navidad-a-las-asesi/"
     },
     {
-      "id": "now-cluster-españa-seguridad + social",
-      "title": "Seguridad Social recauda 650 millones con la cotización impuesta a los salarios más altos, un 71% más que en 2025",
-      "brief": "Seguridad Social recauda 650 millones con la cotización impuesta a los salarios más altos, un 71% más que en 2025.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC",
-        "El Independiente"
-      ],
-      "images": [
-        "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/25/compartir-piso-ingreso-minimo-vital-U03024868568NOY-1200x630@diario_abc.jpg",
-        "https://www.elindependiente.com/wp-content/uploads/2026/12/seguridad-social-cotizacion-salarios-1440x808.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "¿Se puede cobrar el Ingreso Mínimo Vital compartiendo piso? Requisitos y cuantías de la Seguridad Social",
-          "source": "ABC",
-          "publishedAt": "2026-12-25T00:50:59.000Z",
-          "sourceUrl": "https://www.abc.es/economia/cuentas-corrientes/puede-cobrar-ingreso-minimo-vital-compartiendo-piso-20261225015059-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/25/compartir-piso-ingreso-minimo-vital-U03024868568NOY-1200x630@diario_abc.jpg"
-        },
-        {
-          "title": "Seguridad Social recauda 650 millones con la cotización impuesta a los salarios más altos, un 71% más que en 2025",
-          "source": "El Independiente",
-          "publishedAt": "2026-12-24T23:04:00.000Z",
-          "sourceUrl": "https://www.elindependiente.com/economia/2026/12/25/seguridad-social-recauda-650-millones-con-la-cotizacion-impuesta-a-los-salarios-mas-altos-un-71-mas-que-en-2025/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://www.elindependiente.com/wp-content/uploads/2026/12/seguridad-social-cotizacion-salarios-1440x808.jpg"
-        }
-      ],
-      "path": "/es/entity/seguridad-social-recauda-650-millones-con-la-cotizacion-impuesta-a-los-salarios/"
-    },
-    {
       "id": "moving-cluster-españa-hasta + euros",
       "title": "Un municipal de Donostia ayuda a interceptar desde su sofá un coche de 200.000 euros robado en Marbella: «Solo me faltaban las palomitas»",
       "brief": "Un municipal de Donostia ayuda a interceptar desde su sofá un coche de 200.000 euros robado en Marbella: «Solo me faltaban las palomitas».",
@@ -131,7 +131,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 4,
-      "freshness": "13h fresca",
+      "freshness": "14h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 66,
@@ -182,7 +182,7 @@
       "path": "/es/entity/un-municipal-de-donostia-ayuda-a-interceptar-desde-su-sofa-un-coche-de-200-000-e/"
     },
     {
-      "id": "now-cluster-españa-muertos + menos",
+      "id": "now-cluster-españa-menos + muertos",
       "title": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
       "brief": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán.",
       "whyItMatters": "",
@@ -190,10 +190,10 @@
       "mode": "now",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -238,7 +238,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "11h fresca",
+      "freshness": "12h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
