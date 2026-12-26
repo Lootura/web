@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-26T14:00:49.906Z",
+  "updatedAt": "2026-12-26T15:00:47.968Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "551.511 enlaces analizados",
-  "dayScanLabel": "4.131 enlaces escaneados en 24h",
+  "ambientPulseLabel": "551.928 enlaces analizados",
+  "dayScanLabel": "4.136 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,131 +16,161 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-españa-parque + etxebarria",
+    "title": "Así ha sido el momento de la detención del autor del apuñalamiento a tres personas en el parque Etxebarria",
+    "brief": "Así ha sido el momento de la detención del autor del apuñalamiento a tres personas en el parque Etxebarria.",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Caliente",
+    "strength": 44,
+    "sourceCount": 11,
+    "itemCount": 12,
+    "freshness": "fresca ahora",
+    "alertLevel": "hot",
+    "alertLabel": "Alerta caliente",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": true,
+    "sources": [
+      "ABC",
+      "El Debate",
+      "El País",
+      "Cadena SER",
+      "El Independiente"
+    ],
+    "images": [
+      "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/EuropaPress_4411542_imagen_chimenea_parque_etxebarria_bilbao-kmHC--1200x630@diario_abc.jpg",
+      "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2fd130a9c0d.jpeg",
+      "https://imagenes.elpais.com/resizer/v2/GOB4KX2BVRAFLKLAI6XAYAIOHU.jpg?auth=b9d9cf49ea55bf44a13486f13fe6c98b35413c42eed14c7582e3a53d9212f28e",
+      "https://cadenaser.com/resizer/v2/FROAVTTRQFGBJM2M74U2BG3MUA.jpeg?auth=2d96f47e82c88df255bf9d24cab97c5ee0f2160c2636527f9816fc8bac6ff6bc&width=2048&height=1536&smart=true",
+      "https://www.elindependiente.com/wp-content/uploads/2026/02/europapress-4432795-presunto-asesino-escoltado-varios-ertzainas-salida-comisaria-ertzaintza-1440x808.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Tres ancianos, apuñalados en el Parque Etxebarria de Bilbao",
+        "source": "ABC",
+        "publishedAt": "2026-12-26T14:41:11.000Z",
+        "sourceUrl": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/EuropaPress_4411542_imagen_chimenea_parque_etxebarria_bilbao-kmHC--1200x630@diario_abc.jpg"
+      },
+      {
+        "title": "Tres ancianos, uno de ellos en estado grave, heridos en un ataque con arma blanca en Bilbao",
+        "source": "El Debate",
+        "publishedAt": "2026-12-26T14:41:05.000Z",
+        "sourceUrl": "https://www.eldebate.com/sociedad/20261226/tres-ancianos-ellos-estado-grave-heridos-ataque-arma-blanca-bilbao_495486.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2fd130a9c0d.jpeg"
+      },
+      {
+        "title": "Tres ancianos, heridos en un apuñalamiento en el parque Etxebarria de Bilbao",
+        "source": "El País",
+        "publishedAt": "2026-12-26T14:38:33.000Z",
+        "sourceUrl": "https://elpais.com/espana/2026-12-26/tres-ancianos-heridos-en-un-apunalamiento-en-el-parque-etxebarria-de-bilbao.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.elpais.com/resizer/v2/GOB4KX2BVRAFLKLAI6XAYAIOHU.jpg?auth=b9d9cf49ea55bf44a13486f13fe6c98b35413c42eed14c7582e3a53d9212f28e"
+      },
+      {
+        "title": "Tres ancianos de 91, 86 y 81 años, heridos tras ser apuñalados en el parque Etxebarria de Bilbao",
+        "source": "Cadena SER",
+        "publishedAt": "2026-12-26T14:37:45.000Z",
+        "sourceUrl": "https://cadenaser.com/euskadi/2026/12/26/tres-ancianos-de-91-86-y-81-anos-heridos-tras-ser-apunalados-en-el-parque-etxebarria-de-bilbao-radio-bilbao/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://cadenaser.com/resizer/v2/FROAVTTRQFGBJM2M74U2BG3MUA.jpeg?auth=2d96f47e82c88df255bf9d24cab97c5ee0f2160c2636527f9816fc8bac6ff6bc&width=2048&height=1536&smart=true"
+      },
+      {
+        "title": "Detenido un hombre de 39 años por apuñalar a tres ancianos en Bilbao",
+        "source": "El Independiente",
+        "publishedAt": "2026-12-26T14:29:03.000Z",
+        "sourceUrl": "https://www.elindependiente.com/sociedad/2026/12/26/detenido-un-hombre-de-39-anos-por-apunalar-a-tres-ancianos-en-bilbao/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://www.elindependiente.com/wp-content/uploads/2026/02/europapress-4432795-presunto-asesino-escoltado-varios-ertzainas-salida-comisaria-ertzaintza-1440x808.jpg"
+      }
+    ],
+    "path": "/es/entity/asi-ha-sido-el-momento-de-la-detencion-del-autor-del-apunalamiento-a-tres-person/"
+  },
   "signals": [
     {
-      "id": "now-cluster-españa-navidad + entre",
-      "title": "Cocinando, con niños y entre el apacible caos: la Navidad de los famosos se parece (bastante) a la de los demás",
-      "brief": "Cocinando, con niños y entre el apacible caos: la Navidad de los famosos se parece (bastante) a la de los demás.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "La Voz de Galicia",
-        "El País",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://cflvdg.avoz.es/sc/FaYDf8pTwi9EyO0WuRfu9rwdyDQ=/768x/2026/12/26/00121798291682116544940/Foto/j_20261226_141636000.jpg",
-        "https://imagenes.elpais.com/resizer/v2/VVL2GBBDFZHW7EX6M26NNVEDRQ.jpg?auth=29834e0e33b7389ad75cb789a08105d1042ee4fd040a87540fadd8e84f9ac43e",
-        "https://s3.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/25/elordi-RUp79AJk965Yo379DpyjAbM-1200x840@Diario%20Vasco.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Elsa Pataky y Chris Hemsworth celebran juntos la Navidad entre rumores de crisis",
-          "source": "La Voz de Galicia",
-          "publishedAt": "2026-12-26T13:28:00.000Z",
-          "sourceUrl": "https://www.lavozdegalicia.es/noticia/gente/2026/12/26/elsa-pataky-chris-hemsworthcelebran-juntos-navidad-rumores-crisis/00031798290084186773458.htm?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://cflvdg.avoz.es/sc/FaYDf8pTwi9EyO0WuRfu9rwdyDQ=/768x/2026/12/26/00121798291682116544940/Foto/j_20261226_141636000.jpg"
-        },
-        {
-          "title": "Cocinando, con niños y entre el apacible caos: la Navidad de los famosos se parece (bastante) a la de los demás",
-          "source": "El País",
-          "publishedAt": "2026-12-26T11:20:55.000Z",
-          "sourceUrl": "https://elpais.com/gente/2026-12-26/cocinando-con-ninos-y-entre-el-apacible-caos-la-navidad-de-los-famosos-se-parece-bastante-a-la-de-los-demas.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/VVL2GBBDFZHW7EX6M26NNVEDRQ.jpg?auth=29834e0e33b7389ad75cb789a08105d1042ee4fd040a87540fadd8e84f9ac43e"
-        },
-        {
-          "title": "En el Astelena celebran la Navidad con turrón duro",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-25T19:20:23.000Z",
-          "sourceUrl": "https://www.diariovasco.com/deportes/pelota/campeonato-parejas/astelena-celebran-navidad-turron-duro-20261225201931-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/25/elordi-RUp79AJk965Yo379DpyjAbM-1200x840@Diario%20Vasco.jpg"
-        }
-      ],
-      "path": "/es/entity/cocinando-con-ninos-y-entre-el-apacible-caos-la-navidad-de-los-famosos-se-parece/"
-    },
-    {
-      "id": "now-cluster-españa-ataque + cuba",
-      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-      "brief": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 10,
-      "sourceCount": 2,
-      "itemCount": 4,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 77,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e01-phantom-elmundo.uecdn.es/c105b4787e10c39331f45dcfa0d3edad/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982791362378.jpg",
-        "https://imagenes.elpais.com/resizer/v2/C7UCA2XMF5FZRMNYQ2KOISAVUU.jpg?auth=822b483181b1ff4b607f53889799ec0acbb77852fe72bbb62d570063f092cf18"
-      ],
-      "evidence": [
-        {
-          "title": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-26T10:00:53.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/c105b4787e10c39331f45dcfa0d3edad/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982791362378.jpg"
-        },
-        {
-          "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-          "source": "El País",
-          "publishedAt": "2026-12-26T09:30:00.000Z",
-          "sourceUrl": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Una madre deportada, una hija en Florida y la amenaza de un ataque a Cuba",
-          "source": "El País",
-          "publishedAt": "2026-12-26T09:30:00.000Z",
-          "sourceUrl": "https://elpais.com/us/migracion/2026-12-26/una-madre-deportada-una-hija-en-florida-y-la-amenaza-de-un-ataque-a-cuba.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/C7UCA2XMF5FZRMNYQ2KOISAVUU.jpg?auth=822b483181b1ff4b607f53889799ec0acbb77852fe72bbb62d570063f092cf18"
-        },
-        {
-          "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-          "source": "El País",
-          "publishedAt": "2026-12-26T03:43:53.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/es/entity/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenaz/"
-    },
-    {
       "id": "now-cluster-españa-parque + etxebarria",
-      "title": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
-      "brief": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao.",
+      "title": "Así ha sido el momento de la detención del autor del apuñalamiento a tres personas en el parque Etxebarria",
+      "brief": "Así ha sido el momento de la detención del autor del apuñalamiento a tres personas en el parque Etxebarria.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Caliente",
+      "strength": 44,
+      "sourceCount": 11,
+      "itemCount": 12,
+      "freshness": "fresca ahora",
+      "alertLevel": "hot",
+      "alertLabel": "Alerta caliente",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": true,
+      "sources": [
+        "ABC",
+        "El Debate",
+        "El País",
+        "Cadena SER",
+        "El Independiente"
+      ],
+      "images": [
+        "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/EuropaPress_4411542_imagen_chimenea_parque_etxebarria_bilbao-kmHC--1200x630@diario_abc.jpg",
+        "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2fd130a9c0d.jpeg",
+        "https://imagenes.elpais.com/resizer/v2/GOB4KX2BVRAFLKLAI6XAYAIOHU.jpg?auth=b9d9cf49ea55bf44a13486f13fe6c98b35413c42eed14c7582e3a53d9212f28e",
+        "https://cadenaser.com/resizer/v2/FROAVTTRQFGBJM2M74U2BG3MUA.jpeg?auth=2d96f47e82c88df255bf9d24cab97c5ee0f2160c2636527f9816fc8bac6ff6bc&width=2048&height=1536&smart=true",
+        "https://www.elindependiente.com/wp-content/uploads/2026/02/europapress-4432795-presunto-asesino-escoltado-varios-ertzainas-salida-comisaria-ertzaintza-1440x808.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Tres ancianos, apuñalados en el Parque Etxebarria de Bilbao",
+          "source": "ABC",
+          "publishedAt": "2026-12-26T14:41:11.000Z",
+          "sourceUrl": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/EuropaPress_4411542_imagen_chimenea_parque_etxebarria_bilbao-kmHC--1200x630@diario_abc.jpg"
+        },
+        {
+          "title": "Tres ancianos, uno de ellos en estado grave, heridos en un ataque con arma blanca en Bilbao",
+          "source": "El Debate",
+          "publishedAt": "2026-12-26T14:41:05.000Z",
+          "sourceUrl": "https://www.eldebate.com/sociedad/20261226/tres-ancianos-ellos-estado-grave-heridos-ataque-arma-blanca-bilbao_495486.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/26/6b2fd130a9c0d.jpeg"
+        },
+        {
+          "title": "Tres ancianos, heridos en un apuñalamiento en el parque Etxebarria de Bilbao",
+          "source": "El País",
+          "publishedAt": "2026-12-26T14:38:33.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-26/tres-ancianos-heridos-en-un-apunalamiento-en-el-parque-etxebarria-de-bilbao.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GOB4KX2BVRAFLKLAI6XAYAIOHU.jpg?auth=b9d9cf49ea55bf44a13486f13fe6c98b35413c42eed14c7582e3a53d9212f28e"
+        },
+        {
+          "title": "Tres ancianos de 91, 86 y 81 años, heridos tras ser apuñalados en el parque Etxebarria de Bilbao",
+          "source": "Cadena SER",
+          "publishedAt": "2026-12-26T14:37:45.000Z",
+          "sourceUrl": "https://cadenaser.com/euskadi/2026/12/26/tres-ancianos-de-91-86-y-81-anos-heridos-tras-ser-apunalados-en-el-parque-etxebarria-de-bilbao-radio-bilbao/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/FROAVTTRQFGBJM2M74U2BG3MUA.jpeg?auth=2d96f47e82c88df255bf9d24cab97c5ee0f2160c2636527f9816fc8bac6ff6bc&width=2048&height=1536&smart=true"
+        },
+        {
+          "title": "Detenido un hombre de 39 años por apuñalar a tres ancianos en Bilbao",
+          "source": "El Independiente",
+          "publishedAt": "2026-12-26T14:29:03.000Z",
+          "sourceUrl": "https://www.elindependiente.com/sociedad/2026/12/26/detenido-un-hombre-de-39-anos-por-apunalar-a-tres-ancianos-en-bilbao/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.elindependiente.com/wp-content/uploads/2026/02/europapress-4432795-presunto-asesino-escoltado-varios-ertzainas-salida-comisaria-ertzaintza-1440x808.jpg"
+        }
+      ],
+      "path": "/es/entity/asi-ha-sido-el-momento-de-la-detencion-del-autor-del-apunalamiento-a-tres-person/"
+    },
+    {
+      "id": "now-cluster-españa-casa + cuatro",
+      "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca",
+      "brief": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -159,30 +189,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Mundo",
-        "El Diario Vasco"
+        "La Voz de Galicia",
+        "El Mundo"
       ],
       "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2025/05/30/17485838973165.jpg",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/26/pixelada2-kn8D-U401063521966aDB-1200x840@El%20Correo-ElCorreo.jpg"
+        "https://img.lavdg.com/sc/KOttIikQVWu6wJ6mXmuvV95HrtY=/1280x/2026/12/26/00121798295828818471583/Foto/piscinaaa.jpg",
+        "https://e01-phantom-elmundo.uecdn.es/a8bed982e4b71ba33abc9dea3f812e06/crop/0x45/3072x2093/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982835733950.jpg"
       ],
       "evidence": [
         {
-          "title": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-26T13:36:06.000Z",
-          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2025/05/30/17485838973165.jpg"
+          "title": "Mueren ahogados dos niños, de uno y cuatro años, en dos piscinas de Cádiz y Mallorca",
+          "source": "La Voz de Galicia",
+          "publishedAt": "2026-12-26T14:38:00.000Z",
+          "sourceUrl": "https://www.lavozdegalicia.es/noticia/espana/2026/12/26/mueren-ahogados-dos-ninos-cuatro-anos-dos-piscinas-cadiz-mallorca/00031798295192361632191.htm?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://img.lavdg.com/sc/KOttIikQVWu6wJ6mXmuvV95HrtY=/1280x/2026/12/26/00121798295828818471583/Foto/piscinaaa.jpg"
         },
         {
-          "title": "Un detenido tras apuñalar a tres personas en el Parque Etxebarria a plena luz del día | El Correo",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-26T11:45:28.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/apunalan-persona-parque-etxebarria-20261226124509-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/26/pixelada2-kn8D-U401063521966aDB-1200x840@El%20Correo-ElCorreo.jpg"
+          "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-26T11:16:47.000Z",
+          "sourceUrl": "https://www.elmundo.es/baleares/2026/12/26/6b2fa21dfdddffd20b8b4581.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/a8bed982e4b71ba33abc9dea3f812e06/crop/0x45/3072x2093/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982835733950.jpg"
         }
       ],
-      "path": "/es/entity/un-detenido-tras-apunalar-a-tres-ancianos-de-81-86-y-91-anos-en-el-parque-etxeba/"
+      "path": "/es/entity/muere-ahogado-un-nino-de-cuatro-anos-tras-caer-a-una-piscina-en-una-casa-de-son/"
     },
     {
       "id": "moving-cluster-españa-verano + euskadi",
@@ -193,10 +223,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -232,9 +262,9 @@
       "path": "/es/entity/impiden-a-una-profesora-en-euskadi-reservarse-la-baja-maternal-para-los-meses-de/"
     },
     {
-      "id": "now-cluster-españa-historia + nochebuena",
-      "title": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia",
-      "brief": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia.",
+      "id": "now-cluster-españa-ataque + militar",
+      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+      "brief": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -242,8 +272,63 @@
       "stateLabel": "Activa",
       "strength": 9,
       "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 63,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e01-phantom-elmundo.uecdn.es/c105b4787e10c39331f45dcfa0d3edad/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982791362378.jpg",
+        "https://imagenes.elpais.com/resizer/v2/C7UCA2XMF5FZRMNYQ2KOISAVUU.jpg?auth=822b483181b1ff4b607f53889799ec0acbb77852fe72bbb62d570063f092cf18"
+      ],
+      "evidence": [
+        {
+          "title": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-26T10:00:53.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/c105b4787e10c39331f45dcfa0d3edad/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982791362378.jpg"
+        },
+        {
+          "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+          "source": "El País",
+          "publishedAt": "2026-12-26T09:30:00.000Z",
+          "sourceUrl": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Una madre deportada, una hija en Florida y la amenaza de un ataque a Cuba",
+          "source": "El País",
+          "publishedAt": "2026-12-26T09:30:00.000Z",
+          "sourceUrl": "https://elpais.com/us/migracion/2026-12-26/una-madre-deportada-una-hija-en-florida-y-la-amenaza-de-un-ataque-a-cuba.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/C7UCA2XMF5FZRMNYQ2KOISAVUU.jpg?auth=822b483181b1ff4b607f53889799ec0acbb77852fe72bbb62d570063f092cf18"
+        }
+      ],
+      "path": "/es/entity/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenaz/"
+    },
+    {
+      "id": "now-cluster-españa-historia + menos",
+      "title": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia",
+      "brief": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
+      "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
