@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-25T23:00:51.126Z",
+  "updatedAt": "2026-12-26T00:00:48.092Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "863,558 links analyzed",
-  "dayScanLabel": "7,795 links scanned in 24h",
+  "ambientPulseLabel": "864,339 links analyzed",
+  "dayScanLabel": "7,797 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,18 +17,18 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-king + charles",
+    "id": "moving-cluster-united states-king + charles",
     "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
     "brief": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "now",
+    "mode": "moving",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 31,
+    "strength": 25,
     "sourceCount": 6,
     "itemCount": 8,
-    "freshness": "3h fresh",
+    "freshness": "4h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -93,18 +93,158 @@
   },
   "signals": [
     {
-      "id": "now-cluster-united states-king + charles",
-      "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
-      "brief": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances.",
+      "id": "now-cluster-united states-russian + object",
+      "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+      "brief": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 31,
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 5,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "The New York Times World",
+        "TIME",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/assets/images/social-share.jpg",
+        "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
+        "https://static.time.com/v3/assets/bltea6093859af6183b/blt9959ec569c015de7/6b2eaf3a5c5be6df0ec9f8a1/GettyImages-2310730850.jpg?branch=production",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/330f02f3-367b-4d2e-bf75-5bae64d7629a/thumbnail/1200x630/cb24a6623de08063ba6a3a56e01b5eac/gettyimages-2310600178.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-25T23:00:45.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/assets/images/social-share.jpg"
+        },
+        {
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-25T17:47:16.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-25T17:12:47.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg"
+        },
+        {
+          "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
+          "source": "TIME",
+          "publishedAt": "2026-12-25T16:43:36.000Z",
+          "sourceUrl": "https://time.com/article/2026/12/25/finland-russia-missile/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9959ec569c015de7/6b2eaf3a5c5be6df0ec9f8a1/GettyImages-2310730850.jpg?branch=production"
+        },
+        {
+          "title": "Finnish president says downed object was \"highly likely\" a Russian cruise missile",
+          "source": "CBS News",
+          "publishedAt": "2026-12-25T13:58:50.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/330f02f3-367b-4d2e-bf75-5bae64d7629a/thumbnail/1200x630/cb24a6623de08063ba6a3a56e01b5eac/gettyimages-2310600178.jpg"
+        }
+      ],
+      "path": "/us/entity/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-mis/"
+    },
+    {
+      "id": "now-cluster-united states-christmas + russian",
+      "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
+      "brief": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "CBS News",
+        "PBS NewsHour",
+        "ABC News"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/c8441ca6-3098-4589-bf5e-ebab57d1be1f/thumbnail/1200x630/53ee30a3105db11b18a252c3fb0eebf1/2026-12-25t202707z-1781159866-rc28fparv4w8-rtrmadp-3-nigeria-accident.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+        "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-25T23:55:27.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-25T19:51:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/c8441ca6-3098-4589-bf5e-ebab57d1be1f/thumbnail/1200x630/53ee30a3105db11b18a252c3fb0eebf1/2026-12-25t202707z-1781159866-rc28fparv4w8-rtrmadp-3-nigeria-accident.jpg"
+        },
+        {
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-25T18:53:46.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg"
+        },
+        {
+          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "source": "ABC News",
+          "publishedAt": "2026-12-25T15:49:20.000Z",
+          "sourceUrl": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+        }
+      ],
+      "path": "/us/entity/stampede-at-christmas-charity-event-in-nigeria-kills-at-least-19-as-crowds-gathe/"
+    },
+    {
+      "id": "moving-cluster-united states-king + charles",
+      "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+      "brief": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 25,
       "sourceCount": 6,
       "itemCount": 8,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -168,84 +308,18 @@
       "path": "/us/entity/king-charles-iii-s-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-ad/"
     },
     {
-      "id": "now-cluster-united states-christmas + russian",
-      "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
-      "brief": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 4,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "CBS News",
-        "PBS NewsHour",
-        "ABC News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/25/9d75050e-de6e-4e94-9a34-ec48f1842e64/thumbnail/1200x630/954c42b429df7bca2c2058be02cf8654/gettyimages-2275367898.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
-        "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-25T22:45:40.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-25T19:51:08.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/25/9d75050e-de6e-4e94-9a34-ec48f1842e64/thumbnail/1200x630/954c42b429df7bca2c2058be02cf8654/gettyimages-2275367898.jpg"
-        },
-        {
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-25T18:53:46.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T194516Z_1483561204_RC2GEPA6O247_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg"
-        },
-        {
-          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-          "source": "ABC News",
-          "publishedAt": "2026-12-25T15:49:20.000Z",
-          "sourceUrl": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
-        }
-      ],
-      "path": "/us/entity/stampede-at-christmas-charity-event-in-nigeria-kills-at-least-19-as-crowds-gathe/"
-    },
-    {
       "id": "moving-cluster-united states-christmas + travel",
       "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
       "brief": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 19,
       "sourceCount": 4,
       "itemCount": 4,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -300,72 +374,6 @@
       "path": "/us/entity/weather-maps-and-snow-tracker-storms-make-for-a-messy-christmas-travel-week/"
     },
     {
-      "id": "moving-cluster-united states-russian + object",
-      "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
-      "brief": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 18,
-      "sourceCount": 4,
-      "itemCount": 4,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "PBS NewsHour",
-        "TIME",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg",
-        "https://static.time.com/v3/assets/bltea6093859af6183b/blt9959ec569c015de7/6b2eaf3a5c5be6df0ec9f8a1/GettyImages-2310730850.jpg?branch=production",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/330f02f3-367b-4d2e-bf75-5bae64d7629a/thumbnail/1200x630/cb24a6623de08063ba6a3a56e01b5eac/gettyimages-2310600178.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-25T17:47:16.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg"
-        },
-        {
-          "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-25T17:12:47.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T151603Z_329326728_RC2QDPAYMP01_RTRMADP_3_FINLAND-SECURITY-DRONE-1024x684.jpg"
-        },
-        {
-          "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
-          "source": "TIME",
-          "publishedAt": "2026-12-25T16:43:36.000Z",
-          "sourceUrl": "https://time.com/article/2026/12/25/finland-russia-missile/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9959ec569c015de7/6b2eaf3a5c5be6df0ec9f8a1/GettyImages-2310730850.jpg?branch=production"
-        },
-        {
-          "title": "Finnish president says downed object was \"highly likely\" a Russian cruise missile",
-          "source": "CBS News",
-          "publishedAt": "2026-12-25T13:58:50.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/330f02f3-367b-4d2e-bf75-5bae64d7629a/thumbnail/1200x630/cb24a6623de08063ba6a3a56e01b5eac/gettyimages-2310600178.jpg"
-        }
-      ],
-      "path": "/us/entity/finnish-president-says-it-s-highly-likley-downed-object-was-a-russian-cruise-mis/"
-    },
-    {
       "id": "moving-cluster-united states-christmas + pope",
       "title": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
       "brief": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan.",
@@ -377,7 +385,7 @@
       "strength": 15,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 86,
@@ -431,13 +439,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 17,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "fresh now",
+      "itemCount": 4,
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 83,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -449,11 +457,19 @@
         "The Guardian US"
       ],
       "images": [
+        "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kyle-monangai-carted-off-field-injury.jpg?ve=1&tl=1",
         "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/matt-lafleur-packers-bears-soldier-field.jpg",
         "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/dillon-thieneman-interception-bears-packers.jpg",
         "https://i.guim.co.uk/img/media/303456dc536a3ceb5f50a911f2536a6956a069ba/366_0_3876_3103/master/3876.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=369a3d5bb6129acb0ef6bc0da91d2598"
       ],
       "evidence": [
+        {
+          "title": "Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'",
+          "source": "Fox News",
+          "publishedAt": "2026-12-25T23:00:21.000Z",
+          "sourceUrl": "https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kyle-monangai-carted-off-field-injury.jpg?ve=1&tl=1"
+        },
         {
           "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
           "source": "Fox News",
@@ -479,18 +495,18 @@
       "path": "/us/entity/bears-give-their-fans-the-ultimate-christmas-present-a-playoff-berth-with-win-ov/"
     },
     {
-      "id": "now-cluster-united states-judge + rules",
-      "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
-      "brief": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest.",
+      "id": "now-cluster-united states-amid + cuba",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+      "brief": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -500,30 +516,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "Fox News",
-        "CBS News"
+        "CBS News",
+        "ABC News"
       ],
       "images": [
-        "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cartwright-judge-airport.jpg?ve=1&tl=1",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg"
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg",
+        "https://i.abcnewsfe.com/a/81f2e374-9b2d-46b2-b5cf-7a72d3293e7a/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9.jpg?w=1600"
       ],
       "evidence": [
         {
-          "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
-          "source": "Fox News",
-          "publishedAt": "2026-12-25T21:33:25.000Z",
-          "sourceUrl": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cartwright-judge-airport.jpg?ve=1&tl=1"
+          "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+          "source": "CBS News",
+          "publishedAt": "2026-12-25T23:17:09.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg"
         },
         {
-          "title": "Judge rules that ICE agents who arrested man at Seattle airport violated his rights",
-          "source": "CBS News",
-          "publishedAt": "2026-12-25T04:37:02.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg"
+          "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+          "source": "ABC News",
+          "publishedAt": "2026-12-25T19:49:18.000Z",
+          "sourceUrl": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.abcnewsfe.com/a/81f2e374-9b2d-46b2-b5cf-7a72d3293e7a/wirestory_eb5683c09e9a1ed46214485b076d087e_16x9.jpg?w=1600"
         }
       ],
-      "path": "/us/entity/federal-judge-rules-ice-violated-mexican-man-s-rights-in-viral-seattle-airport-a/"
+      "path": "/us/entity/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-us-military-interven/"
     },
     {
       "id": "moving-cluster-united states-trump + questions",
@@ -532,12 +548,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
+      "state": "cooling",
+      "stateLabel": "Cooling",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
