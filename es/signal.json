@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-26T00:00:48.092Z",
+  "updatedAt": "2026-12-26T01:00:50.643Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "545.721 enlaces analizados",
-  "dayScanLabel": "4.104 enlaces escaneados en 24h",
+  "ambientPulseLabel": "546.134 enlaces analizados",
+  "dayScanLabel": "4.110 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,45 +19,126 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-medina + sidonia",
-      "title": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
-      "brief": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz).",
+      "id": "now-cluster-españa-harry + potter",
+      "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
+      "brief": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "1h fresca",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
-        "Gana volumen rápido",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "The Objective",
+        "ABC",
+        "El Correo"
+      ],
+      "images": [
+        "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/24/AFP%20PHOTO%20DDPMARTIN%20OESER%20GERMANY%20OUT_20261221112426-Rcc4Et0nMkYL48wyeOseZBJ-1200x840@diario_abc.jpg",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "La fiebre de Harry Potter en los adultos que no recibieron su carta de Hogwarts",
+          "source": "ABC",
+          "publishedAt": "2026-12-26T00:14:19.000Z",
+          "sourceUrl": "https://www.abc.es/cultura/libros/fiebre-harry-potter-adultos-nunca-recibieron-carta-20261224171313-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/24/AFP%20PHOTO%20DDPMARTIN%20OESER%20GERMANY%20OUT_20261221112426-Rcc4Et0nMkYL48wyeOseZBJ-1200x840@diario_abc.jpg"
+        },
+        {
+          "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
+          "source": "El Correo",
+          "publishedAt": "2026-12-25T09:45:55.000Z",
+          "sourceUrl": "https://www.elcorreo.com/culturas/tv/fans-harry-potter-podran-maraton-serie-hbo-20261225104555-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
+        }
+      ],
+      "path": "/es/entity/los-fans-de-harry-potter-no-podran-hacer-una-maraton-de-la-serie-que-hbo-estrena/"
+    },
+    {
+      "id": "now-cluster-españa-2026 + noticias",
+      "title": "Las buenas noticias de nuestros lectores en 2026",
+      "brief": "Las buenas noticias de nuestros lectores en 2026.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [],
+      "evidence": [
+        {
+          "title": "Las noticias que marcaron este 2026",
+          "source": "El Correo",
+          "publishedAt": "2026-12-25T23:36:43.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/ciudadanos-20261231173138-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Las buenas noticias de nuestros lectores en 2026",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-25T07:19:39.000Z",
+          "sourceUrl": "https://www.diariovasco.com/gipuzkoa/buenas-noticias-lectores-2026-20261224000011-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/las-buenas-noticias-de-nuestros-lectores-en-2026/"
+    },
+    {
+      "id": "moving-cluster-españa-caer + piscina",
+      "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+      "brief": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz).",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
         "El País",
         "El Mundo"
       ],
       "images": [
-        "https://theobjective.com/wp-content/uploads/2026/12/ambulancia-lee-gratis.jpg",
         "https://imagenes.elpais.com/resizer/v2/K3IUK6G7UPD3H5FDPPQN7CIGIE.jpg?auth=24e22216318cb3c0ce747558f86d73adf4bbbd9055fab43e4b51038da4123d63",
         "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg"
       ],
       "evidence": [
-        {
-          "title": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
-          "source": "The Objective",
-          "publishedAt": "2026-12-25T22:44:57.000Z",
-          "sourceUrl": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-bebe-un-ano-caer-piscina-cadiz/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://theobjective.com/wp-content/uploads/2026/12/ambulancia-lee-gratis.jpg"
-        },
         {
           "title": "Muere una bebé de un año tras caer en una piscina en Cádiz",
           "source": "El País",
@@ -73,7 +154,7 @@
           "image": "https://e01-phantom-elmundo.uecdn.es/3b89af5893b8fedad4b814ffe3b8caa0/f/webp/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg"
         }
       ],
-      "path": "/es/entity/muere-una-bebe-de-un-ano-tras-caer-a-una-piscina-en-medina-sidonia-cadiz/"
+      "path": "/es/entity/muere-una-nina-de-un-ano-tras-caer-a-una-piscina-en-medina-sidonia-cadiz/"
     },
     {
       "id": "now-cluster-españa-real + sociedad",
@@ -82,15 +163,15 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 10,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 73,
+      "alertScore": 63,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -138,15 +219,15 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 60,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -177,98 +258,6 @@
         }
       ],
       "path": "/es/entity/morante-de-la-puebla-suma-una-sexta-tarde-en-el-abono-de-sevilla-2027-como-regal/"
-    },
-    {
-      "id": "moving-cluster-españa-harry + potter",
-      "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
-      "brief": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "11h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
-      ],
-      "evidence": [
-        {
-          "title": "‘Harry Potter y la piedra filosofal’, una serie tan elegante como innecesaria y poco imaginativa",
-          "source": "El País",
-          "publishedAt": "2026-12-25T12:42:47.000Z",
-          "sourceUrl": "https://elpais.com/television/series/2026-12-25/harry-potter-y-la-piedra-filosofal-tan-elegante-como-innecesaria-y-poco-imaginativa.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Los fans de Harry Potter no podrán hacer una maratón de la serie que HBO estrena hoy",
-          "source": "El Correo",
-          "publishedAt": "2026-12-25T09:45:55.000Z",
-          "sourceUrl": "https://www.elcorreo.com/culturas/tv/fans-harry-potter-podran-maraton-serie-hbo-20261225104555-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/25/harry-potter-maraton-capitulos-k3uC-U401047267535EgC-1200x840@El%20Correo.JPG"
-        }
-      ],
-      "path": "/es/entity/los-fans-de-harry-potter-no-podran-hacer-una-maraton-de-la-serie-que-hbo-estrena/"
-    },
-    {
-      "id": "now-cluster-españa-detenido + herir",
-      "title": "Detenido en el Paseo de La Concha por herir con un vaso en la cara a una joven en un pub del centro de San Sebastián",
-      "brief": "Detenido en el Paseo de La Concha por herir con un vaso en la cara a una joven en un pub del centro de San Sebastián.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El Diario Vasco"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958599519632.jpg",
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/plantillas/media/ertzaintza-coche.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Detenido por herir de bala a un joven de 18 años tras una discusión por ruido de petardos en Sevilla",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-25T13:39:00.000Z",
-          "sourceUrl": "https://www.elmundo.es/andalucia/2026/12/25/6b2e71f2e4d4d8d0148b458a.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958599519632.jpg"
-        },
-        {
-          "title": "Detenido en el Paseo de La Concha por herir con un vaso en la cara a una joven en un pub del centro de San Sebastián",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-25T13:12:42.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/detenido-paseo-concha-herir-vaso-cara-joven-20261225141222-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/plantillas/media/ertzaintza-coche.jpg"
-        }
-      ],
-      "path": "/es/entity/detenido-en-el-paseo-de-la-concha-por-herir-con-un-vaso-en-la-cara-a-una-joven-e/"
     }
   ]
 }
