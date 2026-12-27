@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-27T03:00:49.461Z",
+  "updatedAt": "2026-12-27T04:00:49.289Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "885,460 links analyzed",
-  "dayScanLabel": "7,819 links scanned in 24h",
+  "ambientPulseLabel": "886,244 links analyzed",
+  "dayScanLabel": "7,820 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -25,10 +25,10 @@
     "mode": "moving",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 28,
+    "strength": 22,
     "sourceCount": 5,
     "itemCount": 6,
-    "freshness": "3h fresh",
+    "freshness": "4h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -93,6 +93,78 @@
   },
   "signals": [
     {
+      "id": "now-cluster-united states-christmas + ends",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "brief": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 24,
+      "sourceCount": 3,
+      "itemCount": 5,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour",
+        "The New York Times World"
+      ],
+      "images": [
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/2e4ef1e9-6688-4193-befa-125115e4a1b4/thumbnail/1200x630/b6f5bcc8ad41d2e191329a462216b6d9/cbsn-fusion-russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends-thumbnail.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1200x800.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/fda50b14-2532-4b71-bc7c-d45e3ea20070/thumbnail/1200x630/f23bc165a354452632a6e83662a4c9d6/cbsn-fusion-russia-resumes-strikes-on-ukraine-as-holiday-truce-ends-thumbnail.jpg",
+        "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
+          "source": "CBS News",
+          "publishedAt": "2026-12-27T02:00:57.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/2e4ef1e9-6688-4193-befa-125115e4a1b4/thumbnail/1200x630/b6f5bcc8ad41d2e191329a462216b6d9/cbsn-fusion-russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends-thumbnail.jpg"
+        },
+        {
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-26T19:14:07.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1200x800.jpg"
+        },
+        {
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-26T17:51:00.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Russia resumes strikes on Ukraine as holiday truce ends",
+          "source": "CBS News",
+          "publishedAt": "2026-12-26T15:43:20.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/fda50b14-2532-4b71-bc7c-d45e3ea20070/thumbnail/1200x630/f23bc165a354452632a6e83662a4c9d6/cbsn-fusion-russia-resumes-strikes-on-ukraine-as-holiday-truce-ends-thumbnail.jpg"
+        },
+        {
+          "title": "Eye Opener: Russia-Ukraine holiday truce ends",
+          "source": "CBS News",
+          "publishedAt": "2026-12-26T15:17:56.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/eye-opener-russia-ukraine-holiday-truce-ends/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
+    },
+    {
       "id": "moving-cluster-united states-christmas + killed",
       "title": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
       "brief": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say.",
@@ -101,10 +173,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 28,
+      "strength": 22,
       "sourceCount": 5,
       "itemCount": 6,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -168,21 +240,21 @@
       "path": "/us/entity/four-dead-after-florida-man-told-911-he-killed-his-family-in-stabbing-over-chris/"
     },
     {
-      "id": "now-cluster-united states-christmas + ends",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "brief": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1.",
+      "id": "now-cluster-united states-military + hezbollah",
+      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+      "brief": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 27,
-      "sourceCount": 4,
-      "itemCount": 6,
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
       "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 99,
+      "alertScore": 92,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -190,55 +262,39 @@
       ],
       "isHotNews": false,
       "sources": [
+        "Fox News",
         "CBS News",
-        "PBS NewsHour",
-        "NBC News",
-        "The New York Times World"
+        "The Guardian US"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1200x800.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/fda50b14-2532-4b71-bc7c-d45e3ea20070/thumbnail/1200x630/f23bc165a354452632a6e83662a4c9d6/cbsn-fusion-russia-resumes-strikes-on-ukraine-as-holiday-truce-ends-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/AP26359481498546-7604e8.jpg",
-        "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg"
+        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
+        "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=432918af18247a3dce46c10c0272e3ec"
       ],
       "evidence": [
         {
-          "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "source": "Fox News",
+          "publishedAt": "2026-12-27T02:42:33.000Z",
+          "sourceUrl": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg"
+        },
+        {
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
           "source": "CBS News",
-          "publishedAt": "2026-12-27T02:00:57.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2026-12-26T22:32:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
         },
         {
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-26T19:14:07.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1200x800.jpg"
-        },
-        {
-          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-26T17:51:00.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Russia resumes strikes on Ukraine as holiday truce ends",
-          "source": "CBS News",
-          "publishedAt": "2026-12-26T15:43:20.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/fda50b14-2532-4b71-bc7c-d45e3ea20070/thumbnail/1200x630/f23bc165a354452632a6e83662a4c9d6/cbsn-fusion-russia-resumes-strikes-on-ukraine-as-holiday-truce-ends-thumbnail.jpg"
-        },
-        {
-          "title": "Eye Opener: Russia-Ukraine holiday truce ends",
-          "source": "CBS News",
-          "publishedAt": "2026-12-26T15:17:56.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/eye-opener-russia-ukraine-holiday-truce-ends/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-26T21:51:28.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=432918af18247a3dce46c10c0272e3ec"
         }
       ],
-      "path": "/us/entity/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
+      "path": "/us/entity/israeli-military-targets-hezbollah-s-chief-of-staff-in-major-strike-south-of-bei/"
     },
     {
       "id": "moving-cluster-united states-trump + military",
@@ -252,10 +308,10 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -306,63 +362,6 @@
       "path": "/us/entity/u-s-lawmakers-warn-trump-administration-not-to-conduct-military-operation-agains/"
     },
     {
-      "id": "now-cluster-united states-military + hezbollah",
-      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-      "brief": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Fox News",
-        "CBS News",
-        "The Guardian US"
-      ],
-      "images": [
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
-        "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=432918af18247a3dce46c10c0272e3ec"
-      ],
-      "evidence": [
-        {
-          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-          "source": "Fox News",
-          "publishedAt": "2026-12-27T02:42:33.000Z",
-          "sourceUrl": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg"
-        },
-        {
-          "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
-          "source": "CBS News",
-          "publishedAt": "2026-12-26T22:32:03.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
-        },
-        {
-          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-26T21:51:28.000Z",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=432918af18247a3dce46c10c0272e3ec"
-        }
-      ],
-      "path": "/us/entity/israeli-military-targets-hezbollah-s-chief-of-staff-in-major-strike-south-of-bei/"
-    },
-    {
       "id": "now-cluster-united states-chief + police",
       "title": "Burns police officer on leave after fatal shooting, police chief says video of incident exists",
       "brief": "Burns police officer on leave after fatal shooting, police chief says video of incident exists.",
@@ -374,7 +373,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -421,7 +420,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -465,13 +464,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -510,12 +509,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -559,10 +558,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
