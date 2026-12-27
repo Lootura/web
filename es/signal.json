@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-27T21:00:51.442Z",
+  "updatedAt": "2026-12-27T22:00:49.666Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "564.417 enlaces analizados",
-  "dayScanLabel": "4.176 enlaces escaneados en 24h",
+  "ambientPulseLabel": "564.839 enlaces analizados",
+  "dayScanLabel": "4.180 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,10 +16,159 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-españa-trump + cuba",
+    "title": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+    "brief": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán.",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Caliente",
+    "strength": 37,
+    "sourceCount": 8,
+    "itemCount": 9,
+    "freshness": "fresca ahora",
+    "alertLevel": "hot",
+    "alertLabel": "Alerta caliente",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": true,
+    "sources": [
+      "La Voz de Galicia",
+      "La Razón",
+      "El País",
+      "elDiario.es",
+      "Heraldo de Aragón"
+    ],
+    "images": [
+      "https://img.lavdg.com/sc/XTnTmE6E_AsBSBCj-lBHn_XZvp0=/1280x/2026/12/19/00121797667802841465139/Foto/eup_20261218_235244129.jpg",
+      "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/21/4C59A7B9-A9F4-4503-A6FA-E58F273C5BDA/96.jpg?crop=4000,2250,x0,y208&width=1200&height=675&optimize=low&format=webply",
+      "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a",
+      "https://static.eldiario.es/clip/7e0dcaec-c263-46d0-bfc5-9286c17ffe5a_16-9-discover-aspect-ratio_default_0_x914y359.jpg",
+      "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ec6bc878881-69835732.jpeg"
+    ],
+    "evidence": [
+      {
+        "title": "Trump afirma que Estados Unidos tiene «la oportunidad de liberar Cuba»",
+        "source": "La Voz de Galicia",
+        "publishedAt": "2026-12-27T21:54:00.000Z",
+        "sourceUrl": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/27/trump-afirma-estados-unidos-oportunidad-liberar-cuba/00031798408383903541890.htm?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://img.lavdg.com/sc/XTnTmE6E_AsBSBCj-lBHn_XZvp0=/1280x/2026/12/19/00121797667802841465139/Foto/eup_20261218_235244129.jpg"
+      },
+      {
+        "title": "Trump acusa a Cuba de estar \"fabricando misiles y drones por todo el país\"",
+        "source": "La Razón",
+        "publishedAt": "2026-12-27T21:50:45.000Z",
+        "sourceUrl": "https://www.larazon.es/internacional/trump-acusa-cuba-estar-fabricando-misiles-drones-todo-pais_202612276b31881de379b114e4e6291a.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/21/4C59A7B9-A9F4-4503-A6FA-E58F273C5BDA/96.jpg?crop=4000,2250,x0,y208&width=1200&height=675&optimize=low&format=webply"
+      },
+      {
+        "title": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+        "source": "El País",
+        "publishedAt": "2026-12-27T21:47:58.000Z",
+        "sourceUrl": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a"
+      },
+      {
+        "title": "Trump acusa a Cuba de fabricar \"misiles y drones por todo el país\" y justifica una acción para \"liberar\" la isla",
+        "source": "elDiario.es",
+        "publishedAt": "2026-12-27T21:45:30.000Z",
+        "sourceUrl": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static.eldiario.es/clip/7e0dcaec-c263-46d0-bfc5-9286c17ffe5a_16-9-discover-aspect-ratio_default_0_x914y359.jpg"
+      },
+      {
+        "title": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+        "source": "Heraldo de Aragón",
+        "publishedAt": "2026-12-27T21:40:09.000Z",
+        "sourceUrl": "https://www.heraldo.es/noticias/internacional/2026/12/27/trump-afirma-que-estados-unidos-tiene-oportunidad-liberar-cuba-2080269.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ec6bc878881-69835732.jpeg"
+      }
+    ],
+    "path": "/es/entity/trump-afirma-que-ee-uu-tiene-la-oportunidad-de-liberar-a-cuba-y-el-presidente-di/"
+  },
   "signals": [
     {
-      "id": "now-cluster-españa-tres + prision",
+      "id": "now-cluster-españa-trump + cuba",
+      "title": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+      "brief": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Caliente",
+      "strength": 37,
+      "sourceCount": 8,
+      "itemCount": 9,
+      "freshness": "fresca ahora",
+      "alertLevel": "hot",
+      "alertLabel": "Alerta caliente",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": true,
+      "sources": [
+        "La Voz de Galicia",
+        "La Razón",
+        "El País",
+        "elDiario.es",
+        "Heraldo de Aragón"
+      ],
+      "images": [
+        "https://img.lavdg.com/sc/XTnTmE6E_AsBSBCj-lBHn_XZvp0=/1280x/2026/12/19/00121797667802841465139/Foto/eup_20261218_235244129.jpg",
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/21/4C59A7B9-A9F4-4503-A6FA-E58F273C5BDA/96.jpg?crop=4000,2250,x0,y208&width=1200&height=675&optimize=low&format=webply",
+        "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a",
+        "https://static.eldiario.es/clip/7e0dcaec-c263-46d0-bfc5-9286c17ffe5a_16-9-discover-aspect-ratio_default_0_x914y359.jpg",
+        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ec6bc878881-69835732.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump afirma que Estados Unidos tiene «la oportunidad de liberar Cuba»",
+          "source": "La Voz de Galicia",
+          "publishedAt": "2026-12-27T21:54:00.000Z",
+          "sourceUrl": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/27/trump-afirma-estados-unidos-oportunidad-liberar-cuba/00031798408383903541890.htm?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://img.lavdg.com/sc/XTnTmE6E_AsBSBCj-lBHn_XZvp0=/1280x/2026/12/19/00121797667802841465139/Foto/eup_20261218_235244129.jpg"
+        },
+        {
+          "title": "Trump acusa a Cuba de estar \"fabricando misiles y drones por todo el país\"",
+          "source": "La Razón",
+          "publishedAt": "2026-12-27T21:50:45.000Z",
+          "sourceUrl": "https://www.larazon.es/internacional/trump-acusa-cuba-estar-fabricando-misiles-drones-todo-pais_202612276b31881de379b114e4e6291a.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/21/4C59A7B9-A9F4-4503-A6FA-E58F273C5BDA/96.jpg?crop=4000,2250,x0,y208&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+          "source": "El País",
+          "publishedAt": "2026-12-27T21:47:58.000Z",
+          "sourceUrl": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a"
+        },
+        {
+          "title": "Trump acusa a Cuba de fabricar \"misiles y drones por todo el país\" y justifica una acción para \"liberar\" la isla",
+          "source": "elDiario.es",
+          "publishedAt": "2026-12-27T21:45:30.000Z",
+          "sourceUrl": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.eldiario.es/clip/7e0dcaec-c263-46d0-bfc5-9286c17ffe5a_16-9-discover-aspect-ratio_default_0_x914y359.jpg"
+        },
+        {
+          "title": "Trump afirma que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+          "source": "Heraldo de Aragón",
+          "publishedAt": "2026-12-27T21:40:09.000Z",
+          "sourceUrl": "https://www.heraldo.es/noticias/internacional/2026/12/27/trump-afirma-que-estados-unidos-tiene-oportunidad-liberar-cuba-2080269.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ec6bc878881-69835732.jpeg"
+        }
+      ],
+      "path": "/es/entity/trump-afirma-que-ee-uu-tiene-la-oportunidad-de-liberar-a-cuba-y-el-presidente-di/"
+    },
+    {
+      "id": "now-cluster-españa-prision + tres",
       "title": "Prisión provisional para el autor del apuñalamiento de tres ancianos en el parque Etxebarria una vez reciba el alta médica | El Correo",
       "brief": "Prisión provisional para el autor del apuñalamiento de tres ancianos en el parque Etxebarria una vez reciba el alta médica | El Correo.",
       "whyItMatters": "",
@@ -27,12 +176,12 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 27,
-      "sourceCount": 4,
+      "strength": 29,
+      "sourceCount": 5,
       "itemCount": 6,
       "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
+      "alertLevel": "watch",
+      "alertLabel": "Vigilar",
       "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
@@ -41,24 +190,33 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Debate",
+        "Heraldo de Aragón",
+        "La Vanguardia",
         "The Objective",
         "El Diario Vasco",
         "El Correo"
       ],
       "images": [
-        "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3177d92273d.r_d.1049-703-0.jpeg",
+        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b128f1816ae62-36255165.jpeg",
+        "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b303988b03ec.jpeg",
         "https://theobjective.com/wp-content/uploads/2025/07/suspenden-candidatos-Ertzaintza-policia-pais-vasco-lee-gratis.jpg",
         "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/27/prision-k68G-U401076519791KtF-1200x840@El%20Correo.PNG",
         "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/27/WhatsApp%20Image%202026-12-27%20at%2011.09.38-ksHH-U401071635312FXC-1200x840@El%20Correo.jpeg"
       ],
       "evidence": [
         {
-          "title": "Prisión provisional para el acusado de origen africano que apuñaló a tres ancianos en Bilbao",
-          "source": "El Debate",
-          "publishedAt": "2026-12-27T20:41:14.000Z",
-          "sourceUrl": "https://www.eldebate.com/espana/20261227/prision-provisional-acusado-apunalar-tres-ancianos-bilbao_495737.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3177d92273d.r_d.1049-703-0.jpeg"
+          "title": "Prisión provisional para el acusado de apuñalar a tres ancianos en Bilbao",
+          "source": "Heraldo de Aragón",
+          "publishedAt": "2026-12-27T21:31:23.000Z",
+          "sourceUrl": "https://www.heraldo.es/noticias/nacional/2026/12/27/prision-provisional-para-acusado-apunalar-tres-ancianos-bilbao-2080262.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b128f1816ae62-36255165.jpeg"
+        },
+        {
+          "title": "Ordenan el ingreso en prisión del detenido por el apuñalamiento de tres ancianos en Bilbao",
+          "source": "La Vanguardia",
+          "publishedAt": "2026-12-27T21:01:17.000Z",
+          "sourceUrl": "https://www.lavanguardia.com/local/paisvasco/20261227/11717802/ordenan-ingreso-prision-detenido-apunalamiento-tres-ancianos-bilbao.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b303988b03ec.jpeg"
         },
         {
           "title": "El juez decreta prisión provisional para el autor del apuñalamiento de tres ancianos en Bilbao",
@@ -80,32 +238,25 @@
           "publishedAt": "2026-12-27T10:24:47.000Z",
           "sourceUrl": "https://www.elcorreo.com/bizkaia/iba-cuchillo-encontraba-dice-apunalados-parque-etxebarria-20261227112447-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/27/WhatsApp%20Image%202026-12-27%20at%2011.09.38-ksHH-U401071635312FXC-1200x840@El%20Correo.jpeg"
-        },
-        {
-          "title": "El autor del apuñalamiento a tres ancianos en Bilbao tenía antecedentes psiquiátricos desde 2018",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-27T06:05:53.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/sucesos/autor-apunalamiento-tres-ancianos-bilbao-antecedentes-psiquiatricos-20261227070541-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
       "path": "/es/entity/prision-provisional-para-el-autor-del-apunalamiento-de-tres-ancianos-en-el-parqu/"
     },
     {
-      "id": "now-cluster-españa-serbia + candidato",
-      "title": "El candidato de los estudiantes arrasa en las elecciones presidenciales de Serbia que ha boicoteado el principal partido de la oposición",
-      "brief": "El candidato de los estudiantes arrasa en las elecciones presidenciales de Serbia que ha boicoteado el principal partido de la oposición.",
+      "id": "moving-cluster-españa-radomir + saicic",
+      "title": "Radomir Saicic: un químico sin experiencia política para restaurar la Presidencia serbia",
+      "brief": "Radomir Saicic: un químico sin experiencia política para restaurar la Presidencia serbia.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 4,
+      "strength": 28,
+      "sourceCount": 5,
+      "itemCount": 5,
       "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
+      "alertLevel": "watch",
+      "alertLabel": "Vigilar",
       "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
@@ -114,82 +265,27 @@
       ],
       "isHotNews": false,
       "sources": [
-        "ABC",
-        "Cadena SER",
-        "El País",
-        "elDiario.es"
-      ],
-      "images": [
-        "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/27/1522109557-k2WE--1200x630@diario_abc.jpg",
-        "https://cadenaser.com/resizer/v2/3RBXNPZ4XRFXNPWSDQT4IVA7TU.jpg?auth=814ec3efa6e4306942ba78ec730167068ed6de70bf1e37f17510d03ac1d5b03a&width=5436&height=3502&smart=true",
-        "https://imagenes.elpais.com/resizer/v2/GQOR4O46NJMB3I57ZL6J2FF5FA.jpg?auth=d59b5ae44bb4774f91c7ef742153dc23ab1ba16def32160db7b56820578c26c0",
-        "https://static.eldiario.es/clip/9861741e-af4b-43cf-a637-13b123b4750d_16-9-discover-aspect-ratio_default_0_x1113y401.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El candidato del movimiento estudiantil vence con claridad en las elecciones presidenciales de Serbia, según las primeras proyecciones",
-          "source": "ABC",
-          "publishedAt": "2026-12-27T20:51:06.000Z",
-          "sourceUrl": "https://www.abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/27/1522109557-k2WE--1200x630@diario_abc.jpg"
-        },
-        {
-          "title": "El candidato de los estudiantes arrasa en las elecciones presidenciales de Serbia que ha boicoteado el principal partido de la oposición",
-          "source": "Cadena SER",
-          "publishedAt": "2026-12-27T20:44:36.000Z",
-          "sourceUrl": "https://cadenaser.com/nacional/2026/12/27/el-candidato-de-los-estudiantes-arrasa-en-las-elecciones-presidenciales-de-serbia-que-ha-boicoteado-el-principal-partido-de-la-oposicion-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://cadenaser.com/resizer/v2/3RBXNPZ4XRFXNPWSDQT4IVA7TU.jpg?auth=814ec3efa6e4306942ba78ec730167068ed6de70bf1e37f17510d03ac1d5b03a&width=5436&height=3502&smart=true"
-        },
-        {
-          "title": "El candidato de la Lista Estudiantil se impone de forma holgada en las presidenciales de Serbia, según las primeras proyecciones",
-          "source": "El País",
-          "publishedAt": "2026-12-27T20:40:28.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GQOR4O46NJMB3I57ZL6J2FF5FA.jpg?auth=d59b5ae44bb4774f91c7ef742153dc23ab1ba16def32160db7b56820578c26c0"
-        },
-        {
-          "title": "El candidato de los estudiantes también arrasa en las presidenciales de Serbia, según las proyecciones",
-          "source": "elDiario.es",
-          "publishedAt": "2026-12-27T20:19:38.000Z",
-          "sourceUrl": "https://www.eldiario.es/internacional/candidato-estudiantes-arrasa-presidenciales-serbia-proyecciones_1_13760943.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.eldiario.es/clip/9861741e-af4b-43cf-a637-13b123b4750d_16-9-discover-aspect-ratio_default_0_x1113y401.jpg"
-        }
-      ],
-      "path": "/es/entity/el-candidato-de-los-estudiantes-arrasa-en-las-elecciones-presidenciales-de-serbi/"
-    },
-    {
-      "id": "now-cluster-españa-radomir + saicic",
-      "title": "Radomir Saicic: un químico sin experiencia política para restaurar la Presidencia serbia",
-      "brief": "Radomir Saicic: un químico sin experiencia política para restaurar la Presidencia serbia.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
+        "20minutos",
         "La Razón",
         "La Voz de Galicia",
+        "The Objective",
         "El Mundo"
       ],
       "images": [
+        "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b317d420a00e6-04509760.jpeg",
         "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/42E69398-12EC-4022-B42B-21BAA66EA2E2/96.jpg?crop=6000,3375,x0,y313&width=1200&height=675&optimize=low&format=webply",
         "https://img.lavdg.com/sc/v-agCPKqj1Kf_tUMNbBJZ1T5GqM=/1280x/2026/12/27/00121798404722259511401/Foto/reu_20261227_202723926.jpg",
+        "https://theobjective.com/wp-content/uploads/2026/12/radomir-saicic-lee-gratis.jpg",
         "https://e01-phantom-elmundo.uecdn.es/b50da9d8afaf4f513f9fe61913e49e00/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17984002818411.jpg"
       ],
       "evidence": [
+        {
+          "title": "Radomir Saicic, candidato de los estudiantes serbios arrasa en las presidenciales del país",
+          "source": "20minutos",
+          "publishedAt": "2026-12-27T21:21:46.000Z",
+          "sourceUrl": "https://www.20minutos.es/internacional/radomir-saicic-candidato-los-estudiantes-serbios-arrasa-las-presidenciales-pais_7078132_0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b317d420a00e6-04509760.jpeg"
+        },
         {
           "title": "Radomir Saicic: un químico sin experiencia política para restaurar la Presidencia serbia",
           "source": "La Razón",
@@ -205,6 +301,13 @@
           "image": "https://img.lavdg.com/sc/v-agCPKqj1Kf_tUMNbBJZ1T5GqM=/1280x/2026/12/27/00121798404722259511401/Foto/reu_20261227_202723926.jpg"
         },
         {
+          "title": "El candidato de los universitarios serbios arrasa en las presidenciales, según las proyecciones",
+          "source": "The Objective",
+          "publishedAt": "2026-12-27T20:52:40.000Z",
+          "sourceUrl": "https://theobjective.com/internacional/2026-12-27/candidato-universitarios-serbios-arrasa-presidenciales/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/radomir-saicic-lee-gratis.jpg"
+        },
+        {
           "title": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
           "source": "El Mundo",
           "publishedAt": "2026-12-27T20:07:48.000Z",
@@ -215,9 +318,9 @@
       "path": "/es/entity/radomir-saicic-un-quimico-sin-experiencia-politica-para-restaurar-la-presidencia/"
     },
     {
-      "id": "now-cluster-españa-motogp + diogo",
-      "title": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
-      "brief": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida.",
+      "id": "now-cluster-españa-arma + blanca",
+      "title": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra",
+      "brief": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -237,44 +340,37 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The Objective",
-        "Diario de Sevilla",
-        "El País"
+        "Heraldo de Aragón",
+        "El Mundo",
+        "El Correo"
       ],
       "images": [
-        "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/manu-gonza-lez-469x317.jpg",
-        "https://static.grupojoly.com/clip/7153662f-2241-47cd-937b-f06fa4d8c1df_source-aspect-ratio_1600w_0.jpg",
-        "https://imagenes.elpais.com/resizer/v2/NM46GKRSVFJNJOJENUBHXTBZZQ.jpg?auth=b1ecc8b1f359c55a0ea27d4a48f9de2c643f3f9c2495cbe6522265b09680c495"
+        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b31840e1321c8-29879736.jpeg",
+        "https://e01-phantom-elmundo.uecdn.es/a6c99ea91afa6020c7fa48abd3443845/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983990438115.jpg",
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/27/pelea-1-kqNB-U401076222616jC-1200x840@El%20Correo.jpg"
       ],
       "evidence": [
         {
-          "title": "Denuncian al piloto de MotoGP Diogo Moreira por conducir ebrio y provocar un accidente",
-          "source": "The Objective",
-          "publishedAt": "2026-12-27T20:45:37.000Z",
-          "sourceUrl": "https://theobjective.com/deportes/2026-12-27/accidente-alcoholemia-diogo-moreira-honda/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/manu-gonza-lez-469x317.jpg"
+          "title": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra",
+          "source": "Heraldo de Aragón",
+          "publishedAt": "2026-12-27T21:33:49.000Z",
+          "sourceUrl": "https://www.heraldo.es/noticias/nacional/2026/12/27/detenida-mujer-guardia-civil-que-aparecio-con-heridas-arma-blanca-inconsciente-pontevedra-2080267.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b31840e1321c8-29879736.jpeg"
         },
         {
-          "title": "Diogo Moreira, piloto de MotoGP, denunciado por conducir ebrio y chocar con varios coches en Lérida",
-          "source": "Diario de Sevilla",
-          "publishedAt": "2026-12-27T20:03:46.000Z",
-          "sourceUrl": "https://www.diariodesevilla.es/deportes/diogo-moreira-piloto-denunciado-chocar-coches-borracho_0_2008828515.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.grupojoly.com/clip/7153662f-2241-47cd-937b-f06fa4d8c1df_source-aspect-ratio_1600w_0.jpg"
-        },
-        {
-          "title": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
-          "source": "El País",
-          "publishedAt": "2026-12-27T18:01:35.000Z",
-          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-27/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multiple-por-ir-ebrio.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/NM46GKRSVFJNJOJENUBHXTBZZQ.jpg?auth=b1ecc8b1f359c55a0ea27d4a48f9de2c643f3f9c2495cbe6522265b09680c495"
+          "title": "Una pelea entre dos personas en Deusto termina con un herido por arma blanca",
+          "source": "El Correo",
+          "publishedAt": "2026-12-27T18:34:55.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/pelea-dos-personas-termina-herido-arma-blanca-20261227193454-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/27/pelea-1-kqNB-U401076222616jC-1200x840@El%20Correo.jpg"
         }
       ],
-      "path": "/es/entity/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multipl/"
+      "path": "/es/entity/detenida-la-mujer-del-guardia-civil-que-aparecio-con-heridas-de-arma-blanca-e-in/"
     },
     {
-      "id": "moving-cluster-españa-feijoo + partidos",
-      "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
-      "brief": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\".",
+      "id": "moving-cluster-españa-carlos + alcaraz",
+      "title": "Lorenzo Musetti ya tilda de \"leyenda\" a Carlos Alcaraz: \"Ha sido el mejor jugador de los últimos meses\"",
+      "brief": "Lorenzo Musetti ya tilda de \"leyenda\" a Carlos Alcaraz: \"Ha sido el mejor jugador de los últimos meses\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
@@ -295,46 +391,160 @@
       "isHotNews": false,
       "sources": [
         "Cadena SER",
-        "El País",
-        "El Mundo"
+        "20minutos",
+        "Heraldo de Aragón"
       ],
       "images": [
-        "https://cadenaser.com/resizer/v2/LXOZNFMDQZDNLDRMAPYJ4TUOIU.jpg?auth=fdd73d810c530225b678cc76808bfd9e0d2e04920f6cdfa513a0cfa018d3ce23&width=4919&height=3279&smart=true",
-        "https://imagenes.elpais.com/resizer/v2/CZ7DGJ36KBEYBIJA4IFWPGMDXA.jpg?auth=85a928f547647bdff23326c421b08cdf48e38ec4401e138e982943f69a5eab08",
-        "https://e01-phantom-elmundo.uecdn.es/608943f2ab621e857abcbc0b4baf5d09/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983694846941.jpg"
+        "https://cadenaser.com/resizer/v2/L3YZ4VJMDZEB3F6R2ZZ42DANH4.jpg?auth=1788df8acbeaee899f8ce5cdae0c3083b6c532b610ce058aeec8a45628be18d1&width=3316&height=2150&focal=2721%2C40",
+        "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/27/6b317cf1eed542-72247385.r_d.961-580-10000.jpeg",
+        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0c7db78f7400-59488747.jpeg"
       ],
       "evidence": [
         {
-          "title": "Los partidos ultiman la hoja de ruta para la ronda de consultas con la investidura de Feijóo todavía en el aire",
+          "title": "Musetti se cita con Alcaraz en las semifinales del Six Kings Slam: \"Es el mejor de los últimos meses\"",
           "source": "Cadena SER",
-          "publishedAt": "2026-12-27T20:28:59.000Z",
-          "sourceUrl": "https://cadenaser.com/nacional/2026/12/27/los-partidos-ultiman-la-hoja-de-ruta-para-la-ronda-de-consultas-con-la-investidura-de-feijoo-todavia-en-el-aire-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://cadenaser.com/resizer/v2/LXOZNFMDQZDNLDRMAPYJ4TUOIU.jpg?auth=fdd73d810c530225b678cc76808bfd9e0d2e04920f6cdfa513a0cfa018d3ce23&width=4919&height=3279&smart=true"
+          "publishedAt": "2026-12-27T21:14:33.000Z",
+          "sourceUrl": "https://cadenaser.com/nacional/2026/12/27/musetti-se-cita-con-alcaraz-en-las-semifinales-del-six-kings-slam-es-el-mejor-de-los-ultimos-meses-cadena-ser/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/L3YZ4VJMDZEB3F6R2ZZ42DANH4.jpg?auth=1788df8acbeaee899f8ce5cdae0c3083b6c532b610ce058aeec8a45628be18d1&width=3316&height=2150&focal=2721%2C40"
         },
         {
-          "title": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
-          "source": "El País",
-          "publishedAt": "2026-12-27T11:41:58.000Z",
-          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/CZ7DGJ36KBEYBIJA4IFWPGMDXA.jpg?auth=85a928f547647bdff23326c421b08cdf48e38ec4401e138e982943f69a5eab08"
+          "title": "Lorenzo Musetti ya tilda de \"leyenda\" a Carlos Alcaraz: \"Ha sido el mejor jugador de los últimos meses\"",
+          "source": "20minutos",
+          "publishedAt": "2026-12-27T21:07:38.000Z",
+          "sourceUrl": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-ya-tilda-leyenda-carlos-alcaraz-ha-sido-mejor-jugador-los-ultimos-meses_7078137_0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/27/6b317cf1eed542-72247385.r_d.961-580-10000.jpeg"
         },
         {
-          "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-27T11:06:05.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/608943f2ab621e857abcbc0b4baf5d09/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983694846941.jpg"
+          "title": "Carlos Alcaraz se medirá a Musetti en semifinales del Six Kings Slam",
+          "source": "Heraldo de Aragón",
+          "publishedAt": "2026-12-27T20:07:11.000Z",
+          "sourceUrl": "https://www.heraldo.es/noticias/deportes/2026/12/27/tenis-carlos-alcaraz-se-medira-musetti-semifinales-six-kings-slam-2080245.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0c7db78f7400-59488747.jpeg"
         }
       ],
-      "path": "/es/entity/feijoo-pide-a-los-partidos-que-no-asistiran-a-la-ronda-de-contactos-con-el-rey-q/"
+      "path": "/es/entity/lorenzo-musetti-ya-tilda-de-leyenda-a-carlos-alcaraz-ha-sido-el-mejor-jugador-de/"
     },
     {
-      "id": "moving-cluster-españa-manchester + united",
-      "title": "El Manchester United ofrece señales de vida en Old Trafford",
-      "brief": "El Manchester United ofrece señales de vida en Old Trafford.",
+      "id": "moving-cluster-españa-serbia + candidato",
+      "title": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia, según las primeras proyecciones",
+      "brief": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia, según las primeras proyecciones.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC",
+        "El País",
+        "elDiario.es"
+      ],
+      "images": [
+        "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/27/1522109557-k2WE-U401077243300R2E-1200x840@diario_abc.jpg",
+        "https://imagenes.elpais.com/resizer/v2/GQOR4O46NJMB3I57ZL6J2FF5FA.jpg?auth=d59b5ae44bb4774f91c7ef742153dc23ab1ba16def32160db7b56820578c26c0",
+        "https://static.eldiario.es/clip/9861741e-af4b-43cf-a637-13b123b4750d_facebook-aspect-ratio-1200-675_default_0_x1113y401.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "El candidato del movimiento estudiantil vence con claridad en las elecciones presidenciales de Serbia, según las primeras proyecciones",
+          "source": "ABC",
+          "publishedAt": "2026-12-27T20:51:06.000Z",
+          "sourceUrl": "https://www.abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/27/1522109557-k2WE-U401077243300R2E-1200x840@diario_abc.jpg"
+        },
+        {
+          "title": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia, según las primeras proyecciones",
+          "source": "El País",
+          "publishedAt": "2026-12-27T20:40:28.000Z",
+          "sourceUrl": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GQOR4O46NJMB3I57ZL6J2FF5FA.jpg?auth=d59b5ae44bb4774f91c7ef742153dc23ab1ba16def32160db7b56820578c26c0"
+        },
+        {
+          "title": "El candidato de los estudiantes también arrasa en las presidenciales de Serbia, según las proyecciones",
+          "source": "elDiario.es",
+          "publishedAt": "2026-12-27T20:19:38.000Z",
+          "sourceUrl": "https://www.eldiario.es/internacional/candidato-estudiantes-arrasa-presidenciales-serbia-proyecciones_1_13760943.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.eldiario.es/clip/9861741e-af4b-43cf-a637-13b123b4750d_facebook-aspect-ratio-1200-675_default_0_x1113y401.jpg"
+        }
+      ],
+      "path": "/es/entity/el-candidato-de-la-lista-estudiantil-arrasa-en-las-presidenciales-de-serbia-segu/"
+    },
+    {
+      "id": "moving-cluster-españa-motogp + diogo",
+      "title": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
+      "brief": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Objective",
+        "Diario de Sevilla",
+        "El País"
+      ],
+      "images": [
+        "https://theobjective.com/wp-content/uploads/2026/12/diogo-moreira-lee-gratis.jpg",
+        "https://static.grupojoly.com/clip/7153662f-2241-47cd-937b-f06fa4d8c1df_source-aspect-ratio_default_0.jpg",
+        "https://imagenes.elpais.com/resizer/v2/NM46GKRSVFJNJOJENUBHXTBZZQ.jpg?auth=b1ecc8b1f359c55a0ea27d4a48f9de2c643f3f9c2495cbe6522265b09680c495"
+      ],
+      "evidence": [
+        {
+          "title": "Denuncian al piloto de MotoGP Diogo Moreira por conducir ebrio y provocar un accidente",
+          "source": "The Objective",
+          "publishedAt": "2026-12-27T20:45:37.000Z",
+          "sourceUrl": "https://theobjective.com/deportes/2026-12-27/accidente-alcoholemia-diogo-moreira-honda/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/diogo-moreira-lee-gratis.jpg"
+        },
+        {
+          "title": "Diogo Moreira, piloto de MotoGP, denunciado por conducir ebrio y chocar con varios coches en Lérida",
+          "source": "Diario de Sevilla",
+          "publishedAt": "2026-12-27T20:03:46.000Z",
+          "sourceUrl": "https://www.diariodesevilla.es/deportes/diogo-moreira-piloto-denunciado-chocar-coches-borracho_0_2008828515.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.grupojoly.com/clip/7153662f-2241-47cd-937b-f06fa4d8c1df_source-aspect-ratio_default_0.jpg"
+        },
+        {
+          "title": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
+          "source": "El País",
+          "publishedAt": "2026-12-27T18:01:35.000Z",
+          "sourceUrl": "https://elpais.com/espana/catalunya/2026-12-27/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multiple-por-ir-ebrio.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/NM46GKRSVFJNJOJENUBHXTBZZQ.jpg?auth=b1ecc8b1f359c55a0ea27d4a48f9de2c643f3f9c2495cbe6522265b09680c495"
+        }
+      ],
+      "path": "/es/entity/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multipl/"
+    },
+    {
+      "id": "now-cluster-españa-porque + hacer",
+      "title": "Cameron: \"DiCaprio no quería hacer 'Titanic' porque pensaba que no era lo bastante difícil\"",
+      "brief": "Cameron: \"DiCaprio no quería hacer 'Titanic' porque pensaba que no era lo bastante difícil\".",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 16,
@@ -350,170 +560,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "La Razón",
-        "El País"
+        "20minutos",
+        "La Vanguardia"
       ],
       "images": [
-        "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/8D01C45B-F898-499A-818E-E874AAC3190F/96.jpg?crop=2286,1286,x0,y160&width=1200&height=675&optimize=low&format=webply",
-        "https://imagenes.elpais.com/resizer/v2/CZA2U5HKGNPAJKG5PTW3AH467Y.jpg?auth=ed086625c779540f45999f358b06e4da75eca2306c1a311c2a02c2e13e917851"
+        "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/11/6a2a88fbdd1414-70572506.jpeg",
+        "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/07/03/68665d7b5f7e2.jpeg"
       ],
       "evidence": [
         {
-          "title": "El Manchester United comienza a ver la luz",
-          "source": "La Razón",
-          "publishedAt": "2026-12-27T20:14:39.000Z",
-          "sourceUrl": "https://www.larazon.es/deportes/futbol/manchester-united-comienza-ver-luz_202612276b3171a7a7447d0a78cbe2b7.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/27/8D01C45B-F898-499A-818E-E874AAC3190F/96.jpg?crop=2286,1286,x0,y160&width=1200&height=675&optimize=low&format=webply"
+          "title": "Cameron: \"DiCaprio no quería hacer 'Titanic' porque pensaba que no era lo bastante difícil\"",
+          "source": "20minutos",
+          "publishedAt": "2026-12-27T21:43:30.000Z",
+          "sourceUrl": "https://www.20minutos.es/cinemania/noticias/james-cameron-dicaprio-no-queria-hacer-titanic-porque-pensaba-que-no-era-bastante-dificil_7078139_0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/11/6a2a88fbdd1414-70572506.jpeg"
         },
         {
-          "title": "El Manchester United ofrece señales de vida en Old Trafford",
-          "source": "El País",
-          "publishedAt": "2026-12-27T18:58:56.000Z",
-          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-27/el-manchester-united-ofrece-senales-de-vida-en-old-trafford.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/CZA2U5HKGNPAJKG5PTW3AH467Y.jpg?auth=ed086625c779540f45999f358b06e4da75eca2306c1a311c2a02c2e13e917851"
+          "title": "Cameron: “DiCaprio no quería hacer Titanic porque pensaba que no era lo bastante difícil”",
+          "source": "La Vanguardia",
+          "publishedAt": "2026-12-27T20:56:06.000Z",
+          "sourceUrl": "https://www.lavanguardia.com/cultura/20261227/11717799/cameron-dicaprio-queria-titanic-pensaba-dificil.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2025/07/03/68665d7b5f7e2.jpeg"
         }
       ],
-      "path": "/es/entity/el-manchester-united-ofrece-senales-de-vida-en-old-trafford/"
-    },
-    {
-      "id": "moving-cluster-españa-reflotar + embarcacion",
-      "title": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
-      "brief": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC",
-        "El País"
-      ],
-      "images": [
-        "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1522102541-koHC-U401076932404jBH-1200x840@diario_abc.jpg",
-        "https://imagenes.elpais.com/resizer/v2/CJTDDBVA6NFLHCM35PJ6NLGCYI.jpg?auth=d26835428288a40636007027cdb5c7005945b7cf7753208250c98281959be0cc"
-      ],
-      "evidence": [
-        {
-          "title": "Suspendidas las labores para reflotar la embarcación encallada en Lanzarote",
-          "source": "ABC",
-          "publishedAt": "2026-12-27T20:02:12.000Z",
-          "sourceUrl": "https://www.abc.es/espana/canarias/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-tras-20261227210129-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1522102541-koHC-U401076932404jBH-1200x840@diario_abc.jpg"
-        },
-        {
-          "title": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
-          "source": "El País",
-          "publishedAt": "2026-12-27T18:34:40.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/CJTDDBVA6NFLHCM35PJ6NLGCYI.jpg?auth=d26835428288a40636007027cdb5c7005945b7cf7753208250c98281959be0cc"
-        }
-      ],
-      "path": "/es/entity/los-equipos-de-emergencia-no-logran-reflotar-la-embarcacion-de-recreo-encallada/"
-    },
-    {
-      "id": "moving-cluster-españa-prision + libertad",
-      "title": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión",
-      "brief": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Objective",
-        "El Mundo"
-      ],
-      "images": [
-        "https://theobjective.com/theobjective.com/wp-content/uploads/2023/04/anboto-1.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983928073154.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El exjefe de logística de ETA Ignacio Esparza queda en libertad tras 22 años de prisión",
-          "source": "The Objective",
-          "publishedAt": "2026-12-27T19:25:27.000Z",
-          "sourceUrl": "https://theobjective.com/espana/2026-12-27/exjefe-logistica-eta-ignacio-esparza-libertad/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2023/04/anboto-1.jpg"
-        },
-        {
-          "title": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-27T17:33:41.000Z",
-          "sourceUrl": "https://www.elmundo.es/pais-vasco/2026/12/27/6b314b1afdddffd76e8b458f.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983928073154.jpg"
-        }
-      ],
-      "path": "/es/entity/el-ex-jefe-del-aparato-logistico-de-eta-inaki-esparza-luri-en-libertad-tras-22-a/"
-    },
-    {
-      "id": "fading-cluster-españa-sanidad + retira",
-      "title": "Sanidad retira unos vapeadores tras la intoxicación de cinco jóvenes en Logroño",
-      "brief": "Sanidad retira unos vapeadores tras la intoxicación de cinco jóvenes en Logroño.",
-      "whyItMatters": "",
-      "verdict": "Si no vuelve a aparecer, sale de portada.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El Mundo"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/27/vaper-1-kPcB-U401075461498lzC-1200x840@El%20Correo.jpg",
-        "https://e01-phantom-elmundo.uecdn.es/0db4cef3ea570e4036c82836b571ee44/crop/0x350/3072x2398/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983713654033.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Sanidad retira unos vapeadores tras la intoxicación de cinco jóvenes en Logroño",
-          "source": "El Correo",
-          "publishedAt": "2026-12-27T17:27:00.000Z",
-          "sourceUrl": "https://www.elcorreo.com/sociedad/sanidad-retira-vapeadores-tras-intoxicacion-cinco-jovenes-20261227182700-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/27/vaper-1-kPcB-U401075461498lzC-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-27T11:40:14.000Z",
-          "sourceUrl": "https://www.elmundo.es/salud/2026/12/27/6b30f91ce9cf4afe6b8b456d.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/0db4cef3ea570e4036c82836b571ee44/crop/0x350/3072x2398/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983713654033.jpg"
-        }
-      ],
-      "path": "/es/entity/sanidad-retira-unos-vapeadores-tras-la-intoxicacion-de-cinco-jovenes-en-logrono/"
+      "path": "/es/entity/cameron-dicaprio-no-queria-hacer-titanic-porque-pensaba-que-no-era-lo-bastante-d/"
     },
     {
       "id": "fading-cluster-españa-lucia + etxebarria",
@@ -527,7 +597,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 52,
@@ -562,18 +632,18 @@
       "path": "/es/entity/silvia-intxaurrondo-y-lucia-etxebarria-chocan-por-el-euskera-en-el-franquismo-en/"
     },
     {
-      "id": "fading-cluster-españa-tres + durante",
-      "title": "Secuestran durante tres horas el canal oficial de la Ertzaintza y Cyberzaintza en Telegram para colar una estafa",
-      "brief": "Secuestran durante tres horas el canal oficial de la Ertzaintza y Cyberzaintza en Telegram para colar una estafa.",
+      "id": "fading-cluster-españa-feijoo + reconsideren",
+      "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+      "brief": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\".",
       "whyItMatters": "",
       "verdict": "Si no vuelve a aparecer, sale de portada.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -582,32 +652,33 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El Diario Vasco"
+        "El País",
+        "El Mundo"
       ],
       "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/27/telegram-seguridad-kFxH-U401072155535BnG-1200x840@Diario%20Vasco.jpg"
+        "https://imagenes.elpais.com/resizer/v2/CZ7DGJ36KBEYBIJA4IFWPGMDXA.jpg?auth=85a928f547647bdff23326c421b08cdf48e38ec4401e138e982943f69a5eab08",
+        "https://e01-phantom-elmundo.uecdn.es/608943f2ab621e857abcbc0b4baf5d09/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983694846941.jpg"
       ],
       "evidence": [
         {
-          "title": "Acceden al Telegram del Departamento vasco de Seguridad para publicar una estafa",
-          "source": "El Correo",
-          "publishedAt": "2026-12-27T12:11:17.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/acceden-telegram-departamento-vasco-seguridad-publicar-estafa-20261227130439-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+          "source": "El País",
+          "publishedAt": "2026-12-27T11:41:58.000Z",
+          "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/CZ7DGJ36KBEYBIJA4IFWPGMDXA.jpg?auth=85a928f547647bdff23326c421b08cdf48e38ec4401e138e982943f69a5eab08"
         },
         {
-          "title": "Secuestran durante tres horas el canal oficial de la Ertzaintza y Cyberzaintza en Telegram para colar una estafa",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-27T11:39:01.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/secuestran-tres-horas-canal-oficial-ertzaintza-cyberzaintza-telegram-20261227123726-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/27/telegram-seguridad-kFxH-U401072155535BnG-1200x840@Diario%20Vasco.jpg"
+          "title": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-27T11:06:05.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/608943f2ab621e857abcbc0b4baf5d09/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/27/17983694846941.jpg"
         }
       ],
-      "path": "/es/entity/secuestran-durante-tres-horas-el-canal-oficial-de-la-ertzaintza-y-cyberzaintza-e/"
+      "path": "/es/entity/feijoo-pide-a-los-partidos-que-no-asistiran-a-la-ronda-de-contactos-con-el-rey-q/"
     },
     {
-      "id": "fading-cluster-españa-grupo + naciones",
+      "id": "fading-cluster-españa-hacer + bildu",
       "title": "EH Bildu, ERC y BNG constituyen en el Senado el grupo conjunto 'Naciones por la Soberanía' para hacer frente al Gobierno de PP y Vox",
       "brief": "EH Bildu, ERC y BNG constituyen en el Senado el grupo conjunto 'Naciones por la Soberanía' para hacer frente al Gobierno de PP y Vox.",
       "whyItMatters": "",
@@ -618,7 +689,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -651,6 +722,51 @@
         }
       ],
       "path": "/es/entity/eh-bildu-erc-y-bng-constituyen-en-el-senado-el-grupo-conjunto-naciones-por-la-so/"
+    },
+    {
+      "id": "fading-cluster-españa-tres + durante",
+      "title": "Secuestran durante tres horas el canal oficial de la Ertzaintza y Cyberzaintza en Telegram para colar una estafa",
+      "brief": "Secuestran durante tres horas el canal oficial de la Ertzaintza y Cyberzaintza en Telegram para colar una estafa.",
+      "whyItMatters": "",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "10h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 46,
+      "alertTriggers": [
+        "Cruza varias fuentes"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/27/telegram-seguridad-kFxH-U401072155535BnG-1200x840@Diario%20Vasco.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Acceden al Telegram del Departamento vasco de Seguridad para publicar una estafa",
+          "source": "El Correo",
+          "publishedAt": "2026-12-27T12:11:17.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/acceden-telegram-departamento-vasco-seguridad-publicar-estafa-20261227130439-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Secuestran durante tres horas el canal oficial de la Ertzaintza y Cyberzaintza en Telegram para colar una estafa",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-27T11:39:01.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/secuestran-tres-horas-canal-oficial-ertzaintza-cyberzaintza-telegram-20261227123726-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/27/telegram-seguridad-kFxH-U401072155535BnG-1200x840@Diario%20Vasco.jpg"
+        }
+      ],
+      "path": "/es/entity/secuestran-durante-tres-horas-el-canal-oficial-de-la-ertzaintza-y-cyberzaintza-e/"
     }
   ]
 }
