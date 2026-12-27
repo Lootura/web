@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-27T17:00:51.680Z",
+  "updatedAt": "2026-12-27T18:00:50.064Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "896,331 links analyzed",
-  "dayScanLabel": "7,739 links scanned in 24h",
+  "ambientPulseLabel": "897,101 links analyzed",
+  "dayScanLabel": "7,726 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,7 +17,7 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-trump + cuba",
+    "id": "now-cluster-united states-cuba + trump",
     "title": "Cuba is watching the skies for the US military, but does Trump have an endgame?",
     "brief": "Cuba is watching the skies for the US military, but does Trump have an endgame?",
     "whyItMatters": "",
@@ -25,10 +25,10 @@
     "mode": "now",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 32,
-    "sourceCount": 6,
-    "itemCount": 7,
-    "freshness": "fresh now",
+    "strength": 29,
+    "sourceCount": 5,
+    "itemCount": 6,
+    "freshness": "1h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -43,7 +43,7 @@
       "NBC News Politics",
       "NPR Politics",
       "CBS News",
-      "NBC News"
+      "The New York Times World"
     ],
     "images": [
       "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-warship-cuba.jpg",
@@ -93,7 +93,7 @@
   },
   "signals": [
     {
-      "id": "now-cluster-united states-trump + cuba",
+      "id": "now-cluster-united states-cuba + trump",
       "title": "Cuba is watching the skies for the US military, but does Trump have an endgame?",
       "brief": "Cuba is watching the skies for the US military, but does Trump have an endgame?",
       "whyItMatters": "",
@@ -101,10 +101,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 32,
-      "sourceCount": 6,
-      "itemCount": 7,
-      "freshness": "fresh now",
+      "strength": 29,
+      "sourceCount": 5,
+      "itemCount": 6,
+      "freshness": "1h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -119,7 +119,7 @@
         "NBC News Politics",
         "NPR Politics",
         "CBS News",
-        "NBC News"
+        "The New York Times World"
       ],
       "images": [
         "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-warship-cuba.jpg",
@@ -168,7 +168,64 @@
       "path": "/us/entity/cuba-is-watching-the-skies-for-the-us-military-but-does-trump-have-an-endgame/"
     },
     {
-      "id": "now-cluster-united states-least + ahead",
+      "id": "now-cluster-united states-cuba + tensions",
+      "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+      "brief": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "ABC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-05-15T202038Z_1101343805_RC2YP7AG340E_RTRMADP_3_USA-CUBA-1024x683.jpg",
+        "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/ad21f555-5fed-4dc9-ac29-c11f0c233ebd/thumbnail/1200x630/677daa016f045aa53919d6f9cd29afb2/cbsn-fusion-tensions-between-us-cuba-continue-to-rise-thumbnail.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-27T17:19:05.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-05-15T202038Z_1101343805_RC2YP7AG340E_RTRMADP_3_USA-CUBA-1024x683.jpg"
+        },
+        {
+          "title": "US Navy warship spotted near Cuba amid mounting tensions",
+          "source": "ABC News",
+          "publishedAt": "2026-12-27T16:39:40.000Z",
+          "sourceUrl": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600"
+        },
+        {
+          "title": "Tensions between U.S., Cuba continue to rise",
+          "source": "CBS News",
+          "publishedAt": "2026-12-27T01:49:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/tensions-between-us-cuba-continue-to-rise/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/ad21f555-5fed-4dc9-ac29-c11f0c233ebd/thumbnail/1200x630/677daa016f045aa53919d6f9cd29afb2/cbsn-fusion-tensions-between-us-cuba-continue-to-rise-thumbnail.jpg"
+        }
+      ],
+      "path": "/us/entity/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers/"
+    },
+    {
+      "id": "now-cluster-united states-least + killed",
       "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
       "brief": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon.",
       "whyItMatters": "",
@@ -179,7 +236,7 @@
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -225,74 +282,18 @@
       "path": "/us/entity/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakola-s-concert-in-camer/"
     },
     {
-      "id": "moving-cluster-united states-government + against",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "brief": "Israeli protest against new government turns violent as Eisenkot warns against incitement.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "1h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 79,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Oregon Public Broadcasting",
-        "The New York Times World"
-      ],
-      "images": [
-        "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/653JH26TGZJX3IITFAPODV7NZQ.png?auth=92ade8d743e10864bb3a01b75b6136daf50fd0f05387fcfad5d92e1472c41b4f&smart=true&width=5616&height=3744",
-        "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-          "source": "Oregon Public Broadcasting",
-          "publishedAt": "2026-12-27T15:56:00.000Z",
-          "sourceUrl": "https://www.opb.org/article/2026/12/27/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/653JH26TGZJX3IITFAPODV7NZQ.png?auth=92ade8d743e10864bb3a01b75b6136daf50fd0f05387fcfad5d92e1472c41b4f&smart=true&width=5616&height=3744"
-        },
-        {
-          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-27T15:36:35.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-27T07:17:21.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-i/"
-    },
-    {
       "id": "now-cluster-united states-russian + attacks",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "brief": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions.",
+      "title": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
+      "brief": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -306,7 +307,8 @@
         "CBS News"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T145931Z_637031319_RC2EGPAPZSVT_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T145931Z_637031319_RC2EGPAPZSVT_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
       ],
       "evidence": [
         {
@@ -317,28 +319,28 @@
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T145931Z_637031319_RC2EGPAPZSVT_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg"
         },
         {
-          "title": "Russian attacks kill 10 in Ukraine",
+          "title": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
           "source": "CBS News",
           "publishedAt": "2026-12-27T15:43:21.000Z",
           "sourceUrl": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/55fdac03-f2a7-440f-b271-53d5f3cd616c/thumbnail/1200x630/80b4aa9a65897702db1ffebf5b0cb6e6/gettyimages-2310865760.jpg"
         }
       ],
-      "path": "/us/entity/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and/"
+      "path": "/us/entity/russian-attacks-kill-10-in-ukraine-amid-drone-incursions-and-crashes-in-neighbor/"
     },
     {
-      "id": "now-cluster-united states-serbia + presidential",
+      "id": "moving-cluster-united states-serbia + presidential",
       "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
       "brief": "Serbia votes in presidential election as students remove parts of Vucic's power structure.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -352,7 +354,7 @@
         "NPR World"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T132642Z_18750694_RC28GPA7BMDT_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T132642Z_18750694_RC28GPA7BMDT_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1200x800.jpg",
         "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg"
       ],
       "evidence": [
@@ -361,7 +363,7 @@
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-27T16:10:01.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T132642Z_18750694_RC28GPA7BMDT_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg"
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T132642Z_18750694_RC28GPA7BMDT_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1200x800.jpg"
         },
         {
           "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -374,7 +376,7 @@
       "path": "/us/entity/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucic-s-power/"
     },
     {
-      "id": "moving-cluster-united states-2027 + ahead",
+      "id": "moving-cluster-united states-2027 + warn",
       "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline",
       "brief": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline.",
       "whyItMatters": "",
@@ -382,13 +384,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -428,13 +430,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -475,10 +477,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
