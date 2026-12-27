@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-27T10:00:51.137Z",
+  "updatedAt": "2026-12-27T11:00:48.809Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "890,930 links analyzed",
-  "dayScanLabel": "7,818 links scanned in 24h",
+  "ambientPulseLabel": "891,700 links analyzed",
+  "dayScanLabel": "7,805 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,24 +19,80 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-christmas + ceasefire",
-      "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
-      "brief": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends.",
+      "id": "now-cluster-united states-trump + against",
+      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+      "brief": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "CBS News",
+        "NBC News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-27T10:23:45.910Z",
+          "sourceUrl": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg"
+        },
+        {
+          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+          "source": "CBS News",
+          "publishedAt": "2026-12-27T01:31:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg"
+        },
+        {
+          "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+          "source": "NBC News",
+          "publishedAt": "2026-12-26T23:41:02.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg"
+        }
+      ],
+      "path": "/us/entity/lawmakers-warn-trump-against-military-action-in-cuba-as-u-s-flexes-muscle/"
+    },
+    {
+      "id": "now-cluster-united states-christmas + ends",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "brief": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "cooling",
+      "stateLabel": "Cooling",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
@@ -63,102 +119,10 @@
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1200x800.jpg"
         }
       ],
-      "path": "/us/entity/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/"
+      "path": "/us/entity/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/"
     },
     {
-      "id": "now-cluster-united states-trump + against",
-      "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
-      "brief": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 6,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "9h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "NBC News"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
-          "source": "CBS News",
-          "publishedAt": "2026-12-27T01:31:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg"
-        },
-        {
-          "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-          "source": "NBC News",
-          "publishedAt": "2026-12-26T23:41:02.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg"
-        }
-      ],
-      "path": "/us/entity/u-s-lawmakers-warn-trump-administration-not-to-conduct-military-operation-agains/"
-    },
-    {
-      "id": "now-cluster-united states-christmas + more",
-      "title": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East",
-      "brief": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "11h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NPR",
-        "NBC News"
-      ],
-      "images": [
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261226-airport-storm-ch-0918-5e4aa3.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-          "source": "NPR",
-          "publishedAt": "2026-12-26T23:30:51.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg"
-        },
-        {
-          "title": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East",
-          "source": "NBC News",
-          "publishedAt": "2026-12-26T16:53:08.799Z",
-          "sourceUrl": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261226-airport-storm-ch-0918-5e4aa3.jpg"
-        }
-      ],
-      "path": "/us/entity/more-storms-threaten-post-christmas-travel-with-50-million-under-flood-alerts-in/"
-    },
-    {
-      "id": "now-cluster-united states-christmas + killed",
+      "id": "now-cluster-united states-christmas + weekend",
       "title": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
       "brief": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say.",
       "whyItMatters": "",
@@ -169,7 +133,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "13h fresh",
+      "freshness": "14h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 44,
