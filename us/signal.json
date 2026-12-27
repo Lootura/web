@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-27T06:00:50.595Z",
+  "updatedAt": "2026-12-27T07:00:48.401Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "887,810 links analyzed",
-  "dayScanLabel": "7,818 links scanned in 24h",
+  "ambientPulseLabel": "888,592 links analyzed",
+  "dayScanLabel": "7,827 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -30,7 +30,7 @@
       "strength": 16,
       "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 98,
@@ -91,15 +91,15 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 90,
+      "alertScore": 80,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -158,10 +158,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 73,
@@ -206,101 +206,7 @@
       "path": "/us/entity/u-s-lawmakers-warn-trump-administration-not-to-conduct-military-operation-agains/"
     },
     {
-      "id": "now-cluster-united states-hezbollah + chief",
-      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-      "brief": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Fox News",
-        "CBS News"
-      ],
-      "images": [
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-          "source": "Fox News",
-          "publishedAt": "2026-12-27T02:42:33.000Z",
-          "sourceUrl": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg"
-        },
-        {
-          "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
-          "source": "CBS News",
-          "publishedAt": "2026-12-26T22:32:03.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
-        }
-      ],
-      "path": "/us/entity/israeli-military-targets-hezbollah-s-chief-of-staff-in-major-strike-south-of-bei/"
-    },
-    {
-      "id": "moving-cluster-united states-take + north",
-      "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
-      "brief": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Fox News",
-        "The Guardian US"
-      ],
-      "images": [
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/joe-burrow-bengals-colts-nfl-game.jpg",
-        "https://i.guim.co.uk/img/media/0182e472906b7777c2b7c9c0d6963ea3d5578491/508_0_5013_4014/master/5013.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0804a92676c7d8e72cbe45f4fcff5235"
-      ],
-      "evidence": [
-        {
-          "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
-          "source": "Fox News",
-          "publishedAt": "2026-12-27T01:25:10.000Z",
-          "sourceUrl": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/joe-burrow-bengals-colts-nfl-game.jpg"
-        },
-        {
-          "title": "Joe Burrow throws four TDs as Bengals rout Colts to close in on AFC North title",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-27T00:57:54.000Z",
-          "sourceUrl": "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/0182e472906b7777c2b7c9c0d6963ea3d5578491/508_0_5013_4014/master/5013.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0804a92676c7d8e72cbe45f4fcff5235"
-        }
-      ],
-      "path": "/us/entity/bengals-steamroll-the-colts-and-take-control-of-afc-north-while-joe-burrow-throw/"
-    },
-    {
-      "id": "moving-cluster-united states-christmas + travel",
+      "id": "moving-cluster-united states-christmas + post",
       "title": "Nor'easter could disrupt travel as millions head home after Christmas",
       "brief": "Nor'easter could disrupt travel as millions head home after Christmas.",
       "whyItMatters": "",
@@ -311,7 +217,7 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -347,6 +253,53 @@
       "path": "/us/entity/nor-easter-could-disrupt-travel-as-millions-head-home-after-christmas/"
     },
     {
+      "id": "now-cluster-united states-hezbollah + chief",
+      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+      "brief": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "4h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 60,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "Fox News",
+        "CBS News"
+      ],
+      "images": [
+        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "source": "Fox News",
+          "publishedAt": "2026-12-27T02:42:33.000Z",
+          "sourceUrl": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg"
+        },
+        {
+          "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
+          "source": "CBS News",
+          "publishedAt": "2026-12-26T22:32:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg"
+        }
+      ],
+      "path": "/us/entity/israeli-military-targets-hezbollah-s-chief-of-staff-in-major-strike-south-of-bei/"
+    },
+    {
       "id": "now-cluster-united states-chief + police",
       "title": "Burns police officer on leave after fatal shooting, police chief says video of incident exists",
       "brief": "Burns police officer on leave after fatal shooting, police chief says video of incident exists.",
@@ -355,10 +308,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 60,
@@ -402,10 +355,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 60,
