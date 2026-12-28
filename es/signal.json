@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-28T19:00:51.024Z",
+  "updatedAt": "2026-12-28T20:00:52.364Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "573.624 enlaces analizados",
-  "dayScanLabel": "4.206 enlaces escaneados en 24h",
+  "ambientPulseLabel": "574.046 enlaces analizados",
+  "dayScanLabel": "4.208 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,41 +16,131 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-españa-cuba + ataque",
+    "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+    "brief": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse.",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Caliente",
+    "strength": 37,
+    "sourceCount": 5,
+    "itemCount": 17,
+    "freshness": "fresca ahora",
+    "alertLevel": "hot",
+    "alertLabel": "Alerta caliente",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": true,
+    "sources": [
+      "Heraldo de Aragón",
+      "Cinco Días",
+      "El Diario Vasco",
+      "El País",
+      "El Mundo"
+    ],
+    "images": [
+      "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32bf0343bf83-80311908.jpeg",
+      "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
+      "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1522140590-k6HH-U401091787423m6H-1200x840@Diario%20Vasco.jpg",
+      "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1521931870-ksgH-U40109108159590B-1200x840@Diario%20Vasco.JPG"
+    ],
+    "evidence": [
+      {
+        "title": "El nuevo Congreso demócrata anuncia una resolución de poderes de guerra para impedir nuevos ataques a Cuba",
+        "source": "Heraldo de Aragón",
+        "publishedAt": "2026-12-28T20:00:25.000Z",
+        "sourceUrl": "https://www.heraldo.es/noticias/internacional/2026/12/28/nuevo-congreso-democrata-anuncia-una-resolucion-poderes-guerra-para-impedir-nuevos-ataques-cuba-2080532.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32bf0343bf83-80311908.jpeg"
+      },
+      {
+        "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+        "source": "Cinco Días",
+        "publishedAt": "2026-12-28T19:57:31.000Z",
+        "sourceUrl": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
+      },
+      {
+        "title": "Cientos de personas se manifiestan en San Sebastián contra el ataque de Estados Unidos a Cuba",
+        "source": "El Diario Vasco",
+        "publishedAt": "2026-12-28T18:41:27.000Z",
+        "sourceUrl": "https://www.diariovasco.com/politica/cientos-personas-manifiestan-san-sebastian-ataque-estados-20261228194127-nt.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1522140590-k6HH-U401091787423m6H-1200x840@Diario%20Vasco.jpg"
+      },
+      {
+        "title": "Pradales condena el ataque de Estados Unidos a Cuba y reclama el retorno a la vía diplomática",
+        "source": "El Diario Vasco",
+        "publishedAt": "2026-12-28T17:53:00.000Z",
+        "sourceUrl": "https://www.diariovasco.com/politica/lehendakari-condena-ataque-estados-unidos-cuba-reclama-20261228185300-nt.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1521931870-ksgH-U40109108159590B-1200x840@Diario%20Vasco.JPG"
+      },
+      {
+        "title": "Trump ataca Cuba: así es la reconstrucción visual del bombardeo a la isla mientras la mayoría dormía",
+        "source": "El País",
+        "publishedAt": "2026-12-28T16:59:01.000Z",
+        "sourceUrl": "https://elpais.com/videos/2026-12-28/trump-ataca-cuba-asi-es-la-reconstruccion-visual-del-bombardeo-a-la-isla-mientras-la-mayoria-dormia.html?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      }
+    ],
+    "path": "/es/entity/ataque-de-ee-uu-a-cuba-en-vivo-trump-no-descarta-nuevos-ataques-en-cuba-y-diaz-c/"
+  },
   "signals": [
     {
-      "id": "now-cluster-españa-cuba + contra",
-      "title": "Así ha sido la operación limitada contra un adversario sin capacidad de respuesta: el cazabombardero F-35 y las 32 bombas que han sido suficientes",
-      "brief": "Así ha sido la operación limitada contra un adversario sin capacidad de respuesta: el cazabombardero F-35 y las 32 bombas que han sido suficientes.",
+      "id": "now-cluster-españa-cuba + ataque",
+      "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+      "brief": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 33,
-      "sourceCount": 3,
+      "stateLabel": "Caliente",
+      "strength": 37,
+      "sourceCount": 5,
       "itemCount": 17,
       "freshness": "fresca ahora",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
+      "alertLevel": "hot",
+      "alertLabel": "Alerta caliente",
       "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
         "Sigue activo"
       ],
-      "isHotNews": false,
+      "isHotNews": true,
       "sources": [
+        "Heraldo de Aragón",
+        "Cinco Días",
         "El Diario Vasco",
         "El País",
         "El Mundo"
       ],
       "images": [
+        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32bf0343bf83-80311908.jpeg",
+        "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
         "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1522140590-k6HH-U401091787423m6H-1200x840@Diario%20Vasco.jpg",
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1521931870-ksgH-U40109108159590B-1200x840@Diario%20Vasco.JPG",
-        "https://imagenes.elpais.com/resizer/v2/W7EU5366XBH53F3A22GEKPRXFU.jpg?auth=710b02e07021615d34063a19be2601fffddfc7e7f701c74edb8384c12fde6260&width=1200"
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1521931870-ksgH-U40109108159590B-1200x840@Diario%20Vasco.JPG"
       ],
       "evidence": [
+        {
+          "title": "El nuevo Congreso demócrata anuncia una resolución de poderes de guerra para impedir nuevos ataques a Cuba",
+          "source": "Heraldo de Aragón",
+          "publishedAt": "2026-12-28T20:00:25.000Z",
+          "sourceUrl": "https://www.heraldo.es/noticias/internacional/2026/12/28/nuevo-congreso-democrata-anuncia-una-resolucion-poderes-guerra-para-impedir-nuevos-ataques-cuba-2080532.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b32bf0343bf83-80311908.jpeg"
+        },
+        {
+          "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+          "source": "Cinco Días",
+          "publishedAt": "2026-12-28T19:57:31.000Z",
+          "sourceUrl": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
+        },
         {
           "title": "Cientos de personas se manifiestan en San Sebastián contra el ataque de Estados Unidos a Cuba",
           "source": "El Diario Vasco",
@@ -71,40 +161,26 @@
           "publishedAt": "2026-12-28T16:59:01.000Z",
           "sourceUrl": "https://elpais.com/videos/2026-12-28/trump-ataca-cuba-asi-es-la-reconstruccion-visual-del-bombardeo-a-la-isla-mientras-la-mayoria-dormia.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
-          "source": "El País",
-          "publishedAt": "2026-12-28T16:19:26.000Z",
-          "sourceUrl": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
-          "source": "El País",
-          "publishedAt": "2026-12-28T15:51:10.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
         }
       ],
-      "path": "/es/entity/asi-ha-sido-la-operacion-limitada-contra-un-adversario-sin-capacidad-de-respuest/"
+      "path": "/es/entity/ataque-de-ee-uu-a-cuba-en-vivo-trump-no-descarta-nuevos-ataques-en-cuba-y-diaz-c/"
     },
     {
-      "id": "now-cluster-españa-audiencia + nacional",
-      "title": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
-      "brief": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE.",
+      "id": "now-cluster-españa-ante + 2027",
+      "title": "Alcaraz tropieza en la exhibición de Arabia Saudí ante un Musetti que amenaza para 2027",
+      "brief": "Alcaraz tropieza en la exhibición de Arabia Saudí ante un Musetti que amenaza para 2027.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 9,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -115,26 +191,72 @@
         "El País"
       ],
       "images": [
-        "https://e01-phantom-elmundo.uecdn.es/455474835a34115a8fa6a9bf9079bc1f/resize/1200/f/webp/assets/multimedia/imagenes/2024/07/17/17212126583270.jpg",
-        "https://imagenes.elpais.com/resizer/v2/KX3MS7TWGBINDPU3ANDBWFLXPU.jpg?auth=f922109d571e649666b863559734c6a6af576d6838f46de0eb33e988eaac637b"
+        "https://e01-phantom-elmundo.uecdn.es/8c2eb3c5c6ded1bebb207e55f8f7be29/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/28/17984842231217.jpg",
+        "https://imagenes.elpais.com/resizer/v2/NMACAN4VWRKGRG3L4IWAN5TOB4.jpg?auth=649befb0cb7b7b213b73251fdbb1b79b1d0c7f146114772cac2f01c92ea3fa2c"
       ],
       "evidence": [
         {
-          "title": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
+          "title": "Alcaraz tropieza en la exhibición de Arabia Saudí ante un Musetti que amenaza para 2027",
           "source": "El Mundo",
-          "publishedAt": "2026-12-28T15:26:34.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/28/6b32751421efa01f028b457e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e01-phantom-elmundo.uecdn.es/455474835a34115a8fa6a9bf9079bc1f/resize/1200/f/webp/assets/multimedia/imagenes/2024/07/17/17212126583270.jpg"
+          "publishedAt": "2026-12-28T18:57:50.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/tenis/2026/12/28/6b32b0d2e4d4d895228b4596.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/8c2eb3c5c6ded1bebb207e55f8f7be29/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/28/17984842231217.jpg"
         },
         {
-          "title": "La Audiencia Nacional avala investigar a Zarrías por poner su empresa al servicio de la trama de Leire Díez",
+          "title": "Carlos Alcaraz - Lorenzo Musetti, en directo, el partido del Six Kings Slams | Musetti elimina a Alcaraz en dos sets",
           "source": "El País",
-          "publishedAt": "2026-12-28T14:44:23.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-28/la-audiencia-nacional-avala-investigar-a-zarrias-por-poner-su-empresa-al-servicio-de-la-trama-de-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/KX3MS7TWGBINDPU3ANDBWFLXPU.jpg?auth=f922109d571e649666b863559734c6a6af576d6838f46de0eb33e988eaac637b"
+          "publishedAt": "2026-12-28T18:43:19.000Z",
+          "sourceUrl": "https://elpais.com/deportes/tenis/2026-12-28/carlos-alcaraz-lorenzo-musetti-en-directo-el-partido-del-six-kings-slams.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/NMACAN4VWRKGRG3L4IWAN5TOB4.jpg?auth=649befb0cb7b7b213b73251fdbb1b79b1d0c7f146114772cac2f01c92ea3fa2c"
         }
       ],
-      "path": "/es/entity/la-audiencia-nacional-tumba-el-recurso-de-zarrias-contra-el-examen-de-sus-cuenta/"
+      "path": "/es/entity/alcaraz-tropieza-en-la-exhibicion-de-arabia-saudi-ante-un-musetti-que-amenaza-pa/"
+    },
+    {
+      "id": "moving-cluster-españa-jovenes + vascos",
+      "title": "El 13% de los jóvenes vascos habla de sus sentimientos con la IA y el 52% ha ido alguna vez al psicólogo",
+      "brief": "El 13% de los jóvenes vascos habla de sus sentimientos con la IA y el 52% ha ido alguna vez al psicólogo.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "6h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/28/jovenes2-RbyVvNRZNQHL5bxH6aiwF2K-1200x840@El%20Correo.PNG"
+      ],
+      "evidence": [
+        {
+          "title": "El 13% de los jóvenes vascos habla de sus sentimientos con la Inteligencia Artificial",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-28T13:39:35.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/jovenes-vascos-habla-sentimientos-inteligencia-artificial-20261228143701-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "El 13% de los jóvenes vascos habla de sus sentimientos con la IA y el 52% ha ido alguna vez al psicólogo",
+          "source": "El Correo",
+          "publishedAt": "2026-12-28T12:01:18.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/jovenes-vascos-habla-sentimientos-ia-ido-vez-20261228130118-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/28/jovenes2-RbyVvNRZNQHL5bxH6aiwF2K-1200x840@El%20Correo.PNG"
+        }
+      ],
+      "path": "/es/entity/el-13-de-los-jovenes-vascos-habla-de-sus-sentimientos-con-la-ia-y-el-52-ha-ido-a/"
     },
     {
       "id": "moving-cluster-españa-euros + millones",
@@ -148,7 +270,7 @@
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "11h fresca",
+      "freshness": "12h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 67,
@@ -198,12 +320,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -246,10 +368,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -285,6 +407,53 @@
       "path": "/es/entity/el-divertido-video-del-lehendakari-se-arranca-a-cantar-y-a-bailar-para-felicitar/"
     },
     {
+      "id": "now-cluster-españa-audiencia + nacional",
+      "title": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
+      "brief": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "5h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 60,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Mundo",
+        "El País"
+      ],
+      "images": [
+        "https://e01-phantom-elmundo.uecdn.es/455474835a34115a8fa6a9bf9079bc1f/resize/1200/f/webp/assets/multimedia/imagenes/2024/07/17/17212126583270.jpg",
+        "https://imagenes.elpais.com/resizer/v2/KX3MS7TWGBINDPU3ANDBWFLXPU.jpg?auth=f922109d571e649666b863559734c6a6af576d6838f46de0eb33e988eaac637b"
+      ],
+      "evidence": [
+        {
+          "title": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-28T15:26:34.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/28/6b32751421efa01f028b457e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e01-phantom-elmundo.uecdn.es/455474835a34115a8fa6a9bf9079bc1f/resize/1200/f/webp/assets/multimedia/imagenes/2024/07/17/17212126583270.jpg"
+        },
+        {
+          "title": "La Audiencia Nacional avala investigar a Zarrías por poner su empresa al servicio de la trama de Leire Díez",
+          "source": "El País",
+          "publishedAt": "2026-12-28T14:44:23.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-28/la-audiencia-nacional-avala-investigar-a-zarrias-por-poner-su-empresa-al-servicio-de-la-trama-de-leire-diez.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/KX3MS7TWGBINDPU3ANDBWFLXPU.jpg?auth=f922109d571e649666b863559734c6a6af576d6838f46de0eb33e988eaac637b"
+        }
+      ],
+      "path": "/es/entity/la-audiencia-nacional-tumba-el-recurso-de-zarrias-contra-el-examen-de-sus-cuenta/"
+    },
+    {
       "id": "now-cluster-españa-gobierno + traslada",
       "title": "El PNV traslada al Rey su «preocupación» por la posible entrada de Vox en el Gobierno",
       "brief": "El PNV traslada al Rey su «preocupación» por la posible entrada de Vox en el Gobierno.",
@@ -293,10 +462,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 60,
@@ -330,52 +499,6 @@
         }
       ],
       "path": "/es/entity/el-pnv-traslada-al-rey-su-preocupacion-por-la-posible-entrada-de-vox-en-el-gobie/"
-    },
-    {
-      "id": "now-cluster-españa-jovenes + vascos",
-      "title": "El 13% de los jóvenes vascos habla de sus sentimientos con la IA y el 52% ha ido alguna vez al psicólogo",
-      "brief": "El 13% de los jóvenes vascos habla de sus sentimientos con la IA y el 52% ha ido alguna vez al psicólogo.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 60,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/28/jovenes2-RbyVvNRZNQHL5bxH6aiwF2K-1200x840@El%20Correo.PNG"
-      ],
-      "evidence": [
-        {
-          "title": "El 13% de los jóvenes vascos habla de sus sentimientos con la Inteligencia Artificial",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-28T13:39:35.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/jovenes-vascos-habla-sentimientos-inteligencia-artificial-20261228143701-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El 13% de los jóvenes vascos habla de sus sentimientos con la IA y el 52% ha ido alguna vez al psicólogo",
-          "source": "El Correo",
-          "publishedAt": "2026-12-28T12:01:18.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/jovenes-vascos-habla-sentimientos-ia-ido-vez-20261228130118-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/28/jovenes2-RbyVvNRZNQHL5bxH6aiwF2K-1200x840@El%20Correo.PNG"
-        }
-      ],
-      "path": "/es/entity/el-13-de-los-jovenes-vascos-habla-de-sus-sentimientos-con-la-ia-y-el-52-ha-ido-a/"
     }
   ]
 }
