@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-28T05:00:50.893Z",
+  "updatedAt": "2026-12-28T06:00:48.911Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "905,582 links analyzed",
-  "dayScanLabel": "7,708 links scanned in 24h",
+  "ambientPulseLabel": "906,354 links analyzed",
+  "dayScanLabel": "7,709 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -25,10 +25,10 @@
     "mode": "now",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 29,
+    "strength": 24,
     "sourceCount": 5,
     "itemCount": 8,
-    "freshness": "2h fresh",
+    "freshness": "3h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -93,6 +93,72 @@
   },
   "signals": [
     {
+      "id": "now-cluster-united states-california + sikh",
+      "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+      "brief": "6 hospitalized after shooting at Sikh temple in California: Sheriff.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "NBC News",
+        "Fox News",
+        "CBS News"
+      ],
+      "images": [
+        "https://i.abcnewsfe.com/a/9d5edfca-62af-48c9-a2b4-a0474af8c38c/police-lights-rf-gty-200410_hpMain_24_16x9.jpg?w=1600",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261227-sikh-temple-shooting-rc-1114p-e3a45c.jpg",
+        "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/cali-sheriff-patch-shooting.png",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/3c2b58cd-7b63-4c4f-9333-11efdf1fd688/thumbnail/1200x630/a763171b0daa0059183f6c2a00ea2ca3/en-sikh-temple-shooting.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+          "source": "ABC News",
+          "publishedAt": "2026-12-28T05:51:13.000Z",
+          "sourceUrl": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.abcnewsfe.com/a/9d5edfca-62af-48c9-a2b4-a0474af8c38c/police-lights-rf-gty-200410_hpMain_24_16x9.jpg?w=1600"
+        },
+        {
+          "title": "6 hospitalized after shooting at California Sikh temple",
+          "source": "NBC News",
+          "publishedAt": "2026-12-28T04:58:01.019Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261227-sikh-temple-shooting-rc-1114p-e3a45c.jpg"
+        },
+        {
+          "title": "Six injured in shooting at California Sikh temple, suspect arrested",
+          "source": "Fox News",
+          "publishedAt": "2026-12-28T03:23:28.000Z",
+          "sourceUrl": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/cali-sheriff-patch-shooting.png"
+        },
+        {
+          "title": "6 people injured in mass shooting at San Joaquin County Sikh temple, officials say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-28T02:13:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/3c2b58cd-7b63-4c4f-9333-11efdf1fd688/thumbnail/1200x630/a763171b0daa0059183f6c2a00ea2ca3/en-sikh-temple-shooting.jpg"
+        }
+      ],
+      "path": "/us/entity/6-hospitalized-after-shooting-at-sikh-temple-in-california-sheriff/"
+    },
+    {
       "id": "now-cluster-united states-trump + cuba",
       "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
       "brief": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle.",
@@ -101,10 +167,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 29,
+      "strength": 24,
       "sourceCount": 5,
       "itemCount": 8,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -176,10 +242,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 22,
+      "strength": 21,
       "sourceCount": 5,
       "itemCount": 6,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -243,21 +309,21 @@
       "path": "/us/entity/in-a-reversal-trump-says-he-will-not-sign-export-control-bill-but-will-allow-it/"
     },
     {
-      "id": "moving-cluster-united states-powerful + coast",
+      "id": "now-cluster-united states-powerful + coast",
       "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
       "brief": "Powerful storm poised to hit US east coast amid busy holiday travel season.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 90,
+      "alertScore": 80,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -314,12 +380,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 14,
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "8h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -365,109 +431,6 @@
       "path": "/us/entity/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakola-s-concert-in-camer/"
     },
     {
-      "id": "now-cluster-united states-california + sikh",
-      "title": "Six injured in shooting at California Sikh temple, suspect arrested",
-      "brief": "Six injured in shooting at California Sikh temple, suspect arrested.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "Fox News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261227-sikh-temple-shooting-rc-1114p-e3a45c.jpg",
-        "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/cali-sheriff-patch-shooting.png"
-      ],
-      "evidence": [
-        {
-          "title": "6 hospitalized after shooting at California Sikh temple",
-          "source": "NBC News",
-          "publishedAt": "2026-12-28T04:58:01.019Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261227-sikh-temple-shooting-rc-1114p-e3a45c.jpg"
-        },
-        {
-          "title": "Six injured in shooting at California Sikh temple, suspect arrested",
-          "source": "Fox News",
-          "publishedAt": "2026-12-28T03:23:28.000Z",
-          "sourceUrl": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/cali-sheriff-patch-shooting.png"
-        }
-      ],
-      "path": "/us/entity/six-injured-in-shooting-at-california-sikh-temple-suspect-arrested/"
-    },
-    {
-      "id": "now-cluster-united states-dolphins + pick",
-      "title": "Dolphins' pass rusher says teammates 'don't give a f— about' the No 1 pick after loss to Chargers",
-      "brief": "Dolphins' pass rusher says teammates 'don't give a f— about' the No 1 pick after loss to Chargers.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 10,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 73,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "Fox News",
-        "The Guardian US"
-      ],
-      "images": [
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/Malik-Willis-Win.jpg",
-        "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/justin-herbert-sacked-josh-uche-dolphins.jpg?ve=1&tl=1",
-        "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=58a6578fdaf71f7c21cbba29f42e5d1b"
-      ],
-      "evidence": [
-        {
-          "title": "Did Miami Dolphins purposefully tank for first overall pick in ugly loss to Los Angeles Chargers?",
-          "source": "Fox News",
-          "publishedAt": "2026-12-28T01:39:11.000Z",
-          "sourceUrl": "https://www.foxnews.com/outkick-sports/miami-dolphins-purposefully-tank-first-overall-pick-ugly-loss-los-angeles-chargers?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/Malik-Willis-Win.jpg"
-        },
-        {
-          "title": "Dolphins' pass rusher says teammates 'don't give a f— about' the No 1 pick after loss to Chargers",
-          "source": "Fox News",
-          "publishedAt": "2026-12-28T01:34:43.000Z",
-          "sourceUrl": "https://www.foxnews.com/outkick-sports/dolphins-pass-rusher-says-teammates-dont-give-f-no-1-pick-loss-chargers?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/justin-herbert-sacked-josh-uche-dolphins.jpg?ve=1&tl=1"
-        },
-        {
-          "title": "NFL roundup: Ravens top Browns in OT; Dolphins’ doink helps No 1 pick odds",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-27T21:59:58.000Z",
-          "sourceUrl": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=58a6578fdaf71f7c21cbba29f42e5d1b"
-        }
-      ],
-      "path": "/us/entity/dolphins-pass-rusher-says-teammates-don-t-give-a-f-about-the-no-1-pick-after-los/"
-    },
-    {
       "id": "moving-cluster-united states-serbia + presidential",
       "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
       "brief": "Serbia votes in presidential election as students remove parts of Vucic's power structure.",
@@ -479,10 +442,10 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 70,
+      "alertScore": 64,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -523,10 +486,10 @@
       "mode": "moving",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -562,18 +525,65 @@
       "path": "/us/entity/nancy-guthrie-s-daughter-and-son-in-law-speak-out-for-the-first-time-since-her-a/"
     },
     {
-      "id": "fading-cluster-united states-cuba + caribbean",
-      "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
-      "brief": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate.",
+      "id": "moving-cluster-united states-government + violent",
+      "title": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say",
+      "brief": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 5,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "11h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 64,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-27T19:29:30.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg"
+        },
+        {
+          "title": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-27T10:20:13.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
+        }
+      ],
+      "path": "/us/entity/100-people-arrested-74-injured-in-violent-anti-government-protests-in-tel-aviv-a/"
+    },
+    {
+      "id": "fading-cluster-united states-government + number",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "brief": "The number of confirmed Ebola cases in Congo tops 14,000, government says.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -582,30 +592,23 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The Guardian US",
-        "PBS NewsHour"
+        "PBS NewsHour",
+        "NPR World"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=700&dpr=2&s=none&crop=none",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-05-15T202038Z_1101343805_RC2YP7AG340E_RTRMADP_3_USA-CUBA-1200x800.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1200x783.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg"
       ],
       "evidence": [
         {
-          "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-27T19:52:14.000Z",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=700&dpr=2&s=none&crop=none"
-        },
-        {
-          "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
           "source": "PBS NewsHour",
-          "publishedAt": "2026-12-27T17:19:05.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2024-05-15T202038Z_1101343805_RC2YP7AG340E_RTRMADP_3_USA-CUBA-1200x800.jpg"
+          "publishedAt": "2026-12-27T19:08:05.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1200x783.jpg"
         }
       ],
-      "path": "/us/entity/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers/"
+      "path": "/us/entity/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says/"
     },
     {
       "id": "fading-cluster-united states-report + amid",
@@ -619,10 +622,10 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "12h fresh",
+      "freshness": "13h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 46,
+      "alertScore": 41,
       "alertTriggers": [
         "Crosses several sources"
       ],
@@ -652,91 +655,6 @@
         }
       ],
       "path": "/us/entity/russian-attacks-kill-10-in-ukraine-amid-drone-incursions-and-crashes-in-neighbor/"
-    },
-    {
-      "id": "fading-cluster-united states-government + number",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "brief": "The number of confirmed Ebola cases in Congo tops 14,000, government says.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "NPR World"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1200x783.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-27T19:08:05.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T122203Z_1836833206_RC2DEPACX5BR_RTRMADP_3_HEALTH-EBOLA-CONGO-CHRISTMAS-1200x783.jpg"
-        }
-      ],
-      "path": "/us/entity/the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-government-says/"
-    },
-    {
-      "id": "fading-cluster-united states-government + violent",
-      "title": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say",
-      "brief": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "10h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 46,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-27T19:29:30.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T013510Z_88084312_RC2YFPAFPQKO_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg"
-        },
-        {
-          "title": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-27T10:20:13.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg"
-        }
-      ],
-      "path": "/us/entity/100-people-arrested-74-injured-in-violent-anti-government-protests-in-tel-aviv-a/"
     }
   ]
 }
