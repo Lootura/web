@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-29T06:00:51.944Z",
+  "updatedAt": "2026-12-29T07:00:50.303Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "924,923 links analyzed",
+  "ambientPulseLabel": "925,700 links analyzed",
   "dayScanLabel": "7,785 links scanned in 24h",
   "empty": {
     "title": "No new trends",
@@ -27,8 +27,8 @@
     "stateLabel": "Hot",
     "strength": 46,
     "sourceCount": 9,
-    "itemCount": 34,
-    "freshness": "fresh now",
+    "itemCount": 32,
+    "freshness": "1h fresh",
     "alertLevel": "hot",
     "alertLabel": "Hot alert",
     "alertScore": 99,
@@ -102,8 +102,8 @@
       "stateLabel": "Hot",
       "strength": 46,
       "sourceCount": 9,
-      "itemCount": 34,
-      "freshness": "fresh now",
+      "itemCount": 32,
+      "freshness": "1h fresh",
       "alertLevel": "hot",
       "alertLabel": "Hot alert",
       "alertScore": 99,
@@ -166,18 +166,18 @@
       "path": "/us/entity/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retali/"
     },
     {
-      "id": "moving-cluster-united states-east + rain",
-      "title": "Powerful bomb cyclone causes chaos in the East with more rain on the way",
-      "brief": "Powerful bomb cyclone causes chaos in the East with more rain on the way.",
+      "id": "now-cluster-united states-east + coast",
+      "title": "Several dead as powerful storm hits East Coast with rain and snow",
+      "brief": "Several dead as powerful storm hits East Coast with rain and snow.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 24,
-      "sourceCount": 3,
-      "itemCount": 5,
-      "freshness": "2h fresh",
+      "strength": 27,
+      "sourceCount": 4,
+      "itemCount": 6,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -188,17 +188,25 @@
       ],
       "isHotNews": false,
       "sources": [
+        "NPR",
         "The New York Times",
-        "PBS NewsHour",
-        "CBS News"
+        "CBS News",
+        "PBS NewsHour"
       ],
       "images": [
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1500+0+0/resize/2000x1500!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F12%2Fe5eca6834aa18a39820f3a0fbb05%2Fap26362652938690.jpg",
         "https://static01.nyt.com/images/2026/01/27/multimedia/27xp-northeast-storm-01-lvzf/27xp-northeast-storm-01-lvzf-mediumSquareAt3X.jpg",
         "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapdec28-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "Several dead as powerful storm hits East Coast with rain and snow",
+          "source": "NPR",
+          "publishedAt": "2026-12-29T06:16:19.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1500+0+0/resize/2000x1500!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F12%2Fe5eca6834aa18a39820f3a0fbb05%2Fap26362652938690.jpg"
+        },
         {
           "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
           "source": "The New York Times",
@@ -226,16 +234,9 @@
           "publishedAt": "2026-12-28T23:25:29.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Days of Rain and Snow Predicted for California",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-28T15:56:49.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/powerful-bomb-cyclone-causes-chaos-in-the-east-with-more-rain-on-the-way/"
+      "path": "/us/entity/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/"
     },
     {
       "id": "now-cluster-united states-cuba + strike",
@@ -246,10 +247,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 17,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 79,
@@ -294,9 +295,9 @@
       "path": "/us/entity/at-time-of-u-s-strike-on-cuba-data-shows-commercial-planes-were-flying-near-hava/"
     },
     {
-      "id": "now-cluster-united states-case + cold",
-      "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
-      "brief": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader.",
+      "id": "now-cluster-united states-palestinian + toll",
+      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+      "brief": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -304,64 +305,55 @@
       "stateLabel": "Rising",
       "strength": 16,
       "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "2h fresh",
+      "itemCount": 2,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 76,
       "alertTriggers": [
         "Crosses several sources",
-        "Picks up volume fast",
         "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News",
-        "The New York Times"
+        "NPR World",
+        "PBS NewsHour"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261228-Marilee-Burt-aa-1031-726a3e.jpg",
-        "https://static01.nyt.com/images/2026/12/24/multimedia/00xp-littleton-coldcase/00xp-littleton-coldcase-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/28/multimedia/28xp-cold-cases-01-vzmw/28xp-cold-cases-01-vzmw-mediumSquareAt3X.jpg"
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7668x5112+0+0/resize/7668x5112!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe3%2F71bd224342a0819f573f200b12a9%2Fap26361614400561.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T144924Z_945454748_RC2TCPAB8QLL_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x682.jpg"
       ],
       "evidence": [
         {
-          "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
-          "source": "NBC News",
-          "publishedAt": "2026-12-29T04:19:23.732Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261228-Marilee-Burt-aa-1031-726a3e.jpg"
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "source": "NPR World",
+          "publishedAt": "2026-12-29T06:57:28.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7668x5112+0+0/resize/7668x5112!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe3%2F71bd224342a0819f573f200b12a9%2Fap26361614400561.jpg"
         },
         {
-          "title": "How DNA From 1970 Helped Crack a Long-Cold Murder Case",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-28T23:10:06.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00xp-littleton-coldcase/00xp-littleton-coldcase-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "How Cold-Case Detectives Turn DNA Into Solved Crimes",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-28T22:09:50.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28xp-cold-cases-01-vzmw/28xp-cold-cases-01-vzmw-mediumSquareAt3X.jpg"
+          "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-28T22:04:33.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-22T144924Z_945454748_RC2TCPAB8QLL_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1024x682.jpg"
         }
       ],
-      "path": "/us/entity/man-75-charged-in-1970-cold-case-killing-of-colorado-cheerleader/"
+      "path": "/us/entity/palestinian-death-toll-from-israel-hamas-war-has-reached-75-000-gaza-s-health-mi/"
     },
     {
-      "id": "now-cluster-united states-home + assad",
+      "id": "moving-cluster-united states-home + assad",
       "title": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
       "brief": "Two years after Assad's fall, the push to rebuild Syria and bring people home.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -395,6 +387,53 @@
         }
       ],
       "path": "/us/entity/two-years-after-assad-s-fall-the-push-to-rebuild-syria-and-bring-people-home/"
+    },
+    {
+      "id": "moving-cluster-united states-case + cold",
+      "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+      "brief": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 14,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261228-Marilee-Burt-aa-1031-726a3e.jpg",
+        "https://static01.nyt.com/images/2026/12/24/multimedia/00xp-littleton-coldcase/00xp-littleton-coldcase-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+          "source": "NBC News",
+          "publishedAt": "2026-12-29T04:19:23.732Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261228-Marilee-Burt-aa-1031-726a3e.jpg"
+        },
+        {
+          "title": "How DNA From 1970 Helped Crack a Long-Cold Murder Case",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-28T23:10:06.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00xp-littleton-coldcase/00xp-littleton-coldcase-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/man-75-charged-in-1970-cold-case-killing-of-colorado-cheerleader/"
     }
   ]
 }
