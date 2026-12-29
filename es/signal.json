@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-29T04:00:52.321Z",
+  "updatedAt": "2026-12-29T05:00:50.715Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "577.411 enlaces analizados",
-  "dayScanLabel": "4.209 enlaces escaneados en 24h",
+  "ambientPulseLabel": "577.826 enlaces analizados",
+  "dayScanLabel": "4.202 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-cuba + ataque",
-      "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
-      "brief": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse.",
+      "id": "now-cluster-españa-cuba + contra",
+      "title": "Madrid se moviliza horas después del ataque de Trump: \"Estados Unidos ya invadió Cuba y tuvo que salir corriendo, con esto no va a ser menos\"",
+      "brief": "Madrid se moviliza horas después del ataque de Trump: \"Estados Unidos ya invadió Cuba y tuvo que salir corriendo, con esto no va a ser menos\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 29,
-      "sourceCount": 4,
-      "itemCount": 8,
-      "freshness": "fresca ahora",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 18,
+      "sourceCount": 3,
+      "itemCount": 7,
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 99,
+      "alertScore": 90,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -41,24 +41,16 @@
       ],
       "isHotNews": false,
       "sources": [
-        "Cinco Días",
         "El País",
         "El Mundo",
         "El Diario Vasco"
       ],
       "images": [
-        "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
         "https://e01-phantom-elmundo.uecdn.es/6355a52cbc3a539b1aadfa03fca6cfea/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/28/17984919635571.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984893491686.jpg"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984893491686.jpg",
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1522140590-k6HH-U401091787423m6H-1200x840@Diario%20Vasco.jpg"
       ],
       "evidence": [
-        {
-          "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
-          "source": "Cinco Días",
-          "publishedAt": "2026-12-29T03:52:10.000Z",
-          "sourceUrl": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc"
-        },
         {
           "title": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
           "source": "El País",
@@ -86,55 +78,16 @@
           "publishedAt": "2026-12-28T20:29:54.000Z",
           "sourceUrl": "https://www.elmundo.es/espana/2026/12/28/6b32c647e4d4d8012b8b4573.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984893491686.jpg"
-        }
-      ],
-      "path": "/es/entity/ataque-de-ee-uu-a-cuba-en-vivo-trump-no-descarta-nuevos-ataques-en-cuba-y-diaz-c/"
-    },
-    {
-      "id": "now-cluster-españa-detenido + hombre",
-      "title": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes",
-      "brief": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 7,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "6h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 60,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Correo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/5YUF2CQQDJF6TEOOQWMTDC242U.jpg?auth=0a19c4bbc56b066b394daac4676bdb13e1dda70b061c9402ef24ffcebc015648"
-      ],
-      "evidence": [
-        {
-          "title": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes",
-          "source": "El País",
-          "publishedAt": "2026-12-28T22:00:43.000Z",
-          "sourceUrl": "https://elpais.com/argentina/2026-12-28/detenido-en-argentina-un-hombre-acusado-de-matar-a-sus-dos-hijos-mellizos-de-un-mes.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/5YUF2CQQDJF6TEOOQWMTDC242U.jpg?auth=0a19c4bbc56b066b394daac4676bdb13e1dda70b061c9402ef24ffcebc015648"
         },
         {
-          "title": "Detenido un hombre en Portugalete por amenazar con varias armas simuladas en un espectáculo musical",
-          "source": "El Correo",
-          "publishedAt": "2026-12-28T13:58:08.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/margen-izquierda/detenido-hombre-portugalete-amenazar-varias-armas-simuladas-20261228145808-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "Cientos de personas se manifiestan en San Sebastián contra el ataque de Estados Unidos a Cuba",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-28T18:41:27.000Z",
+          "sourceUrl": "https://www.diariovasco.com/politica/cientos-personas-manifiestan-san-sebastian-ataque-estados-20261228194127-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/28/1522140590-k6HH-U401091787423m6H-1200x840@Diario%20Vasco.jpg"
         }
       ],
-      "path": "/es/entity/detenido-en-argentina-un-hombre-acusado-de-matar-a-sus-dos-hijos-mellizos-de-un/"
+      "path": "/es/entity/madrid-se-moviliza-horas-despues-del-ataque-de-trump-estados-unidos-ya-invadio-c/"
     },
     {
       "id": "moving-cluster-españa-jovenes + vascos",
@@ -148,7 +101,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "14h fresca",
+      "freshness": "15h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 59,
@@ -183,6 +136,52 @@
       "path": "/es/entity/el-13-de-los-jovenes-vascos-habla-de-sus-sentimientos-con-la-ia-y-el-52-ha-ido-a/"
     },
     {
+      "id": "now-cluster-españa-detenido + hombre",
+      "title": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes",
+      "brief": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "7h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 54,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Correo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/5YUF2CQQDJF6TEOOQWMTDC242U.jpg?auth=0a19c4bbc56b066b394daac4676bdb13e1dda70b061c9402ef24ffcebc015648"
+      ],
+      "evidence": [
+        {
+          "title": "Detenido en Argentina un hombre acusado de matar a sus dos hijos mellizos de un mes",
+          "source": "El País",
+          "publishedAt": "2026-12-28T22:00:43.000Z",
+          "sourceUrl": "https://elpais.com/argentina/2026-12-28/detenido-en-argentina-un-hombre-acusado-de-matar-a-sus-dos-hijos-mellizos-de-un-mes.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/5YUF2CQQDJF6TEOOQWMTDC242U.jpg?auth=0a19c4bbc56b066b394daac4676bdb13e1dda70b061c9402ef24ffcebc015648"
+        },
+        {
+          "title": "Detenido un hombre en Portugalete por amenazar con varias armas simuladas en un espectáculo musical",
+          "source": "El Correo",
+          "publishedAt": "2026-12-28T13:58:08.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/margen-izquierda/detenido-hombre-portugalete-amenazar-varias-armas-simuladas-20261228145808-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/detenido-en-argentina-un-hombre-acusado-de-matar-a-sus-dos-hijos-mellizos-de-un/"
+    },
+    {
       "id": "now-cluster-españa-2027 + alcaraz",
       "title": "Carlos Alcaraz - Lorenzo Musetti, en directo, el partido del Six Kings Slams | Musetti elimina a Alcaraz en dos sets",
       "brief": "Carlos Alcaraz - Lorenzo Musetti, en directo, el partido del Six Kings Slams | Musetti elimina a Alcaraz en dos sets.",
@@ -191,10 +190,10 @@
       "mode": "now",
       "state": "cooling",
       "stateLabel": "Bajando",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -240,7 +239,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "13h fresca",
+      "freshness": "14h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 41,
