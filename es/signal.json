@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-29T14:00:50.971Z",
+  "updatedAt": "2026-12-29T15:00:56.949Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "581.554 enlaces analizados",
-  "dayScanLabel": "4.143 enlaces escaneados en 24h",
+  "ambientPulseLabel": "581.975 enlaces analizados",
+  "dayScanLabel": "4.149 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,21 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-españa-euros + logopeda",
+      "id": "moving-cluster-españa-euros + logopeda",
       "title": "El acusado de matar al logopeda que atendía a su hijo en Valencia sale de prisión por el pago de una fianza de 20.000 euros",
       "brief": "El acusado de matar al logopeda que atendía a su hijo en Valencia sale de prisión por el pago de una fianza de 20.000 euros.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 90,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -91,13 +91,13 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 17,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 4,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 79,
+      "alertScore": 83,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -109,10 +109,18 @@
         "El País"
       ],
       "images": [
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985526854808.jpg",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985502060310.jpg",
         "https://imagenes.elpais.com/resizer/v2/W42JCSGKDRDIZA25RYO572TUUM.jpg?auth=22329ba64142b33a6690442ffcc8c25cdd66cfe87553f556ba239725b1e5d4eb"
       ],
       "evidence": [
+        {
+          "title": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-29T14:29:05.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985526854808.jpg"
+        },
         {
           "title": "La presidenta del Congreso anuncia la designación de Feijóo como candidato a la investidura aún sin fecha de celebración pero \"cuanto antes\"",
           "source": "El Mundo",
@@ -138,6 +146,52 @@
       "path": "/es/entity/abascal-confirma-ante-el-rey-su-apoyo-a-la-investidura-de-feijoo-pero-admite-que/"
     },
     {
+      "id": "now-cluster-españa-mujer + hotel",
+      "title": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave",
+      "brief": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El País",
+        "El Mundo"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/ZI75KDGKDBFSXPLJNDKCGUPSJI.png?auth=4eb0be9456c7d39eefb933b821af5815020f7e4019ee8eec40a5f6b935b92a8e"
+      ],
+      "evidence": [
+        {
+          "title": "Muere la mujer estrangulada por un hombre en un hotel de Madrid",
+          "source": "El País",
+          "publishedAt": "2026-12-29T14:45:12.000Z",
+          "sourceUrl": "https://elpais.com/espana/madrid/2026-12-29/detenido-un-hombre-por-estrangular-y-dejar-inconsciente-a-una-mujer-en-un-hotel-en-madrid.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/ZI75KDGKDBFSXPLJNDKCGUPSJI.png?auth=4eb0be9456c7d39eefb933b821af5815020f7e4019ee8eec40a5f6b935b92a8e"
+        },
+        {
+          "title": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-29T10:08:38.000Z",
+          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/29/6b3382dffc6c83ba668b458e.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/detenido-en-madrid-por-estrangular-a-su-pareja-en-un-hotel-la-mujer-se-encuentra/"
+    },
+    {
       "id": "now-cluster-españa-robo + detenidos",
       "title": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales",
       "brief": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales.",
@@ -149,7 +203,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -196,7 +250,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "1h fresca",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -240,13 +294,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -282,12 +336,12 @@
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 70,
@@ -321,52 +375,6 @@
         }
       ],
       "path": "/es/entity/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n/"
-    },
-    {
-      "id": "moving-cluster-españa-mujer + detenido",
-      "title": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave",
-      "brief": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/ZI75KDGKDBFSXPLJNDKCGUPSJI.png?auth=4eb0be9456c7d39eefb933b821af5815020f7e4019ee8eec40a5f6b935b92a8e"
-      ],
-      "evidence": [
-        {
-          "title": "Detenido en Madrid por estrangular a su pareja en un hotel: la mujer se encuentra en estado muy grave",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-29T10:08:38.000Z",
-          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/29/6b3382dffc6c83ba668b458e.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Detenido un hombre por estrangular y dejar inconsciente a una mujer en un hotel en Madrid",
-          "source": "El País",
-          "publishedAt": "2026-12-29T09:13:01.000Z",
-          "sourceUrl": "https://elpais.com/espana/madrid/2026-12-29/detenido-un-hombre-por-estrangular-y-dejar-inconsciente-a-una-mujer-en-un-hotel-en-madrid.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/ZI75KDGKDBFSXPLJNDKCGUPSJI.png?auth=4eb0be9456c7d39eefb933b821af5815020f7e4019ee8eec40a5f6b935b92a8e"
-        }
-      ],
-      "path": "/es/entity/detenido-en-madrid-por-estrangular-a-su-pareja-en-un-hotel-la-mujer-se-encuentra/"
     }
   ]
 }
