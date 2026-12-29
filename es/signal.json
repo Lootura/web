@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-29T15:00:56.949Z",
+  "updatedAt": "2026-12-29T16:00:47.995Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "581.975 enlaces analizados",
+  "ambientPulseLabel": "582.389 enlaces analizados",
   "dayScanLabel": "4.149 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
@@ -27,10 +27,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 90,
@@ -105,19 +105,26 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Mundo",
-        "El País"
+        "El País",
+        "El Mundo"
       ],
       "images": [
+        "https://imagenes.elpais.com/resizer/v2/CLFQW2P7PVCKRBOJ3BA4SKCEQM.JPG?auth=3c72033c6e9b02da48e6267cd539063ae2b3568d2b4490c041869e00db164094",
         "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985526854808.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985502060310.jpg",
-        "https://imagenes.elpais.com/resizer/v2/W42JCSGKDRDIZA25RYO572TUUM.jpg?auth=22329ba64142b33a6690442ffcc8c25cdd66cfe87553f556ba239725b1e5d4eb"
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985502060310.jpg"
       ],
       "evidence": [
         {
-          "title": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
+          "title": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
+          "source": "El País",
+          "publishedAt": "2026-12-29T15:54:35.000Z",
+          "sourceUrl": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/CLFQW2P7PVCKRBOJ3BA4SKCEQM.JPG?auth=3c72033c6e9b02da48e6267cd539063ae2b3568d2b4490c041869e00db164094"
+        },
+        {
+          "title": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
           "source": "El Mundo",
-          "publishedAt": "2026-12-29T14:29:05.000Z",
+          "publishedAt": "2026-12-29T14:17:48.000Z",
           "sourceUrl": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985526854808.jpg"
         },
@@ -134,16 +141,56 @@
           "publishedAt": "2026-12-29T11:12:14.000Z",
           "sourceUrl": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Última hora de la actualidad política, en directo | Santiago Abascal se reúne con Felipe VI para comunicarle que apoyará la investidura de Feijóo",
-          "source": "El País",
-          "publishedAt": "2026-12-29T10:38:22.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/W42JCSGKDRDIZA25RYO572TUUM.jpg?auth=22329ba64142b33a6690442ffcc8c25cdd66cfe87553f556ba239725b1e5d4eb"
         }
       ],
       "path": "/es/entity/abascal-confirma-ante-el-rey-su-apoyo-a-la-investidura-de-feijoo-pero-admite-que/"
+    },
+    {
+      "id": "now-cluster-españa-familia + oscar",
+      "title": "La familia de Óscar Freire rompe su silencio: «Repetir una acusación muchas veces no la convierte en verdad»",
+      "brief": "La familia de Óscar Freire rompe su silencio: «Repetir una acusación muchas veces no la convierte en verdad».",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://s2.ppllstatics.com/elcorreo/www/multimedia/servicios/2026/12/29/oscar-freire-buena-U2012679197344TF-U40110340420686D-1200x840@El%20Correo-ElCorreo.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985524726168.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La familia de Óscar Freire rompe su silencio: «Repetir una acusación muchas veces no la convierte en verdad»",
+          "source": "El Correo",
+          "publishedAt": "2026-12-29T14:59:30.000Z",
+          "sourceUrl": "https://www.elcorreo.com/servicios/comunicado-familia-oscar-freire-juzgando-publicamente-20261229155930-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/servicios/2026/12/29/oscar-freire-buena-U2012679197344TF-U40110340420686D-1200x840@El%20Correo-ElCorreo.jpg"
+        },
+        {
+          "title": "La familia de Óscar Freire lamenta la vulneración de su presunción de inocencia: \"Se le está juzgando públicamente\"",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-29T14:04:17.000Z",
+          "sourceUrl": "https://www.elmundo.es/deportes/ciclismo/2026/12/29/6b33bbc421efa00e4c8b4574.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985524726168.jpg"
+        }
+      ],
+      "path": "/es/entity/la-familia-de-oscar-freire-rompe-su-silencio-repetir-una-acusacion-muchas-veces/"
     },
     {
       "id": "now-cluster-españa-mujer + hotel",
@@ -154,10 +201,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -192,9 +239,9 @@
       "path": "/es/entity/detenido-en-madrid-por-estrangular-a-su-pareja-en-un-hotel-la-mujer-se-encuentra/"
     },
     {
-      "id": "now-cluster-españa-robo + detenidos",
-      "title": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales",
-      "brief": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales.",
+      "id": "now-cluster-españa-bildu + gipuzkoa",
+      "title": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa",
+      "brief": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -203,10 +250,49 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "1h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Diario Vasco"
+      ],
+      "images": [
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/29/1501368151-R55Nzv6xrRdjzIccn5kLQNM-1200x840@Diario%20Vasco.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa",
+          "source": "El Correo",
+          "publishedAt": "2026-12-29T14:33:24.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/bildu-roza-mayoria-absoluta-pnv-pse-necesitarian-20261229153324-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/eh-bildu-roza-la-mayoria-absoluta-mientras-pnv-y-pse-necesitarian-al-pp-para-vol/"
+    },
+    {
+      "id": "moving-cluster-españa-robo + detenidos",
+      "title": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales",
+      "brief": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años por el robo y una chica de 24 años por el uso de sus enseres personales.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -239,21 +325,67 @@
       "path": "/es/entity/la-muerte-de-la-pianista-de-vilassar-arrestados-dos-menores-de-15-y-17-anos-por/"
     },
     {
-      "id": "now-cluster-españa-gobierno + euskadi",
+      "id": "moving-cluster-españa-thiago + pitarch",
+      "title": "Thiago Pitarch se marcha cedido al Racing de Santander hasta final de temporada",
+      "brief": "Thiago Pitarch se marcha cedido al Racing de Santander hasta final de temporada.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresca",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 70,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El País"
+      ],
+      "images": [
+        "https://imagenes.elpais.com/resizer/v2/YC62OS4ETFOXLBRTALKJZRVPMI.jpg?auth=d91cca39345549ef40614839a99ca3aed15ff155f85449331cc9cc9ce38fff6e"
+      ],
+      "evidence": [
+        {
+          "title": "Thiago Pitarch ya es futbolista del Racing",
+          "source": "El Correo",
+          "publishedAt": "2026-12-29T12:45:56.000Z",
+          "sourceUrl": "https://www.elcorreo.com/deportes/futbol/liga-primera/racing-oficial-llegada-thiago-pitarch-20261229110037-ntrc.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Thiago Pitarch se marcha cedido al Racing de Santander hasta final de temporada",
+          "source": "El País",
+          "publishedAt": "2026-12-29T10:37:37.000Z",
+          "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-29/thiago-pitarch-se-marcha-cedido-al-racing-de-santander-hasta-final-de-temporada.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/YC62OS4ETFOXLBRTALKJZRVPMI.jpg?auth=d91cca39345549ef40614839a99ca3aed15ff155f85449331cc9cc9ce38fff6e"
+        }
+      ],
+      "path": "/es/entity/thiago-pitarch-se-marcha-cedido-al-racing-de-santander-hasta-final-de-temporada/"
+    },
+    {
+      "id": "moving-cluster-españa-gobierno + euskadi",
       "title": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda",
       "brief": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "3h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -286,24 +418,23 @@
       "path": "/es/entity/euskadi-explora-formulas-para-blindar-las-zonas-tensionadas-si-el-proximo-gobier/"
     },
     {
-      "id": "moving-cluster-españa-irene + larraza",
+      "id": "fading-cluster-españa-irene + larraza",
       "title": "La directora del Instituto Etxepare, Irene Larraza, responsable de comunicación del Guggenheim",
       "brief": "La directora del Instituto Etxepare, Irene Larraza, responsable de comunicación del Guggenheim.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 14,
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresca",
+      "freshness": "4h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -330,24 +461,23 @@
       "path": "/es/entity/la-directora-del-instituto-etxepare-irene-larraza-responsable-de-comunicacion-de/"
     },
     {
-      "id": "moving-cluster-españa-supremo + melilla",
-      "title": "El Supremo rechaza el recurso de Vox por el resultado en Melilla del 29-N",
-      "brief": "El Supremo rechaza el recurso de Vox por el resultado en Melilla del 29-N.",
+      "id": "fading-cluster-españa-supremo + repetir",
+      "title": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+      "brief": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox.",
       "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Activa",
+      "verdict": "Si no vuelve a aparecer, sale de portada.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Bajando",
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresca",
+      "freshness": "6h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 52,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
@@ -374,7 +504,7 @@
           "image": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a"
         }
       ],
-      "path": "/es/entity/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n/"
+      "path": "/es/entity/el-supremo-rechaza-repetir-las-elecciones-generales-en-melilla-como-pedia-vox/"
     }
   ]
 }
