@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-30T03:00:48.839Z",
+  "updatedAt": "2026-12-30T04:00:47.936Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "586.987 enlaces analizados",
-  "dayScanLabel": "4.177 enlaces escaneados en 24h",
+  "ambientPulseLabel": "587.398 enlaces analizados",
+  "dayScanLabel": "4.162 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,21 +19,94 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-gobierno + vivienda",
+      "title": "La nueva casa de Sánchez: un chalet de lujo con piscina en Pozuelo de Alarcón por el que va a pagar 4.600 € al mes",
+      "brief": "La nueva casa de Sánchez: un chalet de lujo con piscina en Pozuelo de Alarcón por el que va a pagar 4.600 € al mes.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 25,
+      "sourceCount": 3,
+      "itemCount": 6,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Debate",
+        "El Diario Vasco",
+        "El Correo"
+      ],
+      "images": [
+        "https://www.eldebate.com/files/article_social/uploads/2026/12/29/6b34320d52407.jpeg",
+        "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/29/6b34337476ff2.jpeg",
+        "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b3433d181a58.r_d.302-1271-0.jpeg",
+        "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/21/6b29732a69e11.jpeg",
+        "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/29/foto-RgcJMeEBsqZQy29RAnLve0K-1200x840@Diario%20Vasco.JPG"
+      ],
+      "evidence": [
+        {
+          "title": "La nueva casa de Sánchez: un chalet de lujo con piscina en Pozuelo de Alarcón por el que va a pagar 4.600 € al mes",
+          "source": "El Debate",
+          "publishedAt": "2026-12-30T03:30:00.000Z",
+          "sourceUrl": "https://www.eldebate.com/espana/20261230/nueva-casa-sanchez-chalet-lujo-piscina-pozuelo-alarcon-pagar-4600-mes_496459.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.eldebate.com/files/article_social/uploads/2026/12/29/6b34320d52407.jpeg"
+        },
+        {
+          "title": "Entrambasaguas desde el chalet de Sánchez: «Esta es la vivienda donde va a vivir cuando salga de Moncloa»",
+          "source": "El Debate",
+          "publishedAt": "2026-12-30T03:30:00.000Z",
+          "sourceUrl": "https://www.eldebate.com/espana/20261230/entrambasaguas-desde-chalet-sanchez-esta-vivienda-donde-vivir-cuando-salga-moncloa_496467.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/29/6b34337476ff2.jpeg"
+        },
+        {
+          "title": "Sánchez cerró el alquiler de su chalet el día de la lotería de Navidad y preguntó quiénes eran los vecinos «para no tener líos»",
+          "source": "El Debate",
+          "publishedAt": "2026-12-30T03:30:00.000Z",
+          "sourceUrl": "https://www.eldebate.com/espana/20261230/sanchez-cerro-alquiler-chalet-dia-loteria-navidad-pregunto-quienes-eran-vecinos-no-tener-lios_496478.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b3433d181a58.r_d.302-1271-0.jpeg"
+        },
+        {
+          "title": "Las vacaciones de Navidad del gobierno: Sánchez y los 21 ministros vacían durante cinco días la agenda oficial",
+          "source": "El Debate",
+          "publishedAt": "2026-12-30T03:30:00.000Z",
+          "sourceUrl": "https://www.eldebate.com/espana/20261230/vacaciones-navidad-gobierno-sanchez-21-ministros-vacian-durante-cinco-dias-agenda-oficial_496399.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/21/6b29732a69e11.jpeg"
+        },
+        {
+          "title": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-29T12:45:16.000Z",
+          "sourceUrl": "https://www.diariovasco.com/sociedad/euskadi-explora-formulas-blindar-zonas-tensionadas-proximo-20261229134516-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/29/foto-RgcJMeEBsqZQy29RAnLve0K-1200x840@Diario%20Vasco.JPG"
+        }
+      ],
+      "path": "/es/entity/la-nueva-casa-de-sanchez-un-chalet-de-lujo-con-piscina-en-pozuelo-de-alarcon-por/"
+    },
+    {
       "id": "now-cluster-españa-martin + segurola",
       "title": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes",
       "brief": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
+      "state": "active",
+      "stateLabel": "Activa",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 70,
+      "alertScore": 60,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -44,6 +117,7 @@
         "El País"
       ],
       "images": [
+        "https://s3.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/29/228625121-kPQ--1200x840@Diario%20Vasco.jpg",
         "https://imagenes.elpais.com/resizer/v2/DMBPQWNY2NGGFA7FXEF7NI2LLU.jpg?auth=353df5e10ba492f2378733667be51d3f5dfeea4129ab01e91f1940f622099a05"
       ],
       "evidence": [
@@ -52,7 +126,7 @@
           "source": "El Diario Vasco",
           "publishedAt": "2026-12-29T23:09:18.000Z",
           "sourceUrl": "https://www.diariovasco.com/deportes/atletismo/futuro-martin-segurola-pasa-moritz-alpes-20261230000918-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://s3.ppllstatics.com/diariovasco/www/multimedia/deportes/2026/12/29/228625121-kPQ--1200x840@Diario%20Vasco.jpg"
         },
         {
           "title": "Martín Segurola y otros atletas españoles que buscan mejorar en el extranjero",
@@ -76,7 +150,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "15h fresca",
+      "freshness": "16h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 59,
@@ -122,7 +196,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresca",
+      "freshness": "11h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
@@ -167,10 +241,10 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "12h fresca",
+      "freshness": "13h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 46,
+      "alertScore": 41,
       "alertTriggers": [
         "Cruza varias fuentes"
       ],
@@ -192,52 +266,6 @@
         }
       ],
       "path": "/es/entity/eh-bildu-roza-la-mayoria-absoluta-mientras-pnv-y-pse-necesitarian-al-pp-para-vol/"
-    },
-    {
-      "id": "now-cluster-españa-gobierno + vivienda",
-      "title": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda",
-      "brief": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "14h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 41,
-      "alertTriggers": [
-        "Cruza varias fuentes"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/29/foto-RgcJMeEBsqZQy29RAnLve0K-1200x840@Diario%20Vasco.JPG",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/29/Clipboard-0017-ke8D-U401102177096b8-1200x840@El%20Correo.png"
-      ],
-      "evidence": [
-        {
-          "title": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-29T12:45:16.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/euskadi-explora-formulas-blindar-zonas-tensionadas-proximo-20261229134516-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/29/foto-RgcJMeEBsqZQy29RAnLve0K-1200x840@Diario%20Vasco.JPG"
-        },
-        {
-          "title": "Euskadi blinda sus zonas tensionadas para proteger el alquiler ante una posible derogación estatal de la Ley de Vivienda",
-          "source": "El Correo",
-          "publishedAt": "2026-12-29T10:53:00.000Z",
-          "sourceUrl": "https://www.elcorreo.com/alava/araba/euskadi-creara-zona-tensionada-propia-blindar-alquiler-20261229115300-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/29/Clipboard-0017-ke8D-U401102177096b8-1200x840@El%20Correo.png"
-        }
-      ],
-      "path": "/es/entity/euskadi-explora-formulas-para-blindar-las-zonas-tensionadas-si-el-proximo-gobier/"
     }
   ]
 }
