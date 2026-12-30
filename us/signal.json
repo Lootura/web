@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-30T20:00:49.254Z",
+  "updatedAt": "2026-12-30T21:00:48.091Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "954,237 links analyzed",
-  "dayScanLabel": "7,731 links scanned in 24h",
+  "ambientPulseLabel": "955,010 links analyzed",
+  "dayScanLabel": "7,728 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,18 +19,84 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-million + snapchat",
-      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-      "brief": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims.",
+      "id": "now-cluster-united states-cuba + castro",
+      "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+      "brief": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "The New York Times Politics",
+        "CBS News",
+        "NPR Politics"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/29/world/29int-Cuba-History1/29int-Cuba-History1-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095353"
+      ],
+      "evidence": [
+        {
+          "title": "Long Before Castro, Dictators Ruled Cuba",
+          "source": "The New York Times World",
+          "publishedAt": "2026-12-30T20:43:14.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/29/world/29int-Cuba-History1/29int-Cuba-History1-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-30T17:43:47.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T16:45:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png"
+        },
+        {
+          "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+          "source": "NPR Politics",
+          "publishedAt": "2026-12-30T12:02:54.000Z",
+          "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095353"
+        }
+      ],
+      "path": "/us/entity/rubio-spoke-on-phone-to-castro-s-grandson-after-u-s-attack-on-cuba/"
+    },
+    {
+      "id": "moving-cluster-united states-social + million",
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "brief": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
       "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -75,63 +141,6 @@
       "path": "/us/entity/snap-will-pay-350-million-and-change-snapchat-app-over-social-media-addiction-cl/"
     },
     {
-      "id": "moving-cluster-united states-cuba + strikes",
-      "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
-      "brief": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 22,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "CBS News",
-        "NPR Politics"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095353"
-      ],
-      "evidence": [
-        {
-          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-30T17:43:47.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T16:45:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png"
-        },
-        {
-          "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-30T12:02:54.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095353"
-        }
-      ],
-      "path": "/us/entity/rubio-spoke-on-phone-to-castro-s-grandson-after-u-s-attack-on-cuba/"
-    },
-    {
       "id": "moving-cluster-united states-google + code",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "brief": "Google’s Gemini AI code breach is being investigated by the FBI.",
@@ -140,10 +149,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 86,
@@ -197,7 +206,7 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 17,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
       "freshness": "fresh now",
@@ -221,9 +230,9 @@
       ],
       "evidence": [
         {
-          "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
+          "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
           "source": "The New York Times",
-          "publishedAt": "2026-12-30T20:10:27.000Z",
+          "publishedAt": "2026-12-30T20:10:28.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
         },
@@ -245,18 +254,18 @@
       "path": "/us/entity/massive-storm-lands-in-california-as-state-braces-for-flooding-and-blizzard-cond/"
     },
     {
-      "id": "now-cluster-united states-meta + apologizes",
+      "id": "moving-cluster-united states-meta + apologizes",
       "title": "Meta's AI chief apologizes for using slur to describe humans",
       "brief": "Meta's AI chief apologizes for using slur to describe humans.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 79,
@@ -301,9 +310,9 @@
       "path": "/us/entity/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans/"
     },
     {
-      "id": "now-cluster-united states-nvidia + chips",
-      "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
-      "brief": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims.",
+      "id": "now-cluster-united states-trump + 1921",
+      "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+      "brief": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -313,6 +322,100 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times Politics",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-tulsa-02-vjfz/30xp-tulsa-02-vjfz-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-30T20:59:28.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-tulsa-02-vjfz/30xp-tulsa-02-vjfz-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T16:22:17.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/trump-signs-bill-designating-oklahoma-s-1921-tulsa-race-massacre-site-a-national/"
+    },
+    {
+      "id": "now-cluster-united states-cuba + fear",
+      "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+      "brief": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-cuba-flag-florida-ew-1102a-85b29c.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Cubans in U.S. fear third-country deportations now that Cuba is not accepting migrant flights",
+          "source": "NBC News",
+          "publishedAt": "2026-12-30T20:37:34.111Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-cuba-flag-florida-ew-1102a-85b29c.jpg"
+        },
+        {
+          "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T19:52:28.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg"
+        }
+      ],
+      "path": "/us/entity/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wide/"
+    },
+    {
+      "id": "moving-cluster-united states-nvidia + chips",
+      "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+      "brief": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -348,99 +451,6 @@
       "path": "/us/entity/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chip/"
     },
     {
-      "id": "moving-cluster-united states-trump + signs",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "brief": "Trump signs ban on prediction market gambling involving war and death.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Verge",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump signs ban on prediction market gambling involving war and death",
-          "source": "The Verge",
-          "publishedAt": "2026-12-30T18:25:25.000Z",
-          "sourceUrl": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-30T16:22:17.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-signs-ban-on-prediction-market-gambling-involving-war-and-death/"
-    },
-    {
-      "id": "moving-cluster-united states-mother + accident",
-      "title": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
-      "brief": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Digenes-Vinicius-ew-1225p-da19d9.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
-          "source": "NBC News",
-          "publishedAt": "2026-12-30T17:57:02.000Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Digenes-Vinicius-ew-1225p-da19d9.jpg"
-        },
-        {
-          "title": "Soccer star killed in boating accident along with mother and infant son",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T16:06:29.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/brazilian-goalkeeper-diogenes-vinicius-his-baby-son-and-mother-die-in-boating-ac/"
-    },
-    {
       "id": "fading-cluster-united states-trump + cuba",
       "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
       "brief": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba.",
@@ -449,13 +459,13 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 11,
+      "strength": 10,
       "sourceCount": 2,
-      "itemCount": 5,
-      "freshness": "3h fresh",
+      "itemCount": 4,
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 63,
+      "alertScore": 59,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast"
@@ -468,8 +478,7 @@
       "images": [
         "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg",
         "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg"
       ],
       "evidence": [
         {
@@ -499,19 +508,12 @@
           "publishedAt": "2026-12-30T13:40:28.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty?utm_source=lootura.com&ref=lootura.com",
           "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg"
-        },
-        {
-          "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T12:53:51.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg"
         }
       ],
       "path": "/us/entity/at-miami-s-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for/"
     },
     {
-      "id": "fading-cluster-united states-ceasefire + massive",
+      "id": "fading-cluster-united states-massive + swap",
       "title": "Russia, Ukraine conduct massive prisoner swap ahead of New Year ceasefire",
       "brief": "Russia, Ukraine conduct massive prisoner swap ahead of New Year ceasefire.",
       "whyItMatters": "",
@@ -519,10 +521,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
@@ -564,10 +566,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
@@ -609,10 +611,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
