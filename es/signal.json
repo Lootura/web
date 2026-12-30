@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-30T00:00:47.954Z",
+  "updatedAt": "2026-12-30T01:00:49.015Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "585.743 enlaces analizados",
-  "dayScanLabel": "4.189 enlaces escaneados en 24h",
+  "ambientPulseLabel": "586.157 enlaces analizados",
+  "dayScanLabel": "4.182 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,6 +19,53 @@
   "topAlert": null,
   "signals": [
     {
+      "id": "now-cluster-españa-julian + herranz",
+      "title": "Fallece en Roma a los 96 años Julián Herranz, el cardenal español más veterano",
+      "brief": "Fallece en Roma a los 96 años Julián Herranz, el cardenal español más veterano.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Correo",
+        "El Mundo"
+      ],
+      "images": [
+        "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/30/hewrranz-RgWQp0ofOdPSKgy8ABO3LKI-1200x840@El%20Correo.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985603666162.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Fallece en Roma a los 96 años Julián Herranz, el cardenal español más veterano",
+          "source": "El Correo",
+          "publishedAt": "2026-12-30T00:01:38.000Z",
+          "sourceUrl": "https://www.elcorreo.com/sociedad/fallece-roma-anos-julian-herranz-cardenal-espanol-20261230010138-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/30/hewrranz-RgWQp0ofOdPSKgy8ABO3LKI-1200x840@El%20Correo.jpg"
+        },
+        {
+          "title": "Muere en Roma el cardenal español Julián Herranz, que trabajó para siete papas",
+          "source": "El Mundo",
+          "publishedAt": "2026-12-29T16:09:10.000Z",
+          "sourceUrl": "https://www.elmundo.es/espana/2026/12/29/6b33dab121efa0d2748b457d.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985603666162.jpg"
+        }
+      ],
+      "path": "/es/entity/fallece-en-roma-a-los-96-anos-julian-herranz-el-cardenal-espanol-mas-veterano/"
+    },
+    {
       "id": "now-cluster-españa-martin + segurola",
       "title": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes",
       "brief": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes.",
@@ -30,7 +77,7 @@
       "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresca ahora",
+      "freshness": "2h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -76,7 +123,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "11h fresca",
+      "freshness": "12h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -123,10 +170,10 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "12h fresca",
+      "freshness": "13h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 64,
+      "alertScore": 59,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -158,61 +205,6 @@
       "path": "/es/entity/la-directora-del-instituto-etxepare-irene-larraza-responsable-de-comunicacion-de/"
     },
     {
-      "id": "now-cluster-españa-gobierno + vasco",
-      "title": "El Gobierno vasco destina 5,5 millones de euros en ayudas al sector primario por la sequía y la guerra en Irán",
-      "brief": "El Gobierno vasco destina 5,5 millones de euros en ayudas al sector primario por la sequía y la guerra en Irán.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "5h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 63,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Diario Vasco",
-        "El Correo"
-      ],
-      "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/29/carcel-RlyDI79ZvqhfsRVryIue2BJ-1200x840@Diario%20Vasco.JPG",
-        "https://s1.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/29/1516148526-RLsVnzIAzoqmeWv35vRcgBP-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "El Gobierno Vasco y Donostia, a la expectativa del nuevo Ejecutivo central para seguir con el proyecto de Martutene",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-29T18:38:00.000Z",
-          "sourceUrl": "https://www.diariovasco.com/san-sebastian/gobierno-vasco-donostia-expectativa-nuevo-ejecutivo-central-20261229193800-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/local/2026/12/29/carcel-RlyDI79ZvqhfsRVryIue2BJ-1200x840@Diario%20Vasco.JPG"
-        },
-        {
-          "title": "El Gobierno vasco destina 5,5 millones de euros en ayudas al sector primario por la sequía y la guerra en Irán",
-          "source": "El Correo",
-          "publishedAt": "2026-12-29T11:18:20.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/gobierno-vasco-destina-millones-euros-ayudas-sector-20261229121723-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El Gobierno vasco revisa una décima al alza el crecimiento de la economía en 2027, hasta el 2%",
-          "source": "El Correo",
-          "publishedAt": "2026-12-29T09:46:17.000Z",
-          "sourceUrl": "https://www.elcorreo.com/economia/gobierno-vasco-revisa-decima-alza-crecimiento-economia-20261229104617-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/29/1516148526-RLsVnzIAzoqmeWv35vRcgBP-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/el-gobierno-vasco-destina-5-5-millones-de-euros-en-ayudas-al-sector-primario-por/"
-    },
-    {
       "id": "now-cluster-españa-gipuzkoa + nochevieja",
       "title": "Euskalmet confirma una Nochevieja pasada por agua en Bizkaia y Aemet activa el aviso naranja en la costa",
       "brief": "Euskalmet confirma una Nochevieja pasada por agua en Bizkaia y Aemet activa el aviso naranja en la costa.",
@@ -221,10 +213,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresca",
+      "freshness": "8h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 54,
@@ -270,7 +262,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "9h fresca",
+      "freshness": "10h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 46,
