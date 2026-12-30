@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-30T15:00:47.890Z",
+  "updatedAt": "2026-12-30T16:00:49.104Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "950,371 links analyzed",
+  "ambientPulseLabel": "951,144 links analyzed",
   "dayScanLabel": "7,727 links scanned in 24h",
   "empty": {
     "title": "No new trends",
@@ -17,18 +17,18 @@
     ]
   },
   "topAlert": {
-    "id": "moving-cluster-united states-trump + cuba",
-    "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-    "brief": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump.",
+    "id": "now-cluster-united states-trump + cuba",
+    "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+    "brief": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "moving",
+    "mode": "now",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 29,
-    "sourceCount": 5,
-    "itemCount": 7,
-    "freshness": "2h fresh",
+    "strength": 35,
+    "sourceCount": 7,
+    "itemCount": 9,
+    "freshness": "fresh now",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -39,71 +39,72 @@
     ],
     "isHotNews": false,
     "sources": [
-      "The New York Times World",
-      "NBC News Politics",
       "CBS News",
-      "The New York Times",
-      "NPR World"
+      "PBS NewsHour",
+      "The Guardian US",
+      "The New York Times World",
+      "NPR Politics"
     ],
     "images": [
-      "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg",
-      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798633689049_tdy_news_7a_alba_growing_fallout_261230_S3_1920x1080-mf97zs.jpg",
-      "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg",
-      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg"
+      "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg",
+      "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg",
+      "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=c3731303040027d2f84a580fad429064",
+      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
+      "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg"
     ],
     "evidence": [
+      {
+        "title": "Trump defends strikes on Cuba, says U.S. is \"having good talks\" with government",
+        "source": "CBS News",
+        "publishedAt": "2026-12-30T15:50:05.000Z",
+        "sourceUrl": "https://www.cbsnews.com/video/trump-defends-strikes-on-cuba-says-u-s-is-having-good-talks-with-government/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg"
+      },
+      {
+        "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+        "source": "PBS NewsHour",
+        "publishedAt": "2026-12-30T15:19:11.000Z",
+        "sourceUrl": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg"
+      },
+      {
+        "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
+        "source": "The Guardian US",
+        "publishedAt": "2026-12-30T15:13:56.000Z",
+        "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=c3731303040027d2f84a580fad429064"
+      },
+      {
+        "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
+        "source": "PBS NewsHour",
+        "publishedAt": "2026-12-30T13:40:28.000Z",
+        "sourceUrl": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg"
+      },
       {
         "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
         "source": "The New York Times World",
         "publishedAt": "2026-12-30T13:05:19.000Z",
         "sourceUrl": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html?utm_source=lootura.com&ref=lootura.com",
         "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-        "source": "CBS News",
-        "publishedAt": "2026-12-30T12:53:51.000Z",
-        "sourceUrl": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg"
-      },
-      {
-        "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-        "source": "NPR World",
-        "publishedAt": "2026-12-30T12:46:19.000Z",
-        "sourceUrl": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting?utm_source=lootura.com&ref=lootura.com",
-        "image": ""
-      },
-      {
-        "title": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
-        "source": "NBC News Politics",
-        "publishedAt": "2026-12-30T12:28:14.000Z",
-        "sourceUrl": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798633689049_tdy_news_7a_alba_growing_fallout_261230_S3_1920x1080-mf97zs.jpg"
-      },
-      {
-        "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-        "source": "NPR World",
-        "publishedAt": "2026-12-30T12:19:32.000Z",
-        "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg"
       }
     ],
-    "path": "/us/entity/world-leaders-condemn-u-s-strike-on-cuba-but-show-little-will-to-stop-trump/"
+    "path": "/us/entity/at-miami-s-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for/"
   },
   "signals": [
     {
-      "id": "moving-cluster-united states-trump + cuba",
-      "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-      "brief": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump.",
+      "id": "now-cluster-united states-trump + cuba",
+      "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+      "brief": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 29,
-      "sourceCount": 5,
-      "itemCount": 7,
-      "freshness": "2h fresh",
+      "strength": 35,
+      "sourceCount": 7,
+      "itemCount": 9,
+      "freshness": "fresh now",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -114,70 +115,71 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times World",
-        "NBC News Politics",
         "CBS News",
-        "The New York Times",
-        "NPR World"
+        "PBS NewsHour",
+        "The Guardian US",
+        "The New York Times World",
+        "NPR Politics"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798633689049_tdy_news_7a_alba_growing_fallout_261230_S3_1920x1080-mf97zs.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg"
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg",
+        "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg",
+        "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=c3731303040027d2f84a580fad429064",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
+        "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "Trump defends strikes on Cuba, says U.S. is \"having good talks\" with government",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T15:50:05.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/trump-defends-strikes-on-cuba-says-u-s-is-having-good-talks-with-government/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg"
+        },
+        {
+          "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T15:19:11.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg"
+        },
+        {
+          "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
+          "source": "The Guardian US",
+          "publishedAt": "2026-12-30T15:13:56.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=c3731303040027d2f84a580fad429064"
+        },
+        {
+          "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T13:40:28.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg"
+        },
         {
           "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
           "source": "The New York Times World",
           "publishedAt": "2026-12-30T13:05:19.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T12:53:51.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg"
-        },
-        {
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "source": "NPR World",
-          "publishedAt": "2026-12-30T12:46:19.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-30T12:28:14.000Z",
-          "sourceUrl": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2026_12/1798633689049_tdy_news_7a_alba_growing_fallout_261230_S3_1920x1080-mf97zs.jpg"
-        },
-        {
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "source": "NPR World",
-          "publishedAt": "2026-12-30T12:19:32.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg"
         }
       ],
-      "path": "/us/entity/world-leaders-condemn-u-s-strike-on-cuba-but-show-little-will-to-stop-trump/"
+      "path": "/us/entity/at-miami-s-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for/"
     },
     {
-      "id": "moving-cluster-united states-storm + california",
+      "id": "now-cluster-united states-california + storm",
       "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
       "brief": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -201,7 +203,7 @@
         {
           "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
           "source": "The New York Times",
-          "publishedAt": "2026-12-30T13:14:10.000Z",
+          "publishedAt": "2026-12-30T15:31:37.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
         },
@@ -223,6 +225,52 @@
       "path": "/us/entity/tornado-threat-in-l-a-area-as-days-of-heavy-rain-snow-loom-for-california-from-p/"
     },
     {
+      "id": "now-cluster-united states-elizabeth + holmes",
+      "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+      "brief": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26352164262755-1024x682.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T15:00:56.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26352164262755-1024x682.jpg"
+        },
+        {
+          "title": "Elizabeth Holmes' attempt to overturn Theranos fraud case can proceed, judge says",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T14:18:20.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/elizabeth-holmes-attempt-to-overturn-theranos-fraud-case-can-proceed-judge-says/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor/"
+    },
+    {
       "id": "now-cluster-united states-trump + social",
       "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
       "brief": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge.",
@@ -231,10 +279,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -248,7 +296,7 @@
         "NPR Politics"
       ],
       "images": [
-        "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production",
+        "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2",
         "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg"
       ],
       "evidence": [
@@ -257,7 +305,7 @@
           "source": "TIME",
           "publishedAt": "2026-12-30T14:56:58.000Z",
           "sourceUrl": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production"
+          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9a6cee311df6088b/6b35063774697f398f7248c7/trump-lawsuit-truth-social-dec30.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2"
         },
         {
           "title": "How the social safety net has shrunk under Trump",
@@ -270,18 +318,18 @@
       "path": "/us/entity/trump-likely-violated-constitution-by-charging-users-for-early-access-to-truth-s/"
     },
     {
-      "id": "now-cluster-united states-google + gemini",
+      "id": "moving-cluster-united states-google + gemini",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "brief": "Google’s Gemini AI code breach is being investigated by the FBI.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -295,8 +343,8 @@
         "PBS NewsHour"
       ],
       "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1024x683.jpg"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1200x800.jpg"
       ],
       "evidence": [
         {
@@ -304,78 +352,31 @@
           "source": "The Verge",
           "publishedAt": "2026-12-30T14:28:47.000Z",
           "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
         },
         {
           "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-30T14:00:35.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1024x683.jpg"
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26343571520430-1200x800.jpg"
         }
       ],
       "path": "/us/entity/google-s-gemini-ai-code-breach-is-being-investigated-by-the-fbi/"
     },
     {
-      "id": "now-cluster-united states-gucci + backlash",
-      "title": "Gucci sparks backlash after top exec says of big spenders: \"You milk them like cows\"",
-      "brief": "Gucci sparks backlash after top exec says of big spenders: \"You milk them like cows\".",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The Guardian US"
-      ],
-      "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/ced37ee5-655d-4d7a-a8ee-45d34956b7b6/thumbnail/1200x630/d35977b8430c639aaaa6af122e0a1d28/gettyimages-2277918947.jpg",
-        "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce"
-      ],
-      "evidence": [
-        {
-          "title": "Gucci sparks backlash after top exec says of big spenders: \"You milk them like cows\"",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T14:27:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/ced37ee5-655d-4d7a-a8ee-45d34956b7b6/thumbnail/1200x630/d35977b8430c639aaaa6af122e0a1d28/gettyimages-2277918947.jpg"
-        },
-        {
-          "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-30T12:51:34.000Z",
-          "sourceUrl": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce"
-        }
-      ],
-      "path": "/us/entity/gucci-sparks-backlash-after-top-exec-says-of-big-spenders-you-milk-them-like-cow/"
-    },
-    {
-      "id": "now-cluster-united states-more + swap",
+      "id": "moving-cluster-united states-more + swap",
       "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
       "brief": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -409,100 +410,6 @@
         }
       ],
       "path": "/us/entity/ukraine-and-russia-swap-hundreds-more-prisoners-after-night-of-deadly-airstrikes/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + 2026",
-      "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-      "brief": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "NBC News"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/ba7256a95bdb350fa4cc3e29946e6c61296ae4dd/878_404_3548_2838/master/3548.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b66ed3aaf8516bb21bddbb25b37b073c",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-09/260921-US-Border-Patrol-aa-1242-655022.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-30T13:00:21.000Z",
-          "sourceUrl": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/ba7256a95bdb350fa4cc3e29946e6c61296ae4dd/878_404_3548_2838/master/3548.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b66ed3aaf8516bb21bddbb25b37b073c"
-        },
-        {
-          "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
-          "source": "NBC News",
-          "publishedAt": "2026-12-30T10:15:00.000Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-09/260921-US-Border-Patrol-aa-1242-655022.jpg"
-        }
-      ],
-      "path": "/us/entity/record-sightings-fatal-attacks-brutal-culls-why-2026-was-the-year-of-the-bear/"
-    },
-    {
-      "id": "moving-cluster-united states-cuba + mark",
-      "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
-      "brief": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 14,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NPR Politics",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095353",
-        "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-30T12:02:54.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095353"
-        },
-        {
-          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-30T02:25:01.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba/"
     }
   ]
 }
