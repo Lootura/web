@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2026-12-29T23:00:49.595Z",
+  "updatedAt": "2026-12-30T00:00:47.954Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "585.327 enlaces analizados",
-  "dayScanLabel": "4.190 enlaces escaneados en 24h",
+  "ambientPulseLabel": "585.743 enlaces analizados",
+  "dayScanLabel": "4.189 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -19,46 +19,53 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "moving-cluster-españa-gobernar + gipuzkoa",
-      "title": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa",
-      "brief": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa.",
+      "id": "now-cluster-españa-martin + segurola",
+      "title": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes",
+      "brief": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 6,
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 64,
+      "alertScore": 76,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
       ],
       "isHotNews": false,
       "sources": [
-        "El Correo",
-        "El Diario Vasco"
+        "El Diario Vasco",
+        "El País"
       ],
       "images": [
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/29/1501368151-R55Nzv6xrRdjzIccn5kLQNM-1200x840@Diario%20Vasco.JPG"
+        "https://imagenes.elpais.com/resizer/v2/DMBPQWNY2NGGFA7FXEF7NI2LLU.jpg?auth=353df5e10ba492f2378733667be51d3f5dfeea4129ab01e91f1940f622099a05"
       ],
       "evidence": [
         {
-          "title": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa",
-          "source": "El Correo",
-          "publishedAt": "2026-12-29T14:33:24.000Z",
-          "sourceUrl": "https://www.elcorreo.com/politica/bildu-roza-mayoria-absoluta-pnv-pse-necesitarian-20261229153324-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "title": "El futuro de Martín Segurola pasa por St. Moritz, en los Alpes",
+          "source": "El Diario Vasco",
+          "publishedAt": "2026-12-29T23:09:18.000Z",
+          "sourceUrl": "https://www.diariovasco.com/deportes/atletismo/futuro-martin-segurola-pasa-moritz-alpes-20261230000918-nt.html?utm_source=lootura.com&ref=lootura.com",
           "image": ""
+        },
+        {
+          "title": "Martín Segurola y otros atletas españoles que buscan mejorar en el extranjero",
+          "source": "El País",
+          "publishedAt": "2026-12-29T18:08:43.000Z",
+          "sourceUrl": "https://elpais.com/deportes/2026-12-29/martin-segurola-y-otros-atletas-espanoles-que-buscan-mejorar-en-el-extranjero.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/DMBPQWNY2NGGFA7FXEF7NI2LLU.jpg?auth=353df5e10ba492f2378733667be51d3f5dfeea4129ab01e91f1940f622099a05"
         }
       ],
-      "path": "/es/entity/eh-bildu-roza-la-mayoria-absoluta-mientras-pnv-y-pse-necesitarian-al-pp-para-vol/"
+      "path": "/es/entity/el-futuro-de-martin-segurola-pasa-por-st-moritz-en-los-alpes/"
     },
     {
-      "id": "moving-cluster-españa-gobierno + euskadi",
+      "id": "moving-cluster-españa-gobierno + vivienda",
       "title": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda",
       "brief": "Euskadi explora fórmulas para blindar las zonas tensionadas si el próximo Gobierno modifica la Ley de Vivienda.",
       "whyItMatters": "",
@@ -69,7 +76,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresca",
+      "freshness": "11h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -116,7 +123,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "11h fresca",
+      "freshness": "12h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 64,
@@ -159,10 +166,10 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 9,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "4h fresca",
+      "freshness": "5h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 63,
@@ -214,13 +221,13 @@
       "mode": "now",
       "state": "active",
       "stateLabel": "Activa",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresca",
+      "freshness": "7h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 60,
+      "alertScore": 54,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Sigue activo"
@@ -252,107 +259,42 @@
       "path": "/es/entity/euskalmet-confirma-una-nochevieja-pasada-por-agua-en-bizkaia-y-aemet-activa-el-a/"
     },
     {
-      "id": "now-cluster-españa-gobierno + feijoo",
-      "title": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
-      "brief": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno.",
+      "id": "now-cluster-españa-gipuzkoa + gobernar",
+      "title": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa",
+      "brief": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 3,
-      "freshness": "7h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 57,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El País",
-        "El Mundo"
-      ],
-      "images": [
-        "https://imagenes.elpais.com/resizer/v2/C5LHALDWJBBV3NR6MFSPIYFI7M.jpg?auth=ed8ab5a9c83abb570319012079a848ec6ae93887547587f2972f497f746011ba",
-        "https://imagenes.elpais.com/resizer/v2/CLFQW2P7PVCKRBOJ3BA4SKCEQM.JPG?auth=3c72033c6e9b02da48e6267cd539063ae2b3568d2b4490c041869e00db164094",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985526854808.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
-          "source": "El País",
-          "publishedAt": "2026-12-29T16:17:24.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/C5LHALDWJBBV3NR6MFSPIYFI7M.jpg?auth=ed8ab5a9c83abb570319012079a848ec6ae93887547587f2972f497f746011ba"
-        },
-        {
-          "title": "Última hora de la actualidad política, en directo | El debate de investidura de Núñez Feijóo se celebrará los días 12 y 13 de enero",
-          "source": "El País",
-          "publishedAt": "2026-12-29T15:54:35.000Z",
-          "sourceUrl": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/CLFQW2P7PVCKRBOJ3BA4SKCEQM.JPG?auth=3c72033c6e9b02da48e6267cd539063ae2b3568d2b4490c041869e00db164094"
-        },
-        {
-          "title": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-29T14:17:48.000Z",
-          "sourceUrl": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985526854808.jpg"
-        }
-      ],
-      "path": "/es/entity/feijoo-se-sometera-a-la-investidura-el-12-y-13-de-enero-y-aboga-por-que-vox-entr/"
-    },
-    {
-      "id": "now-cluster-españa-familia + oscar",
-      "title": "La familia de Óscar Freire rompe su silencio: «Repetir una acusación muchas veces no la convierte en verdad»",
-      "brief": "La familia de Óscar Freire rompe su silencio: «Repetir una acusación muchas veces no la convierte en verdad».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Activa",
-      "strength": 6,
+      "state": "cooling",
+      "stateLabel": "Bajando",
+      "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "8h fresca",
+      "freshness": "9h fresca",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 54,
+      "alertScore": 46,
       "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
+        "Cruza varias fuentes"
       ],
       "isHotNews": false,
       "sources": [
         "El Correo",
-        "El Mundo"
+        "El Diario Vasco"
       ],
       "images": [
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/servicios/2026/12/29/oscar-freire-buena-U2012679197344TF-U40110340420686D-1200x840@El%20Correo-ElCorreo.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985524726168.jpg"
+        "https://s1.ppllstatics.com/diariovasco/www/multimedia/politica/2026/12/29/1501368151-R55Nzv6xrRdjzIccn5kLQNM-1200x840@Diario%20Vasco.JPG"
       ],
       "evidence": [
         {
-          "title": "La familia de Óscar Freire rompe su silencio: «Repetir una acusación muchas veces no la convierte en verdad»",
+          "title": "EH Bildu roza la mayoría absoluta mientras PNV y PSE necesitarían al PP para volver a gobernar en Gipuzkoa",
           "source": "El Correo",
-          "publishedAt": "2026-12-29T14:59:30.000Z",
-          "sourceUrl": "https://www.elcorreo.com/servicios/comunicado-familia-oscar-freire-juzgando-publicamente-20261229155930-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/servicios/2026/12/29/oscar-freire-buena-U2012679197344TF-U40110340420686D-1200x840@El%20Correo-ElCorreo.jpg"
-        },
-        {
-          "title": "La familia de Óscar Freire lamenta la vulneración de su presunción de inocencia: \"Se le está juzgando públicamente\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-29T14:04:16.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/ciclismo/2026/12/29/6b33bbc421efa00e4c8b4574.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985524726168.jpg"
+          "publishedAt": "2026-12-29T14:33:24.000Z",
+          "sourceUrl": "https://www.elcorreo.com/politica/bildu-roza-mayoria-absoluta-pnv-pse-necesitarian-20261229153324-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         }
       ],
-      "path": "/es/entity/la-familia-de-oscar-freire-rompe-su-silencio-repetir-una-acusacion-muchas-veces/"
+      "path": "/es/entity/eh-bildu-roza-la-mayoria-absoluta-mientras-pnv-y-pse-necesitarian-al-pp-para-vol/"
     }
   ]
 }
