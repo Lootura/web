@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-30T23:00:47.952Z",
+  "updatedAt": "2026-12-31T00:00:49.294Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "955,790 links analyzed",
-  "dayScanLabel": "7,736 links scanned in 24h",
+  "ambientPulseLabel": "956,573 links analyzed",
+  "dayScanLabel": "7,745 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -19,9 +19,9 @@
   "topAlert": null,
   "signals": [
     {
-      "id": "now-cluster-united states-california + flooding",
-      "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
-      "brief": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain.",
+      "id": "now-cluster-united states-rose + parade",
+      "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+      "brief": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -29,11 +29,11 @@
       "stateLabel": "Rising",
       "strength": 24,
       "sourceCount": 3,
-      "itemCount": 4,
+      "itemCount": 3,
       "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 96,
+      "alertScore": 92,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -41,30 +41,85 @@
       ],
       "isHotNews": false,
       "sources": [
-        "PBS NewsHour",
         "The New York Times",
+        "CBS News",
+        "NBC News"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-31T00:01:03.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Rose Parade postponed amid storm, new date to be confirmed",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T23:58:37.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Rose Parade is postponed as giant storm drenches California",
+          "source": "NBC News",
+          "publishedAt": "2026-12-30T23:56:50.708Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg"
+        }
+      ],
+      "path": "/us/entity/rose-parade-postponed-for-first-time-ever-as-storms-hit-southern-california/"
+    },
+    {
+      "id": "now-cluster-united states-california + storm",
+      "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+      "brief": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times",
+        "PBS NewsHour",
         "NPR"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
         "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1200x800.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg"
       ],
       "evidence": [
+        {
+          "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-30T23:54:02.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
+        },
         {
           "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-30T22:09:06.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
-        },
-        {
-          "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-30T20:10:28.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1200x800.jpg"
         },
         {
           "title": "California will ring in the New Year with heavy rain and snow",
@@ -72,16 +127,9 @@
           "publishedAt": "2026-12-30T19:57:31.000Z",
           "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather?utm_source=lootura.com&ref=lootura.com",
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg"
-        },
-        {
-          "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-          "source": "NPR",
-          "publishedAt": "2026-12-30T06:06:05.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg"
         }
       ],
-      "path": "/us/entity/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for/"
+      "path": "/us/entity/california-storm-threatens-heavy-rain-and-flooding-through-new-year-s-day/"
     },
     {
       "id": "moving-cluster-united states-mark + warner",
@@ -92,10 +140,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -149,13 +197,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 92,
+      "alertScore": 86,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -198,9 +246,9 @@
       "path": "/us/entity/rubio-spoke-on-phone-to-castro-s-grandson-after-u-s-attack-on-cuba/"
     },
     {
-      "id": "now-cluster-united states-trump + cuba",
-      "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
-      "brief": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba.",
+      "id": "now-cluster-united states-cuba + trump",
+      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "brief": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -208,11 +256,11 @@
       "stateLabel": "Rising",
       "strength": 17,
       "sourceCount": 2,
-      "itemCount": 4,
+      "itemCount": 3,
       "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 83,
+      "alertScore": 79,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -224,16 +272,22 @@
         "PBS NewsHour"
       ],
       "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg",
-        "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg"
       ],
       "evidence": [
         {
           "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
           "source": "CBS News",
-          "publishedAt": "2026-12-30T22:14:34.000Z",
+          "publishedAt": "2026-12-30T23:57:10.000Z",
           "sourceUrl": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
+        },
+        {
+          "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T23:50:45.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg"
         },
         {
           "title": "Fallout grows from U.S. strikes on Cuba",
@@ -241,28 +295,14 @@
           "publishedAt": "2026-12-30T16:42:19.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/fallout-grows-from-u-s-strikes-on-cuba/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
-        },
-        {
-          "title": "Trump defends strikes on Cuba, says U.S. is \"having good talks\" with government",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T15:50:05.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/trump-defends-strikes-on-cuba-says-u-s-is-having-good-talks-with-government/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/69e6b34f-b1c0-462a-9187-878856bf1b83/thumbnail/1200x630/9a114f3822ee35691fc950d0fb713164/poster-frame-1798645454572.jpg"
-        },
-        {
-          "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-30T15:19:11.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26363656973230-1024x683.jpg"
         }
       ],
-      "path": "/us/entity/at-miami-s-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for/"
+      "path": "/us/entity/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decisi/"
     },
     {
-      "id": "now-cluster-united states-social + snap",
-      "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-      "brief": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers.",
+      "id": "now-cluster-united states-ahead + judge",
+      "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
+      "brief": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
@@ -272,6 +312,52 @@
       "sourceCount": 2,
       "itemCount": 2,
       "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "NBC News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798648576947_now_current_romo_marris_clancy_pretrial_261230_S3_1920x1080-8atu3d.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T23:26:47.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
+          "source": "NBC News",
+          "publishedAt": "2026-12-30T16:36:23.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798648576947_now_current_romo_marris_clancy_pretrial_261230_S3_1920x1080-8atu3d.jpg"
+        }
+      ],
+      "path": "/us/entity/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retri/"
+    },
+    {
+      "id": "moving-cluster-united states-social + snap",
+      "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+      "brief": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -307,18 +393,18 @@
       "path": "/us/entity/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-p/"
     },
     {
-      "id": "now-cluster-united states-advanced + google",
+      "id": "moving-cluster-united states-google + code",
       "title": "Google says hackers stole code from its most advanced AI models",
       "brief": "Google says hackers stole code from its most advanced AI models.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
@@ -332,6 +418,7 @@
         "NPR"
       ],
       "images": [
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4c6fb77a-a8da-4c16-ae2b-a095be519735/thumbnail/1200x630/29a99e1ddd7b19a8e268fab08d27e8aa/cbsn-fusion-hackers-steal-code-from-googles-most-advanced-ai-models-thumbnail.jpg",
         "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg"
       ],
       "evidence": [
@@ -340,7 +427,7 @@
           "source": "CBS News",
           "publishedAt": "2026-12-30T22:20:24.000Z",
           "sourceUrl": "https://www.cbsnews.com/video/hackers-steal-code-from-googles-most-advanced-ai-models/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4c6fb77a-a8da-4c16-ae2b-a095be519735/thumbnail/1200x630/29a99e1ddd7b19a8e268fab08d27e8aa/cbsn-fusion-hackers-steal-code-from-googles-most-advanced-ai-models-thumbnail.jpg"
         },
         {
           "title": "Hacker steals Google's powerful AI code, feds search for attacker",
@@ -353,71 +440,23 @@
       "path": "/us/entity/google-says-hackers-stole-code-from-its-most-advanced-ai-models/"
     },
     {
-      "id": "moving-cluster-united states-trump + bill",
-      "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
-      "brief": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times Politics",
-        "PBS NewsHour"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-tulsa-02-vjfz/30xp-tulsa-02-vjfz-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-30T20:59:28.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-tulsa-02-vjfz/30xp-tulsa-02-vjfz-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-30T16:22:17.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364062565780-1024x683.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-signs-bill-designating-oklahoma-s-1921-tulsa-race-massacre-site-a-national/"
-    },
-    {
-      "id": "moving-cluster-united states-cuba + fear",
+      "id": "fading-cluster-united states-cuba + fear",
       "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
       "brief": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown.",
       "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
@@ -447,96 +486,6 @@
       "path": "/us/entity/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wide/"
     },
     {
-      "id": "fading-cluster-united states-snap + million",
-      "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
-      "brief": "Snap to pay up to $500 million, revamp Snapchat in major settlement.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The Verge"
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
-      ],
-      "evidence": [
-        {
-          "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T19:20:41.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-          "source": "The Verge",
-          "publishedAt": "2026-12-30T15:23:46.000Z",
-          "sourceUrl": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
-        }
-      ],
-      "path": "/us/entity/snap-to-pay-up-to-500-million-revamp-snapchat-in-major-settlement/"
-    },
-    {
-      "id": "fading-cluster-united states-mother + accident",
-      "title": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
-      "brief": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Digenes-Vinicius-ew-1225p-da19d9.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
-          "source": "NBC News",
-          "publishedAt": "2026-12-30T17:57:02.000Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Digenes-Vinicius-ew-1225p-da19d9.jpg"
-        },
-        {
-          "title": "Soccer star killed in boating accident along with mother and infant son",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T16:06:29.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/brazilian-goalkeeper-diogenes-vinicius-his-baby-son-and-mother-die-in-boating-ac/"
-    },
-    {
       "id": "fading-cluster-united states-meta + apologizes",
       "title": "Meta's AI chief apologizes for using slur to describe humans",
       "brief": "Meta's AI chief apologizes for using slur to describe humans.",
@@ -548,7 +497,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
@@ -583,18 +532,18 @@
       "path": "/us/entity/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans/"
     },
     {
-      "id": "fading-cluster-united states-judge + ahead",
-      "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
-      "brief": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial.",
+      "id": "fading-cluster-united states-nvidia + chips",
+      "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+      "brief": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 7,
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
@@ -603,29 +552,30 @@
       ],
       "isHotNews": false,
       "sources": [
-        "NBC News",
-        "CBS News"
+        "CBS News",
+        "The New York Times"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798648576947_now_current_romo_marris_clancy_pretrial_261230_S3_1920x1080-8atu3d.jpg"
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/d1de1d25-fda3-411a-8d46-2d8996d805ca/thumbnail/1200x630/4733b86cdc842a0168d9bef5167ba766/gettyimages-2304389180.jpg",
+        "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
-          "source": "NBC News",
-          "publishedAt": "2026-12-30T16:36:23.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798648576947_now_current_romo_marris_clancy_pretrial_261230_S3_1920x1080-8atu3d.jpg"
+          "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T19:42:39.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/d1de1d25-fda3-411a-8d46-2d8996d805ca/thumbnail/1200x630/4733b86cdc842a0168d9bef5167ba766/gettyimages-2304389180.jpg"
         },
         {
-          "title": "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T16:17:28.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-30T10:17:27.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retri/"
+      "path": "/us/entity/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chip/"
     }
   ]
 }
