@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2026-12-31T01:00:47.903Z",
+  "updatedAt": "2026-12-31T02:00:48.865Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "957,357 links analyzed",
-  "dayScanLabel": "7,757 links scanned in 24h",
+  "ambientPulseLabel": "958,138 links analyzed",
+  "dayScanLabel": "7,767 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -16,7 +16,79 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "now-cluster-united states-rose + parade",
+    "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+    "brief": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California.",
+    "whyItMatters": "",
+    "verdict": "If it repeats in the next run, it gains weight.",
+    "mode": "now",
+    "state": "rising",
+    "stateLabel": "Rising",
+    "strength": 31,
+    "sourceCount": 5,
+    "itemCount": 9,
+    "freshness": "fresh now",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Crosses several sources",
+      "Picks up volume fast",
+      "Still active"
+    ],
+    "isHotNews": false,
+    "sources": [
+      "NBC News",
+      "CBS News",
+      "PBS NewsHour",
+      "The New York Times",
+      "NPR"
+    ],
+    "images": [
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg",
+      "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798677253263_nn_stp_rose_parade_postponed_261230_S3_1920x1080-6bp9r2.jpg",
+      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1200x857.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "Rose Parade is postponed as giant storm drenches California",
+        "source": "NBC News",
+        "publishedAt": "2026-12-31T01:16:14.277Z",
+        "sourceUrl": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg"
+      },
+      {
+        "title": "Massive storm brings heavy rain and snow to California",
+        "source": "NBC News",
+        "publishedAt": "2026-12-31T01:15:55.000Z",
+        "sourceUrl": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
+      {
+        "title": "Rose Parade postponed amid storm, new date to be confirmed",
+        "source": "CBS News",
+        "publishedAt": "2026-12-31T00:43:20.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
+      {
+        "title": "Powerful storm brings catastrophic floods & snow",
+        "source": "NBC News",
+        "publishedAt": "2026-12-31T00:34:18.000Z",
+        "sourceUrl": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-catastrophic-floods-snow-276120645712?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798677253263_nn_stp_rose_parade_postponed_261230_S3_1920x1080-6bp9r2.jpg"
+      },
+      {
+        "title": "Powerful California storm forces unprecedented delay of New Year’s Day Rose Parade",
+        "source": "PBS NewsHour",
+        "publishedAt": "2026-12-31T00:31:26.000Z",
+        "sourceUrl": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1200x857.jpg"
+      }
+    ],
+    "path": "/us/entity/rose-parade-postponed-for-first-time-ever-as-storms-hit-southern-california/"
+  },
   "signals": [
     {
       "id": "now-cluster-united states-rose + parade",
@@ -27,12 +99,12 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 4,
+      "strength": 31,
+      "sourceCount": 5,
+      "itemCount": 9,
       "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
@@ -41,17 +113,32 @@
       ],
       "isHotNews": false,
       "sources": [
+        "NBC News",
         "CBS News",
         "PBS NewsHour",
         "The New York Times",
-        "NBC News"
+        "NPR"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1024x731.jpg",
-        "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg"
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798677253263_nn_stp_rose_parade_postponed_261230_S3_1920x1080-6bp9r2.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1200x857.jpg"
       ],
       "evidence": [
+        {
+          "title": "Rose Parade is postponed as giant storm drenches California",
+          "source": "NBC News",
+          "publishedAt": "2026-12-31T01:16:14.277Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg"
+        },
+        {
+          "title": "Massive storm brings heavy rain and snow to California",
+          "source": "NBC News",
+          "publishedAt": "2026-12-31T01:15:55.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
         {
           "title": "Rose Parade postponed amid storm, new date to be confirmed",
           "source": "CBS News",
@@ -60,213 +147,21 @@
           "image": ""
         },
         {
-          "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+          "title": "Powerful storm brings catastrophic floods & snow",
+          "source": "NBC News",
+          "publishedAt": "2026-12-31T00:34:18.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-catastrophic-floods-snow-276120645712?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798677253263_nn_stp_rose_parade_postponed_261230_S3_1920x1080-6bp9r2.jpg"
+        },
+        {
+          "title": "Powerful California storm forces unprecedented delay of New Year’s Day Rose Parade",
           "source": "PBS NewsHour",
           "publishedAt": "2026-12-31T00:31:26.000Z",
           "sourceUrl": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1024x731.jpg"
-        },
-        {
-          "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-31T00:01:04.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Rose Parade is postponed as giant storm drenches California",
-          "source": "NBC News",
-          "publishedAt": "2026-12-30T23:56:50.708Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-pasadena-rose-bowl-ww-1355-a14d9b.jpg"
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1200x857.jpg"
         }
       ],
       "path": "/us/entity/rose-parade-postponed-for-first-time-ever-as-storms-hit-southern-california/"
-    },
-    {
-      "id": "now-cluster-united states-epstein + report",
-      "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-      "brief": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "PBS NewsHour",
-        "NPR Politics"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "New Mexico report finds state authorities failed to investigate Epstein",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T00:44:46.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T00:13:01.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg"
-        },
-        {
-          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-30T22:44:09.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg"
-        }
-      ],
-      "path": "/us/entity/staff-at-epstein-s-new-mexico-ranch-saw-young-women-but-no-red-flags-state-repor/"
-    },
-    {
-      "id": "moving-cluster-united states-california + storm",
-      "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-      "brief": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "PBS NewsHour",
-        "NPR"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1200x800.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-31T00:14:05.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-30T22:09:06.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1200x800.jpg"
-        },
-        {
-          "title": "California will ring in the New Year with heavy rain and snow",
-          "source": "NPR",
-          "publishedAt": "2026-12-30T19:57:31.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg"
-        }
-      ],
-      "path": "/us/entity/california-storm-threatens-heavy-rain-and-flooding-through-new-year-s-day/"
-    },
-    {
-      "id": "now-cluster-united states-cuba + trump",
-      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-      "brief": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 18,
-      "sourceCount": 2,
-      "itemCount": 5,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 87,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/a9d49129-f2b0-49f0-9033-bc1763312421/thumbnail/1200x630/2eb920f9880fa315383fe14b98a834fd/gettyimages-2311406547.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1-1200x800.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T00:47:30.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg"
-        },
-        {
-          "title": "Pope calls for talks between Cuba and U.S., saying welfare of Cuban people should be at forefront",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T00:01:35.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/a9d49129-f2b0-49f0-9033-bc1763312421/thumbnail/1200x630/2eb920f9880fa315383fe14b98a834fd/gettyimages-2311406547.jpg"
-        },
-        {
-          "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-30T23:50:45.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg"
-        },
-        {
-          "title": "Trump tells lawmakers Cuba strikes hit primary drone \"development and storage\" facility",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T22:14:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
-        },
-        {
-          "title": "As Democrats vow to investigate Trump, here’s what Congress can and can’t do",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-30T17:32:52.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1-1200x800.jpg"
-        }
-      ],
-      "path": "/us/entity/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decisi/"
     },
     {
       "id": "moving-cluster-united states-mark + warner",
@@ -275,12 +170,12 @@
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 16,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 86,
@@ -326,6 +221,70 @@
       "path": "/us/entity/sen-mark-warner-skeptical-u-s-is-engaged-active-negotiations-with-cuba-to-resolv/"
     },
     {
+      "id": "now-cluster-united states-cuba + trump",
+      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "brief": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 17,
+      "sourceCount": 2,
+      "itemCount": 4,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 83,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "CBS News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1200x846.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/a9d49129-f2b0-49f0-9033-bc1763312421/thumbnail/1200x630/2eb920f9880fa315383fe14b98a834fd/gettyimages-2311406547.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-31T00:47:30.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1200x846.jpg"
+        },
+        {
+          "title": "Pope calls for talks between Cuba and U.S., saying welfare of Cuban people should be at forefront",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T00:01:35.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/a9d49129-f2b0-49f0-9033-bc1763312421/thumbnail/1200x630/2eb920f9880fa315383fe14b98a834fd/gettyimages-2311406547.jpg"
+        },
+        {
+          "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-30T23:50:45.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg"
+        },
+        {
+          "title": "Trump tells lawmakers Cuba strikes hit primary drone \"development and storage\" facility",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T22:14:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/c85f23bd-7a61-487a-8e16-39ce6163b265/thumbnail/1200x630/def040f5688ceeb9c6439647a9739132/ap26362456620125.jpg"
+        }
+      ],
+      "path": "/us/entity/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decisi/"
+    },
+    {
       "id": "now-cluster-united states-lindsay + clancy",
       "title": "Lindsay Clancy lawyers score several key victories in court ahead of her retrial",
       "brief": "Lindsay Clancy lawyers score several key victories in court ahead of her retrial.",
@@ -337,7 +296,7 @@
       "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "fresh now",
+      "freshness": "1h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 79,
@@ -380,6 +339,53 @@
       "path": "/us/entity/lindsay-clancy-lawyers-score-several-key-victories-in-court-ahead-of-her-retrial/"
     },
     {
+      "id": "now-cluster-united states-epstein + report",
+      "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+      "brief": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/a26baee2-3780-41a9-9d08-f9c2ada41be4/thumbnail/1200x630/2852c5198a29f622626d7be225a7b6ad/gettyimages-2265020662.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Systemic failures left Epstein's \"New Mexico crimes unexamined and unprosecuted,\" state report finds",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T00:44:46.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/a26baee2-3780-41a9-9d08-f9c2ada41be4/thumbnail/1200x630/2852c5198a29f622626d7be225a7b6ad/gettyimages-2265020662.jpg"
+        },
+        {
+          "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-31T00:13:01.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg"
+        }
+      ],
+      "path": "/us/entity/staff-at-epstein-s-new-mexico-ranch-saw-young-women-but-no-red-flags-state-repor/"
+    },
+    {
       "id": "moving-cluster-united states-social + lawmakers",
       "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
       "brief": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers.",
@@ -388,13 +394,13 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 15,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "3h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 70,
       "alertTriggers": [
         "Crosses several sources",
         "Still active"
@@ -435,10 +441,10 @@
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 14,
+      "strength": 9,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -474,23 +480,24 @@
       "path": "/us/entity/hacker-steals-google-s-powerful-ai-code-feds-search-for-attacker/"
     },
     {
-      "id": "fading-cluster-united states-2027 + life",
+      "id": "moving-cluster-united states-2027 + life",
       "title": "27 ways to change your life in 2027",
       "brief": "27 ways to change your life in 2027.",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 9,
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 70,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
@@ -519,52 +526,6 @@
       "path": "/us/entity/27-ways-to-change-your-life-in-2027/"
     },
     {
-      "id": "fading-cluster-united states-nvidia + chips",
-      "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
-      "brief": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/d1de1d25-fda3-411a-8d46-2d8996d805ca/thumbnail/1200x630/4733b86cdc842a0168d9bef5167ba766/gettyimages-2304389180.jpg",
-        "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T19:42:39.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/d1de1d25-fda3-411a-8d46-2d8996d805ca/thumbnail/1200x630/4733b86cdc842a0168d9bef5167ba766/gettyimages-2304389180.jpg"
-        },
-        {
-          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-30T10:17:27.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chip/"
-    },
-    {
       "id": "fading-cluster-united states-cuba + fear",
       "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
       "brief": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown.",
@@ -576,7 +537,7 @@
       "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "4h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 52,
@@ -609,6 +570,52 @@
         }
       ],
       "path": "/us/entity/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wide/"
+    },
+    {
+      "id": "fading-cluster-united states-nvidia + chips",
+      "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+      "brief": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 7,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "6h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Crosses several sources"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "The New York Times"
+      ],
+      "images": [
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/d1de1d25-fda3-411a-8d46-2d8996d805ca/thumbnail/1200x630/4733b86cdc842a0168d9bef5167ba766/gettyimages-2304389180.jpg",
+        "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+          "source": "CBS News",
+          "publishedAt": "2026-12-30T19:42:39.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/d1de1d25-fda3-411a-8d46-2d8996d805ca/thumbnail/1200x630/4733b86cdc842a0168d9bef5167ba766/gettyimages-2304389180.jpg"
+        },
+        {
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-30T10:17:27.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg"
+        }
+      ],
+      "path": "/us/entity/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chip/"
     }
   ]
 }
