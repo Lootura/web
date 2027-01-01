@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2027-01-01T04:00:48.010Z",
+  "updatedAt": "2027-01-01T20:28:39.744Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "972,079 links analyzed",
-  "dayScanLabel": "7,705 links scanned in 24h",
+  "ambientPulseLabel": "972,843 links analyzed",
+  "dayScanLabel": "4,590 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,18 +17,18 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-trump + tariffs",
-    "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-    "brief": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets.",
+    "id": "moving-cluster-united states-rose + bowl",
+    "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+    "brief": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast.",
     "whyItMatters": "",
     "verdict": "If it repeats in the next run, it gains weight.",
-    "mode": "now",
+    "mode": "moving",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 30,
-    "sourceCount": 6,
-    "itemCount": 6,
-    "freshness": "1h fresh",
+    "strength": 34,
+    "sourceCount": 7,
+    "itemCount": 9,
+    "freshness": "fresh now",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -39,146 +39,69 @@
     ],
     "isHotNews": false,
     "sources": [
-      "The New York Times",
-      "NBC News Politics",
-      "NPR",
+      "ABC News",
+      "PBS NewsHour",
+      "The Guardian US",
       "CBS News",
-      "The New York Times World"
+      "TIME"
     ],
     "images": [
-      "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-      "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg",
-      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
-      "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-      "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
+      "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_4x3t_384.jpg",
+      "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+      "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production"
     ],
     "evidence": [
       {
-        "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-        "source": "The New York Times",
-        "publishedAt": "2027-01-01T02:39:53.000Z",
-        "sourceUrl": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg"
+        "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+        "source": "ABC News",
+        "publishedAt": "2027-01-01T19:41:12.000Z",
+        "sourceUrl": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613&utm_source=lootura.com&ref=lootura.com",
+        "image": "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_4x3t_384.jpg"
       },
       {
-        "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-        "source": "The New York Times World",
-        "publishedAt": "2027-01-01T00:21:33.000Z",
-        "sourceUrl": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg"
+        "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
+        "source": "PBS NewsHour",
+        "publishedAt": "2027-01-01T19:20:29.000Z",
+        "sourceUrl": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
       },
       {
-        "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-        "source": "NBC News Politics",
-        "publishedAt": "2026-12-31T23:07:19.555Z",
-        "sourceUrl": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg"
+        "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+        "source": "The Guardian US",
+        "publishedAt": "2027-01-01T19:07:23.000Z",
+        "sourceUrl": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e"
       },
       {
-        "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-        "source": "NPR",
-        "publishedAt": "2026-12-31T22:50:49.000Z",
-        "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
-      },
-      {
-        "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+        "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
         "source": "CBS News",
-        "publishedAt": "2026-12-31T19:49:00.000Z",
-        "sourceUrl": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
+        "publishedAt": "2027-01-01T19:07:06.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/?utm_source=lootura.com&ref=lootura.com",
+        "image": ""
+      },
+      {
+        "title": "Southern California Faces Dangerous Flooding as Powerful Storm Hits",
+        "source": "TIME",
+        "publishedAt": "2027-01-01T18:53:29.000Z",
+        "sourceUrl": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production"
       }
     ],
-    "path": "/us/entity/u-s-airlines-ask-trump-not-to-impose-tariffs-on-brazilian-jets/"
+    "path": "/us/entity/rose-bowl-game-postponed-amid-safety-concerns-due-to-severe-storm-hitting-west-c/"
   },
   "signals": [
     {
-      "id": "now-cluster-united states-trump + tariffs",
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "brief": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets.",
+      "id": "moving-cluster-united states-rose + bowl",
+      "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+      "brief": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 30,
-      "sourceCount": 6,
-      "itemCount": 6,
-      "freshness": "1h fresh",
-      "alertLevel": "watch",
-      "alertLabel": "Watch",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "NBC News Politics",
-        "NPR",
-        "CBS News",
-        "The New York Times World"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
-        "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-01T02:39:53.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-          "source": "The New York Times World",
-          "publishedAt": "2027-01-01T00:21:33.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-31T23:07:19.555Z",
-          "sourceUrl": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg"
-        },
-        {
-          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-          "source": "NPR",
-          "publishedAt": "2026-12-31T22:50:49.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
-        },
-        {
-          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T19:49:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
-        }
-      ],
-      "path": "/us/entity/u-s-airlines-ask-trump-not-to-impose-tariffs-on-brazilian-jets/"
-    },
-    {
-      "id": "now-cluster-united states-times + square",
-      "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-      "brief": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 30,
-      "sourceCount": 5,
-      "itemCount": 7,
+      "strength": 34,
+      "sourceCount": 7,
+      "itemCount": 9,
       "freshness": "fresh now",
       "alertLevel": "watch",
       "alertLabel": "Watch",
@@ -190,65 +113,137 @@
       ],
       "isHotNews": false,
       "sources": [
+        "ABC News",
+        "PBS NewsHour",
+        "The Guardian US",
         "CBS News",
-        "Fox News",
-        "The New York Times",
-        "The New York Times World",
-        "PBS NewsHour"
+        "TIME"
       ],
       "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/81461e98-bccc-40f3-9193-81a4a52a8d95/thumbnail/1200x630/e0cbc0a3a00c7705f3536759c6267bc7/cbsn-fusion-times-square-alliance-president-new-years-organization-festivities-thumbnail.jpg",
-        "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/new-years-sydney-3.png",
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg"
+        "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_4x3t_384.jpg",
+        "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+        "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production"
       ],
       "evidence": [
         {
-          "title": "Times Square Alliance president on the New Year's organization and festivities",
+          "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+          "source": "ABC News",
+          "publishedAt": "2027-01-01T19:41:12.000Z",
+          "sourceUrl": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_4x3t_384.jpg"
+        },
+        {
+          "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T19:20:29.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+          "source": "The Guardian US",
+          "publishedAt": "2027-01-01T19:07:23.000Z",
+          "sourceUrl": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e"
+        },
+        {
+          "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
           "source": "CBS News",
-          "publishedAt": "2027-01-01T03:51:51.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/81461e98-bccc-40f3-9193-81a4a52a8d95/thumbnail/1200x630/e0cbc0a3a00c7705f3536759c6267bc7/cbsn-fusion-times-square-alliance-president-new-years-organization-festivities-thumbnail.jpg"
+          "publishedAt": "2027-01-01T19:07:06.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-          "source": "Fox News",
-          "publishedAt": "2027-01-01T03:21:01.000Z",
-          "sourceUrl": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/new-years-sydney-3.png"
-        },
-        {
-          "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-01T03:09:19.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "New Year’s 2027: Celebrations Around the World",
-          "source": "The New York Times World",
-          "publishedAt": "2027-01-01T03:04:45.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T22:36:46.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg"
+          "title": "Southern California Faces Dangerous Flooding as Powerful Storm Hits",
+          "source": "TIME",
+          "publishedAt": "2027-01-01T18:53:29.000Z",
+          "sourceUrl": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production"
         }
       ],
-      "path": "/us/entity/world-rings-in-2027-as-celebrations-span-the-globe-from-the-pacific-to-times-squ/"
+      "path": "/us/entity/rose-bowl-game-postponed-amid-safety-concerns-due-to-severe-storm-hitting-west-c/"
     },
     {
-      "id": "now-cluster-united states-california + supreme",
-      "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
-      "brief": "California Supreme Court rejects Newsom’s request to commute all death sentences.",
+      "id": "now-cluster-united states-trump + cuba",
+      "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+      "brief": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 29,
+      "sourceCount": 5,
+      "itemCount": 6,
+      "freshness": "fresh now",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "PBS NewsHour",
+        "NBC News Politics",
+        "The Guardian US",
+        "NPR World"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-22T235149Z_922333448_HP1EMCM1UAA17_RTRMADP_3_USA-TRUMP-1-1024x720.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2027_01/1798823638587_now_daily_a_gutierrez_trump_cuba_help_270101_S3_1920x1080-m39ddx.jpg",
+        "https://i.guim.co.uk/img/media/c1697d34bb5fe8577b4ed703e3104d0dfd105861/537_0_2763_2211/master/2763.jpg?width=140&quality=85&auto=format&fit=max&s=f4e637d73fbdbc4039ac54a25df365e1"
+      ],
+      "evidence": [
+        {
+          "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+          "source": "The New York Times World",
+          "publishedAt": "2027-01-01T20:11:27.000Z",
+          "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T19:56:35.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-22T235149Z_922333448_HP1EMCM1UAA17_RTRMADP_3_USA-TRUMP-1-1024x720.jpg"
+        },
+        {
+          "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+          "source": "NBC News Politics",
+          "publishedAt": "2027-01-01T17:14:04.000Z",
+          "sourceUrl": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2027_01/1798823638587_now_daily_a_gutierrez_trump_cuba_help_270101_S3_1920x1080-m39ddx.jpg"
+        },
+        {
+          "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+          "source": "The Guardian US",
+          "publishedAt": "2027-01-01T16:00:23.000Z",
+          "sourceUrl": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/c1697d34bb5fe8577b4ed703e3104d0dfd105861/537_0_2763_2211/master/2763.jpg?width=140&quality=85&auto=format&fit=max&s=f4e637d73fbdbc4039ac54a25df365e1"
+        },
+        {
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "source": "NPR World",
+          "publishedAt": "2027-01-01T12:23:19.000Z",
+          "sourceUrl": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/trump-is-more-dangerous-than-ever-cuba-shows-his-presidency-cannot-simply-be-wai/"
+    },
+    {
+      "id": "moving-cluster-united states-york + city",
+      "title": "Eight injured after truck explodes in New York City, fire official says",
+      "brief": "Eight injured after truck explodes in New York City, fire official says.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Rising",
       "strength": 26,
@@ -266,60 +261,61 @@
       "isHotNews": false,
       "sources": [
         "The New York Times",
-        "Fox News",
+        "PBS NewsHour",
         "CBS News",
         "NBC News"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
-        "https://static.foxnews.com/foxnews.com/content/uploads/2022/11/Newsom-3.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2027-01/261231-gavin-newsom-vsb-2150-df0dab.jpg"
+        "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-WNBC-Box-Truck-Explosion-ew-1225p-e10d70.jpg"
       ],
       "evidence": [
         {
-          "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+          "title": "Box Truck Explosion in NYC Leaves 8 Injured",
           "source": "The New York Times",
-          "publishedAt": "2027-01-01T03:58:20.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg"
+          "publishedAt": "2027-01-01T19:39:46.000Z",
+          "sourceUrl": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg"
         },
         {
-          "title": "California Supreme Court blocks Newsom's death row clemency push",
-          "source": "Fox News",
-          "publishedAt": "2027-01-01T03:54:38.000Z",
-          "sourceUrl": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2022/11/Newsom-3.jpg"
+          "title": "Small-truck explosion on New York street injures 8, FDNY says",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T18:44:04.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg"
         },
         {
-          "title": "California high court rejects Newsom's request on death row commutations",
+          "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
           "source": "CBS News",
-          "publishedAt": "2027-01-01T03:50:41.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "publishedAt": "2027-01-01T18:38:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg"
         },
         {
-          "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+          "title": "Eight injured after truck explodes in New York City, fire official says",
           "source": "NBC News",
-          "publishedAt": "2027-01-01T03:37:43.527Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2027-01/261231-gavin-newsom-vsb-2150-df0dab.jpg"
+          "publishedAt": "2027-01-01T17:32:57.000Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-WNBC-Box-Truck-Explosion-ew-1225p-e10d70.jpg"
         }
       ],
-      "path": "/us/entity/california-supreme-court-rejects-newsom-s-request-to-commute-all-death-sentences/"
+      "path": "/us/entity/eight-injured-after-truck-explodes-in-new-york-city-fire-official-says/"
     },
     {
-      "id": "moving-cluster-united states-rose + parade",
-      "title": "California's Rose Parade postponed for first time in its history for severe storms",
-      "brief": "California's Rose Parade postponed for first time in its history for severe storms.",
+      "id": "moving-cluster-united states-california + storm",
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "brief": "New Year's storm batters California with more drenching rains and a blizzard in the mountains.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 18,
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 25,
       "sourceCount": 4,
-      "itemCount": 5,
-      "freshness": "6h fresh",
+      "itemCount": 4,
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -330,69 +326,54 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times",
-        "CBS News",
-        "The Verge",
-        "Phys.org"
+        "The Guardian US",
+        "PBS NewsHour",
+        "NPR",
+        "CBS News"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-rose-parade-pkbh/31nat-rose-parade-pkbh-mediumSquareAt3X.jpg",
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/d2e680cc-e8c3-4449-869d-cafc65a9ec83/thumbnail/1200x630/bbc711e034ca69b4051e1020941231ea/cbsn-fusion-californias-rose-parade-canceled-for-first-time-in-its-history-over-severe-storms-thumbnail.jpg",
-        "https://scx2.b-cdn.net/gfx/news/2026/the-los-angeles-downto.jpg"
+        "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365845385274-1024x683.jpg",
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8000x5333+0+0/resize/8000x5333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg"
       ],
       "evidence": [
         {
-          "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-31T21:46:51.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-rose-parade-pkbh/31nat-rose-parade-pkbh-mediumSquareAt3X.jpg"
+          "title": "California starts new year drenched by powerful winter storm",
+          "source": "The Guardian US",
+          "publishedAt": "2027-01-01T19:29:08.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953"
         },
         {
-          "title": "Postponed Rose Parade will take place Saturday, officials say",
+          "title": "Massive storm ramps up in Southern California",
           "source": "CBS News",
-          "publishedAt": "2026-12-31T21:07:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/?utm_source=lootura.com&ref=lootura.com",
+          "publishedAt": "2027-01-01T19:26:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/?utm_source=lootura.com&ref=lootura.com",
           "image": ""
         },
         {
-          "title": "What made California storms bad enough to postpone the Rose Parade",
-          "source": "The Verge",
-          "publishedAt": "2026-12-31T19:24:54.000Z",
-          "sourceUrl": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100"
-        },
-        {
-          "title": "California's Rose Parade postponed for first time in its history for severe storms",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T19:02:57.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/californias-rose-parade-canceled-for-first-time-in-its-history-over-severe-storms/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/d2e680cc-e8c3-4449-869d-cafc65a9ec83/thumbnail/1200x630/bbc711e034ca69b4051e1020941231ea/cbsn-fusion-californias-rose-parade-canceled-for-first-time-in-its-history-over-severe-storms-thumbnail.jpg"
-        },
-        {
-          "title": "California storms force Rose Parade delay as worst yet to come",
-          "source": "Phys.org",
-          "publishedAt": "2026-12-31T17:40:01.000Z",
-          "sourceUrl": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://scx2.b-cdn.net/gfx/news/2026/the-los-angeles-downto.jpg"
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T17:31:26.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365845385274-1024x683.jpg"
         }
       ],
-      "path": "/us/entity/california-s-rose-parade-postponed-for-first-time-in-its-history-for-severe-stor/"
+      "path": "/us/entity/new-year-s-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in/"
     },
     {
-      "id": "moving-cluster-united states-trump + 2026",
-      "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-      "brief": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026.",
+      "id": "now-cluster-united states-louie + perez",
+      "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+      "brief": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 22,
+      "strength": 23,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "2h fresh",
+      "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 92,
@@ -404,168 +385,55 @@
       "isHotNews": false,
       "sources": [
         "PBS NewsHour",
-        "CBS News",
-        "NBC News"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE-1024x693.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/f2516b24-6407-4bf5-9b89-4134c5e52a61/thumbnail/1200x630/51b87ce75320132be0afd707f2ddecd6/cbsn-fusion-between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges-thumbnail.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-donald-trump-ew-133p-2d50c6.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-          "source": "PBS NewsHour",
-          "publishedAt": "2027-01-01T01:48:42.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE-1024x693.jpg"
-        },
-        {
-          "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
-          "source": "CBS News",
-          "publishedAt": "2027-01-01T00:32:42.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/f2516b24-6407-4bf5-9b89-4134c5e52a61/thumbnail/1200x630/51b87ce75320132be0afd707f2ddecd6/cbsn-fusion-between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges-thumbnail.jpg"
-        },
-        {
-          "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
-          "source": "NBC News",
-          "publishedAt": "2026-12-31T18:35:02.180Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-donald-trump-ew-133p-2d50c6.jpg"
-        }
-      ],
-      "path": "/us/entity/from-iran-to-cuba-how-trump-expanded-u-s-military-interventions-in-2026/"
-    },
-    {
-      "id": "moving-cluster-united states-more + strikes",
-      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-      "brief": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News",
-        "NBC News"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/812f57e3-6687-49a4-b281-a3232844183d/thumbnail/1200x630/f8397c1a27a2520a2e13f8cfbff8b923/cbsn-fusion-russia-strikes-ukraine-after-prisoner-swap-despite-2-day-ceasefire-thumbnail.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-          "source": "PBS NewsHour",
-          "publishedAt": "2027-01-01T00:22:07.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg"
-        },
-        {
-          "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T19:10:43.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/russia-strikes-ukraine-after-prisoner-swap-despite-2-day-ceasefire/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/812f57e3-6687-49a4-b281-a3232844183d/thumbnail/1200x630/f8397c1a27a2520a2e13f8cfbff8b923/cbsn-fusion-russia-strikes-ukraine-after-prisoner-swap-despite-2-day-ceasefire-thumbnail.jpg"
-        },
-        {
-          "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
-          "source": "NBC News",
-          "publishedAt": "2026-12-31T17:08:05.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/russia-and-ukraine-enter-48-hour-new-year-s-ceasefire-swap-hundreds-more-prisone/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + cuban",
-      "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
-      "brief": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News Politics",
         "NBC News",
-        "CBS News"
+        "The New York Times"
       ],
       "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/62dfc0be-4da8-46d6-8e4c-adb42fb5ccc0/thumbnail/1200x630/6e6acd09e490198a4f9fb9746aa4d6e1/cbsn-fusion-cia-intel-disputes-trumps-claims-that-cubas-military-drones-were-a-direct-threat-to-the-us-thumbnail.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/GettyImages-2266649117-1024x683.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/AP26115271165001-3e1762.jpg",
+        "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
-          "source": "NBC News Politics",
-          "publishedAt": "2027-01-01T00:11:45.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg"
+          "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T20:25:52.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/GettyImages-2266649117-1024x683.jpg"
         },
         {
-          "title": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+          "title": "Louie Pérez, Los Lobos co-founder, dies at age 73",
           "source": "NBC News",
-          "publishedAt": "2026-12-31T23:53:54.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg"
+          "publishedAt": "2027-01-01T06:36:00.000Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/AP26115271165001-3e1762.jpg"
         },
         {
-          "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T19:06:57.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/cia-intel-disputes-trumps-claims-that-cuban-military-drones-were-a-direct-threat-to-the-us/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/62dfc0be-4da8-46d6-8e4c-adb42fb5ccc0/thumbnail/1200x630/6e6acd09e490198a4f9fb9746aa4d6e1/cbsn-fusion-cia-intel-disputes-trumps-claims-that-cubas-military-drones-were-a-direct-threat-to-the-us-thumbnail.jpg"
+          "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+          "source": "The New York Times",
+          "publishedAt": "2027-01-01T03:53:14.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/cia-assessment-casts-doubt-on-trump-s-direct-threat-claim-about-cuban-drones-off/"
+      "path": "/us/entity/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke/"
     },
     {
-      "id": "now-cluster-united states-trump + federal",
-      "title": "Ahead of a federal planning panel's vote on Trump's D.C. projects, here's what to know",
-      "brief": "Ahead of a federal planning panel's vote on Trump's D.C. projects, here's what to know.",
+      "id": "now-cluster-united states-making + murderer",
+      "title": "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
+      "brief": "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 17,
-      "sourceCount": 2,
+      "strength": 23,
+      "sourceCount": 3,
       "itemCount": 3,
       "freshness": "fresh now",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 79,
+      "alertScore": 92,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -573,89 +441,199 @@
       ],
       "isHotNews": false,
       "sources": [
-        "The New York Times Politics",
-        "NPR Politics"
+        "CBS News",
+        "PBS NewsHour",
+        "ABC News"
       ],
       "images": [
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg",
-        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097409"
+        "https://i.abcnewsfe.com/a/39e84ba3-1769-4fe1-83f2-30949a972849/wirestory_f0c560131cbf2568693989d2b302995f_16x9.jpg?w=1600"
       ],
       "evidence": [
         {
-          "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-          "source": "The New York Times Politics",
-          "publishedAt": "2027-01-01T03:53:22.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg"
+          "title": "\"Making a Murderer\" subject gets life sentence commuted",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T19:42:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-31T23:16:36.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg"
+          "title": "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T19:05:26.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
         },
         {
-          "title": "Ahead of a federal planning panel's vote on Trump's D.C. projects, here's what to know",
-          "source": "NPR Politics",
-          "publishedAt": "2026-12-31T22:52:55.000Z",
-          "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6097409/ahead-of-a-federal-planning-panels-vote-on-trumps-d-c-projects-heres-what-to-know?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097409"
+          "title": "'Making a Murderer' subject gets life prison sentence commuted",
+          "source": "ABC News",
+          "publishedAt": "2027-01-01T18:57:00.000Z",
+          "sourceUrl": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.abcnewsfe.com/a/39e84ba3-1769-4fe1-83f2-30949a972849/wirestory_f0c560131cbf2568693989d2b302995f_16x9.jpg?w=1600"
         }
       ],
-      "path": "/us/entity/ahead-of-a-federal-planning-panel-s-vote-on-trump-s-d-c-projects-here-s-what-to/"
+      "path": "/us/entity/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan/"
     },
     {
-      "id": "fading-cluster-united states-trump + chief",
-      "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
-      "brief": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador.",
+      "id": "now-cluster-united states-cuba + officials",
+      "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
+      "brief": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://s.abcnews.com/images/International/cuba-30-gty-gmh-261228_1798474397384_hpMain_4x3t_384.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
+          "source": "ABC News",
+          "publishedAt": "2027-01-01T20:21:27.000Z",
+          "sourceUrl": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s.abcnews.com/images/International/cuba-30-gty-gmh-261228_1798474397384_hpMain_4x3t_384.jpg"
+        },
+        {
+          "title": "U.S. intel officials reveal details about Cuba drone program",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T17:47:27.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/us-intel-officials-say-cuba-is-moving-forward-rapidly-with-drone-capabilities/"
+    },
+    {
+      "id": "moving-cluster-united states-avalanche + kashmir",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+      "brief": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 15,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 76,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The Guardian US",
+        "CBS News"
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27"
+      ],
+      "evidence": [
+        {
+          "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+          "source": "The Guardian US",
+          "publishedAt": "2027-01-01T18:28:40.000Z",
+          "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27"
+        },
+        {
+          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T16:45:03.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/death-toll-in-kashmir-avalanche-rises-to-72-second-avalanche-kills-13/"
+    },
+    {
+      "id": "fading-cluster-united states-california + supreme",
+      "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+      "brief": "California Supreme Court rejects Newsom’s request to commute all death sentences.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "4h fresh",
+      "strength": 15,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "15h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 72,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Picks up volume fast"
       ],
       "isHotNews": false,
       "sources": [
-        "CBS News",
-        "NBC News Politics"
+        "NPR Politics",
+        "NBC News",
+        "The New York Times",
+        "CBS News"
       ],
       "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2027-01/261231-gavin-newsom-vsb-2150-df0dab.jpg",
+        "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/c4bfc7c4-3145-4038-a0e7-f565b0400dae/thumbnail/1200x630/a03ddd670ed4ff9fa818caf1df7604b6/ap26357262862724.jpg"
       ],
       "evidence": [
         {
-          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N., replacing Mike Waltz",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T23:36:45.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg"
+          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+          "source": "NPR Politics",
+          "publishedAt": "2027-01-01T05:22:10.000Z",
+          "sourceUrl": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg"
         },
         {
-          "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-31T21:45:44.591Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
+          "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+          "source": "NBC News",
+          "publishedAt": "2027-01-01T04:09:23.629Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2027-01/261231-gavin-newsom-vsb-2150-df0dab.jpg"
+        },
+        {
+          "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+          "source": "The New York Times",
+          "publishedAt": "2027-01-01T03:58:20.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "California Supreme Court rejects Gov. Gavin Newsom's request on death row commutations",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T03:29:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/c4bfc7c4-3145-4038-a0e7-f565b0400dae/thumbnail/1200x630/a03ddd670ed4ff9fa818caf1df7604b6/ap26357262862724.jpg"
         }
       ],
-      "path": "/us/entity/trump-names-epa-chief-lee-zeldin-as-acting-u-n-ambassador/"
+      "path": "/us/entity/california-supreme-court-rejects-newsom-s-request-to-commute-all-death-sentences/"
     },
     {
-      "id": "fading-cluster-united states-avalanche + village",
-      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-      "brief": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead.",
+      "id": "fading-cluster-united states-2027 + laws",
+      "title": "Breaking down the new laws in 2027 that will impact daily life",
+      "brief": "Breaking down the new laws in 2027 that will impact daily life.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
@@ -664,94 +642,85 @@
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 46,
       "alertTriggers": [
         "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
-        "PBS NewsHour",
-        "The New York Times World"
+        "The Verge",
+        "CBS News"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T113812Z_1981621928_RC2YIPADJWOR_RTRMADP_3_ASIA-WEATHER-INDIA-1024x720.jpg",
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/4881a633-3fc0-4385-8f7d-232352700ed9/thumbnail/1200x630/f763ddc57672861d5467cecdd6d779fb/cbsn-fusion-breaking-down-new-2027-laws-that-will-impact-daily-life-thumbnail.jpg"
       ],
       "evidence": [
         {
-          "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T22:01:17.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T113812Z_1981621928_RC2YIPADJWOR_RTRMADP_3_ASIA-WEATHER-INDIA-1024x720.jpg"
+          "title": "Meet the new tech laws of 2027",
+          "source": "The Verge",
+          "publishedAt": "2027-01-01T13:00:00.000Z",
+          "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
         },
         {
-          "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-31T20:02:29.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg"
+          "title": "Breaking down the new laws in 2027 that will impact daily life",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T01:53:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/breaking-down-new-2027-laws-that-will-impact-daily-life/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/4881a633-3fc0-4385-8f7d-232352700ed9/thumbnail/1200x630/f763ddc57672861d5467cecdd6d779fb/cbsn-fusion-breaking-down-new-2027-laws-that-will-impact-daily-life-thumbnail.jpg"
         }
       ],
-      "path": "/us/entity/deadly-avalanche-smothers-village-in-kashmir-with-scores-feared-dead/"
+      "path": "/us/entity/breaking-down-the-new-laws-in-2027-that-will-impact-daily-life/"
     },
     {
-      "id": "fading-cluster-united states-trump + cars",
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-      "brief": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers.",
+      "id": "fading-cluster-united states-trump + planning",
+      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "brief": "Planning commission advances Trump projects in a marathon New Year's Eve meeting.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 6,
+      "strength": 5,
       "sourceCount": 2,
-      "itemCount": 3,
+      "itemCount": 2,
       "freshness": "10h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 49,
+      "alertScore": 46,
       "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
-        "PBS NewsHour",
-        "The New York Times Politics"
+        "The New York Times Politics",
+        "NPR"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097410"
       ],
       "evidence": [
         {
-          "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T17:55:31.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg"
-        },
-        {
-          "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T17:46:35.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg"
-        },
-        {
-          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+          "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-31T10:33:41.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
+          "publishedAt": "2027-01-01T10:07:39.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+          "source": "NPR",
+          "publishedAt": "2027-01-01T09:17:40.000Z",
+          "sourceUrl": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6097410"
         }
       ],
-      "path": "/us/entity/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a/"
+      "path": "/us/entity/planning-commission-advances-trump-projects-in-a-marathon-new-year-s-eve-meeting/"
     }
   ]
 }

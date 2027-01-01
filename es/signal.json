@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "es",
   "language": "es",
-  "updatedAt": "2027-01-01T04:00:48.010Z",
+  "updatedAt": "2027-01-01T20:28:39.744Z",
   "pulseLabel": "Último análisis · este minuto",
-  "ambientPulseLabel": "603.674 enlaces analizados",
-  "dayScanLabel": "4.221 enlaces escaneados en 24h",
+  "ambientPulseLabel": "604.092 enlaces analizados",
+  "dayScanLabel": "2.521 enlaces escaneados en 24h",
   "empty": {
     "title": "Sin nuevas tendencias",
     "body": "Último análisis completo. Nada merece portada ahora.",
@@ -16,24 +16,248 @@
       "/empty-signal-quiet.svg"
     ]
   },
-  "topAlert": null,
+  "topAlert": {
+    "id": "moving-cluster-españa-menos + bombardeo",
+    "title": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha",
+    "brief": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha.",
+    "whyItMatters": "",
+    "verdict": "Si se repite en la próxima pasada, gana peso.",
+    "mode": "moving",
+    "state": "rising",
+    "stateLabel": "Caliente",
+    "strength": 38,
+    "sourceCount": 9,
+    "itemCount": 9,
+    "freshness": "fresca ahora",
+    "alertLevel": "hot",
+    "alertLabel": "Alerta caliente",
+    "alertScore": 99,
+    "alertTriggers": [
+      "Cruza varias fuentes",
+      "Gana volumen rápido",
+      "Sigue activo"
+    ],
+    "isHotNews": true,
+    "sources": [
+      "The Objective",
+      "El Mundo",
+      "COPE",
+      "El País",
+      "El Debate"
+    ],
+    "images": [
+      "https://theobjective.com/wp-content/uploads/2026/12/espriella-lee-gratis.jpg",
+      "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988312727875.jpg",
+      "https://imagenes.cope.es/files/og_thumbnail/uploads/2027/01/01/6b37fc5bc8f4f.jpeg",
+      "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
+      "https://static.grupojoly.com/clip/06f47c12-2ef5-484d-9085-985b32abbd82_source-aspect-ratio_default_0.jpg"
+    ],
+    "evidence": [
+      {
+        "title": "De la Espriella autoriza un bombardeo contra paramilitares que deja al menos 29 muertos",
+        "source": "The Objective",
+        "publishedAt": "2027-01-01T19:41:07.000Z",
+        "sourceUrl": "https://theobjective.com/internacional/2027-01-01/espriella-bombardeo-paramilitares-muertos/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://theobjective.com/wp-content/uploads/2026/12/espriella-lee-gratis.jpg"
+      },
+      {
+        "title": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+        "source": "El Mundo",
+        "publishedAt": "2027-01-01T19:28:10.000Z",
+        "sourceUrl": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988312727875.jpg"
+      },
+      {
+        "title": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha",
+        "source": "COPE",
+        "publishedAt": "2027-01-01T19:24:07.000Z",
+        "sourceUrl": "https://www.cope.es/actualidad/internacional/noticias/29-presuntos-paramilitares-muertos-bombardeo-gobierno-colombiano-letal-mandato-espriella-fecha-20270101_3502634.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.cope.es/files/og_thumbnail/uploads/2027/01/01/6b37fc5bc8f4f.jpeg"
+      },
+      {
+        "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
+        "source": "El País",
+        "publishedAt": "2027-01-01T19:23:28.000Z",
+        "sourceUrl": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd"
+      },
+      {
+        "title": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano de De la Espriella",
+        "source": "Diario de Sevilla",
+        "publishedAt": "2027-01-01T19:04:22.000Z",
+        "sourceUrl": "https://www.diariodesevilla.es/mundo/paramilitares-muertos-bombardeo-colombia_0_2008857250.html?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://static.grupojoly.com/clip/06f47c12-2ef5-484d-9085-985b32abbd82_source-aspect-ratio_default_0.jpg"
+      }
+    ],
+    "path": "/es/entity/al-menos-29-presuntos-paramilitares-muertos-en-un-bombardeo-del-gobierno-colombi/"
+  },
   "signals": [
     {
-      "id": "now-cluster-españa-2027 + cuba",
-      "title": "Qué esperar de Estados Unidos en 2027: inicia la carrera presidencial para sustituir a Trump, más poder demócrata y Cuba",
-      "brief": "Qué esperar de Estados Unidos en 2027: inicia la carrera presidencial para sustituir a Trump, más poder demócrata y Cuba.",
+      "id": "moving-cluster-españa-menos + bombardeo",
+      "title": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha",
+      "brief": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Caliente",
+      "strength": 38,
+      "sourceCount": 9,
+      "itemCount": 9,
+      "freshness": "fresca ahora",
+      "alertLevel": "hot",
+      "alertLabel": "Alerta caliente",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": true,
+      "sources": [
+        "The Objective",
+        "El Mundo",
+        "COPE",
+        "El País",
+        "El Debate"
+      ],
+      "images": [
+        "https://theobjective.com/wp-content/uploads/2026/12/espriella-lee-gratis.jpg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988312727875.jpg",
+        "https://imagenes.cope.es/files/og_thumbnail/uploads/2027/01/01/6b37fc5bc8f4f.jpeg",
+        "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
+        "https://static.grupojoly.com/clip/06f47c12-2ef5-484d-9085-985b32abbd82_source-aspect-ratio_default_0.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "De la Espriella autoriza un bombardeo contra paramilitares que deja al menos 29 muertos",
+          "source": "The Objective",
+          "publishedAt": "2027-01-01T19:41:07.000Z",
+          "sourceUrl": "https://theobjective.com/internacional/2027-01-01/espriella-bombardeo-paramilitares-muertos/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://theobjective.com/wp-content/uploads/2026/12/espriella-lee-gratis.jpg"
+        },
+        {
+          "title": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+          "source": "El Mundo",
+          "publishedAt": "2027-01-01T19:28:10.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988312727875.jpg"
+        },
+        {
+          "title": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano, el más letal del mandato de De La Espriella hasta la fecha",
+          "source": "COPE",
+          "publishedAt": "2027-01-01T19:24:07.000Z",
+          "sourceUrl": "https://www.cope.es/actualidad/internacional/noticias/29-presuntos-paramilitares-muertos-bombardeo-gobierno-colombiano-letal-mandato-espriella-fecha-20270101_3502634.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.cope.es/files/og_thumbnail/uploads/2027/01/01/6b37fc5bc8f4f.jpeg"
+        },
+        {
+          "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
+          "source": "El País",
+          "publishedAt": "2027-01-01T19:23:28.000Z",
+          "sourceUrl": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd"
+        },
+        {
+          "title": "Al menos 29 presuntos paramilitares muertos en un bombardeo del Gobierno colombiano de De la Espriella",
+          "source": "Diario de Sevilla",
+          "publishedAt": "2027-01-01T19:04:22.000Z",
+          "sourceUrl": "https://www.diariodesevilla.es/mundo/paramilitares-muertos-bombardeo-colombia_0_2008857250.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.grupojoly.com/clip/06f47c12-2ef5-484d-9085-985b32abbd82_source-aspect-ratio_default_0.jpg"
+        }
+      ],
+      "path": "/es/entity/al-menos-29-presuntos-paramilitares-muertos-en-un-bombardeo-del-gobierno-colombi/"
+    },
+    {
+      "id": "now-cluster-españa-cuba + drones",
+      "title": "La Inteligencia de EE.UU. confirma que Cuba aceleró su programa de drones tras la caída de Maduro",
+      "brief": "La Inteligencia de EE.UU. confirma que Cuba aceleró su programa de drones tras la caída de Maduro.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 24,
-      "sourceCount": 3,
+      "strength": 33,
+      "sourceCount": 7,
+      "itemCount": 7,
+      "freshness": "fresca ahora",
+      "alertLevel": "watch",
+      "alertLabel": "Vigilar",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "El Debate",
+        "ABC",
+        "COPE",
+        "El Mundo",
+        "elDiario.es"
+      ],
+      "images": [
+        "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b38066e8147d.r_d.543-282-0.jpeg",
+        "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/01/1522258372-kPuH-U401142957151RgH-1200x840@diario_abc.JPG",
+        "https://imagenes.cope.es/files/og_thumbnail/uploads/2027/01/01/6b37ea96e440e.jpeg",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988312384477.jpg",
+        "https://static.eldiario.es/clip/09fe007d-ac3b-478a-a34d-5083149b1096_16-9-discover-aspect-ratio_default_0.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "La Inteligencia de EE.UU. confirma que Cuba aceleró su programa de drones tras la caída de Maduro",
+          "source": "El Debate",
+          "publishedAt": "2027-01-01T20:21:05.000Z",
+          "sourceUrl": "https://www.eldebate.com/internacional/20270101/inteligencia-eeuu-confirma-cuba-acelero-programa-drones-caida-maduro_497265.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b38066e8147d.r_d.543-282-0.jpeg"
+        },
+        {
+          "title": "Cuba reconoce que fabricaba drones «defensivos» en la instalación bombardeada",
+          "source": "ABC",
+          "publishedAt": "2027-01-01T19:32:28.000Z",
+          "sourceUrl": "https://www.abc.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-bombardeada-20270101190800-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/01/1522258372-kPuH-U401142957151RgH-1200x840@diario_abc.JPG"
+        },
+        {
+          "title": "Cuba admite que fabrica drones en la instalación bombardeada por Estados Unidos, pero que tenían un fin \"defensivo\"",
+          "source": "COPE",
+          "publishedAt": "2027-01-01T19:28:11.000Z",
+          "sourceUrl": "https://www.cope.es/actualidad/internacional/noticias/cuba-admite-fabrica-drones-defensivos-instalacion-bombardeada-estados-unidos-tenian-defensivo-20270101_3502631.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.cope.es/files/og_thumbnail/uploads/2027/01/01/6b37ea96e440e.jpeg"
+        },
+        {
+          "title": "El régimen cubano cambia su versión y asegura ahora que Estados Unidos atacó una fábrica de drones defensivos",
+          "source": "El Mundo",
+          "publishedAt": "2027-01-01T19:07:40.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2027/01/01/6b37e015e4d4d86d178b4570.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988312384477.jpg"
+        },
+        {
+          "title": "Cuba reconoce que fabricaba drones \"defensivos\" en la instalación militar atacada por EEUU",
+          "source": "elDiario.es",
+          "publishedAt": "2027-01-01T19:01:52.000Z",
+          "sourceUrl": "https://www.eldiario.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-militar-atacada-eeuu_1_13769649.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.eldiario.es/clip/09fe007d-ac3b-478a-a34d-5083149b1096_16-9-discover-aspect-ratio_default_0.jpg"
+        }
+      ],
+      "path": "/es/entity/la-inteligencia-de-ee-uu-confirma-que-cuba-acelero-su-programa-de-drones-tras-la/"
+    },
+    {
+      "id": "now-cluster-españa-terremoto + granada",
+      "title": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas",
+      "brief": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 26,
+      "sourceCount": 4,
       "itemCount": 4,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 96,
+      "alertScore": 99,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -41,64 +265,130 @@
       ],
       "isHotNews": false,
       "sources": [
-        "Heraldo de Aragón",
+        "ABC",
         "El Debate",
-        "El Mundo"
+        "El País",
+        "Diario de Sevilla"
       ],
       "images": [
-        "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2027/01/01/6b36f18d15ee85-19335788.jpeg",
-        "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/30/6b3503848e7c9.jpeg",
-        "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/31/6b362c662c566.jpeg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987104346103.jpg"
+        "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/01/Sin%20t%c3%adtulo-RgC81A2VfucuehZe7HWjCPJ-1200x840@diario_abc.jpg",
+        "https://www.eldebate.com/files/article_social/uploads/2027/01/01/6b3806b18e205.png",
+        "https://imagenes.elpais.com/resizer/v2/GRCPHIURHRI2LN3DROQFMVRGDQ.jpg?auth=15d86faf4d662e8c25b9630e48474568547888767c006d1bda550c0e774f0d34",
+        "https://static.grupojoly.com/clip/0224f539-9088-40db-ace3-a0249c8c8b7e_source-aspect-ratio_default_0.jpg"
       ],
       "evidence": [
         {
-          "title": "Qué esperar de Estados Unidos en 2027: inicia la carrera presidencial para sustituir a Trump, más poder demócrata y Cuba",
-          "source": "Heraldo de Aragón",
-          "publishedAt": "2027-01-01T04:00:00.000Z",
-          "sourceUrl": "https://www.heraldo.es/noticias/internacional/2027/01/01/que-esperar-estados-unidos-2027-inicia-carrera-presidencial-para-sustituir-trump-mas-poder-democrata-cuba-2081130.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2027/01/01/6b36f18d15ee85-19335788.jpeg"
+          "title": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas",
+          "source": "ABC",
+          "publishedAt": "2027-01-01T20:08:01.000Z",
+          "sourceUrl": "https://www.abc.es/espana/andalucia/granada/terremoto-magnitud-epicentro-ogijares-sacude-granada-localidades-20270101210124-nts.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2027/01/01/Sin%20t%c3%adtulo-RgC81A2VfucuehZe7HWjCPJ-1200x840@diario_abc.jpg"
         },
         {
-          "title": "No dudo de que Trump quiere provocar un cambio de régimen en Cuba",
+          "title": "Registrado un terremoto de magnitud 3,3 con epicentro en Ogíjares (Granada)",
           "source": "El Debate",
-          "publishedAt": "2027-01-01T03:30:00.000Z",
-          "sourceUrl": "https://www.eldebate.com/espana/defensa/mundo/20270101/florentino-portero-no-dudo-trump-quiere-provocar-cambio-regimen-cuba_496682.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/30/6b3503848e7c9.jpeg"
+          "publishedAt": "2027-01-01T20:04:07.000Z",
+          "sourceUrl": "https://www.eldebate.com/espana/andalucia/20270101/registrado-terremoto-magnitud-33-epicentro-ogijares-granada_497266.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://www.eldebate.com/files/article_social/uploads/2027/01/01/6b3806b18e205.png"
         },
         {
-          "title": "La última provocación del nieto influencer de Fidel Castro al régimen cubano tras el ataque de Trump",
-          "source": "El Debate",
-          "publishedAt": "2027-01-01T03:30:00.000Z",
-          "sourceUrl": "https://www.eldebate.com/gente/20270101/ultima-provocacion-nieto-influencer-fidel-castro-regimen-cubano-ataque-trump_496907.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/31/6b362c662c566.jpeg"
+          "title": "Granada registra un terremoto de 3,3, el segundo de mayor magnitud en las últimas semanas",
+          "source": "El País",
+          "publishedAt": "2027-01-01T19:51:47.000Z",
+          "sourceUrl": "https://elpais.com/espana/2027-01-01/granada-registra-un-terremoto-de-33-el-segundo-de-mayor-magnitud-en-las-ultimas-semanas.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/GRCPHIURHRI2LN3DROQFMVRGDQ.jpg?auth=15d86faf4d662e8c25b9630e48474568547888767c006d1bda550c0e774f0d34"
         },
         {
-          "title": "Trump bombardea lo menos valioso de Cuba",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-31T18:18:43.000Z",
-          "sourceUrl": "https://www.elmundo.es/internacional/2026/12/31/6b360d27e9cf4ab8098b45bc.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987104346103.jpg"
+          "title": "Granada arranca el año con un terremoto de 3,3",
+          "source": "Diario de Sevilla",
+          "publishedAt": "2027-01-01T19:23:49.000Z",
+          "sourceUrl": "https://www.granadahoy.com/granada/granada-arranca-ano-nuevo-terremoto_0_2008857297.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.grupojoly.com/clip/0224f539-9088-40db-ace3-a0249c8c8b7e_source-aspect-ratio_default_0.jpg"
         }
       ],
-      "path": "/es/entity/que-esperar-de-estados-unidos-en-2027-inicia-la-carrera-presidencial-para-sustit/"
+      "path": "/es/entity/un-terremoto-de-magnitud-3-3-con-epicentro-en-ogijares-sacude-granada-y-otras-lo/"
     },
     {
-      "id": "now-cluster-españa-2027 + mundo",
-      "title": "Los grandes desafíos del deporte en 2027: el sexto Tour de Pogacar, la reconquista de Alcaraz y el sueño de las campeonas del mundo",
-      "brief": "Los grandes desafíos del deporte en 2027: el sexto Tour de Pogacar, la reconquista de Alcaraz y el sueño de las campeonas del mundo.",
+      "id": "moving-cluster-españa-deja + heridos",
+      "title": "La borrasca Éric deja dos heridos graves y 550.000 clientes sin electricidad en Francia",
+      "brief": "La borrasca Éric deja dos heridos graves y 550.000 clientes sin electricidad en Francia.",
+      "whyItMatters": "",
+      "verdict": "Si se repite en la próxima pasada, gana peso.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Subiendo",
+      "strength": 26,
+      "sourceCount": 4,
+      "itemCount": 4,
+      "freshness": "fresca ahora",
+      "alertLevel": "contained",
+      "alertLabel": "Contenido",
+      "alertScore": 99,
+      "alertTriggers": [
+        "Cruza varias fuentes",
+        "Gana volumen rápido",
+        "Sigue activo"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "20minutos",
+        "La Razón",
+        "El Correo",
+        "El Debate"
+      ],
+      "images": [
+        "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2027/01/01/6b3804b8ee1912-17410443.jpeg",
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2027/01/01/879EB080-F930-4F05-B779-F930C601A4B4/96.jpg?crop=1920,1080,x0,y100&width=1200&height=675&optimize=low&format=webply",
+        "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2027/01/01/6b38057f5f3ea.jpeg"
+      ],
+      "evidence": [
+        {
+          "title": "Dos heridos graves y cortes de luz en 550.000 hogares en Francia por la borrasca Eric",
+          "source": "20minutos",
+          "publishedAt": "2027-01-01T19:59:29.000Z",
+          "sourceUrl": "https://www.20minutos.es/internacional/dos-heridos-graves-cortes-electricidad-550-000-hogares-francia-por-temporal_7079690_0.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2027/01/01/6b3804b8ee1912-17410443.jpeg"
+        },
+        {
+          "title": "Una explosión en un camión de mudanzas deja ocho heridos en Nueva York",
+          "source": "El Debate",
+          "publishedAt": "2027-01-01T19:46:55.000Z",
+          "sourceUrl": "https://www.eldebate.com/internacional/20270101/explosion-camion-mudanzas-deja-ocho-heridos-nueva-york_497262.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2027/01/01/6b38057f5f3ea.jpeg"
+        },
+        {
+          "title": "La borrasca Éric deja dos heridos graves y 550.000 clientes sin electricidad en Francia",
+          "source": "La Razón",
+          "publishedAt": "2027-01-01T19:10:15.000Z",
+          "sourceUrl": "https://www.larazon.es/internacional/borrasca-eric-deja-dos-heridos-graves-550000-clientes-electricidad-francia_202701016b37fa17182d56027dbfa2aa.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2027/01/01/879EB080-F930-4F05-B779-F930C601A4B4/96.jpg?crop=1920,1080,x0,y100&width=1200&height=675&optimize=low&format=webply"
+        },
+        {
+          "title": "Lluvia, viento, nieve, olas de hasta 7 metros... La borrasca Eric azotará Bizkaia durante varios días",
+          "source": "El Correo",
+          "publishedAt": "2027-01-01T16:38:47.000Z",
+          "sourceUrl": "https://www.elcorreo.com/bizkaia/lluvia-viento-nieve-olas-metros-borrasca-eric-20270101173349-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/es/entity/la-borrasca-eric-deja-dos-heridos-graves-y-550-000-clientes-sin-electricidad-en/"
+    },
+    {
+      "id": "now-cluster-españa-2027 + primer",
+      "title": "Israel mata a 19 gazatíes en el primer día de 2027, la cifra más alta desde la llegada de Eisenkot",
+      "brief": "Israel mata a 19 gazatíes en el primer día de 2027, la cifra más alta desde la llegada de Eisenkot.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 23,
-      "sourceCount": 3,
+      "strength": 17,
+      "sourceCount": 2,
       "itemCount": 3,
       "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
-      "alertScore": 92,
+      "alertScore": 79,
       "alertTriggers": [
         "Cruza varias fuentes",
         "Gana volumen rápido",
@@ -106,115 +396,43 @@
       ],
       "isHotNews": false,
       "sources": [
-        "Heraldo de Aragón",
-        "El Mundo",
-        "El País"
+        "Cadena SER",
+        "El Mundo"
       ],
       "images": [
-        "https://imagenes.heraldo.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/09/24/6ab56a0add51d4-98942563.r_d.1047-1601-10000.jpeg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986585829994.jpg",
-        "https://imagenes.elpais.com/resizer/v2/RGNRKETMPZHYLFA4MPVROVKWZM.JPG?auth=0f94d9bf2317092a0b749723320a655f4afc06603e1d06aace0e117a91b85a1f"
+        "https://cadenaser.com/resizer/v2/F74KKG6ICVD2TKMYTEIXI4SXYQ.jpg?auth=683af45136ae24c2b7cead021776e4e72ffd44667ecae62cad093e6425e0b0ba&width=1500&height=1000&smart=true",
+        "https://cadenaser.com/resizer/v2/6VOQQH5APVHV3JXFITB47OVSAQ.jpg?auth=0c57b4c13498430b63856c76c909428f0811f3025e20dcac3fecb7abd7f97034&width=5616&height=3744&focal=2830%2C1611",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988190311016.jpg"
       ],
       "evidence": [
         {
-          "title": "U2, Oasis, Bruno Mars, Karol G, Quevedo, Estopa y Supersubmarina protagonizarán los grandes conciertos de 2027 en España",
-          "source": "Heraldo de Aragón",
-          "publishedAt": "2027-01-01T04:00:00.000Z",
-          "sourceUrl": "https://www.heraldo.es/noticias/ocio-y-cultura/2027/01/01/u2-oasis-bruno-mars-karol-g-quevedo-estopa-supersubmarina-protagonizaran-conciertos-espana-2027-2081131.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.heraldo.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/09/24/6ab56a0add51d4-98942563.r_d.1047-1601-10000.jpeg"
+          "title": "Kai, el primer bebé nacido en Ibiza este 2027",
+          "source": "Cadena SER",
+          "publishedAt": "2027-01-01T20:24:11.000Z",
+          "sourceUrl": "https://cadenaser.com/baleares/2027/01/01/kai-el-primer-bebe-nacido-en-ibiza-este-2027-radio-ibiza/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/F74KKG6ICVD2TKMYTEIXI4SXYQ.jpg?auth=683af45136ae24c2b7cead021776e4e72ffd44667ecae62cad093e6425e0b0ba&width=1500&height=1000&smart=true"
         },
         {
-          "title": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
-          "source": "El País",
-          "publishedAt": "2026-12-31T19:48:09.000Z",
-          "sourceUrl": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/RGNRKETMPZHYLFA4MPVROVKWZM.JPG?auth=0f94d9bf2317092a0b749723320a655f4afc06603e1d06aace0e117a91b85a1f"
+          "title": "Río Antolín Hompanera, primer bebé de 2027 en Palencia",
+          "source": "Cadena SER",
+          "publishedAt": "2027-01-01T19:56:51.000Z",
+          "sourceUrl": "https://cadenaser.com/castillayleon/2027/01/01/rio-antolin-hompanera-primer-bebe-de-2027-en-palencia-radio-palencia/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/6VOQQH5APVHV3JXFITB47OVSAQ.jpg?auth=0c57b4c13498430b63856c76c909428f0811f3025e20dcac3fecb7abd7f97034&width=5616&height=3744&focal=2830%2C1611"
         },
         {
-          "title": "Los grandes desafíos del deporte en 2027: el sexto Tour de Pogacar, la reconquista de Alcaraz y el sueño de las campeonas del mundo",
+          "title": "Israel mata a 19 gazatíes en el primer día de 2027, la cifra más alta desde la llegada de Eisenkot",
           "source": "El Mundo",
-          "publishedAt": "2026-12-31T17:06:19.000Z",
-          "sourceUrl": "https://www.elmundo.es/deportes/2026/12/31/6b3558cbfc6c8391418b4580.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986585829994.jpg"
+          "publishedAt": "2027-01-01T18:13:54.000Z",
+          "sourceUrl": "https://www.elmundo.es/internacional/2027/01/01/6b37cbf0fc6c836c6c8b45a4.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988190311016.jpg"
         }
       ],
-      "path": "/es/entity/los-grandes-desafios-del-deporte-en-2027-el-sexto-tour-de-pogacar-la-reconquista/"
+      "path": "/es/entity/israel-mata-a-19-gazaties-en-el-primer-dia-de-2027-la-cifra-mas-alta-desde-la-ll/"
     },
     {
-      "id": "moving-cluster-españa-cristina + pedroche",
-      "title": "Cristina Pedroche aclara lo que cobra por las Campanadas: «Esas cifras que se publican de 60.000 o 30.000 euros no son así»",
-      "brief": "Cristina Pedroche aclara lo que cobra por las Campanadas: «Esas cifras que se publican de 60.000 o 30.000 euros no son así».",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 18,
-      "sourceCount": 2,
-      "itemCount": 7,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 89,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Gana volumen rápido",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Correo",
-        "El País"
-      ],
-      "images": [
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2027/01/01/campanadas-tve-silvia-abril-jesus-vaquez-manuel-carrasco2-kiqE-U401058278136fZG-1200x840@El%20Correo.jpg",
-        "https://imagenes.elpais.com/resizer/v2/WRDJUFXBFBGRNCRHSAPMB56BJA.jpg?auth=ca9fda35d4d708e4d3b9c2c0ce8585a0ef284265679a61e159c89f504da2c376",
-        "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2027/01/01/pedroche-vestido-luz%20(2)-U201970505149D0C-U401058179369h0G-1200x840@El%20Correo.jpg",
-        "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2027/01/01/campanadas-sorteo-pedroche-chicote-U201970505149TLH-U401135528351XvF-1200x840@El%20Correo.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Campanadas 2026-2027 en RTVE: Manuel Carrasco se atreve con el euskera en una retransmisión marcada por el humor y los homenajes",
-          "source": "El Correo",
-          "publishedAt": "2027-01-01T01:26:05.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/campanadas-2026-2027-rtve-silvia-abril-manuel-carrasco-jesus-vazquez-20270101193702-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2027/01/01/campanadas-tve-silvia-abril-jesus-vaquez-manuel-carrasco2-kiqE-U401058278136fZG-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Cristina Pedroche, Alberto Chicote y el accidentado sorteo de 100.000 euros que viajan a Euskadi: «Madre mía lo que ha costado, la virgen»",
-          "source": "El Correo",
-          "publishedAt": "2027-01-01T00:29:13.000Z",
-          "sourceUrl": "https://www.elcorreo.com/gente-estilo/cristina-pedroche-alberto-chicote-accidentado-sorteo-100000-20270101012913-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s3.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2027/01/01/campanadas-sorteo-pedroche-chicote-U201970505149TLH-U401135528351XvF-1200x840@El%20Correo.jpg"
-        },
-        {
-          "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
-          "source": "El País",
-          "publishedAt": "2027-01-01T00:11:34.000Z",
-          "sourceUrl": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/WRDJUFXBFBGRNCRHSAPMB56BJA.jpg?auth=ca9fda35d4d708e4d3b9c2c0ce8585a0ef284265679a61e159c89f504da2c376"
-        },
-        {
-          "title": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
-          "source": "El País",
-          "publishedAt": "2026-12-31T23:00:53.000Z",
-          "sourceUrl": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "El vestido de Cristina Pedroche en las Campanadas 2027: así es su estilismo más esperado",
-          "source": "El Correo",
-          "publishedAt": "2026-12-31T22:42:19.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaiadmoda/moda/vestido-cristina-pedroche-campanadas-2027-estilismo-esperado-20261231234219-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s2.ppllstatics.com/elcorreo/www/multimedia/gente-estilo/2027/01/01/pedroche-vestido-luz%20(2)-U201970505149D0C-U401058179369h0G-1200x840@El%20Correo.jpg"
-        }
-      ],
-      "path": "/es/entity/cristina-pedroche-aclara-lo-que-cobra-por-las-campanadas-esas-cifras-que-se-publ/"
-    },
-    {
-      "id": "now-cluster-españa-2027 + cuando",
-      "title": "Cuándo y dónde es el próximo festivo en España de 2027 tras este 1 de enero",
-      "brief": "Cuándo y dónde es el próximo festivo en España de 2027 tras este 1 de enero.",
+      "id": "now-cluster-españa-incidente + ciberseguridad",
+      "title": "Un incidente de ciberseguridad provoca devoluciones masivas y venta de nuevas entradas para los espectáculos de FIBES",
+      "brief": "Un incidente de ciberseguridad provoca devoluciones masivas y venta de nuevas entradas para los espectáculos de FIBES.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "now",
@@ -233,37 +451,38 @@
       ],
       "isHotNews": false,
       "sources": [
-        "El Confidencial",
-        "El Correo"
+        "Cadena SER",
+        "elDiario.es"
       ],
       "images": [
-        "https://images.ecestaticos.com/vzkr5UXWh9giiWcBo4cY6CmSr-w=/0x0:1280x892/1200x675/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb75%2Fa36%2F3c9%2Fb75a363c99ede88b09602f3b20cc47e8.jpg"
+        "https://cadenaser.com/resizer/v2/BRX4G5IZZRBMPC2EHKXDHZ5T3E.jpg?auth=e8f514268ad055b58ce0205bdeca49babf0f1d628c1a26e7d190339b8800f942&width=1024&height=493&smart=true",
+        "https://static.eldiario.es/clip/ecd48dd3-f7f1-47ff-845a-d9de496f251a_facebook-aspect-ratio-1200-675_default_0.jpg"
       ],
       "evidence": [
         {
-          "title": "Cuándo y dónde es el próximo festivo en España de 2027 tras este 1 de enero",
-          "source": "El Confidencial",
-          "publishedAt": "2027-01-01T04:00:00.000Z",
-          "sourceUrl": "https://www.elconfidencial.com/espana/2027-01-01/proximo-festivo-tras-1-de-enero_4496706/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://images.ecestaticos.com/vzkr5UXWh9giiWcBo4cY6CmSr-w=/0x0:1280x892/1200x675/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb75%2Fa36%2F3c9%2Fb75a363c99ede88b09602f3b20cc47e8.jpg"
+          "title": "Un incidente de ciberseguridad provoca devoluciones masivas y venta de nuevas entradas para los espectáculos de FIBES",
+          "source": "Cadena SER",
+          "publishedAt": "2027-01-01T20:08:00.000Z",
+          "sourceUrl": "https://cadenaser.com/andalucia/2027/01/01/un-incidente-de-ciberseguridad-provoca-devoluciones-masivas-y-venta-de-nuevas-entradas-para-los-espectaculos-de-fibes-radio-sevilla/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://cadenaser.com/resizer/v2/BRX4G5IZZRBMPC2EHKXDHZ5T3E.jpg?auth=e8f514268ad055b58ce0205bdeca49babf0f1d628c1a26e7d190339b8800f942&width=1024&height=493&smart=true"
         },
         {
-          "title": "Las localidades vizcaínas donde se construirán VPO en 2027",
-          "source": "El Correo",
-          "publishedAt": "2026-12-31T10:38:00.000Z",
-          "sourceUrl": "https://www.elcorreo.com/bizkaia/euskadi-iniciara-construccion-1680-vpo-proximo-ano-20261231113119-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
+          "title": "El Centro Dramático Nacional suspende la venta de entradas por un \"incidente de ciberseguridad\"",
+          "source": "elDiario.es",
+          "publishedAt": "2027-01-01T19:59:42.000Z",
+          "sourceUrl": "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static.eldiario.es/clip/ecd48dd3-f7f1-47ff-845a-d9de496f251a_facebook-aspect-ratio-1200-675_default_0.jpg"
         }
       ],
-      "path": "/es/entity/cuando-y-donde-es-el-proximo-festivo-en-espana-de-2027-tras-este-1-de-enero/"
+      "path": "/es/entity/un-incidente-de-ciberseguridad-provoca-devoluciones-masivas-y-venta-de-nuevas-en/"
     },
     {
-      "id": "now-cluster-españa-2026 + cinco",
-      "title": "Euskadi cierra 2026 con 30 fallecidos en accidentes de tráfico, la cifra más baja en cinco años",
-      "brief": "Euskadi cierra 2026 con 30 fallecidos en accidentes de tráfico, la cifra más baja en cinco años.",
+      "id": "moving-cluster-españa-castilla + leon",
+      "title": "El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: \"Lo volvería a escribir con letras más grandes, que lo lean en Madrid\"",
+      "brief": "El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: \"Lo volvería a escribir con letras más grandes, que lo lean en Madrid\".",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "now",
+      "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
       "strength": 16,
@@ -279,44 +498,44 @@
       ],
       "isHotNews": false,
       "sources": [
-        "La Voz de Galicia",
-        "El Diario Vasco"
+        "La Razón",
+        "El Mundo"
       ],
       "images": [
-        "https://cflvdg.avoz.es/sc/0IZ1MXg1HrFuUExTximmNejBEHI=/768x/2026/12/31/00121798737182370692587/Foto/i_20261001_113914001.jpg",
-        "https://s1.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/31/arizmendi-motorista-kizG-U4011308619597FF-1200x840@Diario%20Vasco.jpg"
+        "https://fotografias-2.larazon.es/clipping/cmsimages01/2027/01/01/96F22CF5-A2DF-4781-8040-70B1CA594F46/servicio-teleasistencia-castilla-leon_96.jpg?crop=678,381,x0,y35&width=1200&height=675&optimize=low&format=webply",
+        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980444776742.jpg"
       ],
       "evidence": [
         {
-          "title": "El euríbor cierra el 2026 en el 3,33 %, el máximo desde hace dos años y medio",
-          "source": "La Voz de Galicia",
-          "publishedAt": "2027-01-01T04:00:00.000Z",
-          "sourceUrl": "https://www.lavozdegalicia.es/noticia/economia/2026/12/31/euribor-cierra-2026-333-maximo-dos-anos-medio/00031798721248359871331.htm?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://cflvdg.avoz.es/sc/0IZ1MXg1HrFuUExTximmNejBEHI=/768x/2026/12/31/00121798737182370692587/Foto/i_20261001_113914001.jpg"
+          "title": "El servicio de teleasistencia de la Consejería de Sanidad y Bienestar Social de Castilla y León supera las 70.000 personas atendidas",
+          "source": "La Razón",
+          "publishedAt": "2027-01-01T20:00:13.000Z",
+          "sourceUrl": "https://www.larazon.es/castilla-y-leon/servicio-teleasistencia-consejeria-sanidad-bienestar-social-castilla-leon-supera-70000-personas-atendidas_202701016b3805cd182d56027dbfb091.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2027/01/01/96F22CF5-A2DF-4781-8040-70B1CA594F46/servicio-teleasistencia-castilla-leon_96.jpg?crop=678,381,x0,y35&width=1200&height=675&optimize=low&format=webply"
         },
         {
-          "title": "Euskadi cierra 2026 con 30 fallecidos en accidentes de tráfico, la cifra más baja en cinco años",
-          "source": "El Diario Vasco",
-          "publishedAt": "2026-12-31T11:46:43.000Z",
-          "sourceUrl": "https://www.diariovasco.com/sociedad/euskadi-cierra-2026-fallecidos-accidentes-trafico-cifra-20261231124643-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.ppllstatics.com/diariovasco/www/multimedia/sociedad/2026/12/31/arizmendi-motorista-kizG-U4011308619597FF-1200x840@Diario%20Vasco.jpg"
+          "title": "El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: \"Lo volvería a escribir con letras más grandes, que lo lean en Madrid\"",
+          "source": "El Mundo",
+          "publishedAt": "2027-01-01T15:49:30.000Z",
+          "sourceUrl": "https://www.elmundo.es/cronica/2027/01/01/6b2bfcd1e4d4d86e168b4570.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980444776742.jpg"
         }
       ],
-      "path": "/es/entity/euskadi-cierra-2026-con-30-fallecidos-en-accidentes-de-trafico-la-cifra-mas-baja/"
+      "path": "/es/entity/el-plan-de-isidro-para-acabar-con-las-matanzas-del-lobo-en-castilla-y-leon-lo-vo/"
     },
     {
-      "id": "moving-cluster-españa-2027 + 2026",
-      "title": "Ayuso reivindica el papel de Madrid en el \"cambio que llega a España\": \"El 2026 nos abre las puertas hacia una nueva etapa de reconstrucción nacional\"",
-      "brief": "Ayuso reivindica el papel de Madrid en el \"cambio que llega a España\": \"El 2026 nos abre las puertas hacia una nueva etapa de reconstrucción nacional\".",
+      "id": "moving-cluster-españa-antonio + damasio",
+      "title": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
+      "brief": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años.",
       "whyItMatters": "",
       "verdict": "Si se repite en la próxima pasada, gana peso.",
       "mode": "moving",
       "state": "rising",
       "stateLabel": "Subiendo",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresca",
+      "freshness": "fresca ahora",
       "alertLevel": "contained",
       "alertLabel": "Contenido",
       "alertScore": 76,
@@ -327,123 +546,29 @@
       "isHotNews": false,
       "sources": [
         "ABC",
-        "El Mundo"
+        "El País"
       ],
       "images": [
-        "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/ayuso-pp3-RMRUSfCDT3z3yJK2FIUoMCO-1200x840@diario_abc.jpg",
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987171254959.png"
+        "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2027/01/01/15901060-RPZc0RuJMMyPpYWWJhRi3bO-1200x840@diario_abc.jpg",
+        "https://imagenes.elpais.com/resizer/v2/OXIENTEVBNEOHFWOCO3MB4TGRQ.jpg?auth=bbf3d3fb247f519658bca6f5e67fccad36603797d5aa0ad6a858e76d31e47d02"
       ],
       "evidence": [
         {
-          "title": "Ayuso reivindica el papel de Madrid en el cambio que llega a España en 2027 y pide un futuro sin bandos",
+          "title": "Muere António Damásio, el neurocientífico portugués que unió la razón y las emociones",
           "source": "ABC",
-          "publishedAt": "2027-01-01T01:42:39.000Z",
-          "sourceUrl": "https://www.abc.es/espana/madrid/ayuso-reivindica-papel-madrid-cambio-llega-espana-20261231210437-nt.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/ayuso-pp3-RMRUSfCDT3z3yJK2FIUoMCO-1200x840@diario_abc.jpg"
+          "publishedAt": "2027-01-01T19:49:02.000Z",
+          "sourceUrl": "https://www.abc.es/sociedad/muere-antonio-damasio-neurocientifico-portugues-unio-razon-20270101201812-nt.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2027/01/01/15901060-RPZc0RuJMMyPpYWWJhRi3bO-1200x840@diario_abc.jpg"
         },
         {
-          "title": "Ayuso reivindica el papel de Madrid en el \"cambio que llega a España\": \"El 2026 nos abre las puertas hacia una nueva etapa de reconstrucción nacional\"",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-31T20:23:33.000Z",
-          "sourceUrl": "https://www.elmundo.es/madrid/2026/12/31/6b363eef21efa07e6c8b45b0.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987171254959.png"
-        }
-      ],
-      "path": "/es/entity/ayuso-reivindica-el-papel-de-madrid-en-el-cambio-que-llega-a-espana-el-2026-nos/"
-    },
-    {
-      "id": "moving-cluster-españa-delcy + rodriguez",
-      "title": "Delcy Rodríguez evita mencionar a Maduro en su mensaje de fin de año y reivindica su gestión económica",
-      "brief": "Delcy Rodríguez evita mencionar a Maduro en su mensaje de fin de año y reivindica su gestión económica.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Subiendo",
-      "strength": 9,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "3h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 70,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Debate",
-        "El País"
-      ],
-      "images": [
-        "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1f9aacc33a3.r_d.3048-2331-0.jpeg",
-        "https://imagenes.elpais.com/resizer/v2/Y7FABIHFGJFVRHNNGDYOCTXI7A.jpg?auth=d120a6b3f9c35c30c77bdddd20689cb3417feb33a788406a7457ddbe0d210c3c"
-      ],
-      "evidence": [
-        {
-          "title": "Delcy Rodríguez evita mencionar a Maduro en su mensaje de fin de año y reivindica su gestión económica",
-          "source": "El Debate",
-          "publishedAt": "2027-01-01T00:31:48.000Z",
-          "sourceUrl": "https://www.eldebate.com/internacional/20270101/delcy-rodriguez-evita-mencionar-maduro-mensaje-fin-ano-reivindica-gestion-economica_497095.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1f9aacc33a3.r_d.3048-2331-0.jpeg"
-        },
-        {
-          "title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+          "title": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
           "source": "El País",
-          "publishedAt": "2026-12-31T20:42:03.000Z",
-          "sourceUrl": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/Y7FABIHFGJFVRHNNGDYOCTXI7A.jpg?auth=d120a6b3f9c35c30c77bdddd20689cb3417feb33a788406a7457ddbe0d210c3c"
+          "publishedAt": "2027-01-01T17:11:30.000Z",
+          "sourceUrl": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://imagenes.elpais.com/resizer/v2/OXIENTEVBNEOHFWOCO3MB4TGRQ.jpg?auth=bbf3d3fb247f519658bca6f5e67fccad36603797d5aa0ad6a858e76d31e47d02"
         }
       ],
-      "path": "/es/entity/delcy-rodriguez-evita-mencionar-a-maduro-en-su-mensaje-de-fin-de-ano-y-reivindic/"
-    },
-    {
-      "id": "moving-cluster-españa-junta + castilla",
-      "title": "La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero",
-      "brief": "La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero.",
-      "whyItMatters": "",
-      "verdict": "Si se repite en la próxima pasada, gana peso.",
-      "mode": "moving",
-      "state": "cooling",
-      "stateLabel": "Bajando",
-      "strength": 5,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "11h fresca",
-      "alertLevel": "contained",
-      "alertLabel": "Contenido",
-      "alertScore": 64,
-      "alertTriggers": [
-        "Cruza varias fuentes",
-        "Sigue activo"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "El Mundo",
-        "El País"
-      ],
-      "images": [
-        "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987351116599.jpg",
-        "https://imagenes.elpais.com/resizer/v2/MACTT4KFLFC2TGHDOUFFIGT6LM.JPG?auth=4b397dbdaad8f0d93eacd4c867d99da635e7f1faa16baa530f30fe0367bb1fbf"
-      ],
-      "evidence": [
-        {
-          "title": "La Junta de Castilla y León garantiza la continuidad del Centro del Lobo de Sanabria y sin cierres al público desde el 1 de enero",
-          "source": "El Mundo",
-          "publishedAt": "2026-12-31T16:41:23.000Z",
-          "sourceUrl": "https://www.elmundo.es/ciencia/2026/12/31/6b368460fdddffaf448b459a.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987351116599.jpg"
-        },
-        {
-          "title": "La Junta de Castilla y León rectifica y anuncia que mantendrá abierto el centro del lobo con sus actuales trabajadores",
-          "source": "El País",
-          "publishedAt": "2026-12-31T15:44:29.000Z",
-          "sourceUrl": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/la-junta-de-castilla-y-leon-rectifica-y-anuncia-que-mantendra-abierto-el-centro-del-lobo-y-a-sus-trabajadores.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://imagenes.elpais.com/resizer/v2/MACTT4KFLFC2TGHDOUFFIGT6LM.JPG?auth=4b397dbdaad8f0d93eacd4c867d99da635e7f1faa16baa530f30fe0367bb1fbf"
-        }
-      ],
-      "path": "/es/entity/la-junta-de-castilla-y-leon-garantiza-la-continuidad-del-centro-del-lobo-de-sana/"
+      "path": "/es/entity/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a/"
     }
   ]
 }
