@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2027-01-01T00:00:47.951Z",
+  "updatedAt": "2027-01-01T03:00:49.147Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "970,546 links analyzed",
-  "dayScanLabel": "7,727 links scanned in 24h",
+  "ambientPulseLabel": "971,313 links analyzed",
+  "dayScanLabel": "7,716 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -24,53 +24,46 @@
     "verdict": "If it repeats in the next run, it gains weight.",
     "mode": "now",
     "state": "rising",
-    "stateLabel": "Hot",
-    "strength": 37,
-    "sourceCount": 8,
-    "itemCount": 9,
+    "stateLabel": "Rising",
+    "strength": 31,
+    "sourceCount": 6,
+    "itemCount": 6,
     "freshness": "fresh now",
-    "alertLevel": "hot",
-    "alertLabel": "Hot alert",
+    "alertLevel": "watch",
+    "alertLabel": "Watch",
     "alertScore": 99,
     "alertTriggers": [
       "Crosses several sources",
       "Picks up volume fast",
       "Still active"
     ],
-    "isHotNews": true,
+    "isHotNews": false,
     "sources": [
-      "ABC News",
       "The New York Times",
-      "The New York Times World",
       "NBC News Politics",
-      "NPR"
+      "NPR",
+      "CBS News",
+      "The New York Times World"
     ],
     "images": [
-      "https://i.abcnewsfe.com/a/9934b76f-3566-4e6f-8b0c-33c5e6508f06/donald-trump-2-rt-gmh-261230_1798640722523_hpMain_16x9.jpg?w=1600",
-      "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
-      "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+      "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
       "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg",
-      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
+      "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
+      "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+      "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
     ],
     "evidence": [
       {
-        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
-        "source": "ABC News",
-        "publishedAt": "2027-01-01T00:09:20.000Z",
-        "sourceUrl": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412&utm_source=lootura.com&ref=lootura.com",
-        "image": "https://i.abcnewsfe.com/a/9934b76f-3566-4e6f-8b0c-33c5e6508f06/donald-trump-2-rt-gmh-261230_1798640722523_hpMain_16x9.jpg?w=1600"
-      },
-      {
         "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
         "source": "The New York Times",
-        "publishedAt": "2027-01-01T00:08:35.000Z",
+        "publishedAt": "2027-01-01T02:39:53.000Z",
         "sourceUrl": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg"
+        "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg"
       },
       {
         "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
         "source": "The New York Times World",
-        "publishedAt": "2026-12-31T23:25:46.000Z",
+        "publishedAt": "2027-01-01T00:21:33.000Z",
         "sourceUrl": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html?utm_source=lootura.com&ref=lootura.com",
         "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg"
       },
@@ -87,6 +80,13 @@
         "publishedAt": "2026-12-31T22:50:49.000Z",
         "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent?utm_source=lootura.com&ref=lootura.com",
         "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
+      },
+      {
+        "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+        "source": "CBS News",
+        "publishedAt": "2026-12-31T19:49:00.000Z",
+        "sourceUrl": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
       }
     ],
     "path": "/us/entity/u-s-airlines-ask-trump-not-to-impose-tariffs-on-brazilian-jets/"
@@ -100,53 +100,46 @@
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
       "state": "rising",
-      "stateLabel": "Hot",
-      "strength": 37,
-      "sourceCount": 8,
-      "itemCount": 9,
+      "stateLabel": "Rising",
+      "strength": 31,
+      "sourceCount": 6,
+      "itemCount": 6,
       "freshness": "fresh now",
-      "alertLevel": "hot",
-      "alertLabel": "Hot alert",
+      "alertLevel": "watch",
+      "alertLabel": "Watch",
       "alertScore": 99,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
         "Still active"
       ],
-      "isHotNews": true,
+      "isHotNews": false,
       "sources": [
-        "ABC News",
         "The New York Times",
-        "The New York Times World",
         "NBC News Politics",
-        "NPR"
+        "NPR",
+        "CBS News",
+        "The New York Times World"
       ],
       "images": [
-        "https://i.abcnewsfe.com/a/9934b76f-3566-4e6f-8b0c-33c5e6508f06/donald-trump-2-rt-gmh-261230_1798640722523_hpMain_16x9.jpg?w=1600",
-        "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+        "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
         "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
+        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
+        "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
       ],
       "evidence": [
         {
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
-          "source": "ABC News",
-          "publishedAt": "2027-01-01T00:09:20.000Z",
-          "sourceUrl": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.abcnewsfe.com/a/9934b76f-3566-4e6f-8b0c-33c5e6508f06/donald-trump-2-rt-gmh-261230_1798640722523_hpMain_16x9.jpg?w=1600"
-        },
-        {
           "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
           "source": "The New York Times",
-          "publishedAt": "2027-01-01T00:08:35.000Z",
+          "publishedAt": "2027-01-01T02:39:53.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg"
+          "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg"
         },
         {
           "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
           "source": "The New York Times World",
-          "publishedAt": "2026-12-31T23:25:46.000Z",
+          "publishedAt": "2027-01-01T00:21:33.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg"
         },
@@ -163,26 +156,33 @@
           "publishedAt": "2026-12-31T22:50:49.000Z",
           "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent?utm_source=lootura.com&ref=lootura.com",
           "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
+        },
+        {
+          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T19:49:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg"
         }
       ],
       "path": "/us/entity/u-s-airlines-ask-trump-not-to-impose-tariffs-on-brazilian-jets/"
     },
     {
-      "id": "moving-cluster-united states-rose + parade",
-      "title": "California's Rose Parade postponed for first time in its history for severe storms",
-      "brief": "California's Rose Parade postponed for first time in its history for severe storms.",
+      "id": "now-cluster-united states-trump + 2026",
+      "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+      "brief": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 29,
-      "sourceCount": 5,
-      "itemCount": 7,
-      "freshness": "2h fresh",
-      "alertLevel": "watch",
-      "alertLabel": "Watch",
-      "alertScore": 99,
+      "strength": 23,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "1h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -190,11 +190,292 @@
       ],
       "isHotNews": false,
       "sources": [
+        "PBS NewsHour",
+        "CBS News",
+        "NBC News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE-1024x693.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-donald-trump-ew-133p-2d50c6.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T01:48:42.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T230209Z_855652223_RC20IPAOUADS_RTRMADP_3_USA-TRUMP-CUBA-PROBE-1024x693.jpg"
+        },
+        {
+          "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T00:32:42.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+          "source": "NBC News",
+          "publishedAt": "2026-12-31T18:35:02.180Z",
+          "sourceUrl": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261230-donald-trump-ew-133p-2d50c6.jpg"
+        }
+      ],
+      "path": "/us/entity/from-iran-to-cuba-how-trump-expanded-u-s-military-interventions-in-2026/"
+    },
+    {
+      "id": "moving-cluster-united states-chief + justice",
+      "title": "Chief justice urges 'mutual respect' and 'close collaboration' as Democrats take control of Congress",
+      "brief": "Chief justice urges 'mutual respect' and 'close collaboration' as Democrats take control of Congress.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "ABC News",
+        "NBC News Politics",
+        "The New York Times Politics"
+      ],
+      "images": [
+        "https://i.abcnewsfe.com/a/968fa6b6-f040-4f59-9dd1-e18097c26f4e/john-roberts-ap-gmh-230705_1688579501500_hpMain_2_16x9.jpg?w=1600",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-03/260317-john-roberts-judge-ch-1235-bb01cc.jpg",
+        "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Chief justice urges 'mutual respect' and 'close collaboration' as Democrats take control of Congress",
+          "source": "ABC News",
+          "publishedAt": "2027-01-01T01:12:02.000Z",
+          "sourceUrl": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414&utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.abcnewsfe.com/a/968fa6b6-f040-4f59-9dd1-e18097c26f4e/john-roberts-ap-gmh-230705_1688579501500_hpMain_2_16x9.jpg?w=1600"
+        },
+        {
+          "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-31T23:09:09.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-31T23:00:39.000Z",
+          "sourceUrl": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-03/260317-john-roberts-judge-ch-1235-bb01cc.jpg"
+        }
+      ],
+      "path": "/us/entity/chief-justice-urges-mutual-respect-and-close-collaboration-as-democrats-take-con/"
+    },
+    {
+      "id": "moving-cluster-united states-2027 + world",
+      "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
+      "brief": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "2h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 92,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times World",
+        "CBS News",
+        "PBS NewsHour"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "New Year’s 2027: Celebrations Around the World",
+          "source": "The New York Times World",
+          "publishedAt": "2027-01-01T00:56:34.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T22:36:46.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg"
+        },
+        {
+          "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-31T15:54:38.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg"
+        }
+      ],
+      "path": "/us/entity/new-year-s-eve-celebrations-ring-in-2027-around-the-world-with-fireworks-concert/"
+    },
+    {
+      "id": "moving-cluster-united states-more + strikes",
+      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+      "brief": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 86,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "PBS NewsHour",
+        "CBS News",
+        "NBC News"
+      ],
+      "images": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/812f57e3-6687-49a4-b281-a3232844183d/thumbnail/1200x630/f8397c1a27a2520a2e13f8cfbff8b923/cbsn-fusion-russia-strikes-ukraine-after-prisoner-swap-despite-2-day-ceasefire-thumbnail.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+          "source": "PBS NewsHour",
+          "publishedAt": "2027-01-01T00:22:07.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg"
+        },
+        {
+          "title": "Russia strikes Ukraine after prisoner swap despite 2-day ceasefire",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T19:10:43.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/russia-strikes-ukraine-after-prisoner-swap-despite-2-day-ceasefire/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/812f57e3-6687-49a4-b281-a3232844183d/thumbnail/1200x630/f8397c1a27a2520a2e13f8cfbff8b923/cbsn-fusion-russia-strikes-ukraine-after-prisoner-swap-despite-2-day-ceasefire-thumbnail.jpg"
+        },
+        {
+          "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+          "source": "NBC News",
+          "publishedAt": "2026-12-31T17:08:05.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/russia-and-ukraine-enter-48-hour-new-year-s-ceasefire-swap-hundreds-more-prisone/"
+    },
+    {
+      "id": "moving-cluster-united states-trump + cuban",
+      "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
+      "brief": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say.",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 22,
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 86,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "NBC News Politics",
+        "NBC News",
+        "CBS News"
+      ],
+      "images": [
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg",
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/62dfc0be-4da8-46d6-8e4c-adb42fb5ccc0/thumbnail/1200x630/6e6acd09e490198a4f9fb9746aa4d6e1/cbsn-fusion-cia-intel-disputes-trumps-claims-that-cubas-military-drones-were-a-direct-threat-to-the-us-thumbnail.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+          "source": "NBC News Politics",
+          "publishedAt": "2027-01-01T00:11:45.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg"
+        },
+        {
+          "title": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+          "source": "NBC News",
+          "publishedAt": "2026-12-31T23:53:54.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg"
+        },
+        {
+          "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T19:06:57.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/cia-intel-disputes-trumps-claims-that-cuban-military-drones-were-a-direct-threat-to-the-us/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/62dfc0be-4da8-46d6-8e4c-adb42fb5ccc0/thumbnail/1200x630/6e6acd09e490198a4f9fb9746aa4d6e1/cbsn-fusion-cia-intel-disputes-trumps-claims-that-cubas-military-drones-were-a-direct-threat-to-the-us-thumbnail.jpg"
+        }
+      ],
+      "path": "/us/entity/cia-assessment-casts-doubt-on-trump-s-direct-threat-claim-about-cuban-drones-off/"
+    },
+    {
+      "id": "fading-cluster-united states-rose + parade",
+      "title": "California's Rose Parade postponed for first time in its history for severe storms",
+      "brief": "California's Rose Parade postponed for first time in its history for severe storms.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 19,
+      "sourceCount": 4,
+      "itemCount": 5,
+      "freshness": "5h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 86,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast"
+      ],
+      "isHotNews": false,
+      "sources": [
         "The New York Times",
         "CBS News",
         "The Verge",
-        "Phys.org",
-        "NBC News"
+        "Phys.org"
       ],
       "images": [
         "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-rose-parade-pkbh/31nat-rose-parade-pkbh-mediumSquareAt3X.jpg",
@@ -242,193 +523,6 @@
       "path": "/us/entity/california-s-rose-parade-postponed-for-first-time-in-its-history-for-severe-stor/"
     },
     {
-      "id": "now-cluster-united states-2027 + world",
-      "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
-      "brief": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 26,
-      "sourceCount": 4,
-      "itemCount": 4,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 99,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times World",
-        "CBS News",
-        "PBS NewsHour",
-        "NBC News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-new-yrs-rs-169a1c.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "New Year’s 2027: Celebrations Around the World",
-          "source": "The New York Times World",
-          "publishedAt": "2026-12-31T23:10:45.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T22:36:46.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg"
-        },
-        {
-          "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T15:54:38.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg"
-        },
-        {
-          "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
-          "source": "NBC News",
-          "publishedAt": "2026-12-31T13:19:42.000Z",
-          "sourceUrl": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-new-yrs-rs-169a1c.jpg"
-        }
-      ],
-      "path": "/us/entity/new-year-s-eve-celebrations-ring-in-2027-around-the-world-with-fireworks-concert/"
-    },
-    {
-      "id": "now-cluster-united states-trump + chief",
-      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-      "brief": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 23,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 92,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The Guardian US",
-        "NBC News Politics"
-      ],
-      "images": [
-        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg",
-        "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fd1027e866de337ec5d1febd754a9334",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N., replacing Mike Waltz",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T23:36:45.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg"
-        },
-        {
-          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-          "source": "The Guardian US",
-          "publishedAt": "2026-12-31T22:48:10.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fd1027e866de337ec5d1febd754a9334"
-        },
-        {
-          "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-31T21:45:44.591Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-names-epa-chief-lee-zeldin-as-acting-us-ambassador-to-un/"
-    },
-    {
-      "id": "moving-cluster-united states-trump + cars",
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-      "brief": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 16,
-      "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "6h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 90,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "PBS NewsHour",
-        "CBS News",
-        "The New York Times Politics"
-      ],
-      "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T17:55:31.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg"
-        },
-        {
-          "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-          "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T17:46:35.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg"
-        },
-        {
-          "title": "What's in the chip bill that Trump says he won't sign?",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T14:59:55.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        },
-        {
-          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-          "source": "The New York Times Politics",
-          "publishedAt": "2026-12-31T10:33:41.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
-        }
-      ],
-      "path": "/us/entity/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a/"
-    },
-    {
       "id": "now-cluster-united states-trump + federal",
       "title": "Ahead of a federal planning panel's vote on Trump's D.C. projects, here's what to know",
       "brief": "Ahead of a federal planning panel's vote on Trump's D.C. projects, here's what to know.",
@@ -437,7 +531,7 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 17,
+      "strength": 16,
       "sourceCount": 2,
       "itemCount": 3,
       "freshness": "fresh now",
@@ -463,7 +557,7 @@
         {
           "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
           "source": "The New York Times Politics",
-          "publishedAt": "2026-12-31T23:45:29.000Z",
+          "publishedAt": "2027-01-01T02:27:32.000Z",
           "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg"
         },
@@ -485,24 +579,123 @@
       "path": "/us/entity/ahead-of-a-federal-planning-panel-s-vote-on-trump-s-d-c-projects-here-s-what-to/"
     },
     {
-      "id": "moving-cluster-united states-avalanche + village",
+      "id": "now-cluster-united states-times + square",
+      "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+      "brief": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+      "whyItMatters": "",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
+      "state": "rising",
+      "stateLabel": "Rising",
+      "strength": 16,
+      "sourceCount": 2,
+      "itemCount": 3,
+      "freshness": "fresh now",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 79,
+      "alertTriggers": [
+        "Crosses several sources",
+        "Picks up volume fast",
+        "Still active"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "The New York Times",
+        "CBS News"
+      ],
+      "images": [
+        "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+          "source": "The New York Times",
+          "publishedAt": "2027-01-01T02:06:26.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "NYPD ramps up security for Times Square New Year's Eve celebrations",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T19:00:47.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/nypd-ramps-up-security-measures-for-new-years-eve-in-times-square/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        },
+        {
+          "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T15:15:17.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/?utm_source=lootura.com&ref=lootura.com",
+          "image": ""
+        }
+      ],
+      "path": "/us/entity/who-are-the-people-celebrating-new-year-s-eve-in-times-square/"
+    },
+    {
+      "id": "fading-cluster-united states-trump + chief",
+      "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+      "brief": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador.",
+      "whyItMatters": "",
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 9,
+      "sourceCount": 2,
+      "itemCount": 2,
+      "freshness": "3h fresh",
+      "alertLevel": "contained",
+      "alertLabel": "Contained",
+      "alertScore": 52,
+      "alertTriggers": [
+        "Crosses several sources"
+      ],
+      "isHotNews": false,
+      "sources": [
+        "CBS News",
+        "NBC News Politics"
+      ],
+      "images": [
+        "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
+      ],
+      "evidence": [
+        {
+          "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N., replacing Mike Waltz",
+          "source": "CBS News",
+          "publishedAt": "2026-12-31T23:36:45.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg"
+        },
+        {
+          "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+          "source": "NBC News Politics",
+          "publishedAt": "2026-12-31T21:45:44.591Z",
+          "sourceUrl": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-lee-zeldin-ww-1340-ade785.jpg"
+        }
+      ],
+      "path": "/us/entity/trump-names-epa-chief-lee-zeldin-as-acting-u-n-ambassador/"
+    },
+    {
+      "id": "fading-cluster-united states-avalanche + village",
       "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
       "brief": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead.",
       "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
+      "verdict": "If it does not reappear, it leaves the cover.",
+      "mode": "fading",
+      "state": "cooling",
+      "stateLabel": "Cooling",
+      "strength": 8,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "2h fresh",
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 76,
+      "alertScore": 52,
       "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
+        "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
@@ -532,67 +725,21 @@
       "path": "/us/entity/deadly-avalanche-smothers-village-in-kashmir-with-scores-feared-dead/"
     },
     {
-      "id": "moving-cluster-united states-lawyer + diplomats",
-      "title": "DOJ probing whether former lawyer at WilmerHale used position to compromise diplomats",
-      "brief": "DOJ probing whether former lawyer at WilmerHale used position to compromise diplomats.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "2h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "ABC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://s.abcnews.com/images/Politics/AP26322761342647_1798687434754_hpMain_4x3t_384.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "DOJ probing whether former lawyer at WilmerHale used position to compromise diplomats",
-          "source": "ABC News",
-          "publishedAt": "2026-12-31T22:00:00.000Z",
-          "sourceUrl": "https://abcnews.com/International/doj-probing-former-lawyer-wilmerhale-position-compromise-diplomats/story?id=139273876&utm_source=lootura.com&ref=lootura.com",
-          "image": "https://s.abcnews.com/images/Politics/AP26322761342647_1798687434754_hpMain_4x3t_384.jpg"
-        },
-        {
-          "title": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T21:41:38.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/?utm_source=lootura.com&ref=lootura.com",
-          "image": ""
-        }
-      ],
-      "path": "/us/entity/doj-probing-whether-former-lawyer-at-wilmerhale-used-position-to-compromise-dipl/"
-    },
-    {
-      "id": "fading-cluster-united states-california + storm",
-      "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
-      "brief": "A Month’s Rain in a Few Days: What to Know About California’s Storm.",
+      "id": "fading-cluster-united states-trump + cars",
+      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+      "brief": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers.",
       "whyItMatters": "",
       "verdict": "If it does not reappear, it leaves the cover.",
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 8,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "6h fresh",
+      "freshness": "9h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 55,
+      "alertScore": 49,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast"
@@ -600,83 +747,37 @@
       "isHotNews": false,
       "sources": [
         "PBS NewsHour",
-        "The New York Times"
+        "The New York Times Politics"
       ],
       "images": [
-        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
-        "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg",
-        "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
+        "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
       ],
       "evidence": [
         {
-          "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+          "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
           "source": "PBS NewsHour",
-          "publishedAt": "2026-12-31T18:16:15.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
+          "publishedAt": "2026-12-31T17:55:31.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg"
         },
         {
-          "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-31T10:01:45.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg"
+          "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+          "source": "PBS NewsHour",
+          "publishedAt": "2026-12-31T17:46:35.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg"
         },
         {
-          "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-31T02:06:57.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg"
+          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+          "source": "The New York Times Politics",
+          "publishedAt": "2026-12-31T10:33:41.000Z",
+          "sourceUrl": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg"
         }
       ],
-      "path": "/us/entity/a-month-s-rain-in-a-few-days-what-to-know-about-california-s-storm/"
-    },
-    {
-      "id": "fading-cluster-united states-trump + cuban",
-      "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
-      "brief": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say.",
-      "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
-      "strength": 8,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "5h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 52,
-      "alertTriggers": [
-        "Crosses several sources"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "NBC News Politics",
-        "CBS News"
-      ],
-      "images": [
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-donald-trump-ew-138p-a22879.jpg",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/62dfc0be-4da8-46d6-8e4c-adb42fb5ccc0/thumbnail/1200x630/6e6acd09e490198a4f9fb9746aa4d6e1/cbsn-fusion-cia-intel-disputes-trumps-claims-that-cubas-military-drones-were-a-direct-threat-to-the-us-thumbnail.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-          "source": "NBC News Politics",
-          "publishedAt": "2026-12-31T19:11:43.468Z",
-          "sourceUrl": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-donald-trump-ew-138p-a22879.jpg"
-        },
-        {
-          "title": "CIA assessment casts doubt on Trump's \"direct threat\" claim about Cuban drones, officials say",
-          "source": "CBS News",
-          "publishedAt": "2026-12-31T19:06:57.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/cia-intel-disputes-trumps-claims-that-cuban-military-drones-were-a-direct-threat-to-the-us/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/62dfc0be-4da8-46d6-8e4c-adb42fb5ccc0/thumbnail/1200x630/6e6acd09e490198a4f9fb9746aa4d6e1/cbsn-fusion-cia-intel-disputes-trumps-claims-that-cubas-military-drones-were-a-direct-threat-to-the-us-thumbnail.jpg"
-        }
-      ],
-      "path": "/us/entity/cia-assessment-casts-doubt-on-trump-s-direct-threat-claim-about-cuban-drones-off/"
+      "path": "/us/entity/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a/"
     }
   ]
 }
