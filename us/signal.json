@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2027-01-02T06:00:48.260Z",
+  "updatedAt": "2027-01-02T07:00:48.406Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "980,427 links analyzed",
-  "dayScanLabel": "7,584 links scanned in 24h",
+  "ambientPulseLabel": "981,187 links analyzed",
+  "dayScanLabel": "7,582 links scanned in 24h",
   "empty": {
     "title": "No new trends",
     "body": "Last analysis complete. Nothing deserves the cover right now.",
@@ -17,7 +17,7 @@
     ]
   },
   "topAlert": {
-    "id": "now-cluster-united states-strikes + trump",
+    "id": "now-cluster-united states-trump + strikes",
     "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a ‘cancer’ and ‘must be eradicated'",
     "brief": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a ‘cancer’ and ‘must be eradicated'.",
     "whyItMatters": "",
@@ -28,7 +28,7 @@
     "strength": 34,
     "sourceCount": 7,
     "itemCount": 9,
-    "freshness": "fresh now",
+    "freshness": "2h fresh",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -93,7 +93,7 @@
   },
   "signals": [
     {
-      "id": "now-cluster-united states-strikes + trump",
+      "id": "now-cluster-united states-trump + strikes",
       "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a ‘cancer’ and ‘must be eradicated'",
       "brief": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a ‘cancer’ and ‘must be eradicated'.",
       "whyItMatters": "",
@@ -104,7 +104,7 @@
       "strength": 34,
       "sourceCount": 7,
       "itemCount": 9,
-      "freshness": "fresh now",
+      "freshness": "2h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -176,10 +176,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 23,
+      "strength": 22,
       "sourceCount": 5,
       "itemCount": 8,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -243,80 +243,6 @@
       "path": "/us/entity/tornadoes-are-unusual-in-southern-california-it-s-had-two-this-week/"
     },
     {
-      "id": "now-cluster-united states-york + city",
-      "title": "Eight injured after truck explodes in New York City, fire official says",
-      "brief": "Eight injured after truck explodes in New York City, fire official says.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 19,
-      "sourceCount": 4,
-      "itemCount": 5,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 94,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "CBS News",
-        "The New York Times",
-        "PBS NewsHour",
-        "NBC News"
-      ],
-      "images": [
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/f599a98a-9028-4d9f-99ec-edeeea7178bc/thumbnail/1200x630/6ae8aeaa6d565f8f663fae2e7904895c/cbsn-fusion-8-injured-after-truck-explodes-in-new-york-city-thumbnail.jpg",
-        "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-WNBC-Box-Truck-Explosion-ew-1225p-e10d70.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "8 injured after truck explodes in New York City",
-          "source": "CBS News",
-          "publishedAt": "2027-01-02T01:52:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/f599a98a-9028-4d9f-99ec-edeeea7178bc/thumbnail/1200x630/6ae8aeaa6d565f8f663fae2e7904895c/cbsn-fusion-8-injured-after-truck-explodes-in-new-york-city-thumbnail.jpg"
-        },
-        {
-          "title": "Box Truck Explosion in NYC Leaves 8 Injured",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-01T21:46:13.000Z",
-          "sourceUrl": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
-          "source": "PBS NewsHour",
-          "publishedAt": "2027-01-01T18:44:04.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg"
-        },
-        {
-          "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
-          "source": "CBS News",
-          "publishedAt": "2027-01-01T18:38:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg"
-        },
-        {
-          "title": "Eight injured after truck explodes in New York City, fire official says",
-          "source": "NBC News",
-          "publishedAt": "2027-01-01T17:32:57.000Z",
-          "sourceUrl": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-WNBC-Box-Truck-Explosion-ew-1225p-e10d70.jpg"
-        }
-      ],
-      "path": "/us/entity/eight-injured-after-truck-explodes-in-new-york-city-fire-official-says/"
-    },
-    {
       "id": "now-cluster-united states-jetblue + florida",
       "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
       "brief": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up.",
@@ -325,10 +251,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 23,
+      "strength": 17,
       "sourceCount": 3,
       "itemCount": 4,
-      "freshness": "3h fresh",
+      "freshness": "4h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 90,
@@ -382,21 +308,21 @@
       "path": "/us/entity/jetblue-plane-evacuated-in-florida-after-landing-with-its-nose-gear-up/"
     },
     {
-      "id": "moving-cluster-united states-california + storm",
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "brief": "New Year's storm batters California with more drenching rains and a blizzard in the mountains.",
+      "id": "now-cluster-united states-york + city",
+      "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
+      "brief": "Truck explosion in New York City injures 8; mayor says blast appears accidental.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
+      "mode": "now",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 15,
+      "strength": 16,
       "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "6h fresh",
+      "itemCount": 4,
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 86,
+      "alertScore": 80,
       "alertTriggers": [
         "Crosses several sources",
         "Picks up volume fast",
@@ -404,32 +330,47 @@
       ],
       "isHotNews": false,
       "sources": [
+        "CBS News",
         "The New York Times",
-        "PBS NewsHour",
-        "NPR"
+        "PBS NewsHour"
       ],
       "images": [
-        "https://static01.nyt.com/images/2027/01/01/multimedia/01wea-california-storm-visuals-qmcw/01wea-california-storm-visuals-qmcw-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365845385274-1200x800.jpg",
-        "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8000x5333+0+0/resize/8000x5333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg"
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/f599a98a-9028-4d9f-99ec-edeeea7178bc/thumbnail/1200x630/6ae8aeaa6d565f8f663fae2e7904895c/cbsn-fusion-8-injured-after-truck-explodes-in-new-york-city-thumbnail.jpg",
+        "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg",
+        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg"
       ],
       "evidence": [
         {
-          "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-02T00:15:03.000Z",
-          "sourceUrl": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01wea-california-storm-visuals-qmcw/01wea-california-storm-visuals-qmcw-mediumSquareAt3X.jpg"
+          "title": "8 injured after truck explodes in New York City",
+          "source": "CBS News",
+          "publishedAt": "2027-01-02T01:52:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/f599a98a-9028-4d9f-99ec-edeeea7178bc/thumbnail/1200x630/6ae8aeaa6d565f8f663fae2e7904895c/cbsn-fusion-8-injured-after-truck-explodes-in-new-york-city-thumbnail.jpg"
         },
         {
-          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "title": "Box Truck Explosion in NYC Leaves 8 Injured",
+          "source": "The New York Times",
+          "publishedAt": "2027-01-01T21:46:13.000Z",
+          "sourceUrl": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg"
+        },
+        {
+          "title": "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
           "source": "PBS NewsHour",
-          "publishedAt": "2027-01-01T17:31:26.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/nation/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365845385274-1200x800.jpg"
+          "publishedAt": "2027-01-01T18:44:04.000Z",
+          "sourceUrl": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T000000Z_539744318_MT1SOPA000ZZQZWJ_RTRMADP_3_SOPA-1024x683.jpg"
+        },
+        {
+          "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
+          "source": "CBS News",
+          "publishedAt": "2027-01-01T18:38:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg"
         }
       ],
-      "path": "/us/entity/new-year-s-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in/"
+      "path": "/us/entity/truck-explosion-in-new-york-city-injures-8-mayor-says-blast-appears-accidental/"
     },
     {
       "id": "moving-cluster-united states-trump + projects",
@@ -440,10 +381,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 15,
+      "strength": 14,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -497,10 +438,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 16,
+      "strength": 15,
       "sourceCount": 2,
       "itemCount": 3,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 79,
@@ -553,10 +494,10 @@
       "mode": "moving",
       "state": "active",
       "stateLabel": "Active",
-      "strength": 8,
+      "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "5h fresh",
+      "freshness": "6h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 70,
@@ -592,23 +533,24 @@
       "path": "/us/entity/newsom-opts-california-into-federal-school-choice-program-dividing-democrats/"
     },
     {
-      "id": "fading-cluster-united states-strikes + against",
+      "id": "moving-cluster-united states-strikes + against",
       "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
       "brief": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official.",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
-      "state": "cooling",
-      "stateLabel": "Cooling",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "moving",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 7,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "6h fresh",
+      "freshness": "7h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 52,
+      "alertScore": 64,
       "alertTriggers": [
-        "Crosses several sources"
+        "Crosses several sources",
+        "Still active"
       ],
       "isHotNews": false,
       "sources": [
@@ -646,10 +588,10 @@
       "mode": "fading",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 7,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "7h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
@@ -695,7 +637,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 46,
