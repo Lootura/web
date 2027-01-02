@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "edition": "us",
   "language": "en",
-  "updatedAt": "2027-01-02T12:00:48.934Z",
+  "updatedAt": "2027-01-02T13:00:48.427Z",
   "pulseLabel": "Last analysis · this minute",
-  "ambientPulseLabel": "984,994 links analyzed",
+  "ambientPulseLabel": "985,750 links analyzed",
   "dayScanLabel": "7,600 links scanned in 24h",
   "empty": {
     "title": "No new trends",
@@ -25,10 +25,10 @@
     "mode": "now",
     "state": "rising",
     "stateLabel": "Rising",
-    "strength": 28,
+    "strength": 33,
     "sourceCount": 5,
-    "itemCount": 7,
-    "freshness": "3h fresh",
+    "itemCount": 11,
+    "freshness": "fresh now",
     "alertLevel": "watch",
     "alertLabel": "Watch",
     "alertScore": 99,
@@ -39,20 +39,41 @@
     ],
     "isHotNews": false,
     "sources": [
+      "NPR Politics",
       "The Guardian US",
       "The New York Times Politics",
       "PBS NewsHour",
-      "NPR Politics",
       "The New York Times"
     ],
     "images": [
+      "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6099705",
+      "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095303",
+      "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23d8ef2c008f7ab244aa181a4dc158f3",
       "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab48d809dc2508523f6e94d480917c2b",
-      "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg",
-      "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/brooks-1024x576.jpg",
-      "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg",
-      "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1200x800.jpg"
+      "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg"
     ],
     "evidence": [
+      {
+        "title": "NPR special coverage: Trump holds press conference on renewed Iran strikes",
+        "source": "NPR Politics",
+        "publishedAt": "2027-01-02T12:40:42.000Z",
+        "sourceUrl": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6099705"
+      },
+      {
+        "title": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+        "source": "NPR Politics",
+        "publishedAt": "2027-01-02T12:40:27.000Z",
+        "sourceUrl": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095303"
+      },
+      {
+        "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+        "source": "The Guardian US",
+        "publishedAt": "2027-01-02T11:00:47.000Z",
+        "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership?utm_source=lootura.com&ref=lootura.com",
+        "image": "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23d8ef2c008f7ab244aa181a4dc158f3"
+      },
       {
         "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
         "source": "The Guardian US",
@@ -66,27 +87,6 @@
         "publishedAt": "2027-01-02T05:03:33.000Z",
         "sourceUrl": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html?utm_source=lootura.com&ref=lootura.com",
         "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
-        "source": "The New York Times",
-        "publishedAt": "2027-01-01T23:59:17.000Z",
-        "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg"
-      },
-      {
-        "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-        "source": "PBS NewsHour",
-        "publishedAt": "2027-01-01T23:35:02.000Z",
-        "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/brooks-1024x576.jpg"
-      },
-      {
-        "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a ‘cancer’ and ‘must be eradicated'",
-        "source": "PBS NewsHour",
-        "publishedAt": "2027-01-01T23:16:01.000Z",
-        "sourceUrl": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up?utm_source=lootura.com&ref=lootura.com",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1200x800.jpg"
       }
     ],
     "path": "/us/entity/u-s-israel-launch-heavy-strikes-on-iran-as-trump-says-its-revolutionary-guard-is/"
@@ -101,10 +101,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 28,
+      "strength": 33,
       "sourceCount": 5,
-      "itemCount": 7,
-      "freshness": "3h fresh",
+      "itemCount": 11,
+      "freshness": "fresh now",
       "alertLevel": "watch",
       "alertLabel": "Watch",
       "alertScore": 99,
@@ -115,20 +115,41 @@
       ],
       "isHotNews": false,
       "sources": [
+        "NPR Politics",
         "The Guardian US",
         "The New York Times Politics",
         "PBS NewsHour",
-        "NPR Politics",
         "The New York Times"
       ],
       "images": [
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6099705",
+        "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095303",
+        "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23d8ef2c008f7ab244aa181a4dc158f3",
         "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab48d809dc2508523f6e94d480917c2b",
-        "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/brooks-1024x576.jpg",
-        "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg",
-        "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1200x800.jpg"
+        "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg"
       ],
       "evidence": [
+        {
+          "title": "NPR special coverage: Trump holds press conference on renewed Iran strikes",
+          "source": "NPR Politics",
+          "publishedAt": "2027-01-02T12:40:42.000Z",
+          "sourceUrl": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6099705"
+        },
+        {
+          "title": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+          "source": "NPR Politics",
+          "publishedAt": "2027-01-02T12:40:27.000Z",
+          "sourceUrl": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095303"
+        },
+        {
+          "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+          "source": "The Guardian US",
+          "publishedAt": "2027-01-02T11:00:47.000Z",
+          "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23d8ef2c008f7ab244aa181a4dc158f3"
+        },
         {
           "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
           "source": "The Guardian US",
@@ -142,27 +163,6 @@
           "publishedAt": "2027-01-02T05:03:33.000Z",
           "sourceUrl": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html?utm_source=lootura.com&ref=lootura.com",
           "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-01T23:59:17.000Z",
-          "sourceUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
-          "source": "PBS NewsHour",
-          "publishedAt": "2027-01-01T23:35:02.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/brooks-1024x576.jpg"
-        },
-        {
-          "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a ‘cancer’ and ‘must be eradicated'",
-          "source": "PBS NewsHour",
-          "publishedAt": "2027-01-01T23:16:01.000Z",
-          "sourceUrl": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1200x800.jpg"
         }
       ],
       "path": "/us/entity/u-s-israel-launch-heavy-strikes-on-iran-as-trump-says-its-revolutionary-guard-is/"
@@ -176,10 +176,10 @@
       "mode": "now",
       "state": "rising",
       "stateLabel": "Rising",
-      "strength": 26,
+      "strength": 25,
       "sourceCount": 4,
       "itemCount": 5,
-      "freshness": "1h fresh",
+      "freshness": "2h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 99,
@@ -242,128 +242,6 @@
       "path": "/us/entity/new-year-s-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in/"
     },
     {
-      "id": "moving-cluster-united states-jetblue + florida",
-      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-      "brief": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "active",
-      "stateLabel": "Active",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 4,
-      "freshness": "4h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 90,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The New York Times",
-        "NBC News",
-        "CBS News"
-      ],
-      "images": [
-        "https://static01.nyt.com/images/2027/02/01/multimedia/01xp-jet-blue-hvzp/01xp-jet-blue-hvzp-mediumSquareAt3X.jpg",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798854839325_nn_pth_jetblue_crash_lands_270101_S3_1920x1080-4ji69a.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/e7fe22c4-1cc7-4aaa-9abb-5e03bf9c619f/thumbnail/1200x630/9ebf2c397b6d6e5649e0f5826c061a5d/cbsn-fusion-jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck-thumbnail.jpg",
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/a715c5b1-5beb-4c42-a67f-9ebd61537a7e/thumbnail/1200x630/dd9bceef42f0ec3a59fab61fce4d57ff/snapshot-99.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-02T07:31:33.000Z",
-          "sourceUrl": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01xp-jet-blue-hvzp/01xp-jet-blue-hvzp-mediumSquareAt3X.jpg"
-        },
-        {
-          "title": "JetBlue plane crash lands at Florida airport",
-          "source": "NBC News",
-          "publishedAt": "2027-01-02T01:54:03.000Z",
-          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/jetblue-plane-crash-lands-at-florida-airport-276186693547?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798854839325_nn_pth_jetblue_crash_lands_270101_S3_1920x1080-4ji69a.jpg"
-        },
-        {
-          "title": "JetBlue flight makes emergency landing in Florida after nose gear gets stuck",
-          "source": "CBS News",
-          "publishedAt": "2027-01-02T01:10:35.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/e7fe22c4-1cc7-4aaa-9abb-5e03bf9c619f/thumbnail/1200x630/9ebf2c397b6d6e5649e0f5826c061a5d/cbsn-fusion-jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck-thumbnail.jpg"
-        },
-        {
-          "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport after hydraulic issue",
-          "source": "CBS News",
-          "publishedAt": "2027-01-01T22:48:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/miami/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/a715c5b1-5beb-4c42-a67f-9ebd61537a7e/thumbnail/1200x630/dd9bceef42f0ec3a59fab61fce4d57ff/snapshot-99.jpg"
-        }
-      ],
-      "path": "/us/entity/jetblue-plane-evacuated-in-florida-after-landing-with-its-nose-gear-up/"
-    },
-    {
-      "id": "moving-cluster-united states-white + house",
-      "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
-      "brief": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "moving",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 17,
-      "sourceCount": 3,
-      "itemCount": 3,
-      "freshness": "3h fresh",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 86,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Picks up volume fast",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "The Guardian US",
-        "CBS News",
-        "NBC News"
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/3363c513b7435615e7b472c469777fcac06e5c3e/642_0_6397_5121/master/6397.jpg?width=140&quality=85&auto=format&fit=max&s=5f888cf068853ad8dc43be7fd71d00be",
-        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png",
-        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798846509196_nbc_spec_yal_mbr_glu_iran_strikes_270101_S3_1920x1080-agq53m.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
-          "source": "The Guardian US",
-          "publishedAt": "2027-01-02T09:00:44.000Z",
-          "sourceUrl": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/3363c513b7435615e7b472c469777fcac06e5c3e/642_0_6397_5121/master/6397.jpg?width=140&quality=85&auto=format&fit=max&s=5f888cf068853ad8dc43be7fd71d00be"
-        },
-        {
-          "title": "Amid new Iran strikes, White House declassifies report alleging Iran \"expanding its efforts to target US officials\"",
-          "source": "CBS News",
-          "publishedAt": "2027-01-02T04:34:00.000Z",
-          "sourceUrl": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
-        },
-        {
-          "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
-          "source": "NBC News",
-          "publishedAt": "2027-01-01T23:35:16.000Z",
-          "sourceUrl": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798846509196_nbc_spec_yal_mbr_glu_iran_strikes_270101_S3_1920x1080-agq53m.jpg"
-        }
-      ],
-      "path": "/us/entity/could-guantanamo-bay-be-next-for-donald-trump-and-the-ufc-after-the-white-house/"
-    },
-    {
       "id": "moving-cluster-united states-southern + california",
       "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
       "brief": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
@@ -375,7 +253,7 @@
       "strength": 13,
       "sourceCount": 3,
       "itemCount": 3,
-      "freshness": "11h fresh",
+      "freshness": "12h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 80,
@@ -421,98 +299,61 @@
       "path": "/us/entity/tornadoes-are-unusual-in-southern-california-it-s-had-two-this-week/"
     },
     {
-      "id": "now-cluster-united states-2026 + best",
-      "title": "Here’s All the Best Undersung Science from 2026",
-      "brief": "Here’s All the Best Undersung Science from 2026.",
+      "id": "now-cluster-united states-jetblue + florida",
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "brief": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up.",
       "whyItMatters": "",
       "verdict": "If it repeats in the next run, it gains weight.",
       "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
-      "strength": 16,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "fresh now",
-      "alertLevel": "contained",
-      "alertLabel": "Contained",
-      "alertScore": 76,
-      "alertTriggers": [
-        "Crosses several sources",
-        "Still active"
-      ],
-      "isHotNews": false,
-      "sources": [
-        "404 Media",
-        "Wired"
-      ],
-      "images": [
-        "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-ef35cbe8-f662-4d77-9abb-96776664dc1d-1.jpeg",
-        "https://media.wired.com/photos/6b23759038cdba2e77f9dcef/master/pass/Do-You-Need-a-Handheld-Vacuum-.jpg"
-      ],
-      "evidence": [
-        {
-          "title": "Here’s All the Best Undersung Science from 2026",
-          "source": "404 Media",
-          "publishedAt": "2027-01-02T12:00:00.000Z",
-          "sourceUrl": "https://www.404media.co/heres-all-the-best-undersung-science-from-2026/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-ef35cbe8-f662-4d77-9abb-96776664dc1d-1.jpeg"
-        },
-        {
-          "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
-          "source": "Wired",
-          "publishedAt": "2027-01-02T11:30:00.000Z",
-          "sourceUrl": "https://www.wired.com/story/best-handheld-vacuums/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://media.wired.com/photos/6b23759038cdba2e77f9dcef/master/pass/Do-You-Need-a-Handheld-Vacuum-.jpg"
-        }
-      ],
-      "path": "/us/entity/here-s-all-the-best-undersung-science-from-2026/"
-    },
-    {
-      "id": "now-cluster-united states-trump + congress",
-      "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
-      "brief": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos.",
-      "whyItMatters": "",
-      "verdict": "If it repeats in the next run, it gains weight.",
-      "mode": "now",
-      "state": "rising",
-      "stateLabel": "Rising",
+      "state": "active",
+      "stateLabel": "Active",
       "strength": 15,
-      "sourceCount": 2,
-      "itemCount": 2,
-      "freshness": "1h fresh",
+      "sourceCount": 3,
+      "itemCount": 3,
+      "freshness": "5h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 76,
       "alertTriggers": [
         "Crosses several sources",
+        "Picks up volume fast",
         "Still active"
       ],
       "isHotNews": false,
       "sources": [
-        "The Guardian US",
-        "The New York Times Politics"
+        "The New York Times",
+        "NBC News",
+        "CBS News"
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23d8ef2c008f7ab244aa181a4dc158f3",
-        "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg"
+        "https://static01.nyt.com/images/2027/02/01/multimedia/01xp-jet-blue-hvzp/01xp-jet-blue-hvzp-mediumSquareAt3X.jpg",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798854839325_nn_pth_jetblue_crash_lands_270101_S3_1920x1080-4ji69a.jpg",
+        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/e7fe22c4-1cc7-4aaa-9abb-5e03bf9c619f/thumbnail/1200x630/9ebf2c397b6d6e5649e0f5826c061a5d/cbsn-fusion-jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck-thumbnail.jpg"
       ],
       "evidence": [
         {
-          "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
-          "source": "The Guardian US",
-          "publishedAt": "2027-01-02T11:00:47.000Z",
-          "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://i.guim.co.uk/img/media/02ddb48cacb4f5b8a90d65492597424779370011/336_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23d8ef2c008f7ab244aa181a4dc158f3"
+          "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+          "source": "The New York Times",
+          "publishedAt": "2027-01-02T07:31:33.000Z",
+          "sourceUrl": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01xp-jet-blue-hvzp/01xp-jet-blue-hvzp-mediumSquareAt3X.jpg"
         },
         {
-          "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-          "source": "The New York Times Politics",
-          "publishedAt": "2027-01-01T18:18:52.000Z",
-          "sourceUrl": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg"
+          "title": "JetBlue plane crash lands at Florida airport",
+          "source": "NBC News",
+          "publishedAt": "2027-01-02T01:54:03.000Z",
+          "sourceUrl": "https://www.nbcnews.com/nightly-news/video/jetblue-plane-crash-lands-at-florida-airport-276186693547?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798854839325_nn_pth_jetblue_crash_lands_270101_S3_1920x1080-4ji69a.jpg"
+        },
+        {
+          "title": "JetBlue flight makes emergency landing in Florida after nose gear gets stuck",
+          "source": "CBS News",
+          "publishedAt": "2027-01-02T01:10:35.000Z",
+          "sourceUrl": "https://www.cbsnews.com/video/jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/e7fe22c4-1cc7-4aaa-9abb-5e03bf9c619f/thumbnail/1200x630/9ebf2c397b6d6e5649e0f5826c061a5d/cbsn-fusion-jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck-thumbnail.jpg"
         }
       ],
-      "path": "/us/entity/republicans-controlled-congress-but-trump-s-leadership-vacuum-led-to-chaos/"
+      "path": "/us/entity/jetblue-plane-evacuated-in-florida-after-landing-with-its-nose-gear-up/"
     },
     {
       "id": "moving-cluster-united states-injured + truck",
@@ -526,7 +367,7 @@
       "strength": 5,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "10h fresh",
+      "freshness": "11h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
       "alertScore": 64,
@@ -562,50 +403,50 @@
       "path": "/us/entity/8-injured-after-truck-explodes-in-new-york-city/"
     },
     {
-      "id": "fading-cluster-united states-they + laws",
-      "title": "These new laws took effect on January 1. Here's what they do.",
-      "brief": "These new laws took effect on January 1. Here's what they do.",
+      "id": "now-cluster-united states-strikes + against",
+      "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+      "brief": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official.",
       "whyItMatters": "",
-      "verdict": "If it does not reappear, it leaves the cover.",
-      "mode": "fading",
+      "verdict": "If it repeats in the next run, it gains weight.",
+      "mode": "now",
       "state": "cooling",
       "stateLabel": "Cooling",
-      "strength": 5,
+      "strength": 6,
       "sourceCount": 2,
       "itemCount": 2,
-      "freshness": "13h fresh",
+      "freshness": "8h fresh",
       "alertLevel": "contained",
       "alertLabel": "Contained",
-      "alertScore": 41,
+      "alertScore": 46,
       "alertTriggers": [
         "Crosses several sources"
       ],
       "isHotNews": false,
       "sources": [
         "CBS News",
-        "The New York Times"
+        "NBC News"
       ],
       "images": [
-        "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/3bfd9b58-790e-4f07-bcda-7e28730d77c9/thumbnail/1200x630/6ba84f6a6c91e3b116d29e64c65bda05/cbsn-fusion-these-new-laws-took-effect-on-january-1st-thumbnail.jpg",
-        "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg"
+        "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png",
+        "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798846509196_nbc_spec_yal_mbr_glu_iran_strikes_270101_S3_1920x1080-agq53m.jpg"
       ],
       "evidence": [
         {
-          "title": "These new laws took effect on January 1. Here's what they do.",
+          "title": "Amid new Iran strikes, White House declassifies report alleging Iran \"expanding its efforts to target US officials\"",
           "source": "CBS News",
-          "publishedAt": "2027-01-01T22:42:14.000Z",
-          "sourceUrl": "https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/3bfd9b58-790e-4f07-bcda-7e28730d77c9/thumbnail/1200x630/6ba84f6a6c91e3b116d29e64c65bda05/cbsn-fusion-these-new-laws-took-effect-on-january-1st-thumbnail.jpg"
+          "publishedAt": "2027-01-02T04:34:00.000Z",
+          "sourceUrl": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png"
         },
         {
-          "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
-          "source": "The New York Times",
-          "publishedAt": "2027-01-01T18:46:27.000Z",
-          "sourceUrl": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html?utm_source=lootura.com&ref=lootura.com",
-          "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg"
+          "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+          "source": "NBC News",
+          "publishedAt": "2027-01-01T23:35:16.000Z",
+          "sourceUrl": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520?utm_source=lootura.com&ref=lootura.com",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/mpx/2704722219/2027_01/1798846509196_nbc_spec_yal_mbr_glu_iran_strikes_270101_S3_1920x1080-agq53m.jpg"
         }
       ],
-      "path": "/us/entity/these-new-laws-took-effect-on-january-1-here-s-what-they-do/"
+      "path": "/us/entity/special-report-u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-o/"
     }
   ]
 }
